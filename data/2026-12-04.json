@@ -1,0 +1,3495 @@
+{
+  "title": "X Virality Score · 2026-12-04",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-04",
+  "updated": "2026-12-05T10:36:08-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-03",
+    "hits_count": 4,
+    "total_views": 135858,
+    "stars": 4,
+    "x_score": 70,
+    "top_hit": null
+  },
+  "hits": [
+    {
+      "id": "2128889106256343242",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 104051,
+      "views_label": "104,051",
+      "url": "https://x.com/Gossip_Goblin/status/2128889106256343242",
+      "created_at": "2026-12-04T16:28:10.000Z",
+      "posted_at": "2026-12-04T16:28:10.000Z",
+      "highlight": true,
+      "text": "Utopia https://t.co/fZH2ZWdSka",
+      "original_en": "Utopia https://t.co/fZH2ZWdSka",
+      "lang": "en",
+      "media": "video 2:40",
+      "likes": 2043,
+      "reposts": 111,
+      "bookmarks": 590,
+      "replies": 58,
+      "quotes": 12,
+      "followers_count": 127887,
+      "self_quote": false,
+      "hook": "One-word title ('Utopia') on a video and nothing else - 104,051 views, 2,043 likes, 590 bookmarks, 111 reposts. Days after the theatrical-date trailer, the audience is primed, and a minimal caption lets the film do the talking; the bookmark count says people saved it to rewatch.",
+      "video_tip": "Post one finished 40K mood piece (30-60s, e.g. a Sororitas or Mechanicus 'utopia/dystopia' vignette) with a one-word caption. No tool credits, no hashtags - pick the strongest first 2 seconds so it works muted.",
+      "board_rank": 2,
+      "draft_en": "One word for this video: Utopia.",
+      "draft_keywords": [
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.333,
+        "max_copied_run": 1
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2128911658768892208",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 13965,
+      "views_label": "13,965",
+      "url": "https://x.com/Gossip_Goblin/status/2128911658768892208",
+      "created_at": "2026-12-04T17:57:47.000Z",
+      "posted_at": "2026-12-04T17:57:47.000Z",
+      "highlight": true,
+      "text": "Goblins on national morning news. https://t.co/Q6nbETqAoo https://t.co/rNkBQAMOjQ",
+      "original_en": "Goblins on national morning news. https://t.co/Q6nbETqAoo https://t.co/rNkBQAMOjQ",
+      "lang": "en",
+      "media": "photo",
+      "likes": 466,
+      "reposts": 27,
+      "bookmarks": 17,
+      "replies": 41,
+      "quotes": 6,
+      "followers_count": 127887,
+      "self_quote": false,
+      "hook": "Mainstream validation: 'Goblins on national morning news.' with a photo of the TV segment and a link - 13,965 views, 466 likes, 41 replies. Press coverage of an AI film is itself the story; followers celebrate it and replies pile in.",
+      "video_tip": "When you get any outside recognition (festival selection, client feature, local press), post a screen-grab or 10s phone clip of it with a 5-word caption. Proof beats claims.",
+      "board_rank": 7,
+      "draft_en": "The Goblins just made national morning TV news. An AI film crew on breakfast television.",
+      "draft_keywords": [
+        "AI film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 2
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2129029288204833093",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 5484,
+      "views_label": "5,484",
+      "url": "https://x.com/Gossip_Goblin/status/2129029288204833093",
+      "created_at": "2026-12-05T01:45:12.000Z",
+      "posted_at": "2026-12-05T01:45:12.000Z",
+      "highlight": false,
+      "text": "😇 https://t.co/5adlIyDYNC",
+      "original_en": "😇 https://t.co/5adlIyDYNC",
+      "lang": "en",
+      "media": "text",
+      "likes": 158,
+      "reposts": 4,
+      "bookmarks": 3,
+      "replies": 11,
+      "quotes": 1,
+      "followers_count": 127887,
+      "self_quote": false,
+      "hook": "Emoji-only quote ('😇') of an industry insider's recap of the 'Gods Don't Give Gifts' premiere at The Culver Theater - 5,484 views, 158 likes, 11 replies. Letting someone else tell your milestone reads as humble and borrows their audience.",
+      "video_tip": "Quote-post a creator or client who praised your work with a single emoji or one line, and attach a 10s clip of the shot they mentioned, so the quote has motion too.",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "hits_count": 3,
+  "outsiders": [
+    {
+      "id": "2128568526818402814",
+      "name": "Mirage",
+      "display_name": "Mirage",
+      "handle": "@trymirage",
+      "views": 119968,
+      "views_label": "119,968",
+      "url": "https://x.com/trymirage/status/2128568526818402814",
+      "created_at": "2026-12-03T19:14:18.000Z",
+      "posted_at": "2026-12-03T19:14:18.000Z",
+      "text": "100+ generative models. Lower prices than Runway and Higgsfield (seriously).\n\nGenerate video, images, and audio directly in Codex with Tesseract.\n\nWhat's more, we've added previs: a 3D rehearsal for your shot. This means less trial and error, and less money wasted on unusable generations.\n\nBuild a preview in Tesseract. Set the camera movement and action. Then use that preview as a reference to generate the video, with your model of choice.\n\nThis means the shot is worked out before you pay to generate it.",
+      "original_en": "100+ generative models. Lower prices than Runway and Higgsfield (seriously).\n\nGenerate video, images, and audio directly in Codex with Tesseract.\n\nWhat's more, we've added previs: a 3D rehearsal for your shot. This means less trial and error, and less money wasted on unusable generations.\n\nBuild a preview in Tesseract. Set the camera movement and action. Then use that preview as a reference to generate the video, with your model of choice.\n\nThis means the shot is worked out before you pay to generate it.",
+      "lang": "en",
+      "hook": "Launch post for Tesseract by Mirage: 100+ models in Codex, 'lower prices than Runway and Higgsfield', plus 3D previs - 119,968 views, 319 bookmarks. Price comparison against the category leaders plus a new workflow (previs) gave it reach.",
+      "video_tip": "Show a 20s 'previs to final' split-screen: rough blocking pass on the left, final Seedance shot on the right. Previs is the hook filmmakers save.",
+      "media": "video",
+      "followers_count": 27459,
+      "likes": 258,
+      "reposts": 20,
+      "bookmarks": 319,
+      "replies": 28,
+      "quotes": 10,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Runway and Higgsfield have a cheaper rival now. Tesseract puts 100+ generative models inside Codex - one spot for clips, stills and sound.\n\nThe part I like is previs. You block the shot as a 3D rehearsal first, set the camera move and the action, then hand that preview to whichever model you prefer as the reference.\n\nThe shot gets solved before you pay for it. Fewer throwaway generations, less trial and error.",
+      "draft_keywords": [
+        "Runway",
+        "Tesseract",
+        "models",
+        "Codex"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.014,
+        "word_overlap": 0.538,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2128635288553673120",
+      "name": "Rony",
+      "display_name": "Rony",
+      "handle": "@Ronycoder",
+      "views": 38853,
+      "views_label": "38,853",
+      "url": "https://x.com/Ronycoder/status/2128635288553673120",
+      "created_at": "2026-12-03T23:39:35.000Z",
+      "posted_at": "2026-12-03T23:39:35.000Z",
+      "text": "worth checking where you generate your next shot. the same model can cost you less depending on where you run it.\n\n@trymirage just brought media generation to Tesseract in Codex, and for some models it’s cheaper to generate there than on Runway or Higgsfield. https://t.co/gSyA1MzY38",
+      "original_en": "worth checking where you generate your next shot. the same model can cost you less depending on where you run it.\n\n@trymirage just brought media generation to Tesseract in Codex, and for some models it’s cheaper to generate there than on Runway or Higgsfield. https://t.co/gSyA1MzY38",
+      "lang": "en",
+      "hook": "Cost-arbitrage tip: 'the same model can cost you less depending on where you run it' - 38,853 views, 102 likes. Money-saving framing travels.",
+      "video_tip": "Post the same prompt rendered on two platforms with the credit cost burned into each half. Let viewers judge quality vs price.",
+      "media": "text",
+      "followers_count": 97114,
+      "likes": 102,
+      "reposts": 8,
+      "bookmarks": 47,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Before you render your next shot, compare where you run it. Identical models can be priced differently from one platform to the next.\n\n@trymirage now does media generation through Tesseract in Codex, and a few models come out cheaper there than they do on Runway or Higgsfield.",
+      "draft_keywords": [
+        "Tesseract",
+        "Codex",
+        "models",
+        "Runway"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.068,
+        "word_overlap": 0.611,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2128898622104502443",
+      "name": "Deborah",
+      "display_name": "Deborah",
+      "handle": "@n__deborah",
+      "views": 25658,
+      "views_label": "25,658",
+      "url": "https://x.com/n__deborah/status/2128898622104502443",
+      "created_at": "2026-12-04T17:05:59.000Z",
+      "posted_at": "2026-12-04T17:05:59.000Z",
+      "text": "AI video is evolving beyond generation quality. The final viewing experience matters just as much.\n\nKling AI's collaboration brings Dolby Vision into an AI video generation platform for the first time, with brighter highlights, deeper blacks and richer colors.\n\nThis is an important signal that AI video is moving closer to professional visual production.",
+      "original_en": "AI video is evolving beyond generation quality. The final viewing experience matters just as much.\n\nKling AI's collaboration brings Dolby Vision into an AI video generation platform for the first time, with brighter highlights, deeper blacks and richer colors.\n\nThis is an important signal that AI video is moving closer to professional visual production.",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision explainer (viewing experience over generation quality) - 25,658 views but 0 bookmarks. Big account reach, little save value.",
+      "video_tip": "If you test the Dolby Vision output, show it on a phone in a dark room next to SDR - a real-world comparison beats a press-release rewrite.",
+      "media": "text",
+      "followers_count": 304042,
+      "likes": 46,
+      "reposts": 37,
+      "bookmarks": 0,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "Generation quality is no longer the whole story. What people actually see on screen counts just as much.\n\nKling teaming up with Dolby brings Dolby Vision to a video generation platform - a first. Brighter highlights, deeper blacks, richer colors.\n\nA real signal that AI video creation is edging toward professional picture work.",
+      "draft_keywords": [
+        "Kling",
+        "brings Dolby Vision",
+        "video generation platform",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.061,
+        "word_overlap": 0.533,
+        "max_copied_run": 4
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2128654642045460671",
+      "name": "Sappy",
+      "display_name": "Sappy",
+      "handle": "@SappyYT",
+      "views": 22803,
+      "views_label": "22,803",
+      "url": "https://x.com/SappyYT/status/2128654642045460671",
+      "created_at": "2026-12-04T00:56:29.000Z",
+      "posted_at": "2026-12-04T00:56:29.000Z",
+      "text": "These AI short film YouTube channels are making INSANE money 🤣",
+      "original_en": "These AI short film YouTube channels are making INSANE money 🤣",
+      "lang": "en",
+      "hook": "One-line claim with laughter emoji: 'These AI short film YouTube channels are making INSANE money' - 22,803 views, 83 bookmarks. Money + AI short films is a reliable curiosity hook.",
+      "video_tip": "Make a 30s breakdown of what a 3-minute AI short actually costs you in credits and hours. Real numbers from your own BigBot jobs only.",
+      "media": "text",
+      "followers_count": 1921,
+      "likes": 147,
+      "reposts": 5,
+      "bookmarks": 83,
+      "replies": 19,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Some YouTube channels built entirely on AI short film content are pulling in crazy money 🤣",
+      "draft_keywords": [
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2128522041758187696",
+      "name": "Aria Westcott",
+      "display_name": "Aria Westcott",
+      "handle": "@AriaWestcott",
+      "views": 14356,
+      "views_label": "14,356",
+      "url": "https://x.com/AriaWestcott/status/2128522041758187696",
+      "created_at": "2026-12-03T16:09:35.000Z",
+      "posted_at": "2026-12-03T16:09:35.000Z",
+      "text": "AI animation is entering a whole new era. https://t.co/mkFBUcKnXv",
+      "original_en": "AI animation is entering a whole new era. https://t.co/mkFBUcKnXv",
+      "lang": "en",
+      "hook": "Bare caption 'AI animation is entering a whole new era' on a 129s animation reel - 14,356 views. Big following carries a generic line.",
+      "video_tip": "Put your strongest 3 animation shots up front; a reel over 60s needs a hook in the first second.",
+      "media": "video",
+      "followers_count": 553009,
+      "likes": 71,
+      "reposts": 20,
+      "bookmarks": 29,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "A new era for AI animation has started. This clip is the proof.",
+      "draft_keywords": [
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.4,
+        "max_copied_run": 2
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2128592185981321725",
+      "name": "clay.",
+      "display_name": "clay.",
+      "handle": "@clayul",
+      "views": 13447,
+      "views_label": "13,447",
+      "url": "https://x.com/clayul/status/2128592185981321725",
+      "created_at": "2026-12-03T20:48:19.000Z",
+      "posted_at": "2026-12-03T20:48:19.000Z",
+      "text": "the scene i'd normally cut first lol\n\nhiggsfield plans up to 70% off + up to 100% back in credits on seedance 2.5\n\nyour next ai short film doesn't need a bigger budget, just better timing https://t.co/seQ0ndrkMW https://t.co/e9rZJBqfzX",
+      "original_en": "the scene i'd normally cut first lol\n\nhiggsfield plans up to 70% off + up to 100% back in credits on seedance 2.5\n\nyour next ai short film doesn't need a bigger budget, just better timing https://t.co/seQ0ndrkMW https://t.co/e9rZJBqfzX",
+      "lang": "en",
+      "hook": "Higgsfield Seedance 2.5 promo framed as 'the scene I'd normally cut first' - 13,447 views, 4 bookmarks. Paid-style promo reach with low saves.",
+      "video_tip": "Borrow the framing, not the promo: show the expensive shot you almost cut and how you made it affordable.",
+      "media": "video",
+      "followers_count": 140111,
+      "likes": 99,
+      "reposts": 11,
+      "bookmarks": 4,
+      "replies": 10,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "Usually that's the shot that hits the cutting room floor first.\n\nHiggsfield is running up to 70% off its plans, with up to 100% returned as seedance 2.5 credits.\n\nFor an AI short film, smart timing beats a fatter wallet.",
+      "draft_keywords": [
+        "seedance 2.5 credits",
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.027,
+        "word_overlap": 0.429,
+        "max_copied_run": 4
+      },
+      "top10_rank": 8
+    },
+    {
+      "id": "2128530191593197724",
+      "name": "Gokul Rajaram",
+      "display_name": "Gokul Rajaram",
+      "handle": "@gokulr",
+      "views": 12931,
+      "views_label": "12,931",
+      "url": "https://x.com/gokulr/status/2128530191593197724",
+      "created_at": "2026-12-03T16:41:58.000Z",
+      "posted_at": "2026-12-03T16:41:58.000Z",
+      "text": "How to scale to 1B without paid ads\n\nIf you’re a CEO, founder or leader, this Harry Stebbings interview with @higgsfield CEO @alexmashrabov is an absolute must-read. Kudos @HarryStebbings on a banger interview!\n\nHiggsfield is the fastest growing company in history: 0 to 1B in 18 months. And Alex has scaled Higgsfield in a very unconventional way, without paid advertising.\n \nTopics range from how Higgsfield scales revenue without paid advertising, to how they think about building models and when they build their own, to (my favorite) what Alex thinks are the two remaining moats today.\n \nCheck out the executive summary below and subscribe to @signalfulnews to get great content like this delivered directly to your inbox.",
+      "original_en": "How to scale to 1B without paid ads\n\nIf you’re a CEO, founder or leader, this Harry Stebbings interview with @higgsfield CEO @alexmashrabov is an absolute must-read. Kudos @HarryStebbings on a banger interview!\n\nHiggsfield is the fastest growing company in history: 0 to 1B in 18 months. And Alex has scaled Higgsfield in a very unconventional way, without paid advertising.\n \nTopics range from how Higgsfield scales revenue without paid advertising, to how they think about building models and when they build their own, to (my favorite) what Alex thinks are the two remaining moats today.\n \nCheck out the executive summary below and subscribe to @signalfulnews to get great content like this delivered directly to your inbox.",
+      "lang": "en",
+      "hook": "Founder-audience post about Higgsfield's '0 to 1B in 18 months without paid ads' interview - 12,931 views, 171 bookmarks. Business-of-AI-video content gets saved.",
+      "video_tip": "For BigBot clients: a 30s 'how an AI video replaces a 2-day shoot' case clip with real budget lines.",
+      "media": "photo",
+      "followers_count": 128415,
+      "likes": 84,
+      "reposts": 7,
+      "bookmarks": 171,
+      "replies": 15,
+      "quotes": 5,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "0 to 1B in 18 months with zero paid ads. That is Higgsfield, called the fastest growing company in history in Harry Stebbings' interview with CEO @alexmashrabov.\n\nIf you run a company or lead a team, read it. It covers growing revenue with no ad spend, how they decide when to build their own models, and the two moats Alex thinks are still left.\n\nExecutive summary below - @signalfulnews sends this kind of thing straight to your inbox.",
+      "draft_keywords": [
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.095,
+        "word_overlap": 0.657,
+        "max_copied_run": 6
+      },
+      "top10_rank": 9
+    },
+    {
+      "id": "2128696573911556460",
+      "name": "Yaseen Khan Gul",
+      "display_name": "Yaseen Khan Gul",
+      "handle": "@YaseenK7212",
+      "views": 11607,
+      "views_label": "11,607",
+      "url": "https://x.com/YaseenK7212/status/2128696573911556460",
+      "created_at": "2026-12-04T03:43:07.000Z",
+      "posted_at": "2026-12-04T03:43:07.000Z",
+      "text": "AI video creation just got a pretty exciting upgrade! 👀\n\n@Kling_ai has partnered with Dolby to bring Dolby Vision directly into its AI video generation workflow. This marks the first time Dolby Vision has been integrated into an AI video generation platform.\n\nCreators can now generate videos in 4K and enhance them with brighter highlights, deeper blacks, richer colors, and more vivid details.\n\nIt's exciting to see AI video quality evolving beyond just impressive generation.\n\n#KlingAI #KlingAIDolbyVision #DolbyVsion #KlingDolby",
+      "original_en": "AI video creation just got a pretty exciting upgrade! 👀\n\n@Kling_ai has partnered with Dolby to bring Dolby Vision directly into its AI video generation workflow. This marks the first time Dolby Vision has been integrated into an AI video generation platform.\n\nCreators can now generate videos in 4K and enhance them with brighter highlights, deeper blacks, richer colors, and more vivid details.\n\nIt's exciting to see AI video quality evolving beyond just impressive generation.\n\n#KlingAI #KlingAIDolbyVision #DolbyVsion #KlingDolby",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision news with an attached video - 11,607 views, 51 bookmarks. Same news as other accounts, but with a clip it outperformed the text-only versions on saves.",
+      "video_tip": "Never post tool news text-only - attach your own 10s test of the feature.",
+      "media": "video",
+      "followers_count": 50364,
+      "likes": 127,
+      "reposts": 69,
+      "bookmarks": 51,
+      "replies": 7,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Kling and Dolby just teamed up. Dolby Vision now lives inside the Kling AI video generation workflow - the first time any such platform has had it.\n\nYou can render in 4K, then push highlights, blacks, color and fine detail further.\n\nAI video creation is moving past 'look, it generated' toward real picture quality.",
+      "draft_keywords": [
+        "Kling",
+        "AI video generation",
+        "workflow",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.02,
+        "word_overlap": 0.423,
+        "max_copied_run": 4
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2128624960683872402",
+      "name": "Samantha Russo",
+      "display_name": "Samantha Russo",
+      "handle": "@sammyrusso03",
+      "views": 10387,
+      "views_label": "10,387",
+      "url": "https://x.com/sammyrusso03/status/2128624960683872402",
+      "created_at": "2026-12-03T22:58:33.000Z",
+      "posted_at": "2026-12-03T22:58:33.000Z",
+      "text": "I wanted to see what would happen if a chicken with absolutely no survival instincts came face to face with a T-Rex.\n\nMade this with Seedance 2.5 on Higgsfield and I'm pretty happy with how cinematic it turned out 😂\n\nHiggsfield is currently offering up to 70% off plans and up to 100% cashback in credits on Seedance 2.5 generations.\n\nMore room to experiment with ridiculous ideas like this without worrying so much about burning through credits.",
+      "original_en": "I wanted to see what would happen if a chicken with absolutely no survival instincts came face to face with a T-Rex.\n\nMade this with Seedance 2.5 on Higgsfield and I'm pretty happy with how cinematic it turned out 😂\n\nHiggsfield is currently offering up to 70% off plans and up to 100% cashback in credits on Seedance 2.5 generations.\n\nMore room to experiment with ridiculous ideas like this without worrying so much about burning through credits.",
+      "lang": "en",
+      "hook": "Absurd premise (chicken with no survival instincts vs T-Rex) made with Seedance 2.5 on Higgsfield - 10,387 views. Comedy premise first, tool second.",
+      "video_tip": "One-line absurd 40K premise (a servitor that won't stop cleaning mid-battle) in a 15s clip; premise in the caption, tool last.",
+      "media": "video",
+      "followers_count": 224043,
+      "likes": 42,
+      "reposts": 1,
+      "bookmarks": 12,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 11
+    },
+    {
+      "id": "2129226412330795493",
+      "name": "Omni ☕️",
+      "display_name": "Omni ☕️",
+      "handle": "@InfernoOmni",
+      "views": 10207,
+      "views_label": "10,207",
+      "url": "https://x.com/InfernoOmni/status/2129226412330795493",
+      "created_at": "2026-12-05T14:48:30.000Z",
+      "posted_at": "2026-12-05T14:48:30.000Z",
+      "text": "Swoozie dropping full AI animation slop was not on my 2026 bingo. Genuinely saddened to see this. https://t.co/Lf4FqUMyRM",
+      "original_en": "Swoozie dropping full AI animation slop was not on my 2026 bingo. Genuinely saddened to see this. https://t.co/Lf4FqUMyRM",
+      "lang": "en",
+      "hook": "Backlash post: 'Swoozie dropping full AI animation slop... Genuinely saddened' - 10,207 views, 769 likes. Anti-AI sentiment still out-likes most AI posts when a known YouTuber uses AI animation.",
+      "video_tip": "Expect this pushback: show the human craft in your work (storyboards, edits, voice direction) in a behind-the-scenes clip so it can't be dismissed as one-click.",
+      "media": "photo",
+      "followers_count": 106762,
+      "likes": 769,
+      "reposts": 34,
+      "bookmarks": 42,
+      "replies": 18,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 12
+    },
+    {
+      "id": "2128599842645561722",
+      "name": "robin.",
+      "display_name": "robin.",
+      "handle": "@robinstetic",
+      "views": 9441,
+      "views_label": "9,441",
+      "url": "https://x.com/robinstetic/status/2128599842645561722",
+      "created_at": "2026-12-03T21:18:44.000Z",
+      "posted_at": "2026-12-03T21:18:44.000Z",
+      "text": "waves, a hull, sails, then a little red flag. twenty seconds of a ship stitched into a hoop, made with seedance 2.5 on higgsfield\n\nlike getting your thread back after every stitch: what you spend on seedance 2.5 can come back as seedance 2.5 credits. 6 videos for the price of one\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "waves, a hull, sails, then a little red flag. twenty seconds of a ship stitched into a hoop, made with seedance 2.5 on higgsfield\n\nlike getting your thread back after every stitch: what you spend on seedance 2.5 can come back as seedance 2.5 credits. 6 videos for the price of one\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership Seedance 2.5 / Higgsfield clip (ship stitched into an embroidery hoop) - 9,441 views, 8 bookmarks.",
+      "video_tip": "The visual idea (a scene living inside an object) is worth stealing: a 40K battle inside a reliquary or data-slate.",
+      "media": "video",
+      "followers_count": 48626,
+      "likes": 69,
+      "reposts": 2,
+      "bookmarks": 8,
+      "replies": 0,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 13
+    },
+    {
+      "id": "2128631637101420562",
+      "name": "lyra",
+      "display_name": "lyra",
+      "handle": "@lyraxana",
+      "views": 8877,
+      "views_label": "8,877",
+      "url": "https://x.com/lyraxana/status/2128631637101420562",
+      "created_at": "2026-12-03T23:25:05.000Z",
+      "posted_at": "2026-12-03T23:25:05.000Z",
+      "text": "Every $1 you spend on Seedance 2.5 now goes up to 6x further than at full price.\n\nWent through the fine print on Higgsfield's new offer. Here's what a single dollar does:\n- normally $1 ≈ 23 credits\n- plans are up to 70% off, so $1 ≈ 78 credits\n- spend them on Seedance 2.5 and up to 100% comes back as cashback credits, another 78\n- 156 credits of Seedance 2.5 per dollar instead of 23\n\nTwo things worth knowing: the discount is on plans, the cashback is on Seedance 2.5. And the cashback is credits, not cash, earned on generations up to 1080p.\n\nThat combination is clearly built for studios and agencies that run Seedance 2.5 in volume.\n\nPS: credits only come back on Seedance 2.5. Other models bill normally.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "Every $1 you spend on Seedance 2.5 now goes up to 6x further than at full price.\n\nWent through the fine print on Higgsfield's new offer. Here's what a single dollar does:\n- normally $1 ≈ 23 credits\n- plans are up to 70% off, so $1 ≈ 78 credits\n- spend them on Seedance 2.5 and up to 100% comes back as cashback credits, another 78\n- 156 credits of Seedance 2.5 per dollar instead of 23\n\nTwo things worth knowing: the discount is on plans, the cashback is on Seedance 2.5. And the cashback is credits, not cash, earned on generations up to 1080p.\n\nThat combination is clearly built for studios and agencies that run Seedance 2.5 in volume.\n\nPS: credits only come back on Seedance 2.5. Other models bill normally.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership fine-print breakdown of Higgsfield's offer ($1 = 23 vs 156 credits) - 8,877 views, 16 bookmarks. Math posts get more saves than pure promos.",
+      "video_tip": "If you post a cost breakdown, overlay the numbers on the actual clip so it's not text-only.",
+      "media": "video",
+      "followers_count": 20710,
+      "likes": 62,
+      "reposts": 2,
+      "bookmarks": 16,
+      "replies": 5,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 14
+    },
+    {
+      "id": "2128621177341890829",
+      "name": "Déborah",
+      "display_name": "Déborah",
+      "handle": "@dvorahfr",
+      "views": 5618,
+      "views_label": "5,618",
+      "url": "https://x.com/dvorahfr/status/2128621177341890829",
+      "created_at": "2026-12-03T22:43:31.000Z",
+      "posted_at": "2026-12-03T22:43:31.000Z",
+      "text": "The next post will be a music video created entirely by a Grok bot and Grok Imagine.\n\n I provided an image and told it to maintain that exact style.\n\nWhen it came to lip-syncing, it suggested several software programs, but I declined.\n I told it, in so many words: \"Figure it out—I know you’re capable of it.\"\nAnd it succeeded. It wrote the song and connected to Suno to compose it.\n\n It generated the images using Grok Imagine, animated them with Grok Imagine, and synchronized the singer’s lips—all using Grok Imagine agent mode.\n\nIt also handled the editing.\n\nI was the one who told it to add a note stating that the clip was created by a Grok bot & Grok Imagine.",
+      "original_en": "The next post will be a music video created entirely by a Grok bot and Grok Imagine.\n\n I provided an image and told it to maintain that exact style.\n\nWhen it came to lip-syncing, it suggested several software programs, but I declined.\n I told it, in so many words: \"Figure it out—I know you’re capable of it.\"\nAnd it succeeded. It wrote the song and connected to Suno to compose it.\n\n It generated the images using Grok Imagine, animated them with Grok Imagine, and synchronized the singer’s lips—all using Grok Imagine agent mode.\n\nIt also handled the editing.\n\nI was the one who told it to add a note stating that the clip was created by a Grok bot & Grok Imagine.",
+      "lang": "en",
+      "hook": "Grok Imagine agent-mode music video: a Grok bot wrote the song, used Suno, animated and lip-synced - 5,618 views, 81 likes. 'I told it to figure it out' is a strong story.",
+      "video_tip": "Try one Grok Imagine agent-mode piece and post the result with a 3-line story of what you asked it to do.",
+      "media": "text",
+      "followers_count": 194363,
+      "likes": 81,
+      "reposts": 8,
+      "bookmarks": 11,
+      "replies": 23,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 15
+    },
+    {
+      "id": "2128597997621551431",
+      "name": "naldz.",
+      "display_name": "naldz.",
+      "handle": "@naldzyul",
+      "views": 5226,
+      "views_label": "5,226",
+      "url": "https://x.com/naldzyul/status/2128597997621551431",
+      "created_at": "2026-12-03T21:11:24.000Z",
+      "posted_at": "2026-12-03T21:11:24.000Z",
+      "text": "Most animated shorts die somewhere between the storyboard and the credit math.\n\nThis one is 30 seconds of wind, a runaway hat and a dog that gets there first. Made with Seedance 2.5 on Higgsfield.\n\nAbout 3x the credits on the plan, and what you spend on Seedance 2.5 can come back as Seedance 2.5 credits. That's 6 videos for the price of one.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "Most animated shorts die somewhere between the storyboard and the credit math.\n\nThis one is 30 seconds of wind, a runaway hat and a dog that gets there first. Made with Seedance 2.5 on Higgsfield.\n\nAbout 3x the credits on the plan, and what you spend on Seedance 2.5 can come back as Seedance 2.5 credits. That's 6 videos for the price of one.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership animated short (wind, runaway hat, dog) with credit math - 5,226 views.",
+      "video_tip": "Simple 3-beat physical-comedy shorts (chase, miss, payoff) loop well at 30s.",
+      "media": "video",
+      "followers_count": 15236,
+      "likes": 56,
+      "reposts": 1,
+      "bookmarks": 6,
+      "replies": 1,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 17
+    },
+    {
+      "id": "2128516092612247652",
+      "name": "Blueberry inflation Lover🫐",
+      "display_name": "Blueberry inflation Lover🫐",
+      "handle": "@driffin286861",
+      "views": 4484,
+      "views_label": "4,484",
+      "url": "https://x.com/driffin286861/status/2128516092612247652",
+      "created_at": "2026-12-03T15:45:57.000Z",
+      "posted_at": "2026-12-03T15:45:57.000Z",
+      "text": "Mortal Kombat: The Ultimate Blueberry Fatality! 🫐💥 (AI Animation) https://t.co/p10ckKfqNh",
+      "original_en": "Mortal Kombat: The Ultimate Blueberry Fatality! 🫐💥 (AI Animation) https://t.co/p10ckKfqNh",
+      "lang": "en",
+      "hook": "Fan-meme AI animation (Mortal Kombat blueberry fatality) from a 286-follower account - 4,484 views, 29 bookmarks. Niche fandom + recognizable IP punches above follower count.",
+      "video_tip": "Lean into fandom: a recognizable 40K moment re-done with a comic twist travels inside the fandom.",
+      "media": "video",
+      "followers_count": 286,
+      "likes": 50,
+      "reposts": 2,
+      "bookmarks": 29,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2129102151389778358",
+      "name": "DStudioproject",
+      "display_name": "DStudioproject",
+      "handle": "@D_studioproject",
+      "views": 4219,
+      "views_label": "4,219",
+      "url": "https://x.com/D_studioproject/status/2129102151389778358",
+      "created_at": "2026-12-05T06:34:44.000Z",
+      "posted_at": "2026-12-05T06:34:44.000Z",
+      "text": "100 ten second AI videos in 2K for just $15? That’s actually insane.\n\nIntroducing THE LAKE KEEPER, a cinematic fantasy concept created with Vivix W1.2.\n\nFor this project, I wanted to push the finer details of AI filmmaking. From delicate fabric and silver embroidery to creature scales, flowing water, fire, and smoke.\n\nI also wanted to try something different by having the main character herself walk you through the entire creation process.\n\nWith Vivix W1.2, you can combine image, video, and audio references, explore different creative directions, and generate multiple variations in a single batch.\n\nAnd the generation cost?\n\n• $0.15 for a 10-second video in 2K.\n• $15 for 100 ten-second videos in 2K.\n\nHigh-resolution AI filmmaking is becoming incredibly affordable, and I’m excited to see what independent filmmakers can create with it.",
+      "original_en": "100 ten second AI videos in 2K for just $15? That’s actually insane.\n\nIntroducing THE LAKE KEEPER, a cinematic fantasy concept created with Vivix W1.2.\n\nFor this project, I wanted to push the finer details of AI filmmaking. From delicate fabric and silver embroidery to creature scales, flowing water, fire, and smoke.\n\nI also wanted to try something different by having the main character herself walk you through the entire creation process.\n\nWith Vivix W1.2, you can combine image, video, and audio references, explore different creative directions, and generate multiple variations in a single batch.\n\nAnd the generation cost?\n\n• $0.15 for a 10-second video in 2K.\n• $15 for 100 ten-second videos in 2K.\n\nHigh-resolution AI filmmaking is becoming incredibly affordable, and I’m excited to see what independent filmmakers can create with it.",
+      "lang": "en",
+      "hook": "Vivix W1.2 'Lake Keeper' cinematic fantasy concept with a price hook ('100 ten second AI videos in 2K for $15') - 4,219 views.",
+      "video_tip": "Detail shots (embroidery, fabric, creature skin) in slow push-ins show off realism; open on the closest detail.",
+      "media": "video",
+      "followers_count": 12035,
+      "likes": 60,
+      "reposts": 4,
+      "bookmarks": 16,
+      "replies": 6,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19
+    },
+    {
+      "id": "2128834922886652202",
+      "name": "Zeus0⚡",
+      "display_name": "Zeus0⚡",
+      "handle": "@0x_Zeus0",
+      "views": 3814,
+      "views_label": "3,814",
+      "url": "https://x.com/0x_Zeus0/status/2128834922886652202",
+      "created_at": "2026-12-04T12:52:52.000Z",
+      "posted_at": "2026-12-04T12:52:52.000Z",
+      "text": "Draconia Malfoid: Arcana Tale💚 | Ep 6 \"Her Version\" | AI Anime\nthis video was made with @OiiOii_AI \n#malfoid \n\nShe finally tells them what happened. Goyla and Crabbi don't buy it.\n(What actually happened is in Episode 4)\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.",
+      "original_en": "Draconia Malfoid: Arcana Tale💚 | Ep 6 \"Her Version\" | AI Anime\nthis video was made with @OiiOii_AI \n#malfoid \n\nShe finally tells them what happened. Goyla and Crabbi don't buy it.\n(What actually happened is in Episode 4)\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.",
+      "lang": "en",
+      "hook": "Episodic fan-made AI anime: 'Ep 6 \"Her Version\"' quoting Ep 5 - 3,814 views, 345 likes, 105 bookmarks from 2,396 followers. Episode numbering builds return viewers.",
+      "video_tip": "Number your 40K drops as episodes and quote the previous one each time.",
+      "media": "video",
+      "followers_count": 2396,
+      "likes": 345,
+      "reposts": 48,
+      "bookmarks": 105,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2128856471958106309",
+      "name": "Hasan Toor",
+      "display_name": "Hasan Toor",
+      "handle": "@hasantoxr",
+      "views": 3403,
+      "views_label": "3,403",
+      "url": "https://x.com/hasantoxr/status/2128856471958106309",
+      "created_at": "2026-12-04T14:18:29.000Z",
+      "posted_at": "2026-12-04T14:18:29.000Z",
+      "text": "This is a bigger deal than it looks.\n\nKling just brought Dolby Vision into its AI video creation workflow. First time Dolby Vision has ever been available within an AI video generation platform.\n\nFor a while, everyone asked one question about AI video: does the motion look right?\n\nNow a second question matters. How does it LOOK on screen?\n\nGenerate in 4K, select Dolby Vision, get brighter highlights, deeper blacks and richer color. All within Kling's workflow.\n\nAI video is moving from cool demo to finished content. This is what that shift looks like.\n\nPaid partnership with Kling",
+      "original_en": "This is a bigger deal than it looks.\n\nKling just brought Dolby Vision into its AI video creation workflow. First time Dolby Vision has ever been available within an AI video generation platform.\n\nFor a while, everyone asked one question about AI video: does the motion look right?\n\nNow a second question matters. How does it LOOK on screen?\n\nGenerate in 4K, select Dolby Vision, get brighter highlights, deeper blacks and richer color. All within Kling's workflow.\n\nAI video is moving from cool demo to finished content. This is what that shift looks like.\n\nPaid partnership with Kling",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision 'bigger deal than it looks' thread opener, posted 3 times with near-identical text - 3,403 views, 2 likes. Recycled news copy underperforms.",
+      "video_tip": "Skip the news rewrite; react with a test clip or not at all.",
+      "media": "text",
+      "followers_count": 435882,
+      "likes": 2,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2129073002415538410",
+      "name": "ANI Digital",
+      "display_name": "ANI Digital",
+      "handle": "@ani_digital",
+      "views": 3278,
+      "views_label": "3,278",
+      "url": "https://x.com/ani_digital/status/2129073002415538410",
+      "created_at": "2026-12-05T04:38:54.000Z",
+      "posted_at": "2026-12-05T04:38:54.000Z",
+      "text": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres\n\nRead @ANI Story | https://t.co/3YVf5Mcm4x\n\n#AIFilm #GodsDontGiveGifts #TheatricalRelease https://t.co/YMfvFTYP5B",
+      "original_en": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres\n\nRead @ANI Story | https://t.co/3YVf5Mcm4x\n\n#AIFilm #GodsDontGiveGifts #TheatricalRelease https://t.co/YMfvFTYP5B",
+      "lang": "en",
+      "hook": "Wire-service story: 'first-ever fully AI film Gods Don't Give Gifts hits theatres' - 3,278 views. AI film going theatrical is now mainstream news, the same story behind Gossip_Goblin's hits.",
+      "video_tip": "Ride the moment: a 'what theatrical AI film means for small studios' take with a clip of your own work.",
+      "media": "photo",
+      "followers_count": 796456,
+      "likes": 9,
+      "reposts": 2,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2128993019638808994",
+      "name": "caesar",
+      "display_name": "caesar",
+      "handle": "@caesarscales",
+      "views": 2133,
+      "views_label": "2,133",
+      "url": "https://x.com/caesarscales/status/2128993019638808994",
+      "created_at": "2026-12-04T23:21:05.000Z",
+      "posted_at": "2026-12-04T23:21:05.000Z",
+      "text": "i made this full 3d + 2d animation on seedance 2.5 using claude + higgsfield MCP and it cost me $3.60 \n\nthis is the full pipeline : \n\n1. claude writes the script and plans every shot \n2. claude connects to higgsfield using the MCP and generates all the 2d shots like the vending machine , the coin returning etc. straight from chat \n3. claude then makes the character sheets directly inside higgsfield \n4. the character sheets go into seedance 2.5 and it turns them into actual video\n5. seedance 2.5 also does the 3d coin shots , the camera moves through the machine and the motion blur on the coin are all using seedance 2.5 \n\ni made 6 diffrent types of videos of this same style for $3.60 because higgsfield is running up to 100% cashback on seedance 2.5 rn \n\nso u basically get ur credits back for making this and the annual Ultra plan on higgsfield is up to 70% off right now so its even cheaper",
+      "original_en": "i made this full 3d + 2d animation on seedance 2.5 using claude + higgsfield MCP and it cost me $3.60 \n\nthis is the full pipeline : \n\n1. claude writes the script and plans every shot \n2. claude connects to higgsfield using the MCP and generates all the 2d shots like the vending machine , the coin returning etc. straight from chat \n3. claude then makes the character sheets directly inside higgsfield \n4. the character sheets go into seedance 2.5 and it turns them into actual video\n5. seedance 2.5 also does the 3d coin shots , the camera moves through the machine and the motion blur on the coin are all using seedance 2.5 \n\ni made 6 diffrent types of videos of this same style for $3.60 because higgsfield is running up to 100% cashback on seedance 2.5 rn \n\nso u basically get ur credits back for making this and the annual Ultra plan on higgsfield is up to 70% off right now so its even cheaper",
+      "lang": "en",
+      "hook": "Paid-partnership pipeline post: Claude writes script, drives Higgsfield via MCP, character sheets into Seedance 2.5, $3.60 total - 2,133 views, 12 bookmarks. Step lists get saved.",
+      "video_tip": "Post your own character-turnaround to Seedance pipeline as a numbered 5-step caption with a 20s clip showing each stage.",
+      "media": "video",
+      "followers_count": 8192,
+      "likes": 25,
+      "reposts": 3,
+      "bookmarks": 12,
+      "replies": 9,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2128568526818402814",
+      "name": "Mirage",
+      "display_name": "Mirage",
+      "handle": "@trymirage",
+      "views": 119968,
+      "views_label": "119,968",
+      "url": "https://x.com/trymirage/status/2128568526818402814",
+      "created_at": "2026-12-03T19:14:18.000Z",
+      "posted_at": "2026-12-03T19:14:18.000Z",
+      "text": "100+ generative models. Lower prices than Runway and Higgsfield (seriously).\n\nGenerate video, images, and audio directly in Codex with Tesseract.\n\nWhat's more, we've added previs: a 3D rehearsal for your shot. This means less trial and error, and less money wasted on unusable generations.\n\nBuild a preview in Tesseract. Set the camera movement and action. Then use that preview as a reference to generate the video, with your model of choice.\n\nThis means the shot is worked out before you pay to generate it.",
+      "original_en": "100+ generative models. Lower prices than Runway and Higgsfield (seriously).\n\nGenerate video, images, and audio directly in Codex with Tesseract.\n\nWhat's more, we've added previs: a 3D rehearsal for your shot. This means less trial and error, and less money wasted on unusable generations.\n\nBuild a preview in Tesseract. Set the camera movement and action. Then use that preview as a reference to generate the video, with your model of choice.\n\nThis means the shot is worked out before you pay to generate it.",
+      "lang": "en",
+      "hook": "Launch post for Tesseract by Mirage: 100+ models in Codex, 'lower prices than Runway and Higgsfield', plus 3D previs - 119,968 views, 319 bookmarks. Price comparison against the category leaders plus a new workflow (previs) gave it reach.",
+      "video_tip": "Show a 20s 'previs to final' split-screen: rough blocking pass on the left, final Seedance shot on the right. Previs is the hook filmmakers save.",
+      "media": "video",
+      "followers_count": 27459,
+      "likes": 258,
+      "reposts": 20,
+      "bookmarks": 319,
+      "replies": 28,
+      "quotes": 10,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Runway and Higgsfield have a cheaper rival now. Tesseract puts 100+ generative models inside Codex - one spot for clips, stills and sound.\n\nThe part I like is previs. You block the shot as a 3D rehearsal first, set the camera move and the action, then hand that preview to whichever model you prefer as the reference.\n\nThe shot gets solved before you pay for it. Fewer throwaway generations, less trial and error.",
+      "draft_keywords": [
+        "Runway",
+        "Tesseract",
+        "models",
+        "Codex"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.014,
+        "word_overlap": 0.538,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 87,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "models",
+          "Runway",
+          "Tesseract",
+          "Generate video",
+          "Codex"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Pipelines and real costs"
+      }
+    },
+    {
+      "id": "2128635288553673120",
+      "name": "Rony",
+      "display_name": "Rony",
+      "handle": "@Ronycoder",
+      "views": 38853,
+      "views_label": "38,853",
+      "url": "https://x.com/Ronycoder/status/2128635288553673120",
+      "created_at": "2026-12-03T23:39:35.000Z",
+      "posted_at": "2026-12-03T23:39:35.000Z",
+      "text": "worth checking where you generate your next shot. the same model can cost you less depending on where you run it.\n\n@trymirage just brought media generation to Tesseract in Codex, and for some models it’s cheaper to generate there than on Runway or Higgsfield. https://t.co/gSyA1MzY38",
+      "original_en": "worth checking where you generate your next shot. the same model can cost you less depending on where you run it.\n\n@trymirage just brought media generation to Tesseract in Codex, and for some models it’s cheaper to generate there than on Runway or Higgsfield. https://t.co/gSyA1MzY38",
+      "lang": "en",
+      "hook": "Cost-arbitrage tip: 'the same model can cost you less depending on where you run it' - 38,853 views, 102 likes. Money-saving framing travels.",
+      "video_tip": "Post the same prompt rendered on two platforms with the credit cost burned into each half. Let viewers judge quality vs price.",
+      "media": "text",
+      "followers_count": 97114,
+      "likes": 102,
+      "reposts": 8,
+      "bookmarks": 47,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Before you render your next shot, compare where you run it. Identical models can be priced differently from one platform to the next.\n\n@trymirage now does media generation through Tesseract in Codex, and a few models come out cheaper there than they do on Runway or Higgsfield.",
+      "draft_keywords": [
+        "Tesseract",
+        "Codex",
+        "models",
+        "Runway"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.068,
+        "word_overlap": 0.611,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "models",
+          "Runway",
+          "Tesseract",
+          "Codex"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": "Pipelines and real costs"
+      }
+    },
+    {
+      "id": "2128898622104502443",
+      "name": "Deborah",
+      "display_name": "Deborah",
+      "handle": "@n__deborah",
+      "views": 25658,
+      "views_label": "25,658",
+      "url": "https://x.com/n__deborah/status/2128898622104502443",
+      "created_at": "2026-12-04T17:05:59.000Z",
+      "posted_at": "2026-12-04T17:05:59.000Z",
+      "text": "AI video is evolving beyond generation quality. The final viewing experience matters just as much.\n\nKling AI's collaboration brings Dolby Vision into an AI video generation platform for the first time, with brighter highlights, deeper blacks and richer colors.\n\nThis is an important signal that AI video is moving closer to professional visual production.",
+      "original_en": "AI video is evolving beyond generation quality. The final viewing experience matters just as much.\n\nKling AI's collaboration brings Dolby Vision into an AI video generation platform for the first time, with brighter highlights, deeper blacks and richer colors.\n\nThis is an important signal that AI video is moving closer to professional visual production.",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision explainer (viewing experience over generation quality) - 25,658 views but 0 bookmarks. Big account reach, little save value.",
+      "video_tip": "If you test the Dolby Vision output, show it on a phone in a dark room next to SDR - a real-world comparison beats a press-release rewrite.",
+      "media": "text",
+      "followers_count": 304042,
+      "likes": 46,
+      "reposts": 37,
+      "bookmarks": 0,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "Generation quality is no longer the whole story. What people actually see on screen counts just as much.\n\nKling teaming up with Dolby brings Dolby Vision to a video generation platform - a first. Brighter highlights, deeper blacks, richer colors.\n\nA real signal that AI video creation is edging toward professional picture work.",
+      "draft_keywords": [
+        "Kling",
+        "brings Dolby Vision",
+        "video generation platform",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.061,
+        "word_overlap": 0.533,
+        "max_copied_run": 4
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video generation",
+          "Kling",
+          "video generation platform"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128654642045460671",
+      "name": "Sappy",
+      "display_name": "Sappy",
+      "handle": "@SappyYT",
+      "views": 22803,
+      "views_label": "22,803",
+      "url": "https://x.com/SappyYT/status/2128654642045460671",
+      "created_at": "2026-12-04T00:56:29.000Z",
+      "posted_at": "2026-12-04T00:56:29.000Z",
+      "text": "These AI short film YouTube channels are making INSANE money 🤣",
+      "original_en": "These AI short film YouTube channels are making INSANE money 🤣",
+      "lang": "en",
+      "hook": "One-line claim with laughter emoji: 'These AI short film YouTube channels are making INSANE money' - 22,803 views, 83 bookmarks. Money + AI short films is a reliable curiosity hook.",
+      "video_tip": "Make a 30s breakdown of what a 3-minute AI short actually costs you in credits and hours. Real numbers from your own BigBot jobs only.",
+      "media": "text",
+      "followers_count": 1921,
+      "likes": 147,
+      "reposts": 5,
+      "bookmarks": 83,
+      "replies": 19,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Some YouTube channels built entirely on AI short film content are pulling in crazy money 🤣",
+      "draft_keywords": [
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 22,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": "AI film goes mainstream"
+      }
+    },
+    {
+      "id": "2128522041758187696",
+      "name": "Aria Westcott",
+      "display_name": "Aria Westcott",
+      "handle": "@AriaWestcott",
+      "views": 14356,
+      "views_label": "14,356",
+      "url": "https://x.com/AriaWestcott/status/2128522041758187696",
+      "created_at": "2026-12-03T16:09:35.000Z",
+      "posted_at": "2026-12-03T16:09:35.000Z",
+      "text": "AI animation is entering a whole new era. https://t.co/mkFBUcKnXv",
+      "original_en": "AI animation is entering a whole new era. https://t.co/mkFBUcKnXv",
+      "lang": "en",
+      "hook": "Bare caption 'AI animation is entering a whole new era' on a 129s animation reel - 14,356 views. Big following carries a generic line.",
+      "video_tip": "Put your strongest 3 animation shots up front; a reel over 60s needs a hook in the first second.",
+      "media": "video",
+      "followers_count": 553009,
+      "likes": 71,
+      "reposts": 20,
+      "bookmarks": 29,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "A new era for AI animation has started. This clip is the proof.",
+      "draft_keywords": [
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.4,
+        "max_copied_run": 2
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Craft vs slop"
+      }
+    },
+    {
+      "id": "2128592185981321725",
+      "name": "clay.",
+      "display_name": "clay.",
+      "handle": "@clayul",
+      "views": 13447,
+      "views_label": "13,447",
+      "url": "https://x.com/clayul/status/2128592185981321725",
+      "created_at": "2026-12-03T20:48:19.000Z",
+      "posted_at": "2026-12-03T20:48:19.000Z",
+      "text": "the scene i'd normally cut first lol\n\nhiggsfield plans up to 70% off + up to 100% back in credits on seedance 2.5\n\nyour next ai short film doesn't need a bigger budget, just better timing https://t.co/seQ0ndrkMW https://t.co/e9rZJBqfzX",
+      "original_en": "the scene i'd normally cut first lol\n\nhiggsfield plans up to 70% off + up to 100% back in credits on seedance 2.5\n\nyour next ai short film doesn't need a bigger budget, just better timing https://t.co/seQ0ndrkMW https://t.co/e9rZJBqfzX",
+      "lang": "en",
+      "hook": "Higgsfield Seedance 2.5 promo framed as 'the scene I'd normally cut first' - 13,447 views, 4 bookmarks. Paid-style promo reach with low saves.",
+      "video_tip": "Borrow the framing, not the promo: show the expensive shot you almost cut and how you made it affordable.",
+      "media": "video",
+      "followers_count": 140111,
+      "likes": 99,
+      "reposts": 11,
+      "bookmarks": 4,
+      "replies": 10,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "Usually that's the shot that hits the cutting room floor first.\n\nHiggsfield is running up to 70% off its plans, with up to 100% returned as seedance 2.5 credits.\n\nFor an AI short film, smart timing beats a fatter wallet.",
+      "draft_keywords": [
+        "seedance 2.5 credits",
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.027,
+        "word_overlap": 0.429,
+        "max_copied_run": 4
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128530191593197724",
+      "name": "Gokul Rajaram",
+      "display_name": "Gokul Rajaram",
+      "handle": "@gokulr",
+      "views": 12931,
+      "views_label": "12,931",
+      "url": "https://x.com/gokulr/status/2128530191593197724",
+      "created_at": "2026-12-03T16:41:58.000Z",
+      "posted_at": "2026-12-03T16:41:58.000Z",
+      "text": "How to scale to 1B without paid ads\n\nIf you’re a CEO, founder or leader, this Harry Stebbings interview with @higgsfield CEO @alexmashrabov is an absolute must-read. Kudos @HarryStebbings on a banger interview!\n\nHiggsfield is the fastest growing company in history: 0 to 1B in 18 months. And Alex has scaled Higgsfield in a very unconventional way, without paid advertising.\n \nTopics range from how Higgsfield scales revenue without paid advertising, to how they think about building models and when they build their own, to (my favorite) what Alex thinks are the two remaining moats today.\n \nCheck out the executive summary below and subscribe to @signalfulnews to get great content like this delivered directly to your inbox.",
+      "original_en": "How to scale to 1B without paid ads\n\nIf you’re a CEO, founder or leader, this Harry Stebbings interview with @higgsfield CEO @alexmashrabov is an absolute must-read. Kudos @HarryStebbings on a banger interview!\n\nHiggsfield is the fastest growing company in history: 0 to 1B in 18 months. And Alex has scaled Higgsfield in a very unconventional way, without paid advertising.\n \nTopics range from how Higgsfield scales revenue without paid advertising, to how they think about building models and when they build their own, to (my favorite) what Alex thinks are the two remaining moats today.\n \nCheck out the executive summary below and subscribe to @signalfulnews to get great content like this delivered directly to your inbox.",
+      "lang": "en",
+      "hook": "Founder-audience post about Higgsfield's '0 to 1B in 18 months without paid ads' interview - 12,931 views, 171 bookmarks. Business-of-AI-video content gets saved.",
+      "video_tip": "For BigBot clients: a 30s 'how an AI video replaces a 2-day shoot' case clip with real budget lines.",
+      "media": "photo",
+      "followers_count": 128415,
+      "likes": 84,
+      "reposts": 7,
+      "bookmarks": 171,
+      "replies": 15,
+      "quotes": 5,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "0 to 1B in 18 months with zero paid ads. That is Higgsfield, called the fastest growing company in history in Harry Stebbings' interview with CEO @alexmashrabov.\n\nIf you run a company or lead a team, read it. It covers growing revenue with no ad spend, how they decide when to build their own models, and the two moats Alex thinks are still left.\n\nExecutive summary below - @signalfulnews sends this kind of thing straight to your inbox.",
+      "draft_keywords": [
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.095,
+        "word_overlap": 0.657,
+        "max_copied_run": 6
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "models"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Pipelines and real costs"
+      }
+    },
+    {
+      "id": "2128696573911556460",
+      "name": "Yaseen Khan Gul",
+      "display_name": "Yaseen Khan Gul",
+      "handle": "@YaseenK7212",
+      "views": 11607,
+      "views_label": "11,607",
+      "url": "https://x.com/YaseenK7212/status/2128696573911556460",
+      "created_at": "2026-12-04T03:43:07.000Z",
+      "posted_at": "2026-12-04T03:43:07.000Z",
+      "text": "AI video creation just got a pretty exciting upgrade! 👀\n\n@Kling_ai has partnered with Dolby to bring Dolby Vision directly into its AI video generation workflow. This marks the first time Dolby Vision has been integrated into an AI video generation platform.\n\nCreators can now generate videos in 4K and enhance them with brighter highlights, deeper blacks, richer colors, and more vivid details.\n\nIt's exciting to see AI video quality evolving beyond just impressive generation.\n\n#KlingAI #KlingAIDolbyVision #DolbyVsion #KlingDolby",
+      "original_en": "AI video creation just got a pretty exciting upgrade! 👀\n\n@Kling_ai has partnered with Dolby to bring Dolby Vision directly into its AI video generation workflow. This marks the first time Dolby Vision has been integrated into an AI video generation platform.\n\nCreators can now generate videos in 4K and enhance them with brighter highlights, deeper blacks, richer colors, and more vivid details.\n\nIt's exciting to see AI video quality evolving beyond just impressive generation.\n\n#KlingAI #KlingAIDolbyVision #DolbyVsion #KlingDolby",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision news with an attached video - 11,607 views, 51 bookmarks. Same news as other accounts, but with a clip it outperformed the text-only versions on saves.",
+      "video_tip": "Never post tool news text-only - attach your own 10s test of the feature.",
+      "media": "video",
+      "followers_count": 50364,
+      "likes": 127,
+      "reposts": 69,
+      "bookmarks": 51,
+      "replies": 7,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Kling and Dolby just teamed up. Dolby Vision now lives inside the Kling AI video generation workflow - the first time any such platform has had it.\n\nYou can render in 4K, then push highlights, blacks, color and fine detail further.\n\nAI video creation is moving past 'look, it generated' toward real picture quality.",
+      "draft_keywords": [
+        "Kling",
+        "AI video generation",
+        "workflow",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.02,
+        "word_overlap": 0.423,
+        "max_copied_run": 4
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video generation",
+          "Kling",
+          "video generation platform",
+          "Generate video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128624960683872402",
+      "name": "Samantha Russo",
+      "display_name": "Samantha Russo",
+      "handle": "@sammyrusso03",
+      "views": 10387,
+      "views_label": "10,387",
+      "url": "https://x.com/sammyrusso03/status/2128624960683872402",
+      "created_at": "2026-12-03T22:58:33.000Z",
+      "posted_at": "2026-12-03T22:58:33.000Z",
+      "text": "I wanted to see what would happen if a chicken with absolutely no survival instincts came face to face with a T-Rex.\n\nMade this with Seedance 2.5 on Higgsfield and I'm pretty happy with how cinematic it turned out 😂\n\nHiggsfield is currently offering up to 70% off plans and up to 100% cashback in credits on Seedance 2.5 generations.\n\nMore room to experiment with ridiculous ideas like this without worrying so much about burning through credits.",
+      "original_en": "I wanted to see what would happen if a chicken with absolutely no survival instincts came face to face with a T-Rex.\n\nMade this with Seedance 2.5 on Higgsfield and I'm pretty happy with how cinematic it turned out 😂\n\nHiggsfield is currently offering up to 70% off plans and up to 100% cashback in credits on Seedance 2.5 generations.\n\nMore room to experiment with ridiculous ideas like this without worrying so much about burning through credits.",
+      "lang": "en",
+      "hook": "Absurd premise (chicken with no survival instincts vs T-Rex) made with Seedance 2.5 on Higgsfield - 10,387 views. Comedy premise first, tool second.",
+      "video_tip": "One-line absurd 40K premise (a servitor that won't stop cleaning mid-battle) in a 15s clip; premise in the caption, tool last.",
+      "media": "video",
+      "followers_count": 224043,
+      "likes": 42,
+      "reposts": 1,
+      "bookmarks": 12,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5 generations"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2129226412330795493",
+      "name": "Omni ☕️",
+      "display_name": "Omni ☕️",
+      "handle": "@InfernoOmni",
+      "views": 10207,
+      "views_label": "10,207",
+      "url": "https://x.com/InfernoOmni/status/2129226412330795493",
+      "created_at": "2026-12-05T14:48:30.000Z",
+      "posted_at": "2026-12-05T14:48:30.000Z",
+      "text": "Swoozie dropping full AI animation slop was not on my 2026 bingo. Genuinely saddened to see this. https://t.co/Lf4FqUMyRM",
+      "original_en": "Swoozie dropping full AI animation slop was not on my 2026 bingo. Genuinely saddened to see this. https://t.co/Lf4FqUMyRM",
+      "lang": "en",
+      "hook": "Backlash post: 'Swoozie dropping full AI animation slop... Genuinely saddened' - 10,207 views, 769 likes. Anti-AI sentiment still out-likes most AI posts when a known YouTuber uses AI animation.",
+      "video_tip": "Expect this pushback: show the human craft in your work (storyboards, edits, voice direction) in a behind-the-scenes clip so it can't be dismissed as one-click.",
+      "media": "photo",
+      "followers_count": 106762,
+      "likes": 769,
+      "reposts": 34,
+      "bookmarks": 42,
+      "replies": 18,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Craft vs slop"
+      }
+    },
+    {
+      "id": "2128599842645561722",
+      "name": "robin.",
+      "display_name": "robin.",
+      "handle": "@robinstetic",
+      "views": 9441,
+      "views_label": "9,441",
+      "url": "https://x.com/robinstetic/status/2128599842645561722",
+      "created_at": "2026-12-03T21:18:44.000Z",
+      "posted_at": "2026-12-03T21:18:44.000Z",
+      "text": "waves, a hull, sails, then a little red flag. twenty seconds of a ship stitched into a hoop, made with seedance 2.5 on higgsfield\n\nlike getting your thread back after every stitch: what you spend on seedance 2.5 can come back as seedance 2.5 credits. 6 videos for the price of one\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "waves, a hull, sails, then a little red flag. twenty seconds of a ship stitched into a hoop, made with seedance 2.5 on higgsfield\n\nlike getting your thread back after every stitch: what you spend on seedance 2.5 can come back as seedance 2.5 credits. 6 videos for the price of one\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership Seedance 2.5 / Higgsfield clip (ship stitched into an embroidery hoop) - 9,441 views, 8 bookmarks.",
+      "video_tip": "The visual idea (a scene living inside an object) is worth stealing: a 40K battle inside a reliquary or data-slate.",
+      "media": "video",
+      "followers_count": 48626,
+      "likes": 69,
+      "reposts": 2,
+      "bookmarks": 8,
+      "replies": 0,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "seedance 2.5 credits"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128631637101420562",
+      "name": "lyra",
+      "display_name": "lyra",
+      "handle": "@lyraxana",
+      "views": 8877,
+      "views_label": "8,877",
+      "url": "https://x.com/lyraxana/status/2128631637101420562",
+      "created_at": "2026-12-03T23:25:05.000Z",
+      "posted_at": "2026-12-03T23:25:05.000Z",
+      "text": "Every $1 you spend on Seedance 2.5 now goes up to 6x further than at full price.\n\nWent through the fine print on Higgsfield's new offer. Here's what a single dollar does:\n- normally $1 ≈ 23 credits\n- plans are up to 70% off, so $1 ≈ 78 credits\n- spend them on Seedance 2.5 and up to 100% comes back as cashback credits, another 78\n- 156 credits of Seedance 2.5 per dollar instead of 23\n\nTwo things worth knowing: the discount is on plans, the cashback is on Seedance 2.5. And the cashback is credits, not cash, earned on generations up to 1080p.\n\nThat combination is clearly built for studios and agencies that run Seedance 2.5 in volume.\n\nPS: credits only come back on Seedance 2.5. Other models bill normally.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "Every $1 you spend on Seedance 2.5 now goes up to 6x further than at full price.\n\nWent through the fine print on Higgsfield's new offer. Here's what a single dollar does:\n- normally $1 ≈ 23 credits\n- plans are up to 70% off, so $1 ≈ 78 credits\n- spend them on Seedance 2.5 and up to 100% comes back as cashback credits, another 78\n- 156 credits of Seedance 2.5 per dollar instead of 23\n\nTwo things worth knowing: the discount is on plans, the cashback is on Seedance 2.5. And the cashback is credits, not cash, earned on generations up to 1080p.\n\nThat combination is clearly built for studios and agencies that run Seedance 2.5 in volume.\n\nPS: credits only come back on Seedance 2.5. Other models bill normally.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership fine-print breakdown of Higgsfield's offer ($1 = 23 vs 156 credits) - 8,877 views, 16 bookmarks. Math posts get more saves than pure promos.",
+      "video_tip": "If you post a cost breakdown, overlay the numbers on the actual clip so it's not text-only.",
+      "media": "video",
+      "followers_count": 20710,
+      "likes": 62,
+      "reposts": 2,
+      "bookmarks": 16,
+      "replies": 5,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "models"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128621177341890829",
+      "name": "Déborah",
+      "display_name": "Déborah",
+      "handle": "@dvorahfr",
+      "views": 5618,
+      "views_label": "5,618",
+      "url": "https://x.com/dvorahfr/status/2128621177341890829",
+      "created_at": "2026-12-03T22:43:31.000Z",
+      "posted_at": "2026-12-03T22:43:31.000Z",
+      "text": "The next post will be a music video created entirely by a Grok bot and Grok Imagine.\n\n I provided an image and told it to maintain that exact style.\n\nWhen it came to lip-syncing, it suggested several software programs, but I declined.\n I told it, in so many words: \"Figure it out—I know you’re capable of it.\"\nAnd it succeeded. It wrote the song and connected to Suno to compose it.\n\n It generated the images using Grok Imagine, animated them with Grok Imagine, and synchronized the singer’s lips—all using Grok Imagine agent mode.\n\nIt also handled the editing.\n\nI was the one who told it to add a note stating that the clip was created by a Grok bot & Grok Imagine.",
+      "original_en": "The next post will be a music video created entirely by a Grok bot and Grok Imagine.\n\n I provided an image and told it to maintain that exact style.\n\nWhen it came to lip-syncing, it suggested several software programs, but I declined.\n I told it, in so many words: \"Figure it out—I know you’re capable of it.\"\nAnd it succeeded. It wrote the song and connected to Suno to compose it.\n\n It generated the images using Grok Imagine, animated them with Grok Imagine, and synchronized the singer’s lips—all using Grok Imagine agent mode.\n\nIt also handled the editing.\n\nI was the one who told it to add a note stating that the clip was created by a Grok bot & Grok Imagine.",
+      "lang": "en",
+      "hook": "Grok Imagine agent-mode music video: a Grok bot wrote the song, used Suno, animated and lip-synced - 5,618 views, 81 likes. 'I told it to figure it out' is a strong story.",
+      "video_tip": "Try one Grok Imagine agent-mode piece and post the result with a 3-line story of what you asked it to do.",
+      "media": "text",
+      "followers_count": 194363,
+      "likes": 81,
+      "reposts": 8,
+      "bookmarks": 11,
+      "replies": 23,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "author/audience",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2128597997621551431",
+      "name": "naldz.",
+      "display_name": "naldz.",
+      "handle": "@naldzyul",
+      "views": 5226,
+      "views_label": "5,226",
+      "url": "https://x.com/naldzyul/status/2128597997621551431",
+      "created_at": "2026-12-03T21:11:24.000Z",
+      "posted_at": "2026-12-03T21:11:24.000Z",
+      "text": "Most animated shorts die somewhere between the storyboard and the credit math.\n\nThis one is 30 seconds of wind, a runaway hat and a dog that gets there first. Made with Seedance 2.5 on Higgsfield.\n\nAbout 3x the credits on the plan, and what you spend on Seedance 2.5 can come back as Seedance 2.5 credits. That's 6 videos for the price of one.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "original_en": "Most animated shorts die somewhere between the storyboard and the credit math.\n\nThis one is 30 seconds of wind, a runaway hat and a dog that gets there first. Made with Seedance 2.5 on Higgsfield.\n\nAbout 3x the credits on the plan, and what you spend on Seedance 2.5 can come back as Seedance 2.5 credits. That's 6 videos for the price of one.\n\nRight now you can get the annual Ultra plan at up to 70% off and get up to 100% cashback on Seedance 2.5 generations.",
+      "lang": "en",
+      "hook": "Paid-partnership animated short (wind, runaway hat, dog) with credit math - 5,226 views.",
+      "video_tip": "Simple 3-beat physical-comedy shorts (chase, miss, payoff) loop well at 30s.",
+      "media": "video",
+      "followers_count": 15236,
+      "likes": 56,
+      "reposts": 1,
+      "bookmarks": 6,
+      "replies": 1,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "seedance 2.5 credits"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128516092612247652",
+      "name": "Blueberry inflation Lover🫐",
+      "display_name": "Blueberry inflation Lover🫐",
+      "handle": "@driffin286861",
+      "views": 4484,
+      "views_label": "4,484",
+      "url": "https://x.com/driffin286861/status/2128516092612247652",
+      "created_at": "2026-12-03T15:45:57.000Z",
+      "posted_at": "2026-12-03T15:45:57.000Z",
+      "text": "Mortal Kombat: The Ultimate Blueberry Fatality! 🫐💥 (AI Animation) https://t.co/p10ckKfqNh",
+      "original_en": "Mortal Kombat: The Ultimate Blueberry Fatality! 🫐💥 (AI Animation) https://t.co/p10ckKfqNh",
+      "lang": "en",
+      "hook": "Fan-meme AI animation (Mortal Kombat blueberry fatality) from a 286-follower account - 4,484 views, 29 bookmarks. Niche fandom + recognizable IP punches above follower count.",
+      "video_tip": "Lean into fandom: a recognizable 40K moment re-done with a comic twist travels inside the fandom.",
+      "media": "video",
+      "followers_count": 286,
+      "likes": 50,
+      "reposts": 2,
+      "bookmarks": 29,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Craft vs slop"
+      }
+    },
+    {
+      "id": "2129102151389778358",
+      "name": "DStudioproject",
+      "display_name": "DStudioproject",
+      "handle": "@D_studioproject",
+      "views": 4219,
+      "views_label": "4,219",
+      "url": "https://x.com/D_studioproject/status/2129102151389778358",
+      "created_at": "2026-12-05T06:34:44.000Z",
+      "posted_at": "2026-12-05T06:34:44.000Z",
+      "text": "100 ten second AI videos in 2K for just $15? That’s actually insane.\n\nIntroducing THE LAKE KEEPER, a cinematic fantasy concept created with Vivix W1.2.\n\nFor this project, I wanted to push the finer details of AI filmmaking. From delicate fabric and silver embroidery to creature scales, flowing water, fire, and smoke.\n\nI also wanted to try something different by having the main character herself walk you through the entire creation process.\n\nWith Vivix W1.2, you can combine image, video, and audio references, explore different creative directions, and generate multiple variations in a single batch.\n\nAnd the generation cost?\n\n• $0.15 for a 10-second video in 2K.\n• $15 for 100 ten-second videos in 2K.\n\nHigh-resolution AI filmmaking is becoming incredibly affordable, and I’m excited to see what independent filmmakers can create with it.",
+      "original_en": "100 ten second AI videos in 2K for just $15? That’s actually insane.\n\nIntroducing THE LAKE KEEPER, a cinematic fantasy concept created with Vivix W1.2.\n\nFor this project, I wanted to push the finer details of AI filmmaking. From delicate fabric and silver embroidery to creature scales, flowing water, fire, and smoke.\n\nI also wanted to try something different by having the main character herself walk you through the entire creation process.\n\nWith Vivix W1.2, you can combine image, video, and audio references, explore different creative directions, and generate multiple variations in a single batch.\n\nAnd the generation cost?\n\n• $0.15 for a 10-second video in 2K.\n• $15 for 100 ten-second videos in 2K.\n\nHigh-resolution AI filmmaking is becoming incredibly affordable, and I’m excited to see what independent filmmakers can create with it.",
+      "lang": "en",
+      "hook": "Vivix W1.2 'Lake Keeper' cinematic fantasy concept with a price hook ('100 ten second AI videos in 2K for $15') - 4,219 views.",
+      "video_tip": "Detail shots (embroidery, fabric, creature skin) in slow push-ins show off realism; open on the closest detail.",
+      "media": "video",
+      "followers_count": 12035,
+      "likes": 60,
+      "reposts": 4,
+      "bookmarks": 16,
+      "replies": 6,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2128834922886652202",
+      "name": "Zeus0⚡",
+      "display_name": "Zeus0⚡",
+      "handle": "@0x_Zeus0",
+      "views": 3814,
+      "views_label": "3,814",
+      "url": "https://x.com/0x_Zeus0/status/2128834922886652202",
+      "created_at": "2026-12-04T12:52:52.000Z",
+      "posted_at": "2026-12-04T12:52:52.000Z",
+      "text": "Draconia Malfoid: Arcana Tale💚 | Ep 6 \"Her Version\" | AI Anime\nthis video was made with @OiiOii_AI \n#malfoid \n\nShe finally tells them what happened. Goyla and Crabbi don't buy it.\n(What actually happened is in Episode 4)\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.",
+      "original_en": "Draconia Malfoid: Arcana Tale💚 | Ep 6 \"Her Version\" | AI Anime\nthis video was made with @OiiOii_AI \n#malfoid \n\nShe finally tells them what happened. Goyla and Crabbi don't buy it.\n(What actually happened is in Episode 4)\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.",
+      "lang": "en",
+      "hook": "Episodic fan-made AI anime: 'Ep 6 \"Her Version\"' quoting Ep 5 - 3,814 views, 345 likes, 105 bookmarks from 2,396 followers. Episode numbering builds return viewers.",
+      "video_tip": "Number your 40K drops as episodes and quote the previous one each time.",
+      "media": "video",
+      "followers_count": 2396,
+      "likes": 345,
+      "reposts": 48,
+      "bookmarks": 105,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2128856471958106309",
+      "name": "Hasan Toor",
+      "display_name": "Hasan Toor",
+      "handle": "@hasantoxr",
+      "views": 3403,
+      "views_label": "3,403",
+      "url": "https://x.com/hasantoxr/status/2128856471958106309",
+      "created_at": "2026-12-04T14:18:29.000Z",
+      "posted_at": "2026-12-04T14:18:29.000Z",
+      "text": "This is a bigger deal than it looks.\n\nKling just brought Dolby Vision into its AI video creation workflow. First time Dolby Vision has ever been available within an AI video generation platform.\n\nFor a while, everyone asked one question about AI video: does the motion look right?\n\nNow a second question matters. How does it LOOK on screen?\n\nGenerate in 4K, select Dolby Vision, get brighter highlights, deeper blacks and richer color. All within Kling's workflow.\n\nAI video is moving from cool demo to finished content. This is what that shift looks like.\n\nPaid partnership with Kling",
+      "original_en": "This is a bigger deal than it looks.\n\nKling just brought Dolby Vision into its AI video creation workflow. First time Dolby Vision has ever been available within an AI video generation platform.\n\nFor a while, everyone asked one question about AI video: does the motion look right?\n\nNow a second question matters. How does it LOOK on screen?\n\nGenerate in 4K, select Dolby Vision, get brighter highlights, deeper blacks and richer color. All within Kling's workflow.\n\nAI video is moving from cool demo to finished content. This is what that shift looks like.\n\nPaid partnership with Kling",
+      "lang": "en",
+      "hook": "Kling x Dolby Vision 'bigger deal than it looks' thread opener, posted 3 times with near-identical text - 3,403 views, 2 likes. Recycled news copy underperforms.",
+      "video_tip": "Skip the news rewrite; react with a test clip or not at all.",
+      "media": "text",
+      "followers_count": 435882,
+      "likes": 2,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    },
+    {
+      "id": "2129073002415538410",
+      "name": "ANI Digital",
+      "display_name": "ANI Digital",
+      "handle": "@ani_digital",
+      "views": 3278,
+      "views_label": "3,278",
+      "url": "https://x.com/ani_digital/status/2129073002415538410",
+      "created_at": "2026-12-05T04:38:54.000Z",
+      "posted_at": "2026-12-05T04:38:54.000Z",
+      "text": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres\n\nRead @ANI Story | https://t.co/3YVf5Mcm4x\n\n#AIFilm #GodsDontGiveGifts #TheatricalRelease https://t.co/YMfvFTYP5B",
+      "original_en": "AI filmmaking takes centre stage as first-ever fully AI film 'Gods Don't Give Gifts' hits theatres\n\nRead @ANI Story | https://t.co/3YVf5Mcm4x\n\n#AIFilm #GodsDontGiveGifts #TheatricalRelease https://t.co/YMfvFTYP5B",
+      "lang": "en",
+      "hook": "Wire-service story: 'first-ever fully AI film Gods Don't Give Gifts hits theatres' - 3,278 views. AI film going theatrical is now mainstream news, the same story behind Gossip_Goblin's hits.",
+      "video_tip": "Ride the moment: a 'what theatrical AI film means for small studios' take with a clip of your own work.",
+      "media": "photo",
+      "followers_count": 796456,
+      "likes": 9,
+      "reposts": 2,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2128993019638808994",
+      "name": "caesar",
+      "display_name": "caesar",
+      "handle": "@caesarscales",
+      "views": 2133,
+      "views_label": "2,133",
+      "url": "https://x.com/caesarscales/status/2128993019638808994",
+      "created_at": "2026-12-04T23:21:05.000Z",
+      "posted_at": "2026-12-04T23:21:05.000Z",
+      "text": "i made this full 3d + 2d animation on seedance 2.5 using claude + higgsfield MCP and it cost me $3.60 \n\nthis is the full pipeline : \n\n1. claude writes the script and plans every shot \n2. claude connects to higgsfield using the MCP and generates all the 2d shots like the vending machine , the coin returning etc. straight from chat \n3. claude then makes the character sheets directly inside higgsfield \n4. the character sheets go into seedance 2.5 and it turns them into actual video\n5. seedance 2.5 also does the 3d coin shots , the camera moves through the machine and the motion blur on the coin are all using seedance 2.5 \n\ni made 6 diffrent types of videos of this same style for $3.60 because higgsfield is running up to 100% cashback on seedance 2.5 rn \n\nso u basically get ur credits back for making this and the annual Ultra plan on higgsfield is up to 70% off right now so its even cheaper",
+      "original_en": "i made this full 3d + 2d animation on seedance 2.5 using claude + higgsfield MCP and it cost me $3.60 \n\nthis is the full pipeline : \n\n1. claude writes the script and plans every shot \n2. claude connects to higgsfield using the MCP and generates all the 2d shots like the vending machine , the coin returning etc. straight from chat \n3. claude then makes the character sheets directly inside higgsfield \n4. the character sheets go into seedance 2.5 and it turns them into actual video\n5. seedance 2.5 also does the 3d coin shots , the camera moves through the machine and the motion blur on the coin are all using seedance 2.5 \n\ni made 6 diffrent types of videos of this same style for $3.60 because higgsfield is running up to 100% cashback on seedance 2.5 rn \n\nso u basically get ur credits back for making this and the annual Ultra plan on higgsfield is up to 70% off right now so its even cheaper",
+      "lang": "en",
+      "hook": "Paid-partnership pipeline post: Claude writes script, drives Higgsfield via MCP, character sheets into Seedance 2.5, $3.60 total - 2,133 views, 12 bookmarks. Step lists get saved.",
+      "video_tip": "Post your own character-turnaround to Seedance pipeline as a numbered 5-step caption with a 20s clip showing each stage.",
+      "media": "video",
+      "followers_count": 8192,
+      "likes": 25,
+      "reposts": 3,
+      "bookmarks": 12,
+      "replies": 9,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Minimal-caption finished pieces"
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Outsider lane (3.12-5.12): Mirage Tesseract launch undercutting Runway/Higgsfield pricing, the Kling x Dolby Vision news cycle, Higgsfield Seedance 2.5 cashback promos, business-of-AI-video posts, episodic AI anime and an anti-AI-animation backlash. Led by @trymirage 119,968, @Ronycoder 38,853, @n__deborah 25,658, @SappyYT 22,803, @AriaWestcott 14,356",
+  "patterns": [
+    "Watchlist on 4.12 (Friday): 3 hits, all from Gossip_Goblin, 2 stars - 'Utopia' video 104,051 views (590 bookmarks); 'Goblins on national morning news.' 13,965; emoji quote of a premiere recap 5,484",
+    "No hits: ChrisGwinnLA best 2,778 (Uncut Reel 1977 Rome giallo scene), andresvandal 3,153 (Seedance 2.5 arcade short with Higgsfield credit math), LudovicCreator 2,467 from 4 originals, billywoodward 596, pixelbouncer 462",
+    "Bogdan: 8 originals, best 942 ('Death from above...'), 4,443 total - down from 3,192 best / 11,999 total on 3.12; Chaos Space Marine 911, Tech-priest 679",
+    "Theatrical momentum: 'Gods Don't Give Gifts' hitting theatres drove the watchlist's whole day plus press (national morning news, ANI wire story)",
+    "Minimal captions win for established creators: one word ('Utopia') or one emoji on strong media",
+    "Kling x Dolby Vision was the day's news cycle - many near-identical text posts, low saves; the versions with a video did better",
+    "Cost-arbitrage and credit math: Mirage Tesseract vs Runway/Higgsfield pricing (119,968 views) and Higgsfield Seedance 2.5 cashback promos",
+    "Anti-AI backlash still big: a 'full AI animation slop' complaint drew 769 likes",
+    "Recurring keywords: Seedance 2.5, Higgsfield, Kling, Dolby Vision, AI animation, AI short film, AI filmmaking, Grok Imagine, theatres, cashback"
+  ],
+  "no_hits": [
+    {
+      "handle": "@pixelbouncer",
+      "reason": "6 original posts on 2026-12-04; none reached 5,000 views (best 462).",
+      "max_views": 462
+    },
+    {
+      "handle": "@andresvandal",
+      "reason": "1 original posts on 2026-12-04; none reached 5,000 views (best 3,153).",
+      "max_views": 3153
+    },
+    {
+      "handle": "@LudovicCreator",
+      "reason": "4 original posts on 2026-12-04; none reached 5,000 views (best 2,467).",
+      "max_views": 2467
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "reason": "4 original posts on 2026-12-04; none reached 5,000 views (best 2,778).",
+      "max_views": 2778
+    },
+    {
+      "handle": "@billywoodward",
+      "reason": "2 original posts on 2026-12-04; none reached 5,000 views (best 596).",
+      "max_views": 596
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "views": 104051,
+      "total_views": 123500,
+      "hit": true,
+      "posts": 3,
+      "best_url": "https://x.com/Gossip_Goblin/status/2128889106256343242"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "views": 3153,
+      "total_views": 3153,
+      "hit": false,
+      "posts": 1,
+      "best_url": "https://x.com/andresvandal/status/2128915793484161399"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "views": 2778,
+      "total_views": 6096,
+      "hit": false,
+      "posts": 4,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2128964280582308191"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "views": 2467,
+      "total_views": 7016,
+      "hit": false,
+      "posts": 4,
+      "best_url": "https://x.com/LudovicCreator/status/2129010405133492642"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "views": 596,
+      "total_views": 844,
+      "hit": false,
+      "posts": 2,
+      "best_url": "https://x.com/billywoodward/status/2128879056859058588"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "views": 462,
+      "total_views": 1911,
+      "hit": false,
+      "posts": 6,
+      "best_url": "https://x.com/pixelbouncer/status/2128958314767962482"
+    }
+  ],
+  "you_rank": {
+    "best_views": 942,
+    "total_views": 4443,
+    "best_url": "https://x.com/SMKP_Films/status/2128969804811759778",
+    "posts": 8,
+    "vs_5k": "pending",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 5,
+    "total_accounts": 7
+  },
+  "narrative_synthesis": "The outsider lane over 3.12-5.12 ran on money and distribution. The biggest post was Mirage's Tesseract launch (119,968 views, 319 bookmarks), pitched as 100+ models inside Codex at lower prices than Runway and Higgsfield, plus 3D previs, and a follow-on 'same model, cheaper elsewhere' tip got 38,853. Kling's Dolby Vision partnership was the news cycle: lots of near-identical text posts (25,658 views but 0 bookmarks for one; a thrice-posted 'bigger deal than it looks' got 2 likes), while the version with a clip (YaseenK7212, 11,607, 51 bookmarks) earned the saves. Higgsfield's Seedance 2.5 plan-discount and cashback promos kept flooding the feed as paid partnerships with few saves, though the absurd-premise ones (chicken vs T-Rex, 10,387) and the step-by-step Claude + Higgsfield MCP pipeline post saved better. Business-of-AI-video content got bookmarked: Higgsfield's '0 to 1B in 18 months without ads' interview (171 bookmarks) and 'AI short film channels making insane money' (83). Serial fan content kept building: episode 6 of a fan-made AI anime got 345 likes and 105 bookmarks from a 2,396-follower account. The counter-current: a 'full AI animation slop' complaint about a known YouTuber pulled 769 likes. On the watchlist, Gossip_Goblin owned the day as 'Gods Don't Give Gifts' reached theatres: the one-word 'Utopia' video (104,051 views, 590 bookmarks), a national morning news segment (13,965) and an emoji quote of a premiere recap (5,484); nobody else crossed 5K. For Bogdan (best 942, 4,443 total over 8 originals): post one finished 40K piece with a one-word caption, number drops as episodes, and show the craft behind the work to get ahead of the 'slop' pushback.",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-04",
+    "tracking_start": "2026-11-04",
+    "days_included": [
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "week": {
+      "label": "Rolling week · Nov 28–Dec 4",
+      "range": [
+        "2026-11-28",
+        "2026-12-04"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 11,
+          "days": 7,
+          "views": 497179,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 1,
+          "days": 1,
+          "views": 153446,
+          "best": 153446,
+          "best_url": "https://x.com/andresvandal/status/2127262912423067827"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 2,
+          "days": 2,
+          "views": 18397,
+          "best": 11896,
+          "best_url": "https://x.com/LudovicCreator/status/2128489505376129160"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 1,
+          "days": 1,
+          "views": 13979,
+          "best": 13979,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-04"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 7,
+          "days": 4,
+          "views": 420380,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 1,
+          "days": 1,
+          "views": 13979,
+          "best": 13979,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 1,
+          "days": 1,
+          "views": 11896,
+          "best": 11896,
+          "best_url": "https://x.com/LudovicCreator/status/2128489505376129160"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2128568526818402814",
+      "handle": "@trymirage",
+      "views": 119968,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2128889106256343242",
+      "handle": "@Gossip_Goblin",
+      "views": 104051,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 3,
+      "id": "2128635288553673120",
+      "handle": "@Ronycoder",
+      "views": 38853,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2128898622104502443",
+      "handle": "@n__deborah",
+      "views": 25658,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2128654642045460671",
+      "handle": "@SappyYT",
+      "views": 22803,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2128522041758187696",
+      "handle": "@AriaWestcott",
+      "views": 14356,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2128911658768892208",
+      "handle": "@Gossip_Goblin",
+      "views": 13965,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 8,
+      "id": "2128592185981321725",
+      "handle": "@clayul",
+      "views": 13447,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2128530191593197724",
+      "handle": "@gokulr",
+      "views": 12931,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2128696573911556460",
+      "handle": "@YaseenK7212",
+      "views": 11607,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-04",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "video",
+        "rank": 1,
+        "score": 250.9,
+        "posts": 11,
+        "authors": 11
+      },
+      {
+        "keyword": "Seedance 2.5 generations",
+        "rank": 2,
+        "score": 64.2,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "annual Ultra plan",
+        "rank": 3,
+        "score": 61.4,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "models",
+        "rank": 4,
+        "score": 51.7,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "AI animation",
+        "rank": 5,
+        "score": 42.4,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "AI video generation",
+        "rank": 6,
+        "score": 40.8,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Kling",
+        "rank": 7,
+        "score": 33.2,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "video generation platform",
+        "rank": 8,
+        "score": 32.7,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "brings Dolby Vision",
+        "rank": 9,
+        "score": 22.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Runway",
+        "rank": 10,
+        "score": 21.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Tesseract",
+        "rank": 11,
+        "score": 21.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "seedance 2.5 credits",
+        "rank": 12,
+        "score": 20.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video creation",
+        "rank": 13,
+        "score": 20.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI filmmaking",
+        "rank": 14,
+        "score": 20.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Generate video",
+        "rank": 15,
+        "score": 20.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Codex",
+        "rank": 16,
+        "score": 16.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI short film",
+        "rank": 17,
+        "score": 11.3,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "AI animation slop",
+        "rank": 18,
+        "score": 10.4,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "workflow",
+        "rank": 19,
+        "score": 10.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Grok Imagine",
+        "rank": 20,
+        "score": 7.9,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "AI film",
+        "rank": 21,
+        "score": 7.4,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-04",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-05T10:32:50-05:00",
+      "label24": "04.12 10:32 - 05.12 10:32 UTC",
+      "label48": "03.12 10:32 - 05.12 10:32 UTC"
+    },
+    "corpus": {
+      "posts": 18,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 3,
+        "outsider": 14,
+        "24h": 1,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 4/10 (40%) matched trends · visual 5, trend 4, coincidence/other 1",
+      "headline": "7 of 23 board hits (30%) matched 24-48 h trends. Median views: trend 11.6K vs non-trend 7.9K (mean 31.4K vs 14.7K). Watchlist: 0/3 on trend. 13 hits with video, median 9.4K vs 11.6K without.",
+      "takeaway": "Finished pieces with minimal captions, numbered episodes and visible craft - and never post tool news without your own clip.",
+      "stats": {
+        "all": {
+          "n": 23,
+          "trend_n": 7,
+          "trend_pct": 30,
+          "avg_trend": 31376,
+          "avg_other": 14661,
+          "median_trend": 11607,
+          "median_other": 7912,
+          "verdicts": {
+            "trend": 7,
+            "visual": 12,
+            "author/audience": 3,
+            "coincidence/other": 1
+          }
+        },
+        "watchlist": {
+          "n": 3,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 41167,
+          "median_trend": null,
+          "median_other": 13965,
+          "verdicts": {
+            "trend": 0,
+            "visual": 2,
+            "author/audience": 1,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 7,
+          "trend_pct": 35,
+          "avg_trend": 31376,
+          "avg_other": 8545,
+          "median_trend": 11607,
+          "median_other": 5618,
+          "verdicts": {
+            "trend": 7,
+            "visual": 10,
+            "author/audience": 2,
+            "coincidence/other": 1
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 4,
+          "trend_pct": 40,
+          "avg_trend": 49022,
+          "avg_other": 30259,
+          "median_trend": 32256,
+          "median_other": 14160,
+          "verdicts": {
+            "trend": 4,
+            "visual": 5,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "media": {
+          "video_n": 13,
+          "median_video": 9441,
+          "other_n": 10,
+          "median_other": 11569
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Minimal-caption finished pieces",
+        "keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 8,
+        "views_24h": 32369,
+        "views_prev24h": 58985,
+        "views_48h": 91354,
+        "momentum": "cooling x0.35",
+        "heat_raw": 20.16,
+        "evidence": [
+          {
+            "handle": "@n__deborah",
+            "views": 25658,
+            "url": "https://x.com/n__deborah/status/2128898622104502443",
+            "hook": "Kling x Dolby Vision explainer (viewing experience over generation quality) - 25,658 views but 0 bookmarks. Big account reach, little save value.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@clayul",
+            "views": 13447,
+            "url": "https://x.com/clayul/status/2128592185981321725",
+            "hook": "Higgsfield Seedance 2.5 promo framed as 'the scene I'd normally cut first' - 13,447 views, 4 bookmarks. Paid-style promo reach with low saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@YaseenK7212",
+            "views": 11607,
+            "url": "https://x.com/YaseenK7212/status/2128696573911556460",
+            "hook": "Kling x Dolby Vision news with an attached video - 11,607 views, 51 bookmarks. Same news as other accounts, but with a clip it outperformed the text-only versio",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Pipelines and real costs",
+        "keywords": [
+          "Higgsfield",
+          "Seedance"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 8,
+        "views_24h": 0,
+        "views_prev24h": 219130,
+        "views_48h": 219130,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 16.78,
+        "evidence": [
+          {
+            "handle": "@trymirage",
+            "views": 119968,
+            "url": "https://x.com/trymirage/status/2128568526818402814",
+            "hook": "Launch post for Tesseract by Mirage: 100+ models in Codex, 'lower prices than Runway and Higgsfield', plus 3D previs - 119,968 views, 319 bookmarks. Price compa",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Ronycoder",
+            "views": 38853,
+            "url": "https://x.com/Ronycoder/status/2128635288553673120",
+            "hook": "Cost-arbitrage tip: 'the same model can cost you less depending on where you run it' - 38,853 views, 102 likes. Money-saving framing travels.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@clayul",
+            "views": 13447,
+            "url": "https://x.com/clayul/status/2128592185981321725",
+            "hook": "Higgsfield Seedance 2.5 promo framed as 'the scene I'd normally cut first' - 13,447 views, 4 bookmarks. Paid-style promo reach with low saves.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 83
+      },
+      {
+        "name": "Craft vs slop",
+        "keywords": [
+          "AI animation"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 2,
+        "views_24h": 10207,
+        "views_prev24h": 14356,
+        "views_48h": 24563,
+        "momentum": "steady x0.96",
+        "heat_raw": 6.09,
+        "evidence": [
+          {
+            "handle": "@AriaWestcott",
+            "views": 14356,
+            "url": "https://x.com/AriaWestcott/status/2128522041758187696",
+            "hook": "Bare caption 'AI animation is entering a whole new era' on a 129s animation reel - 14,356 views. Big following carries a generic line.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@InfernoOmni",
+            "views": 10207,
+            "url": "https://x.com/InfernoOmni/status/2129226412330795493",
+            "hook": "Backlash post: 'Swoozie dropping full AI animation slop... Genuinely saddened' - 10,207 views, 769 likes. Anti-AI sentiment still out-likes most AI posts when a",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 30
+      },
+      {
+        "name": "AI film goes mainstream",
+        "keywords": [
+          "short film"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 2,
+        "views_24h": 0,
+        "views_prev24h": 36250,
+        "views_48h": 36250,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 4.24,
+        "evidence": [
+          {
+            "handle": "@SappyYT",
+            "views": 22803,
+            "url": "https://x.com/SappyYT/status/2128654642045460671",
+            "hook": "One-line claim with laughter emoji: 'These AI short film YouTube channels are making INSANE money' - 22,803 views, 83 bookmarks. Money + AI short films is a rel",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@clayul",
+            "views": 13447,
+            "url": "https://x.com/clayul/status/2128592185981321725",
+            "hook": "Higgsfield Seedance 2.5 promo framed as 'the scene I'd normally cut first' - 13,447 views, 4 bookmarks. Paid-style promo reach with low saves.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 21
+      }
+    ],
+    "ideas": [
+      {
+        "title": "One-word 40K piece",
+        "topic": "Minimal-caption finished pieces",
+        "keywords": [
+          "AI video",
+          "Seedance"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "A finished 30-60s Warhammer 40K vignette (e.g. a Sororitas shrine world at dawn) cut so the first 2 seconds work muted; caption is one word.",
+        "angle": "Gossip_Goblin's one-word 'Utopia' video did 104,051 views and 590 bookmarks on D. Seedance is #1 (79,996) and AI video #2 (30,944) in the X keyword sample.",
+        "hook_en": "Penitence.",
+        "why": "Strong media plus a one-word caption was the top watchlist post; Bogdan's captions are already short, the missing piece is a finished, cut piece instead of a single still.",
+        "x_keywords": [
+          "AI video",
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Previs before you pay",
+        "topic": "Pipelines and real costs",
+        "keywords": [
+          "AI filmmaking",
+          "Seedance"
+        ],
+        "format": "screencast",
+        "visual_type": "screencast",
+        "visual": "20-30s screen recording: rough blocking or a turnaround sheet with the camera path drawn on, then the final Seedance shot that used it as reference.",
+        "angle": "Mirage's Tesseract previs pitch was the biggest outsider post (119,968 views, 319 bookmarks). AI filmmaking is up x1.74 in the X keyword sample.",
+        "hook_en": "I solve the shot before I spend a single Seedance credit on it. Here's the rehearsal, then the final.",
+        "why": "Planning-first workflows got saved; Bogdan already uses turnaround sheets, which are a natural previs.",
+        "x_keywords": [
+          "AI filmmaking",
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Turnaround sheet to motion",
+        "topic": "Pipelines and real costs",
+        "keywords": [
+          "image to video",
+          "Seedance"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "visual": "4-slide carousel: reference image, turnaround sheet, first frame, final clip still - plus the clip in the last slide.",
+        "angle": "The step-by-step Claude + Higgsfield MCP pipeline post earned 12 bookmarks on 2,133 views; image to video sits at 26,413 (flat) in the X keyword sample.",
+        "hook_en": "How I keep the same face across every Seedance shot: reference, turnaround sheet, first frame, motion.",
+        "why": "Numbered pipelines get saved, and character consistency is Bogdan's real edge.",
+        "x_keywords": [
+          "image to video",
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Dolby Vision, real test",
+        "topic": "Minimal-caption finished pieces",
+        "keywords": [
+          "Kling",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "A Kling clip in Dolby Vision filmed on a phone screen in a dark room next to the SDR version.",
+        "angle": "Kling x Dolby Vision text posts got near-zero saves (0 bookmarks on 25,658 views), while the one with a clip got 51. Kling is up x1.13 in the X keyword sample.",
+        "hook_en": "Everyone posted the Kling x Dolby Vision press release. I rendered a 40K AI video shot and put both versions side by side.",
+        "why": "News plus your own test beats news rewrites.",
+        "x_keywords": [
+          "Kling",
+          "AI video"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Battle Sisters - Episode 1",
+        "topic": "AI film goes mainstream",
+        "keywords": [
+          "short film",
+          "AI animation"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "A 45-60s first episode cut from the Battle Sisters / Canoness material with an 'Ep 1' title card; later episodes quote the previous one.",
+        "angle": "Fan-made AI anime Ep 6 drew 345 likes and 105 bookmarks from a 2,396-follower account. AI animation is #4 (25,604) in the X keyword sample.",
+        "hook_en": "Battle Sisters - Episode 1. A Warhammer 40K short film, one chapter at a time.",
+        "why": "Episode numbering builds return viewers more than one-off drops.",
+        "x_keywords": [
+          "short film",
+          "AI animation"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      },
+      {
+        "title": "This isn't one click",
+        "topic": "Craft vs slop",
+        "keywords": [
+          "AI animation",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Split-screen BTS: storyboard / reference sheet / prompt revisions / edit timeline on the left, the finished shot on the right, 20s.",
+        "angle": "A 'full AI animation slop' complaint about a known YouTuber pulled 769 likes on 5.12 - anti-AI pushback is still loud.",
+        "hook_en": "Everyone calls AI filmmaking slop until they see the timeline. Here's what goes into 8 seconds of my 40K work.",
+        "why": "Showing the human craft gets ahead of the backlash and doubles as a BigBot Studios portfolio piece.",
+        "x_keywords": [
+          "AI animation",
+          "AI filmmaking"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "AI film goes theatrical: what it means for a small studio",
+        "thesis": "With 'Gods Don't Give Gifts' in theatres and on national morning news, AI film is now a distribution story, not just a tools story.",
+        "outline": [
+          "What happened this week (theatres, TV, wire coverage)",
+          "Why minimal captions worked for the filmmaker",
+          "Craft vs slop: the backlash is real",
+          "What a small studio like BigBot can pitch clients now"
+        ],
+        "keywords": [
+          "AI filmmaking",
+          "short film",
+          "AI video"
+        ],
+        "visual": "Cover: a still from your own 40K short; inline: a frame-by-frame BTS strip.",
+        "why": "Gossip_Goblin's 3 hits (123,500 views) and the ANI wire story all tie to the theatrical release.",
+        "x_keywords": [
+          "AI filmmaking",
+          "short film",
+          "AI video"
+        ]
+      },
+      {
+        "title": "Where should you render? Credit math across platforms",
+        "thesis": "The same model can cost different amounts depending on where you run it, and promos change the math every week.",
+        "outline": [
+          "Mirage Tesseract's pricing claim vs Runway and Higgsfield",
+          "Higgsfield's Seedance 2.5 discount + cashback, read carefully",
+          "Previs as a cost saver",
+          "My rule of thumb for client jobs"
+        ],
+        "keywords": [
+          "Higgsfield",
+          "Runway",
+          "Seedance"
+        ],
+        "visual": "Cover: a split-screen of the same prompt on two platforms with costs overlaid.",
+        "why": "Cost posts led reach on D (119,968 and 38,853 views) and fine-print breakdowns got more saves than promos.",
+        "x_keywords": [
+          "Higgsfield",
+          "Runway",
+          "Seedance"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2128889106256343242",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 104051,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 127887,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128911658768892208",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 13965,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 127887,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129029288204833093",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 5484,
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 127887,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128568526818402814",
+        "handle": "@trymirage",
+        "lane": "outsider",
+        "views": 119968,
+        "trend_match": 87,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "models",
+          "Runway",
+          "Tesseract",
+          "Generate video",
+          "Codex"
+        ],
+        "media": "video",
+        "followers": 27459,
+        "topic": "Pipelines and real costs",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128635288553673120",
+        "handle": "@Ronycoder",
+        "lane": "outsider",
+        "views": 38853,
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "models",
+          "Runway",
+          "Tesseract",
+          "Codex"
+        ],
+        "media": "text",
+        "followers": 97114,
+        "topic": "Pipelines and real costs",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128898622104502443",
+        "handle": "@n__deborah",
+        "lane": "outsider",
+        "views": 25658,
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video generation",
+          "Kling",
+          "video generation platform"
+        ],
+        "media": "text",
+        "followers": 304042,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128654642045460671",
+        "handle": "@SappyYT",
+        "lane": "outsider",
+        "views": 22803,
+        "trend_match": 22,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "text",
+        "followers": 1921,
+        "topic": "AI film goes mainstream",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128522041758187696",
+        "handle": "@AriaWestcott",
+        "lane": "outsider",
+        "views": 14356,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "video",
+        "followers": 553009,
+        "topic": "Craft vs slop",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128592185981321725",
+        "handle": "@clayul",
+        "lane": "outsider",
+        "views": 13447,
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "followers": 140111,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128530191593197724",
+        "handle": "@gokulr",
+        "lane": "outsider",
+        "views": 12931,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "models"
+        ],
+        "media": "image",
+        "followers": 128415,
+        "topic": "Pipelines and real costs",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128696573911556460",
+        "handle": "@YaseenK7212",
+        "lane": "outsider",
+        "views": 11607,
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video generation",
+          "Kling",
+          "video generation platform",
+          "Generate video"
+        ],
+        "media": "video",
+        "followers": 50364,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128624960683872402",
+        "handle": "@sammyrusso03",
+        "lane": "outsider",
+        "views": 10387,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5 generations"
+        ],
+        "media": "video",
+        "followers": 224043,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129226412330795493",
+        "handle": "@InfernoOmni",
+        "lane": "outsider",
+        "views": 10207,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "image",
+        "followers": 106762,
+        "topic": "Craft vs slop",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128599842645561722",
+        "handle": "@robinstetic",
+        "lane": "outsider",
+        "views": 9441,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "seedance 2.5 credits"
+        ],
+        "media": "video",
+        "followers": 48626,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128631637101420562",
+        "handle": "@lyraxana",
+        "lane": "outsider",
+        "views": 8877,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "models"
+        ],
+        "media": "video",
+        "followers": 20710,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128621177341890829",
+        "handle": "@dvorahfr",
+        "lane": "outsider",
+        "views": 5618,
+        "trend_match": 35,
+        "verdict": "author/audience",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "text",
+        "followers": 194363,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128597997621551431",
+        "handle": "@naldzyul",
+        "lane": "outsider",
+        "views": 5226,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.5 generations",
+          "annual Ultra plan",
+          "seedance 2.5 credits"
+        ],
+        "media": "video",
+        "followers": 15236,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128516092612247652",
+        "handle": "@driffin286861",
+        "lane": "outsider",
+        "views": 4484,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 286,
+        "topic": "Craft vs slop",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129102151389778358",
+        "handle": "@D_studioproject",
+        "lane": "outsider",
+        "views": 4219,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 12035,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128834922886652202",
+        "handle": "@0x_Zeus0",
+        "lane": "outsider",
+        "views": 3814,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 2396,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128856471958106309",
+        "handle": "@hasantoxr",
+        "lane": "outsider",
+        "views": 3403,
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 435882,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129073002415538410",
+        "handle": "@ani_digital",
+        "lane": "outsider",
+        "views": 3278,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 796456,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2128993019638808994",
+        "handle": "@caesarscales",
+        "lane": "outsider",
+        "views": 2133,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 8192,
+        "topic": "Minimal-caption finished pieces",
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-05T15:32:00+00:00",
+      "window_start": "2026-12-03T15:32:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 79996,
+            "median": 553,
+            "top": {
+              "views": 35669,
+              "url": "https://x.com/Rukon__Kholifa/status/2128911855590765028",
+              "handle": "@Rukon__Kholifa",
+              "text": "Made this full bank heist car chase entirely with Seedance 2.5 on @higgsfield. &gt; Red getaway car, police chase, truck"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 58776,
+            "median": 872,
+            "top": {
+              "views": 9441,
+              "url": "https://x.com/robinstetic/status/2128599842645561722",
+              "handle": "@robinstetic",
+              "text": "waves, a hull, sails, then a little red flag. twenty seconds of a ship stitched into a hoop, made with seedance 2.5 on h"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 138772,
+            "top": {
+              "views": 35669,
+              "url": "https://x.com/Rukon__Kholifa/status/2128911855590765028",
+              "handle": "@Rukon__Kholifa",
+              "text": "Made this full bank heist car chase entirely with Seedance 2.5 on @higgsfield. &gt; Red getaway car, police chase, truck"
+            }
+          },
+          "change": 1.36,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.45,
+          "rank": 1
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 30944,
+            "median": 37,
+            "top": {
+              "views": 25658,
+              "url": "https://x.com/n__deborah/status/2128898622104502443",
+              "handle": "@n__deborah",
+              "text": "AI video is evolving beyond generation quality. The final viewing experience matters just as much. Kling AI's collaborat"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 163068,
+            "median": 1035,
+            "top": {
+              "views": 100580,
+              "url": "https://x.com/Xmbluee/status/2128597407726494083",
+              "handle": "@Xmbluee",
+              "text": "This AI video is absolutely masterpiece 🔥 $36 → $6 for the same AI video 🤯 6x cheaper, greatful to up to 70% off plans a"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 194012,
+            "top": {
+              "views": 100580,
+              "url": "https://x.com/Xmbluee/status/2128597407726494083",
+              "handle": "@Xmbluee",
+              "text": "This AI video is absolutely masterpiece 🔥 $36 → $6 for the same AI video 🤯 6x cheaper, greatful to up to 70% off plans a"
+            }
+          },
+          "change": 0.19,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.83,
+          "rank": 2
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 23,
+            "total": 26413,
+            "median": 156,
+            "top": {
+              "views": 8560,
+              "url": "https://x.com/SD_Tutorial/status/2129129725708907005",
+              "handle": "@SD_Tutorial",
+              "text": "Minimax 😃 Pi H3 1.5v released Feature: -Better image-to-video consistency -Less visual drift over time -Slightly reduced"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 25155,
+            "median": 32,
+            "top": {
+              "views": 17288,
+              "url": "https://x.com/supheli_sahis/status/2128562252647408057",
+              "handle": "@supheli_sahis",
+              "text": "Try now our bot: Sex scenes 6.0 Upload your girl’s face. Ai nsfw video generator. Undress your girl or swap face. image "
+            }
+          },
+          "w48": {
+            "n": 46,
+            "total": 51568,
+            "top": {
+              "views": 17288,
+              "url": "https://x.com/supheli_sahis/status/2128562252647408057",
+              "handle": "@supheli_sahis",
+              "text": "Try now our bot: Sex scenes 6.0 Upload your girl’s face. Ai nsfw video generator. Undress your girl or swap face. image "
+            }
+          },
+          "change": 1.05,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.32,
+          "rank": 3
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 25604,
+            "median": 99,
+            "top": {
+              "views": 11430,
+              "url": "https://x.com/InfernoOmni/status/2129226412330795493",
+              "handle": "@InfernoOmni",
+              "text": "Swoozie dropping full AI animation slop was not on my 2026 bingo. Genuinely saddened to see this. https://t.co/Lf4FqUMyR"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 85781,
+            "median": 107,
+            "top": {
+              "views": 46647,
+              "url": "https://x.com/v0resl0pdude/status/2128602096530546772",
+              "handle": "@v0resl0pdude",
+              "text": "POV: a doe getting closer to you, then eats you into her stomach. :3 #vore #voretwt #maw #nsfw #deer #claude #claudeai #"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 111385,
+            "top": {
+              "views": 46647,
+              "url": "https://x.com/v0resl0pdude/status/2128602096530546772",
+              "handle": "@v0resl0pdude",
+              "text": "POV: a doe getting closer to you, then eats you into her stomach. :3 #vore #voretwt #maw #nsfw #deer #claude #claudeai #"
+            }
+          },
+          "change": 0.3,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.45,
+          "rank": 4
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 22008,
+            "median": 54,
+            "top": {
+              "views": 9114,
+              "url": "https://x.com/lindohabie/status/2128920465670549914",
+              "handle": "@lindohabie",
+              "text": "SPEECHLESS! 😭🙏 Our first-ever AI short film, \"#HandsAreFunnyLittleThings\" has won the 'Wild Card' category on @higgsfiel"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 57821,
+            "median": 517,
+            "top": {
+              "views": 18280,
+              "url": "https://x.com/signalfulnews/status/2128526857461182765",
+              "handle": "@signalfulnews",
+              "text": "How Higgsfield Grew to a $1B Revenue Run Rate in 18 Months Without Paid Ads @Higgsfield went from $1M to $1B in annualiz"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 79829,
+            "top": {
+              "views": 18280,
+              "url": "https://x.com/signalfulnews/status/2128526857461182765",
+              "handle": "@signalfulnews",
+              "text": "How Higgsfield Grew to a $1B Revenue Run Rate in 18 Months Without Paid Ads @Higgsfield went from $1M to $1B in annualiz"
+            }
+          },
+          "change": 0.38,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.41,
+          "rank": 5
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 15751,
+            "median": 85,
+            "top": {
+              "views": 5187,
+              "url": "https://x.com/PerrieDExplorer/status/2129122817685815470",
+              "handle": "@PerrieDExplorer",
+              "text": "I’m still a newbie when it comes to AI filmmaking, and I won’t pretend I have everything figured out yet. But I’m always"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 9049,
+            "median": 33,
+            "top": {
+              "views": 2142,
+              "url": "https://x.com/the_futureAI/status/2128773602434744431",
+              "handle": "@the_futureAI",
+              "text": "This looks less like an AI-generated video and more like a scene straight out of a Hollywood movie. The future of AI fil"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 24800,
+            "top": {
+              "views": 5187,
+              "url": "https://x.com/PerrieDExplorer/status/2129122817685815470",
+              "handle": "@PerrieDExplorer",
+              "text": "I’m still a newbie when it comes to AI filmmaking, and I won’t pretend I have everything figured out yet. But I’m always"
+            }
+          },
+          "change": 1.74,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.33,
+          "rank": 6
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 13726,
+            "median": 76,
+            "top": {
+              "views": 6729,
+              "url": "https://x.com/IsabellaHan_/status/2129127420154306910",
+              "handle": "@IsabellaHan_",
+              "text": "Dolby Vision is officially entering AI video generation for the first time through Kling AI's collaboration with Dolby. "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 12180,
+            "median": 58,
+            "top": {
+              "views": 2033,
+              "url": "https://x.com/hasantoxr/status/2128862425273499713",
+              "handle": "@hasantoxr",
+              "text": "This is a bigger deal than it looks. Kling AI just brought Dolby Vision into its AI video creation workflow. First time "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 25906,
+            "top": {
+              "views": 6729,
+              "url": "https://x.com/IsabellaHan_/status/2129127420154306910",
+              "handle": "@IsabellaHan_",
+              "text": "Dolby Vision is officially entering AI video generation for the first time through Kling AI's collaboration with Dolby. "
+            }
+          },
+          "change": 1.13,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.49,
+          "rank": 7
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 13466,
+            "median": 218,
+            "top": {
+              "views": 6299,
+              "url": "https://x.com/oliviscusAI/status/2129043666006151257",
+              "handle": "@oliviscusAI",
+              "text": "This tool just killed Higgsfield for good. It's called Wan2GP. What you get in one app: • Text-to-video and image-to-vid"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 8965,
+            "median": 57,
+            "top": {
+              "views": 2572,
+              "url": "https://x.com/Skyebrows/status/2128863160098582799",
+              "handle": "@Skyebrows",
+              "text": "Pure Text to Video experiments has some unlocks and different limits. https://t.co/biiyXF5AVu"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 22431,
+            "top": {
+              "views": 6299,
+              "url": "https://x.com/oliviscusAI/status/2129043666006151257",
+              "handle": "@oliviscusAI",
+              "text": "This tool just killed Higgsfield for good. It's called Wan2GP. What you get in one app: • Text-to-video and image-to-vid"
+            }
+          },
+          "change": 1.5,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.47,
+          "rank": 8
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 10079,
+            "median": 110,
+            "top": {
+              "views": 3484,
+              "url": "https://x.com/dextune/status/2128927320094220629",
+              "handle": "@dextune",
+              "text": "ComfyUI-InstantHMR Turn photos, video and live camera input into 3D bodies in ComfyUI InstantHMR recovers each person's "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 18887,
+            "median": 352,
+            "top": {
+              "views": 6834,
+              "url": "https://x.com/Furry4Ever/status/2128595136074650081",
+              "handle": "@Furry4Ever",
+              "text": "Vixen maxxing~ #furryartwork via ComfyUI, Directed by Me https://t.co/XJ9piBRbzq"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 28966,
+            "top": {
+              "views": 6834,
+              "url": "https://x.com/Furry4Ever/status/2128595136074650081",
+              "handle": "@Furry4Ever",
+              "text": "Vixen maxxing~ #furryartwork via ComfyUI, Directed by Me https://t.co/XJ9piBRbzq"
+            }
+          },
+          "change": 0.53,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 9
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6150,
+            "median": 38,
+            "top": {
+              "views": 1721,
+              "url": "https://x.com/co_la23648/status/2129009481115955338",
+              "handle": "@co_la23648",
+              "text": "Electric blue swimwear runway with wraparound details and a confident walk. 💙✨ Bold color, clean movement, and runway en"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 10665,
+            "median": 153,
+            "top": {
+              "views": 2108,
+              "url": "https://x.com/co_la23648/status/2128676462165455237",
+              "handle": "@co_la23648",
+              "text": "Black swimwear runway with wraparound strap details and a confident model walk. 🖤✨ Clean silhouette, bold details, and s"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 16815,
+            "top": {
+              "views": 2108,
+              "url": "https://x.com/co_la23648/status/2128676462165455237",
+              "handle": "@co_la23648",
+              "text": "Black swimwear runway with wraparound strap details and a confident model walk. 🖤✨ Clean silhouette, bold details, and s"
+            }
+          },
+          "change": 0.58,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.28,
+          "rank": 10
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5837,
+            "median": 56,
+            "top": {
+              "views": 2465,
+              "url": "https://x.com/liezelballeste2/status/2129157322438312274",
+              "handle": "@liezelballeste2",
+              "text": "💬:\"I need another short film\" Yoko: Not just a short film babe,more than that.. Aww can't wait to see actress Yoko again"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 11693,
+            "median": 61,
+            "top": {
+              "views": 5116,
+              "url": "https://x.com/malikambitiion/status/2128615466742796383",
+              "handle": "@malikambitiion",
+              "text": "Just rewatched the short film, WOW; incredibly underrated Wish the Grammys nominated it for best short film https://t.co"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 17530,
+            "top": {
+              "views": 5116,
+              "url": "https://x.com/malikambitiion/status/2128615466742796383",
+              "handle": "@malikambitiion",
+              "text": "Just rewatched the short film, WOW; incredibly underrated Wish the Grammys nominated it for best short film https://t.co"
+            }
+          },
+          "change": 0.5,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.42,
+          "rank": 11
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4387,
+            "median": 11,
+            "top": {
+              "views": 1493,
+              "url": "https://x.com/Raineyclips/status/2128947776960532941",
+              "handle": "@Raineyclips",
+              "text": "Grandma saw everything 👵😏 He thought he was so sneaky... I made this with Grok Imagine. Next, I’ll recreate it in Seedan"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 25342,
+            "median": 254,
+            "top": {
+              "views": 8348,
+              "url": "https://x.com/dvorahfr/status/2128746327114645789",
+              "handle": "@dvorahfr",
+              "text": "Connect Grok Imagine to a Grok bot. Grok Imagine just blew me away with its lip sync, directed entirely by a Grok bot . "
+            }
+          },
+          "w48": {
+            "n": 48,
+            "total": 29729,
+            "top": {
+              "views": 8348,
+              "url": "https://x.com/dvorahfr/status/2128746327114645789",
+              "handle": "@dvorahfr",
+              "text": "Connect Grok Imagine to a Grok bot. Grok Imagine just blew me away with its lip sync, directed entirely by a Grok bot . "
+            }
+          },
+          "change": 0.17,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 12
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3596,
+            "median": 46,
+            "top": {
+              "views": 703,
+              "url": "https://x.com/geumkeut/status/2129143491074867309",
+              "handle": "@geumkeut",
+              "text": "I am your fan too, sora 🥹🩵 https://t.co/NwyynaiJcE #A2OSOUL #SORA #西口空良 https://t.co/GjPH5MFLvh"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 12419,
+            "median": 342,
+            "top": {
+              "views": 2001,
+              "url": "https://x.com/p__ino2/status/2128769739778621599",
+              "handle": "@p__ino2",
+              "text": "✦・┈┈┈ 𝙎𝙊𝙍𝘼 - 𝘽𝙐𝙕𝙕𝙄𝙉 ┈┈┈・✦︎ #A2OSOUL #A2O #소라 #SORA #西口空良 https://t.co/aMQyKOr0du"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 16015,
+            "top": {
+              "views": 2001,
+              "url": "https://x.com/p__ino2/status/2128769739778621599",
+              "handle": "@p__ino2",
+              "text": "✦・┈┈┈ 𝙎𝙊𝙍𝘼 - 𝘽𝙐𝙕𝙕𝙄𝙉 ┈┈┈・✦︎ #A2OSOUL #A2O #소라 #SORA #西口空良 https://t.co/aMQyKOr0du"
+            }
+          },
+          "change": 0.29,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.2,
+          "rank": 13
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3166,
+            "median": 15,
+            "top": {
+              "views": 1167,
+              "url": "https://x.com/everygen/status/2128949017380045246",
+              "handle": "@everygen",
+              "text": "19 AI video models you need to know in 2026: 1. Kling O1: Change things in videos without changing the character 2. Klin"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 4627,
+            "median": 32,
+            "top": {
+              "views": 1836,
+              "url": "https://x.com/cherishstanly10/status/2128596155009491110",
+              "handle": "@cherishstanly10",
+              "text": "I realized something guys. I have never used Veo for Video generation infact I haven't seen anyone using it 😂 So I decid"
+            }
+          },
+          "w48": {
+            "n": 48,
+            "total": 7793,
+            "top": {
+              "views": 1836,
+              "url": "https://x.com/cherishstanly10/status/2128596155009491110",
+              "handle": "@cherishstanly10",
+              "text": "I realized something guys. I have never used Veo for Video generation infact I haven't seen anyone using it 😂 So I decid"
+            }
+          },
+          "change": 0.68,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 14
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 2321,
+            "median": 38,
+            "top": {
+              "views": 781,
+              "url": "https://x.com/GuerrillaBoy_/status/2128906728121221347",
+              "handle": "@GuerrillaBoy_",
+              "text": "I'm still cautious on the anime adaptation of Hagure idol jigoku-hen, because we still don't know if this is another sho"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 16604,
+            "median": 54,
+            "top": {
+              "views": 8388,
+              "url": "https://x.com/OtakuEspiritu/status/2128712387666821588",
+              "handle": "@OtakuEspiritu",
+              "text": "Anime going mainstream was a mistake. Now the West wants to ham-fist their bullshit into it and destroy the soul and joy"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 18925,
+            "top": {
+              "views": 8388,
+              "url": "https://x.com/OtakuEspiritu/status/2128712387666821588",
+              "handle": "@OtakuEspiritu",
+              "text": "Anime going mainstream was a mistake. Now the West wants to ham-fist their bullshit into it and destroy the soul and joy"
+            }
+          },
+          "change": 0.14,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 15
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1169,
+            "median": 17,
+            "top": {
+              "views": 513,
+              "url": "https://x.com/kinovi_ai/status/2129199913971966259",
+              "handle": "@kinovi_ai",
+              "text": "Introducing Midjourney Niji V8, now live on Kinovi 🔥 Midjourney's fastest Niji model • Four distinct takes from one prom"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 23375,
+            "median": 227,
+            "top": {
+              "views": 11585,
+              "url": "https://x.com/michaelrabone/status/2128745489223082438",
+              "handle": "@michaelrabone",
+              "text": "Midjourney V9 Rating Party! 🥳 The #Midjourney team are adding the finishing touches to the V9 image model and need your "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 24544,
+            "top": {
+              "views": 11585,
+              "url": "https://x.com/michaelrabone/status/2128745489223082438",
+              "handle": "@michaelrabone",
+              "text": "Midjourney V9 Rating Party! 🥳 The #Midjourney team are adding the finishing touches to the V9 image model and need your "
+            }
+          },
+          "change": 0.05,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.44,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
