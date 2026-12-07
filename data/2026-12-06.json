@@ -1,0 +1,3736 @@
+{
+ "title": "X Virality Score · 2026-12-06",
+ "brand_title": "Grok Bot X Virality Score",
+ "brand_handle": "@SMKP_Films",
+ "operator": {
+  "handle": "SMKP_Films",
+  "name": "Bogdan Orlic",
+  "profile_url": "https://x.com/SMKP_Films"
+ },
+ "timezone": "America/Toronto",
+ "date": "2026-12-06",
+ "updated": "2026-12-07T10:43:09-05:00",
+ "ui": {
+  "default_theme": "night"
+ },
+ "board_features": {
+  "count_up": true,
+  "live_pulse": true,
+  "theme_toggle": true,
+  "themes": [
+   "night",
+   "day"
+  ],
+  "grok_ambient": true,
+  "week_month_boards": true,
+  "day_roster_best_total": true,
+  "day_compare_chart": true,
+  "week_strip": true,
+  "no_hits_reasons": true,
+  "marker_class": "xvs-dash-2026",
+  "top10_drafts_v4": true,
+  "trend_keywords": true,
+  "trend_radar": true,
+  "x_keyword_table": true,
+  "experiment": true,
+  "self_quote_badge": true
+ },
+ "previous_day": {
+  "date": "2026-12-05",
+  "hits_count": 3,
+  "total_views": 184879,
+  "stars": 2,
+  "x_score": 66,
+  "top_hit": null
+ },
+ "hits": [
+  {
+   "id": "2129708024118087725",
+   "name": "Gossip Goblin",
+   "display_name": "Gossip Goblin",
+   "handle": "@Gossip_Goblin",
+   "views": 22243,
+   "views_label": "22,243",
+   "url": "https://x.com/Gossip_Goblin/status/2129708024118087725",
+   "created_at": "2026-12-06T22:42:15.000Z",
+   "posted_at": "2026-12-06T22:42:15.000Z",
+   "highlight": true,
+   "text": "From the CEO of MicrosoftAI, Mustafa himself! https://t.co/6UHBOhzthQ",
+   "original_en": "From the CEO of MicrosoftAI, Mustafa himself! https://t.co/6UHBOhzthQ",
+   "lang": "en",
+   "media": "text",
+   "likes": 726,
+   "reposts": 49,
+   "bookmarks": 50,
+   "replies": 32,
+   "quotes": 2,
+   "followers_count": 128987,
+   "self_quote": false,
+   "hook": "Quote-post of Microsoft AI CEO Mustafa Suleyman's premiere reaction ('visually spectacular… a landmark moment') with one line: 'From the CEO of MicrosoftAI, Mustafa himself!' - 22,243 views. A famous outside voice vouching for the film carried more reach than any self-promo line.",
+   "video_tip": "When a recognisable person reacts to your work, quote it with one line and pin a 10-15s clip of the exact shot or scene they praised, so the endorsement has motion attached.",
+   "board_rank": 8,
+   "draft_en": "Mustafa Suleyman, the man running Microsoft AI, went to see Gods Don't Give Gifts - and he loved it.",
+   "draft_keywords": [
+    "Mustafa Suleyman",
+    "Gods",
+    "Gifts"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.091,
+    "max_copied_run": 1
+   },
+   "top10_rank": 8,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   }
+  },
+  {
+   "id": "2129750714444337181",
+   "name": "Gossip Goblin",
+   "display_name": "Gossip Goblin",
+   "handle": "@Gossip_Goblin",
+   "views": 13684,
+   "views_label": "13,684",
+   "url": "https://x.com/Gossip_Goblin/status/2129750714444337181",
+   "created_at": "2026-12-07T01:31:53.000Z",
+   "posted_at": "2026-12-07T01:31:53.000Z",
+   "highlight": true,
+   "text": "Full house in San Francisco https://t.co/v6DSxgiW1C",
+   "original_en": "Full house in San Francisco https://t.co/v6DSxgiW1C",
+   "lang": "en",
+   "media": "photo",
+   "likes": 922,
+   "reposts": 36,
+   "bookmarks": 14,
+   "replies": 49,
+   "quotes": 3,
+   "followers_count": 128987,
+   "self_quote": false,
+   "hook": "Single photo of a packed theatre, four words: 'Full house in San Francisco' - 13,684 views. Social proof as a picture: no claim, just a sold-out room during release week.",
+   "video_tip": "Film a 6-10s phone pan across your audience, set or crew at a screening or shoot, then cut to one hero frame of your film. Caption with the place and nothing else.",
+   "board_rank": 10,
+   "draft_en": "San Francisco showed up. Every seat taken.",
+   "draft_keywords": [
+    "San Francisco"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.4,
+    "max_copied_run": 2
+   },
+   "top10_rank": 10,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "note": "",
+    "topic": null
+   }
+  },
+  {
+   "id": "2129693179582816349",
+   "name": "Gossip Goblin",
+   "display_name": "Gossip Goblin",
+   "handle": "@Gossip_Goblin",
+   "views": 8168,
+   "views_label": "8,168",
+   "url": "https://x.com/Gossip_Goblin/status/2129693179582816349",
+   "created_at": "2026-12-06T21:43:16.000Z",
+   "posted_at": "2026-12-06T21:43:16.000Z",
+   "highlight": false,
+   "text": "!!!! https://t.co/RCSTM2S02L",
+   "original_en": "!!!! https://t.co/RCSTM2S02L",
+   "lang": "en",
+   "media": "text",
+   "likes": 211,
+   "reposts": 18,
+   "bookmarks": 13,
+   "replies": 5,
+   "quotes": 1,
+   "followers_count": 128987,
+   "self_quote": false,
+   "hook": "Quote of a long third-party review ('I've seen Gods Don't Give Gifts twice… Here's my review') with just '!!!!' - 8,168 views. Letting a critic's long take do the talking keeps the endorsement credible.",
+   "video_tip": "Pair a viewer's written review with a 15s cutdown of the scenes they mention; put one short pull-quote as on-screen text in the first second.",
+   "board_rank": 11,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   },
+   "draft_en": "Someone saw Gods Don't Give Gifts twice and wrote a long, thoughtful review of it. If you care where AI Film is going, read this one."
+  },
+  {
+   "id": "2129692075683725516",
+   "name": "Gossip Goblin",
+   "display_name": "Gossip Goblin",
+   "handle": "@Gossip_Goblin",
+   "views": 6826,
+   "views_label": "6,826",
+   "url": "https://x.com/Gossip_Goblin/status/2129692075683725516",
+   "created_at": "2026-12-06T21:38:53.000Z",
+   "posted_at": "2026-12-06T21:38:53.000Z",
+   "highlight": false,
+   "text": "Sharing once more! https://t.co/YqwcTkxmrr",
+   "original_en": "Sharing once more! https://t.co/YqwcTkxmrr",
+   "lang": "en",
+   "media": "text",
+   "likes": 175,
+   "reposts": 20,
+   "bookmarks": 17,
+   "replies": 5,
+   "quotes": 1,
+   "followers_count": 128987,
+   "self_quote": true,
+   "self_quote_label": "self-quote",
+   "hook": "Self-quote reshare of the team's own Behind the Scenes mini-doc ('Sharing once more!') - 6,826 views. Re-surfacing proof of human effort on the second day of the SF screenings kept the 'real filmmaking' story in front of new viewers.",
+   "video_tip": "Requote your best process post when new attention arrives. If you have none, cut a 30-45s BTS: reference sheet, prompt, rejected takes, final shot - show the human choices.",
+   "board_rank": 12,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   },
+   "draft_en": "Resharing the behind-the-scenes mini-doc on Gods Don't Give Gifts - the human craft that went into an AI feature, shown start to finish."
+  },
+  {
+   "id": "2129576682419855756",
+   "name": "LudovicCreator",
+   "display_name": "LudovicCreator",
+   "handle": "@LudovicCreator",
+   "views": 5989,
+   "views_label": "5,989",
+   "url": "https://x.com/LudovicCreator/status/2129576682419855756",
+   "created_at": "2026-12-06T14:00:21.000Z",
+   "posted_at": "2026-12-06T14:00:21.000Z",
+   "highlight": false,
+   "text": "🎨 INK-WATER DIFFUSION 🎨\n\nPrompt  :\n\n[SUBJECT] as an Ink-in-Water Diffusion, where vibrant plumes of [COLOR1] and [COLOR2] particles swirl and blend seamlessly. Capture the fluid, abstract beauty of ink dispersing in water, creating a mesmerizing spectacle\n\nCheck ALTS https://t.co/PHkunnTSES",
+   "original_en": "🎨 INK-WATER DIFFUSION 🎨\n\nPrompt  :\n\n[SUBJECT] as an Ink-in-Water Diffusion, where vibrant plumes of [COLOR1] and [COLOR2] particles swirl and blend seamlessly. Capture the fluid, abstract beauty of ink dispersing in water, creating a mesmerizing spectacle\n\nCheck ALTS https://t.co/PHkunnTSES",
+   "lang": "en",
+   "media": "4 photos",
+   "likes": 174,
+   "reposts": 24,
+   "bookmarks": 124,
+   "replies": 14,
+   "quotes": 7,
+   "followers_count": 38282,
+   "self_quote": false,
+   "hook": "Copy-paste prompt template 'INK-WATER DIFFUSION' with [SUBJECT]/[COLOR1]/[COLOR2] slots and four example images ('Check ALTS') - 5,989 views, 124 bookmarks, 174 likes. Reusable prompt templates are save-bait.",
+   "video_tip": "Turn a style prompt into a 10s before/after: the bracketed template on screen, then 3-4 quick generations in that style. Post the full prompt in the text so people bookmark it.",
+   "board_rank": 14,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "note": "",
+    "topic": null
+   },
+   "draft_en": "Ink dropped in water, as a prompt you can reuse. Swap in your own subject and two colours:\n\n[SUBJECT] as an Ink-in-Water Diffusion, where vibrant plumes of [COLOR1] and [COLOR2] particles swirl and blend seamlessly. Capture the fluid, abstract beauty of ink dispersing in water, creating a mesmerizing spectacle\n\nExamples in the alt text."
+  }
+ ],
+ "hits_count": 5,
+ "outsiders": [
+  {
+   "id": "2129427114231206399",
+   "name": "Luna Tech",
+   "display_name": "Luna Tech",
+   "handle": "@LunaTechAI",
+   "views": 398371,
+   "views_label": "398,371",
+   "url": "https://x.com/LunaTechAI/status/2129427114231206399",
+   "created_at": "2026-12-06T04:06:01.000Z",
+   "posted_at": "2026-12-06T04:06:01.000Z",
+   "text": "This AI animation is absolutely stunning! 🔥\n\nSeedance 2.5 is on another level. https://t.co/2OfoAErCHB",
+   "original_en": "This AI animation is absolutely stunning! 🔥\n\nSeedance 2.5 is on another level. https://t.co/2OfoAErCHB",
+   "lang": "en",
+   "hook": "Two-line hype caption on a Seedance 2.5 clip ('This AI animation is absolutely stunning! 🔥 Seedance 2.5 is on another level.') - 398,371 views, 894 likes, 316 bookmarks from a 27,702-follower account. Model name plus superlative on a polished clip is the volume format of the week.",
+   "video_tip": "Post your strongest 10-20s animated beat with the model name in the caption and one honest line about what it did well; let the clip carry the hype instead of the adjectives.",
+   "media": "video",
+   "followers_count": 27702,
+   "likes": 894,
+   "reposts": 139,
+   "bookmarks": 316,
+   "replies": 63,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 1,
+   "draft_en": "Seedance 2.5 just raised the bar for AI Animation.\n\nThis clip is gorgeous - nothing else feels close right now.",
+   "draft_keywords": [
+    "Seedance 2.5",
+    "AI Animation"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.3,
+    "max_copied_run": 2
+   },
+   "top10_rank": 1
+  },
+  {
+   "id": "2129289542456758726",
+   "name": "Wivy",
+   "display_name": "Wivy",
+   "handle": "@Wivyai",
+   "views": 187944,
+   "views_label": "187,944",
+   "url": "https://x.com/Wivyai/status/2129289542456758726",
+   "created_at": "2026-12-05T18:59:21.000Z",
+   "posted_at": "2026-12-05T18:59:21.000Z",
+   "text": "Seedance 2.5 vs Kling 4.0\n\nOn 90% of platforms, you see Kling as the cheaper alternative to Seedance\n\nBut on Wivy, Seedance starts even lower\n\nSeedance 2.5 → $0.04/s (71% less than on other APIs)\nKling 4.0 → $0.09/s (36% less)\n\nMAGI-2 also dropped today. Link in bio https://t.co/P9HNcCQCqD https://t.co/Jph1qF8P3E",
+   "original_en": "Seedance 2.5 vs Kling 4.0\n\nOn 90% of platforms, you see Kling as the cheaper alternative to Seedance\n\nBut on Wivy, Seedance starts even lower\n\nSeedance 2.5 → $0.04/s (71% less than on other APIs)\nKling 4.0 → $0.09/s (36% less)\n\nMAGI-2 also dropped today. Link in bio https://t.co/P9HNcCQCqD https://t.co/Jph1qF8P3E",
+   "lang": "en",
+   "hook": "Price-comparison post: Seedance 2.5 vs Kling 4.0 per-second costs on one platform ($0.04/s vs $0.09/s) - 187,944 views from a 432-follower brand account. Cost math travels, though only 56 bookmarks suggest promoted reach.",
+   "video_tip": "Show your real cost per finished second on a short: a 15s clip with an on-screen tally of generations, credits and keepers. Builders save honest numbers.",
+   "media": "video",
+   "followers_count": 432,
+   "likes": 104,
+   "reposts": 18,
+   "bookmarks": 56,
+   "replies": 32,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 2,
+   "draft_en": "Most platforms price Kling 4.0 as the budget pick next to Seedance 2.5. That holds on 90% of them.\n\nWivy flips it: Seedance 2.5 runs $0.04/s there, 71% under other APIs, while Kling 4.0 sits at $0.09/s, 36% under.\n\nAnd MAGI-2 landed today too. Link in bio.",
+   "draft_keywords": [
+    "Kling 4.0",
+    "Seedance 2.5"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.6,
+    "max_copied_run": 3
+   },
+   "top10_rank": 2
+  },
+  {
+   "id": "2129333851071902016",
+   "name": "Showrunner Simulation",
+   "display_name": "Showrunner Simulation",
+   "handle": "@fableshowrunner",
+   "views": 121162,
+   "views_label": "121,162",
+   "url": "https://x.com/fableshowrunner/status/2129333851071902016",
+   "created_at": "2026-12-05T21:55:25.000Z",
+   "posted_at": "2026-12-05T21:55:25.000Z",
+   "text": "Excellent detailed review of Gods Don’t Give Gifts - going wide January 22! https://t.co/1guIAObRXG",
+   "original_en": "Excellent detailed review of Gods Don’t Give Gifts - going wide January 22! https://t.co/1guIAObRXG",
+   "lang": "en",
+   "hook": "One-line pointer to a detailed review of 'Gods Don't Give Gifts' plus the wide-release date (January 22) - 121,162 views. Release-date news plus third-party praise.",
+   "video_tip": "When you release something, post the date with a 10s teaser and link any outside write-up instead of describing the film yourself.",
+   "media": "text",
+   "followers_count": 35276,
+   "likes": 223,
+   "reposts": 7,
+   "bookmarks": 130,
+   "replies": 6,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 3,
+   "draft_en": "Worth reading before Gods Don't Give Gifts goes wide on January 22: a thorough, in-depth write-up on the AI Film everyone is arguing about.",
+   "draft_keywords": [
+    "Gods",
+    "Gifts",
+    "AI Film"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.048,
+    "word_overlap": 0.385,
+    "max_copied_run": 4
+   },
+   "top10_rank": 3
+  },
+  {
+   "id": "2129585527532016062",
+   "name": "Abir Hasan",
+   "display_name": "Abir Hasan",
+   "handle": "@codeby_abir",
+   "views": 42932,
+   "views_label": "42,932",
+   "url": "https://x.com/codeby_abir/status/2129585527532016062",
+   "created_at": "2026-12-06T14:35:30.000Z",
+   "posted_at": "2026-12-06T14:35:30.000Z",
+   "text": "50 AI tools that will save you hundreds of hours in 2026. 🤯\n\n1. Claude — Solve any problem\n2. Perplexity — Research anything\n3. PortfolioTab — Create your portfolio\n4. Kling AI — Create AI videos\n5. Tripo AI — Create 3D models\n6. Gemini — Perfect writing\n7. CapCut — Edit videos\n8. The AI Library — Discover useful AI tools\n9. YouLearn — Summarize YouTube videos\n10. Canva — Design graphics\n11. ElevenLabs — Clone voices\n12. Podcastle — Edit podcasts\n13. ChatGPT — Brainstorm ideas\n14. NotebookLM — Analyze documents\n15. Lovable — Build web apps\n16. Bolt new — Generate full-stack apps\n17. Cursor — AI coding assistant\n18. Windsurf — AI software development\n19. Replit — Build apps in your browser\n20. Gamma — Create presentations\n21. HeyGen — Create AI avatar videos\n22. Synthesia — Generate AI presenter videos\n23. Midjourney — Generate AI art\n24. Ideogram — Create images with text\n25. Runway — AI video editing\n26. Pika — Generate AI videos\n27. Luma AI — Create cinematic AI videos\n28. Leonardo AI — Create game assets & artwork\n29. Figma AI — Design UI/UX\n30. Framer AI — Build websites\n31. Tally — Create smart forms\n32. Otter ai — Transcribe meetings\n33. Fireflies ai — AI meeting notes\n34. Granola — AI meeting assistant\n35. Wispr Flow — Voice-to-text\n36. Zapier — Automate workflows\n37. Make — Connect apps with automation\n38. n8n — Open-source automation\n39. Photoroom — Edit product photos\n40. Remove bg — Remove image backgrounds\n41. Suno — Generate AI music\n42. Udio — Create original songs\n43. DeepL — Translate accurately\n44. Poe — Access multiple AI models\n45. Grok — Real-time AI assistant\n46. Genspark — AI super agent\n47. Manus — Autonomous AI agent\n48. Elicit — Research papers faster\n49. SciSpace — Understand research papers\n50. Notion AI — Write and organize notes\n\n✅ Save this list—you'll probably use it more than you think.",
+   "original_en": "50 AI tools that will save you hundreds of hours in 2026. 🤯\n\n1. Claude — Solve any problem\n2. Perplexity — Research anything\n3. PortfolioTab — Create your portfolio\n4. Kling AI — Create AI videos\n5. Tripo AI — Create 3D models\n6. Gemini — Perfect writing\n7. CapCut — Edit videos\n8. The AI Library — Discover useful AI tools\n9. YouLearn — Summarize YouTube videos\n10. Canva — Design graphics\n11. ElevenLabs — Clone voices\n12. Podcastle — Edit podcasts\n13. ChatGPT — Brainstorm ideas\n14. NotebookLM — Analyze documents\n15. Lovable — Build web apps\n16. Bolt new — Generate full-stack apps\n17. Cursor — AI coding assistant\n18. Windsurf — AI software development\n19. Replit — Build apps in your browser\n20. Gamma — Create presentations\n21. HeyGen — Create AI avatar videos\n22. Synthesia — Generate AI presenter videos\n23. Midjourney — Generate AI art\n24. Ideogram — Create images with text\n25. Runway — AI video editing\n26. Pika — Generate AI videos\n27. Luma AI — Create cinematic AI videos\n28. Leonardo AI — Create game assets & artwork\n29. Figma AI — Design UI/UX\n30. Framer AI — Build websites\n31. Tally — Create smart forms\n32. Otter ai — Transcribe meetings\n33. Fireflies ai — AI meeting notes\n34. Granola — AI meeting assistant\n35. Wispr Flow — Voice-to-text\n36. Zapier — Automate workflows\n37. Make — Connect apps with automation\n38. n8n — Open-source automation\n39. Photoroom — Edit product photos\n40. Remove bg — Remove image backgrounds\n41. Suno — Generate AI music\n42. Udio — Create original songs\n43. DeepL — Translate accurately\n44. Poe — Access multiple AI models\n45. Grok — Real-time AI assistant\n46. Genspark — AI super agent\n47. Manus — Autonomous AI agent\n48. Elicit — Research papers faster\n49. SciSpace — Understand research papers\n50. Notion AI — Write and organize notes\n\n✅ Save this list—you'll probably use it more than you think.",
+   "lang": "en",
+   "hook": "'50 AI tools that will save you hundreds of hours in 2026' numbered list - 42,932 views, 633 bookmarks (more saves than likes). The same list was copy-pasted by at least five other accounts in the window.",
+   "video_tip": "Make your list visual: a 20s screen-record of the 5 tools you actually use per shot (model sheet, image, video, voice, edit) with labels. Saves without being a copy-paste list.",
+   "media": "text",
+   "followers_count": 12955,
+   "likes": 447,
+   "reposts": 110,
+   "bookmarks": 633,
+   "replies": 15,
+   "quotes": 4,
+   "self_quote": false,
+   "board_rank": 4,
+   "draft_en": "Saving hundreds of hours in 2026 mostly comes down to picking the right AI tools. Here is a 50-tool cheat sheet, regrouped:\n\nVideo: Kling AI, Runway, Pika, Luma AI for cinematic AI videos, HeyGen and Synthesia for avatars, CapCut to cut it all.\nImage: Midjourney, Ideogram, Leonardo AI, Photoroom.\nCoding: Cursor, Windsurf, Lovable, Bolt new, Replit.\nResearch: Perplexity, NotebookLM, Elicit, SciSpace.\nAutomation: Zapier, Make and n8n to run your workflows.\nAudio: ElevenLabs, Suno, Udio.\n\nBookmark it - you'll come back to it more often than you expect.",
+   "draft_keywords": [
+    "AI tools",
+    "cinematic AI videos",
+    "Midjourney",
+    "Research",
+    "SciSpace",
+    "workflows",
+    "Suno"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.024,
+    "word_overlap": 0.704,
+    "max_copied_run": 5
+   },
+   "top10_rank": 4
+  },
+  {
+   "id": "2129608459419304267",
+   "name": "BGKuaci",
+   "display_name": "BGKuaci",
+   "handle": "@BGKuaci",
+   "views": 31297,
+   "views_label": "31,297",
+   "url": "https://x.com/BGKuaci/status/2129608459419304267",
+   "created_at": "2026-12-06T16:06:37.000Z",
+   "posted_at": "2026-12-06T16:06:37.000Z",
+   "text": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+   "original_en": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+   "lang": "en",
+   "hook": "Story-first logline ('He stole her fish and her spear… then saved her from the river') closing a series 'The Long-Armed Thief', tagged to an AI film challenge - 31,297 views.",
+   "video_tip": "Lead with a one-sentence story hook, not the tool. End a short series with 'final chapter' framing so followers who watched earlier parts click.",
+   "media": "video",
+   "followers_count": 13653,
+   "likes": 160,
+   "reposts": 7,
+   "bookmarks": 37,
+   "replies": 11,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 5,
+   "draft_en": "The Long-Armed Thief just got its final chapter. A thief grabs her spear and her fish, then ends up pulling her out of the river. Cantika, Ember, and a foe who turns out to be nothing more than hungry.\n\nBuilt as cinematic AI videos with @AkoolInc, and the AKOOL AI FILM CHALLENGE is open for anyone who wants in.",
+   "draft_keywords": [
+    "cinematic AI videos"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.036,
+    "word_overlap": 0.625,
+    "max_copied_run": 5
+   },
+   "top10_rank": 5
+  },
+  {
+   "id": "2129289042780946858",
+   "name": "pulchritudinous princess 💋",
+   "display_name": "pulchritudinous princess 💋",
+   "handle": "@dollveloura",
+   "views": 23635,
+   "views_label": "23,635",
+   "url": "https://x.com/dollveloura/status/2129289042780946858",
+   "created_at": "2026-12-05T18:57:22.000Z",
+   "posted_at": "2026-12-05T18:57:22.000Z",
+   "text": "been building something for anime fans 👀\n\nmeet Anime After Hours, a little space to discover, discuss and have fun with anime.\n\nan independent product experiment, built with curiosity and a lot of AI-assisted coding.\n\ncome check it out ☺️\n\nhttps://t.co/4X4I632DKE https://t.co/9OpCrYBhoT",
+   "original_en": "been building something for anime fans 👀\n\nmeet Anime After Hours, a little space to discover, discuss and have fun with anime.\n\nan independent product experiment, built with curiosity and a lot of AI-assisted coding.\n\ncome check it out ☺️\n\nhttps://t.co/4X4I632DKE https://t.co/9OpCrYBhoT",
+   "lang": "en",
+   "hook": "Indie product launch for anime fans ('Anime After Hours'), built with AI-assisted coding - 23,635 views but 23 likes. Reach without engagement.",
+   "video_tip": "Skip; if you launch anything, show it working in a 15s screen clip rather than a static card.",
+   "media": "photo",
+   "followers_count": 9125,
+   "likes": 23,
+   "reposts": 10,
+   "bookmarks": 6,
+   "replies": 4,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 6,
+   "draft_en": "New indie spot for anime fans: Anime After Hours. A place to find shows, talk about them and just have fun.\n\nIt started as a solo product experiment, put together with curiosity and plenty of AI coding. Go take a look.",
+   "draft_keywords": [
+    "anime",
+    "AI coding"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.026,
+    "word_overlap": 0.381,
+    "max_copied_run": 4
+   },
+   "top10_rank": 6
+  },
+  {
+   "id": "2129676759692190071",
+   "name": "Yaseen Khan Gul",
+   "display_name": "Yaseen Khan Gul",
+   "handle": "@YaseenK7212",
+   "views": 22846,
+   "views_label": "22,846",
+   "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+   "created_at": "2026-12-06T20:38:01.000Z",
+   "posted_at": "2026-12-06T20:38:01.000Z",
+   "text": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+   "original_en": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+   "lang": "en",
+   "hook": "'This AI Animation is Pure Art. Emotional…' on a Seedance 2.5 clip - 22,846 views, 659 likes, 329 bookmarks. Emotional framing outperformed the 'better than Disney' variants.",
+   "video_tip": "Cut an emotional 15-25s character moment (no dialogue, music-led) and caption it with the feeling you want, not the tool claim.",
+   "media": "video",
+   "followers_count": 50381,
+   "likes": 659,
+   "reposts": 83,
+   "bookmarks": 329,
+   "replies": 18,
+   "quotes": 4,
+   "self_quote": false,
+   "board_rank": 7,
+   "draft_en": "Seedance 2.5 made this one, and it actually hits you emotionally.\n\nAI Animation as Pure Art.",
+   "draft_keywords": [
+    "Seedance 2.5",
+    "AI Animation",
+    "Pure Art"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.625,
+    "max_copied_run": 2
+   },
+   "top10_rank": 7
+  },
+  {
+   "id": "2129437612620353588",
+   "name": "Valeria Crowe",
+   "display_name": "Valeria Crowe",
+   "handle": "@ExpertValerIA",
+   "views": 21545,
+   "views_label": "21,545",
+   "url": "https://x.com/ExpertValerIA/status/2129437612620353588",
+   "created_at": "2026-12-06T04:47:44.000Z",
+   "posted_at": "2026-12-06T04:47:44.000Z",
+   "text": "50 AI Tools You Probably Haven’t Discovered Yet (2026)\n\nMost lists keep repeating the same popular names.\nHere are some lesser-known ones worth checking:\n\nAI Productivity & Research 👇\nFabric • Tana • Mem • Genei • SciSpace • Heptabase • Recall\n\nAI Image & Design 👇\nKrea AI • Dzine • Flair AI • Scenario • Vizcom • Pebblely • Magnific AI\n\nAI Video & Animation 👇\nViggle AI • Immersity AI • LTX Studio • Hedra • DomoAI • Hailuo AI • Vidu AI\n\nAI Coding & App Building 👇\nPlandex • Aider • Cline • Pythagora • v0 • Marblism • Dyad\n\nAI Agents & Automation 👇\nLindy • Gumloop • Relevance AI • Dify • Flowise • Browser Use • Composio\n\nAI Voice & Audio 👇\nFish Audio • Cartesia • Resemble AI • Suno Studio • MMAudio\n\nExperimental & Specialized 👇\nEmergent • Exa • Julius AI • Scribe • Open WebUI • AnythingLLM • Bardeen • Luma Agents\n\nNot all of these will fit your workflow — but a few might become daily drivers.\n\nWhich category are you most curious about?",
+   "original_en": "50 AI Tools You Probably Haven’t Discovered Yet (2026)\n\nMost lists keep repeating the same popular names.\nHere are some lesser-known ones worth checking:\n\nAI Productivity & Research 👇\nFabric • Tana • Mem • Genei • SciSpace • Heptabase • Recall\n\nAI Image & Design 👇\nKrea AI • Dzine • Flair AI • Scenario • Vizcom • Pebblely • Magnific AI\n\nAI Video & Animation 👇\nViggle AI • Immersity AI • LTX Studio • Hedra • DomoAI • Hailuo AI • Vidu AI\n\nAI Coding & App Building 👇\nPlandex • Aider • Cline • Pythagora • v0 • Marblism • Dyad\n\nAI Agents & Automation 👇\nLindy • Gumloop • Relevance AI • Dify • Flowise • Browser Use • Composio\n\nAI Voice & Audio 👇\nFish Audio • Cartesia • Resemble AI • Suno Studio • MMAudio\n\nExperimental & Specialized 👇\nEmergent • Exa • Julius AI • Scribe • Open WebUI • AnythingLLM • Bardeen • Luma Agents\n\nNot all of these will fit your workflow — but a few might become daily drivers.\n\nWhich category are you most curious about?",
+   "lang": "en",
+   "hook": "'50 AI Tools You Probably Haven't Discovered Yet' grouped by category - 21,545 views, 62 bookmarks. The 'lesser-known' angle differentiates a saturated list format.",
+   "video_tip": "If you share tools, pick 3 lesser-known ones and show one shot each made with them, 5s per tool.",
+   "media": "photo",
+   "followers_count": 46510,
+   "likes": 79,
+   "reposts": 22,
+   "bookmarks": 62,
+   "replies": 7,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 9,
+   "draft_en": "Skip the usual names. A few picks from a list of 50 AI tools for 2026 that most roundups never mention:\n\nResearch and notes: Heptabase, Tana, SciSpace, Recall\nImage and Design: Magnific AI, Krea AI, Vizcom, Dzine\nVideo and animation: Hailuo AI, LTX Studio, Viggle AI, Hedra, Vidu AI\nCoding: Cline, Aider, Dyad, v0\nAgents and automation: Dify, Lindy, Composio, Browser Use\nAudio: Cartesia, Suno Studio, Fish Audio\nWild cards: Exa, Luma Agents, Open WebUI, Julius AI\n\nYou won't need all of them, but one or two could stick. Which group would you try first?",
+   "draft_keywords": [
+    "AI tools",
+    "Research",
+    "Design",
+    "automation",
+    "Luma"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.745,
+    "max_copied_run": 3
+   },
+   "top10_rank": 9
+  },
+  {
+   "id": "2129293304965587052",
+   "name": "JSFILMZ",
+   "display_name": "JSFILMZ",
+   "handle": "@JSFILMZ0412",
+   "views": 6307,
+   "views_label": "6,307",
+   "url": "https://x.com/JSFILMZ0412/status/2129293304965587052",
+   "created_at": "2026-12-05T19:14:18.000Z",
+   "posted_at": "2026-12-05T19:14:18.000Z",
+   "text": "Black Falcon (HappyWan?) vs. Seedance 2.5 — side-by-side using a previs video input. 🎬\n\nHonestly, despite the leaderboard hype, Black Falcon doesn’t beat Seedance 2.5 on overall quality or T2V—its real edge is price and set design:\n\n💰 Cost: ~$1 vs. ~$3 (3x cheaper) \n🎨 Set Design: Beats Seedance 2.5 hands down + holds faces well for the price \n⚠️ Previs V2V: Drops a few frames compared to pure T2V, while Seedance 2.5 stays locked to the motion guide.\n\nMy takeaway: At 1/3 the cost, Black Falcon is going to be my go-to for testing and dialing in prompts before spending $3/run on Seedance 2.5 for finals. \n\nFull video in the comments.",
+   "original_en": "Black Falcon (HappyWan?) vs. Seedance 2.5 — side-by-side using a previs video input. 🎬\n\nHonestly, despite the leaderboard hype, Black Falcon doesn’t beat Seedance 2.5 on overall quality or T2V—its real edge is price and set design:\n\n💰 Cost: ~$1 vs. ~$3 (3x cheaper) \n🎨 Set Design: Beats Seedance 2.5 hands down + holds faces well for the price \n⚠️ Previs V2V: Drops a few frames compared to pure T2V, while Seedance 2.5 stays locked to the motion guide.\n\nMy takeaway: At 1/3 the cost, Black Falcon is going to be my go-to for testing and dialing in prompts before spending $3/run on Seedance 2.5 for finals. \n\nFull video in the comments.",
+   "lang": "en",
+   "hook": "Honest side-by-side: Black Falcon (HappyWan?) vs Seedance 2.5 from the same previs input, with cost (~$1 vs ~$3) and a verdict - 6,307 views, 32 bookmarks.",
+   "video_tip": "Run your own A/B: same previs or storyboard into two models, split-screen 15s, verdict in three bullets (quality, cost, motion lock).",
+   "media": "video",
+   "followers_count": 12881,
+   "likes": 68,
+   "reposts": 4,
+   "bookmarks": 32,
+   "replies": 12,
+   "quotes": 3,
+   "self_quote": false,
+   "board_rank": 13
+  },
+  {
+   "id": "2129732954301596072",
+   "name": "Testlabor",
+   "display_name": "Testlabor",
+   "handle": "@testerlabor",
+   "views": 5961,
+   "views_label": "5,961",
+   "url": "https://x.com/testerlabor/status/2129732954301596072",
+   "created_at": "2026-12-07T00:21:19.000Z",
+   "posted_at": "2026-12-07T00:21:19.000Z",
+   "text": "Do you think Grok Imagine Video is here to stay forever or will it shut down at some point like Sora did?",
+   "original_en": "Do you think Grok Imagine Video is here to stay forever or will it shut down at some point like Sora did?",
+   "lang": "en",
+   "hook": "One-question poll-style post: will Grok Imagine Video stay or shut down 'like Sora did?' - 5,961 views. Uncertainty after the Sora shutdown is a live debate.",
+   "video_tip": "Post a short clip you made in Grok Imagine and ask a single either/or question about tool longevity; questions under a clip get replies.",
+   "media": "text",
+   "followers_count": 14789,
+   "likes": 58,
+   "reposts": 1,
+   "bookmarks": 4,
+   "replies": 38,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 15
+  },
+  {
+   "id": "2129668475761369146",
+   "name": "free red",
+   "display_name": "free red",
+   "handle": "@freered148299",
+   "views": 5034,
+   "views_label": "5,034",
+   "url": "https://x.com/freered148299/status/2129668475761369146",
+   "created_at": "2026-12-06T20:05:06.000Z",
+   "posted_at": "2026-12-06T20:05:06.000Z",
+   "text": "3 months learning to make anime with AI. My first finished scene: The Unfinished Letter.\nAI drew and coloured the frames; I planned every cut and timed every drawing. Piano by humans.\nWhat did you feel at the end?\n@flickartHQ AI Film Festival #anime #animation https://t.co/aeNwASs7Px",
+   "original_en": "3 months learning to make anime with AI. My first finished scene: The Unfinished Letter.\nAI drew and coloured the frames; I planned every cut and timed every drawing. Piano by humans.\nWhat did you feel at the end?\n@flickartHQ AI Film Festival #anime #animation https://t.co/aeNwASs7Px",
+   "lang": "en",
+   "hook": "Learning-journey post from a 7-follower account: '3 months learning to make anime with AI. My first finished scene' with the human/AI split spelled out - 5,034 views, 34 bookmarks.",
+   "video_tip": "Caption a finished scene with exactly what you did vs what the AI did (cuts, timing, music) and end with 'What did you feel at the end?'",
+   "media": "video",
+   "followers_count": 7,
+   "likes": 69,
+   "reposts": 3,
+   "bookmarks": 34,
+   "replies": 9,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 16
+  },
+  {
+   "id": "2129350101239771260",
+   "name": "Astro Greek",
+   "display_name": "Astro Greek",
+   "handle": "@astro_greek",
+   "views": 3787,
+   "views_label": "3,787",
+   "url": "https://x.com/astro_greek/status/2129350101239771260",
+   "created_at": "2026-12-05T23:00:00.000Z",
+   "posted_at": "2026-12-05T23:00:00.000Z",
+   "text": "Elon living like the main character in a luxury romance film.\n\n(Made with AI) https://t.co/5pQlJnjUEz",
+   "original_en": "Elon living like the main character in a luxury romance film.\n\n(Made with AI) https://t.co/5pQlJnjUEz",
+   "lang": "en",
+   "hook": "Celebrity parody 'main character in a luxury romance film' (Made with AI) - 3,787 views.",
+   "video_tip": "Skip celebrity likeness; use your own recurring characters in a genre-swap short instead.",
+   "media": "video",
+   "followers_count": 50466,
+   "likes": 90,
+   "reposts": 11,
+   "bookmarks": 19,
+   "replies": 41,
+   "quotes": 5,
+   "self_quote": false,
+   "board_rank": 17
+  },
+  {
+   "id": "2129336972258705622",
+   "name": "Marco",
+   "display_name": "Marco",
+   "handle": "@ai_artworkgen",
+   "views": 3155,
+   "views_label": "3,155",
+   "url": "https://x.com/ai_artworkgen/status/2129336972258705622",
+   "created_at": "2026-12-05T22:07:50.000Z",
+   "posted_at": "2026-12-05T22:07:50.000Z",
+   "text": "SOTA models. 1st roll. Prompt Adherence Test.\n\nSeedream 5.5 get's it. \n\nIn this quick experiment, I tested it against Midjourney v8.2, Flux Image 3.1, and Nano Banana 2.1. \n\nIn my opinion, the Seedream 5.5 shot, which is top left in the grid below, is the only one that makes https://t.co/MTFTiXaJLX",
+   "original_en": "SOTA models. 1st roll. Prompt Adherence Test.\n\nSeedream 5.5 get's it. \n\nIn this quick experiment, I tested it against Midjourney v8.2, Flux Image 3.1, and Nano Banana 2.1. \n\nIn my opinion, the Seedream 5.5 shot, which is top left in the grid below, is the only one that makes https://t.co/MTFTiXaJLX",
+   "lang": "en",
+   "hook": "Four-model prompt-adherence grid (Seedream 5.5 vs Midjourney v8.2, Flux Image 3.1, Nano Banana 2.1), first roll - 3,155 views, 32 bookmarks.",
+   "video_tip": "Post a 2x2 grid of one prompt across four image models with the winner circled, then animate the winner for 5s.",
+   "media": "photo",
+   "followers_count": 23798,
+   "likes": 32,
+   "reposts": 2,
+   "bookmarks": 32,
+   "replies": 5,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 18
+  },
+  {
+   "id": "2129519164671041804",
+   "name": "Miunn Elmatar",
+   "display_name": "Miunn Elmatar",
+   "handle": "@MiunnElmatar",
+   "views": 2469,
+   "views_label": "2,469",
+   "url": "https://x.com/MiunnElmatar/status/2129519164671041804",
+   "created_at": "2026-12-06T10:11:48.000Z",
+   "posted_at": "2026-12-06T10:11:48.000Z",
+   "text": "[Genshin Impact] - Hu Tao\n- Sweet smile, wicked intentions\n- Anime-style AI Animation\n#GenshinImpact https://t.co/6bgiswQ6gz",
+   "original_en": "[Genshin Impact] - Hu Tao\n- Sweet smile, wicked intentions\n- Anime-style AI Animation\n#GenshinImpact https://t.co/6bgiswQ6gz",
+   "lang": "en",
+   "hook": "Fan-IP anime clip (Genshin Impact, Hu Tao) with a mood subtitle - 2,469 views, 232 likes from 2,277 followers. Strong like-to-view ratio for known characters.",
+   "video_tip": "Known-IP fan pieces convert; for 40K, title by faction and mood ('Imperial Fists - the last wall holds') in the same format.",
+   "media": "video",
+   "followers_count": 2277,
+   "likes": 232,
+   "reposts": 13,
+   "bookmarks": 65,
+   "replies": 0,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 19
+  },
+  {
+   "id": "2129628186485158293",
+   "name": "Inspirado Projecto",
+   "display_name": "Inspirado Projecto",
+   "handle": "@InspiradoProjec",
+   "views": 1910,
+   "views_label": "1,910",
+   "url": "https://x.com/InspiradoProjec/status/2129628186485158293",
+   "created_at": "2026-12-06T17:25:00.000Z",
+   "posted_at": "2026-12-06T17:25:00.000Z",
+   "text": "Prediction: George Miller will work with the creators of “Gods Don’t Give Gifts” on his future installments of Mad Max projects \n\nhttps://t.co/eG2k4fSnk5",
+   "original_en": "Prediction: George Miller will work with the creators of “Gods Don’t Give Gifts” on his future installments of Mad Max projects \n\nhttps://t.co/eG2k4fSnk5",
+   "lang": "en",
+   "hook": "Prediction post linking 'Gods Don't Give Gifts' creators to George Miller's Mad Max work - 1,910 views.",
+   "video_tip": "Riff on industry speculation with your own 10s clip in that style instead of text only.",
+   "media": "text",
+   "followers_count": 381,
+   "likes": 13,
+   "reposts": 3,
+   "bookmarks": 1,
+   "replies": 0,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 20
+  },
+  {
+   "id": "2129592233099923746",
+   "name": "Heather Cooper",
+   "display_name": "Heather Cooper",
+   "handle": "@HBCoop_",
+   "views": 1842,
+   "views_label": "1,842",
+   "url": "https://x.com/HBCoop_/status/2129592233099923746",
+   "created_at": "2026-12-06T15:02:08.000Z",
+   "posted_at": "2026-12-06T15:02:08.000Z",
+   "text": "I made one car drift in Midjourney V8.2, reshot the same moment from five camera angles with Nano Banana 2.1 in Google Flow, then animated each angle in Kling 4.0: https://t.co/1AVDUe6gwt",
+   "original_en": "I made one car drift in Midjourney V8.2, reshot the same moment from five camera angles with Nano Banana 2.1 in Google Flow, then animated each angle in Kling 4.0: https://t.co/1AVDUe6gwt",
+   "lang": "en",
+   "hook": "Explicit multi-tool workflow: one car drift in Midjourney V8.2, five camera angles in Nano Banana 2.1 (Google Flow), animated in Kling 4.0 - 1,842 views.",
+   "video_tip": "Show one moment from five angles: generate the hero frame, reshoot the angles, animate each 2-3s and cut them as a sequence. Name each step in the caption.",
+   "media": "video",
+   "followers_count": 54631,
+   "likes": 37,
+   "reposts": 3,
+   "bookmarks": 10,
+   "replies": 14,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 21
+  },
+  {
+   "id": "2129824953461576080",
+   "name": "God's Way Foundation",
+   "display_name": "God's Way Foundation",
+   "handle": "@godswayfoundinc",
+   "views": 1264,
+   "views_label": "1,264",
+   "url": "https://x.com/godswayfoundinc/status/2129824953461576080",
+   "created_at": "2026-12-07T06:26:53.000Z",
+   "posted_at": "2026-12-07T06:26:53.000Z",
+   "text": "This trick makes the BEST MODEL for character references even better 👇 \n\nMidjourney is slowly becoming our favorite for creating characters and creatures...BUT it can't get the small details right. Prisoner numbers come out garbled, logos turn to mush, and sometimes he's just https://t.co/ZktKngRfpf",
+   "original_en": "This trick makes the BEST MODEL for character references even better 👇 \n\nMidjourney is slowly becoming our favorite for creating characters and creatures...BUT it can't get the small details right. Prisoner numbers come out garbled, logos turn to mush, and sometimes he's just https://t.co/ZktKngRfpf",
+   "lang": "en",
+   "hook": "Character-reference trick thread: Midjourney for characters, fix garbled details (numbers, logos) - 7 images, 1,264 views, 22 bookmarks.",
+   "video_tip": "Post your turnaround-sheet process as a 7-image carousel: reference, raw sheet, fixed details, final in-shot frame.",
+   "media": "7 photos",
+   "followers_count": 3230,
+   "likes": 23,
+   "reposts": 0,
+   "bookmarks": 22,
+   "replies": 5,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 22
+  },
+  {
+   "id": "2129765472442655099",
+   "name": "M I K E",
+   "display_name": "M I K E",
+   "handle": "@michaelricks",
+   "views": 1159,
+   "views_label": "1,159",
+   "url": "https://x.com/michaelricks/status/2129765472442655099",
+   "created_at": "2026-12-07T02:30:32.000Z",
+   "posted_at": "2026-12-07T02:30:32.000Z",
+   "text": "\"Holy Grok Imagine, Batman!\" \n\nUsing @alexutopia 's prompt look what @grok @imagine came up with!  It's got that Big Budget Hollywood Blockbuster look to it, doesn't it?",
+   "original_en": "\"Holy Grok Imagine, Batman!\" \n\nUsing @alexutopia 's prompt look what @grok @imagine came up with!  It's got that Big Budget Hollywood Blockbuster look to it, doesn't it?",
+   "lang": "en",
+   "hook": "'Holy Grok Imagine, Batman!' - borrowed prompt credited to its author, Hollywood-blockbuster look - 1,159 views.",
+   "video_tip": "Credit prompts you borrow and show the result; it builds goodwill with prompt creators who often repost.",
+   "media": "video",
+   "followers_count": 1942,
+   "likes": 13,
+   "reposts": 1,
+   "bookmarks": 6,
+   "replies": 3,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 23
+  },
+  {
+   "id": "2129313090378268733",
+   "name": "Ira",
+   "display_name": "Ira",
+   "handle": "@mvanthof28",
+   "views": 753,
+   "views_label": "753",
+   "url": "https://x.com/mvanthof28/status/2129313090378268733",
+   "created_at": "2026-12-05T20:32:56.000Z",
+   "posted_at": "2026-12-05T20:32:56.000Z",
+   "text": "Musk fires almost the entire Grok Imagine team\n\nIn March, OpenAI shut down Sora, and @elonmusk  immediately promised to double down on Grok Imagine. Nine months later, according to The Information, the video generation team was almost completely disbanded\n\nRendering video eats up tons of chips and electricity every day, so it's more profitable to move expensive servers off a flashy toy and onto services people pay more for. The freed-up hardware and budgets went to developer tools and @bot, a work-focused agent\n\nWe played director long enough - that's how Twitter's free-art charity ended",
+   "original_en": "Musk fires almost the entire Grok Imagine team\n\nIn March, OpenAI shut down Sora, and @elonmusk  immediately promised to double down on Grok Imagine. Nine months later, according to The Information, the video generation team was almost completely disbanded\n\nRendering video eats up tons of chips and electricity every day, so it's more profitable to move expensive servers off a flashy toy and onto services people pay more for. The freed-up hardware and budgets went to developer tools and @bot, a work-focused agent\n\nWe played director long enough - that's how Twitter's free-art charity ended",
+   "lang": "en",
+   "hook": "News recap: report (citing The Information) that most of the Grok Imagine team was disbanded nine months after Sora's shutdown - 753 views, 68 likes.",
+   "video_tip": "When tool news drops, post a 10s clip made with that tool plus one line on what you'd switch to; practical takes beat recaps.",
+   "media": "text",
+   "followers_count": 5946,
+   "likes": 68,
+   "reposts": 9,
+   "bookmarks": 3,
+   "replies": 50,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 24
+  },
+  {
+   "id": "2129721346926260332",
+   "name": "David Michael Comfort",
+   "display_name": "David Michael Comfort",
+   "handle": "@DavidmComfort",
+   "views": 493,
+   "views_label": "493",
+   "url": "https://x.com/DavidmComfort/status/2129721346926260332",
+   "created_at": "2026-12-06T23:35:12.000Z",
+   "posted_at": "2026-12-06T23:35:12.000Z",
+   "text": "Mustafa Suleyman, the former Co-Founder of Google DeepMind on why everyone should go see the AI film, \"Gods Don't Give GIfts\" https://t.co/GBsQZDfW2u",
+   "original_en": "Mustafa Suleyman, the former Co-Founder of Google DeepMind on why everyone should go see the AI film, \"Gods Don't Give GIfts\" https://t.co/GBsQZDfW2u",
+   "lang": "en",
+   "hook": "Link to Mustafa Suleyman explaining why people should see 'Gods Don't Give Gifts' - 493 views. Same endorsement Gossip_Goblin quoted for 22K.",
+   "video_tip": "Shows the gap: the creator's own quote of the same news got 45x the views. Post endorsements of your own work from your own account.",
+   "media": "text",
+   "followers_count": 3795,
+   "likes": 7,
+   "reposts": 1,
+   "bookmarks": 4,
+   "replies": 1,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 25
+  }
+ ],
+ "outsiders_count": 20,
+ "virals": [
+  {
+   "id": "2129427114231206399",
+   "name": "Luna Tech",
+   "display_name": "Luna Tech",
+   "handle": "@LunaTechAI",
+   "views": 398371,
+   "views_label": "398,371",
+   "url": "https://x.com/LunaTechAI/status/2129427114231206399",
+   "created_at": "2026-12-06T04:06:01.000Z",
+   "posted_at": "2026-12-06T04:06:01.000Z",
+   "text": "This AI animation is absolutely stunning! 🔥\n\nSeedance 2.5 is on another level. https://t.co/2OfoAErCHB",
+   "original_en": "This AI animation is absolutely stunning! 🔥\n\nSeedance 2.5 is on another level. https://t.co/2OfoAErCHB",
+   "lang": "en",
+   "hook": "Two-line hype caption on a Seedance 2.5 clip ('This AI animation is absolutely stunning! 🔥 Seedance 2.5 is on another level.') - 398,371 views, 894 likes, 316 bookmarks from a 27,702-follower account. Model name plus superlative on a polished clip is the volume format of the week.",
+   "video_tip": "Post your strongest 10-20s animated beat with the model name in the caption and one honest line about what it did well; let the clip carry the hype instead of the adjectives.",
+   "media": "video",
+   "followers_count": 27702,
+   "likes": 894,
+   "reposts": 139,
+   "bookmarks": 316,
+   "replies": 63,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 1,
+   "draft_en": "Seedance 2.5 just raised the bar for AI Animation.\n\nThis clip is gorgeous - nothing else feels close right now.",
+   "draft_keywords": [
+    "Seedance 2.5",
+    "AI Animation"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.3,
+    "max_copied_run": 2
+   },
+   "top10_rank": 1,
+   "why_hit": {
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "AI Animation"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129289542456758726",
+   "name": "Wivy",
+   "display_name": "Wivy",
+   "handle": "@Wivyai",
+   "views": 187944,
+   "views_label": "187,944",
+   "url": "https://x.com/Wivyai/status/2129289542456758726",
+   "created_at": "2026-12-05T18:59:21.000Z",
+   "posted_at": "2026-12-05T18:59:21.000Z",
+   "text": "Seedance 2.5 vs Kling 4.0\n\nOn 90% of platforms, you see Kling as the cheaper alternative to Seedance\n\nBut on Wivy, Seedance starts even lower\n\nSeedance 2.5 → $0.04/s (71% less than on other APIs)\nKling 4.0 → $0.09/s (36% less)\n\nMAGI-2 also dropped today. Link in bio https://t.co/P9HNcCQCqD https://t.co/Jph1qF8P3E",
+   "original_en": "Seedance 2.5 vs Kling 4.0\n\nOn 90% of platforms, you see Kling as the cheaper alternative to Seedance\n\nBut on Wivy, Seedance starts even lower\n\nSeedance 2.5 → $0.04/s (71% less than on other APIs)\nKling 4.0 → $0.09/s (36% less)\n\nMAGI-2 also dropped today. Link in bio https://t.co/P9HNcCQCqD https://t.co/Jph1qF8P3E",
+   "lang": "en",
+   "hook": "Price-comparison post: Seedance 2.5 vs Kling 4.0 per-second costs on one platform ($0.04/s vs $0.09/s) - 187,944 views from a 432-follower brand account. Cost math travels, though only 56 bookmarks suggest promoted reach.",
+   "video_tip": "Show your real cost per finished second on a short: a 15s clip with an on-screen tally of generations, credits and keepers. Builders save honest numbers.",
+   "media": "video",
+   "followers_count": 432,
+   "likes": 104,
+   "reposts": 18,
+   "bookmarks": 56,
+   "replies": 32,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 2,
+   "draft_en": "Most platforms price Kling 4.0 as the budget pick next to Seedance 2.5. That holds on 90% of them.\n\nWivy flips it: Seedance 2.5 runs $0.04/s there, 71% under other APIs, while Kling 4.0 sits at $0.09/s, 36% under.\n\nAnd MAGI-2 landed today too. Link in bio.",
+   "draft_keywords": [
+    "Kling 4.0",
+    "Seedance 2.5"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.6,
+    "max_copied_run": 3
+   },
+   "top10_rank": 2,
+   "why_hit": {
+    "trend_match": 35,
+    "verdict": "visual",
+    "matched_keywords": [
+     "Seedance 2.5"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129333851071902016",
+   "name": "Showrunner Simulation",
+   "display_name": "Showrunner Simulation",
+   "handle": "@fableshowrunner",
+   "views": 121162,
+   "views_label": "121,162",
+   "url": "https://x.com/fableshowrunner/status/2129333851071902016",
+   "created_at": "2026-12-05T21:55:25.000Z",
+   "posted_at": "2026-12-05T21:55:25.000Z",
+   "text": "Excellent detailed review of Gods Don’t Give Gifts - going wide January 22! https://t.co/1guIAObRXG",
+   "original_en": "Excellent detailed review of Gods Don’t Give Gifts - going wide January 22! https://t.co/1guIAObRXG",
+   "lang": "en",
+   "hook": "One-line pointer to a detailed review of 'Gods Don't Give Gifts' plus the wide-release date (January 22) - 121,162 views. Release-date news plus third-party praise.",
+   "video_tip": "When you release something, post the date with a 10s teaser and link any outside write-up instead of describing the film yourself.",
+   "media": "text",
+   "followers_count": 35276,
+   "likes": 223,
+   "reposts": 7,
+   "bookmarks": 130,
+   "replies": 6,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 3,
+   "draft_en": "Worth reading before Gods Don't Give Gifts goes wide on January 22: a thorough, in-depth write-up on the AI Film everyone is arguing about.",
+   "draft_keywords": [
+    "Gods",
+    "Gifts",
+    "AI Film"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.048,
+    "word_overlap": 0.385,
+    "max_copied_run": 4
+   },
+   "top10_rank": 3,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   }
+  },
+  {
+   "id": "2129585527532016062",
+   "name": "Abir Hasan",
+   "display_name": "Abir Hasan",
+   "handle": "@codeby_abir",
+   "views": 42932,
+   "views_label": "42,932",
+   "url": "https://x.com/codeby_abir/status/2129585527532016062",
+   "created_at": "2026-12-06T14:35:30.000Z",
+   "posted_at": "2026-12-06T14:35:30.000Z",
+   "text": "50 AI tools that will save you hundreds of hours in 2026. 🤯\n\n1. Claude — Solve any problem\n2. Perplexity — Research anything\n3. PortfolioTab — Create your portfolio\n4. Kling AI — Create AI videos\n5. Tripo AI — Create 3D models\n6. Gemini — Perfect writing\n7. CapCut — Edit videos\n8. The AI Library — Discover useful AI tools\n9. YouLearn — Summarize YouTube videos\n10. Canva — Design graphics\n11. ElevenLabs — Clone voices\n12. Podcastle — Edit podcasts\n13. ChatGPT — Brainstorm ideas\n14. NotebookLM — Analyze documents\n15. Lovable — Build web apps\n16. Bolt new — Generate full-stack apps\n17. Cursor — AI coding assistant\n18. Windsurf — AI software development\n19. Replit — Build apps in your browser\n20. Gamma — Create presentations\n21. HeyGen — Create AI avatar videos\n22. Synthesia — Generate AI presenter videos\n23. Midjourney — Generate AI art\n24. Ideogram — Create images with text\n25. Runway — AI video editing\n26. Pika — Generate AI videos\n27. Luma AI — Create cinematic AI videos\n28. Leonardo AI — Create game assets & artwork\n29. Figma AI — Design UI/UX\n30. Framer AI — Build websites\n31. Tally — Create smart forms\n32. Otter ai — Transcribe meetings\n33. Fireflies ai — AI meeting notes\n34. Granola — AI meeting assistant\n35. Wispr Flow — Voice-to-text\n36. Zapier — Automate workflows\n37. Make — Connect apps with automation\n38. n8n — Open-source automation\n39. Photoroom — Edit product photos\n40. Remove bg — Remove image backgrounds\n41. Suno — Generate AI music\n42. Udio — Create original songs\n43. DeepL — Translate accurately\n44. Poe — Access multiple AI models\n45. Grok — Real-time AI assistant\n46. Genspark — AI super agent\n47. Manus — Autonomous AI agent\n48. Elicit — Research papers faster\n49. SciSpace — Understand research papers\n50. Notion AI — Write and organize notes\n\n✅ Save this list—you'll probably use it more than you think.",
+   "original_en": "50 AI tools that will save you hundreds of hours in 2026. 🤯\n\n1. Claude — Solve any problem\n2. Perplexity — Research anything\n3. PortfolioTab — Create your portfolio\n4. Kling AI — Create AI videos\n5. Tripo AI — Create 3D models\n6. Gemini — Perfect writing\n7. CapCut — Edit videos\n8. The AI Library — Discover useful AI tools\n9. YouLearn — Summarize YouTube videos\n10. Canva — Design graphics\n11. ElevenLabs — Clone voices\n12. Podcastle — Edit podcasts\n13. ChatGPT — Brainstorm ideas\n14. NotebookLM — Analyze documents\n15. Lovable — Build web apps\n16. Bolt new — Generate full-stack apps\n17. Cursor — AI coding assistant\n18. Windsurf — AI software development\n19. Replit — Build apps in your browser\n20. Gamma — Create presentations\n21. HeyGen — Create AI avatar videos\n22. Synthesia — Generate AI presenter videos\n23. Midjourney — Generate AI art\n24. Ideogram — Create images with text\n25. Runway — AI video editing\n26. Pika — Generate AI videos\n27. Luma AI — Create cinematic AI videos\n28. Leonardo AI — Create game assets & artwork\n29. Figma AI — Design UI/UX\n30. Framer AI — Build websites\n31. Tally — Create smart forms\n32. Otter ai — Transcribe meetings\n33. Fireflies ai — AI meeting notes\n34. Granola — AI meeting assistant\n35. Wispr Flow — Voice-to-text\n36. Zapier — Automate workflows\n37. Make — Connect apps with automation\n38. n8n — Open-source automation\n39. Photoroom — Edit product photos\n40. Remove bg — Remove image backgrounds\n41. Suno — Generate AI music\n42. Udio — Create original songs\n43. DeepL — Translate accurately\n44. Poe — Access multiple AI models\n45. Grok — Real-time AI assistant\n46. Genspark — AI super agent\n47. Manus — Autonomous AI agent\n48. Elicit — Research papers faster\n49. SciSpace — Understand research papers\n50. Notion AI — Write and organize notes\n\n✅ Save this list—you'll probably use it more than you think.",
+   "lang": "en",
+   "hook": "'50 AI tools that will save you hundreds of hours in 2026' numbered list - 42,932 views, 633 bookmarks (more saves than likes). The same list was copy-pasted by at least five other accounts in the window.",
+   "video_tip": "Make your list visual: a 20s screen-record of the 5 tools you actually use per shot (model sheet, image, video, voice, edit) with labels. Saves without being a copy-paste list.",
+   "media": "text",
+   "followers_count": 12955,
+   "likes": 447,
+   "reposts": 110,
+   "bookmarks": 633,
+   "replies": 15,
+   "quotes": 4,
+   "self_quote": false,
+   "board_rank": 4,
+   "draft_en": "Saving hundreds of hours in 2026 mostly comes down to picking the right AI tools. Here is a 50-tool cheat sheet, regrouped:\n\nVideo: Kling AI, Runway, Pika, Luma AI for cinematic AI videos, HeyGen and Synthesia for avatars, CapCut to cut it all.\nImage: Midjourney, Ideogram, Leonardo AI, Photoroom.\nCoding: Cursor, Windsurf, Lovable, Bolt new, Replit.\nResearch: Perplexity, NotebookLM, Elicit, SciSpace.\nAutomation: Zapier, Make and n8n to run your workflows.\nAudio: ElevenLabs, Suno, Udio.\n\nBookmark it - you'll come back to it more often than you expect.",
+   "draft_keywords": [
+    "AI tools",
+    "cinematic AI videos",
+    "Midjourney",
+    "Research",
+    "SciSpace",
+    "workflows",
+    "Suno"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.024,
+    "word_overlap": 0.704,
+    "max_copied_run": 5
+   },
+   "top10_rank": 4,
+   "why_hit": {
+    "trend_match": 95,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "Design",
+     "AI tools",
+     "AI coding",
+     "AI agent",
+     "Research",
+     "Luma",
+     "Suno",
+     "SciSpace",
+     "Image"
+    ],
+    "media": "text",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129608459419304267",
+   "name": "BGKuaci",
+   "display_name": "BGKuaci",
+   "handle": "@BGKuaci",
+   "views": 31297,
+   "views_label": "31,297",
+   "url": "https://x.com/BGKuaci/status/2129608459419304267",
+   "created_at": "2026-12-06T16:06:37.000Z",
+   "posted_at": "2026-12-06T16:06:37.000Z",
+   "text": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+   "original_en": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+   "lang": "en",
+   "hook": "Story-first logline ('He stole her fish and her spear… then saved her from the river') closing a series 'The Long-Armed Thief', tagged to an AI film challenge - 31,297 views.",
+   "video_tip": "Lead with a one-sentence story hook, not the tool. End a short series with 'final chapter' framing so followers who watched earlier parts click.",
+   "media": "video",
+   "followers_count": 13653,
+   "likes": 160,
+   "reposts": 7,
+   "bookmarks": 37,
+   "replies": 11,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 5,
+   "draft_en": "The Long-Armed Thief just got its final chapter. A thief grabs her spear and her fish, then ends up pulling her out of the river. Cantika, Ember, and a foe who turns out to be nothing more than hungry.\n\nBuilt as cinematic AI videos with @AkoolInc, and the AKOOL AI FILM CHALLENGE is open for anyone who wants in.",
+   "draft_keywords": [
+    "cinematic AI videos"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.036,
+    "word_overlap": 0.625,
+    "max_copied_run": 5
+   },
+   "top10_rank": 5,
+   "why_hit": {
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "AI Film"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Tool longevity"
+   }
+  },
+  {
+   "id": "2129289042780946858",
+   "name": "pulchritudinous princess 💋",
+   "display_name": "pulchritudinous princess 💋",
+   "handle": "@dollveloura",
+   "views": 23635,
+   "views_label": "23,635",
+   "url": "https://x.com/dollveloura/status/2129289042780946858",
+   "created_at": "2026-12-05T18:57:22.000Z",
+   "posted_at": "2026-12-05T18:57:22.000Z",
+   "text": "been building something for anime fans 👀\n\nmeet Anime After Hours, a little space to discover, discuss and have fun with anime.\n\nan independent product experiment, built with curiosity and a lot of AI-assisted coding.\n\ncome check it out ☺️\n\nhttps://t.co/4X4I632DKE https://t.co/9OpCrYBhoT",
+   "original_en": "been building something for anime fans 👀\n\nmeet Anime After Hours, a little space to discover, discuss and have fun with anime.\n\nan independent product experiment, built with curiosity and a lot of AI-assisted coding.\n\ncome check it out ☺️\n\nhttps://t.co/4X4I632DKE https://t.co/9OpCrYBhoT",
+   "lang": "en",
+   "hook": "Indie product launch for anime fans ('Anime After Hours'), built with AI-assisted coding - 23,635 views but 23 likes. Reach without engagement.",
+   "video_tip": "Skip; if you launch anything, show it working in a 15s screen clip rather than a static card.",
+   "media": "photo",
+   "followers_count": 9125,
+   "likes": 23,
+   "reposts": 10,
+   "bookmarks": 6,
+   "replies": 4,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 6,
+   "draft_en": "New indie spot for anime fans: Anime After Hours. A place to find shows, talk about them and just have fun.\n\nIt started as a solo product experiment, put together with curiosity and plenty of AI coding. Go take a look.",
+   "draft_keywords": [
+    "anime",
+    "AI coding"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.026,
+    "word_overlap": 0.381,
+    "max_copied_run": 4
+   },
+   "top10_rank": 6,
+   "why_hit": {
+    "trend_match": 12,
+    "verdict": "visual",
+    "matched_keywords": [
+     "anime"
+    ],
+    "media": "image",
+    "note": "",
+    "topic": "Fan IP as anime"
+   }
+  },
+  {
+   "id": "2129676759692190071",
+   "name": "Yaseen Khan Gul",
+   "display_name": "Yaseen Khan Gul",
+   "handle": "@YaseenK7212",
+   "views": 22846,
+   "views_label": "22,846",
+   "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+   "created_at": "2026-12-06T20:38:01.000Z",
+   "posted_at": "2026-12-06T20:38:01.000Z",
+   "text": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+   "original_en": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+   "lang": "en",
+   "hook": "'This AI Animation is Pure Art. Emotional…' on a Seedance 2.5 clip - 22,846 views, 659 likes, 329 bookmarks. Emotional framing outperformed the 'better than Disney' variants.",
+   "video_tip": "Cut an emotional 15-25s character moment (no dialogue, music-led) and caption it with the feeling you want, not the tool claim.",
+   "media": "video",
+   "followers_count": 50381,
+   "likes": 659,
+   "reposts": 83,
+   "bookmarks": 329,
+   "replies": 18,
+   "quotes": 4,
+   "self_quote": false,
+   "board_rank": 7,
+   "draft_en": "Seedance 2.5 made this one, and it actually hits you emotionally.\n\nAI Animation as Pure Art.",
+   "draft_keywords": [
+    "Seedance 2.5",
+    "AI Animation",
+    "Pure Art"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.625,
+    "max_copied_run": 2
+   },
+   "top10_rank": 7,
+   "why_hit": {
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "AI Animation"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129437612620353588",
+   "name": "Valeria Crowe",
+   "display_name": "Valeria Crowe",
+   "handle": "@ExpertValerIA",
+   "views": 21545,
+   "views_label": "21,545",
+   "url": "https://x.com/ExpertValerIA/status/2129437612620353588",
+   "created_at": "2026-12-06T04:47:44.000Z",
+   "posted_at": "2026-12-06T04:47:44.000Z",
+   "text": "50 AI Tools You Probably Haven’t Discovered Yet (2026)\n\nMost lists keep repeating the same popular names.\nHere are some lesser-known ones worth checking:\n\nAI Productivity & Research 👇\nFabric • Tana • Mem • Genei • SciSpace • Heptabase • Recall\n\nAI Image & Design 👇\nKrea AI • Dzine • Flair AI • Scenario • Vizcom • Pebblely • Magnific AI\n\nAI Video & Animation 👇\nViggle AI • Immersity AI • LTX Studio • Hedra • DomoAI • Hailuo AI • Vidu AI\n\nAI Coding & App Building 👇\nPlandex • Aider • Cline • Pythagora • v0 • Marblism • Dyad\n\nAI Agents & Automation 👇\nLindy • Gumloop • Relevance AI • Dify • Flowise • Browser Use • Composio\n\nAI Voice & Audio 👇\nFish Audio • Cartesia • Resemble AI • Suno Studio • MMAudio\n\nExperimental & Specialized 👇\nEmergent • Exa • Julius AI • Scribe • Open WebUI • AnythingLLM • Bardeen • Luma Agents\n\nNot all of these will fit your workflow — but a few might become daily drivers.\n\nWhich category are you most curious about?",
+   "original_en": "50 AI Tools You Probably Haven’t Discovered Yet (2026)\n\nMost lists keep repeating the same popular names.\nHere are some lesser-known ones worth checking:\n\nAI Productivity & Research 👇\nFabric • Tana • Mem • Genei • SciSpace • Heptabase • Recall\n\nAI Image & Design 👇\nKrea AI • Dzine • Flair AI • Scenario • Vizcom • Pebblely • Magnific AI\n\nAI Video & Animation 👇\nViggle AI • Immersity AI • LTX Studio • Hedra • DomoAI • Hailuo AI • Vidu AI\n\nAI Coding & App Building 👇\nPlandex • Aider • Cline • Pythagora • v0 • Marblism • Dyad\n\nAI Agents & Automation 👇\nLindy • Gumloop • Relevance AI • Dify • Flowise • Browser Use • Composio\n\nAI Voice & Audio 👇\nFish Audio • Cartesia • Resemble AI • Suno Studio • MMAudio\n\nExperimental & Specialized 👇\nEmergent • Exa • Julius AI • Scribe • Open WebUI • AnythingLLM • Bardeen • Luma Agents\n\nNot all of these will fit your workflow — but a few might become daily drivers.\n\nWhich category are you most curious about?",
+   "lang": "en",
+   "hook": "'50 AI Tools You Probably Haven't Discovered Yet' grouped by category - 21,545 views, 62 bookmarks. The 'lesser-known' angle differentiates a saturated list format.",
+   "video_tip": "If you share tools, pick 3 lesser-known ones and show one shot each made with them, 5s per tool.",
+   "media": "photo",
+   "followers_count": 46510,
+   "likes": 79,
+   "reposts": 22,
+   "bookmarks": 62,
+   "replies": 7,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 9,
+   "draft_en": "Skip the usual names. A few picks from a list of 50 AI tools for 2026 that most roundups never mention:\n\nResearch and notes: Heptabase, Tana, SciSpace, Recall\nImage and Design: Magnific AI, Krea AI, Vizcom, Dzine\nVideo and animation: Hailuo AI, LTX Studio, Viggle AI, Hedra, Vidu AI\nCoding: Cline, Aider, Dyad, v0\nAgents and automation: Dify, Lindy, Composio, Browser Use\nAudio: Cartesia, Suno Studio, Fish Audio\nWild cards: Exa, Luma Agents, Open WebUI, Julius AI\n\nYou won't need all of them, but one or two could stick. Which group would you try first?",
+   "draft_keywords": [
+    "AI tools",
+    "Research",
+    "Design",
+    "automation",
+    "Luma"
+   ],
+   "draft_check": {
+    "rules": "v4",
+    "g4_overlap": 0.0,
+    "word_overlap": 0.745,
+    "max_copied_run": 3
+   },
+   "top10_rank": 9,
+   "why_hit": {
+    "trend_match": 95,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "Design",
+     "AI tools",
+     "AI coding",
+     "AI agent",
+     "Research",
+     "Luma",
+     "Suno",
+     "SciSpace",
+     "Image"
+    ],
+    "media": "image",
+    "note": "",
+    "topic": "Tool longevity"
+   }
+  },
+  {
+   "id": "2129293304965587052",
+   "name": "JSFILMZ",
+   "display_name": "JSFILMZ",
+   "handle": "@JSFILMZ0412",
+   "views": 6307,
+   "views_label": "6,307",
+   "url": "https://x.com/JSFILMZ0412/status/2129293304965587052",
+   "created_at": "2026-12-05T19:14:18.000Z",
+   "posted_at": "2026-12-05T19:14:18.000Z",
+   "text": "Black Falcon (HappyWan?) vs. Seedance 2.5 — side-by-side using a previs video input. 🎬\n\nHonestly, despite the leaderboard hype, Black Falcon doesn’t beat Seedance 2.5 on overall quality or T2V—its real edge is price and set design:\n\n💰 Cost: ~$1 vs. ~$3 (3x cheaper) \n🎨 Set Design: Beats Seedance 2.5 hands down + holds faces well for the price \n⚠️ Previs V2V: Drops a few frames compared to pure T2V, while Seedance 2.5 stays locked to the motion guide.\n\nMy takeaway: At 1/3 the cost, Black Falcon is going to be my go-to for testing and dialing in prompts before spending $3/run on Seedance 2.5 for finals. \n\nFull video in the comments.",
+   "original_en": "Black Falcon (HappyWan?) vs. Seedance 2.5 — side-by-side using a previs video input. 🎬\n\nHonestly, despite the leaderboard hype, Black Falcon doesn’t beat Seedance 2.5 on overall quality or T2V—its real edge is price and set design:\n\n💰 Cost: ~$1 vs. ~$3 (3x cheaper) \n🎨 Set Design: Beats Seedance 2.5 hands down + holds faces well for the price \n⚠️ Previs V2V: Drops a few frames compared to pure T2V, while Seedance 2.5 stays locked to the motion guide.\n\nMy takeaway: At 1/3 the cost, Black Falcon is going to be my go-to for testing and dialing in prompts before spending $3/run on Seedance 2.5 for finals. \n\nFull video in the comments.",
+   "lang": "en",
+   "hook": "Honest side-by-side: Black Falcon (HappyWan?) vs Seedance 2.5 from the same previs input, with cost (~$1 vs ~$3) and a verdict - 6,307 views, 32 bookmarks.",
+   "video_tip": "Run your own A/B: same previs or storyboard into two models, split-screen 15s, verdict in three bullets (quality, cost, motion lock).",
+   "media": "video",
+   "followers_count": 12881,
+   "likes": 68,
+   "reposts": 4,
+   "bookmarks": 32,
+   "replies": 12,
+   "quotes": 3,
+   "self_quote": false,
+   "board_rank": 13,
+   "why_hit": {
+    "trend_match": 73,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "video",
+     "Design"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129732954301596072",
+   "name": "Testlabor",
+   "display_name": "Testlabor",
+   "handle": "@testerlabor",
+   "views": 5961,
+   "views_label": "5,961",
+   "url": "https://x.com/testerlabor/status/2129732954301596072",
+   "created_at": "2026-12-07T00:21:19.000Z",
+   "posted_at": "2026-12-07T00:21:19.000Z",
+   "text": "Do you think Grok Imagine Video is here to stay forever or will it shut down at some point like Sora did?",
+   "original_en": "Do you think Grok Imagine Video is here to stay forever or will it shut down at some point like Sora did?",
+   "lang": "en",
+   "hook": "One-question poll-style post: will Grok Imagine Video stay or shut down 'like Sora did?' - 5,961 views. Uncertainty after the Sora shutdown is a live debate.",
+   "video_tip": "Post a short clip you made in Grok Imagine and ask a single either/or question about tool longevity; questions under a clip get replies.",
+   "media": "text",
+   "followers_count": 14789,
+   "likes": 58,
+   "reposts": 1,
+   "bookmarks": 4,
+   "replies": 38,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 15,
+   "why_hit": {
+    "trend_match": 35,
+    "verdict": "coincidence/other",
+    "matched_keywords": [
+     "video"
+    ],
+    "media": "text",
+    "note": "",
+    "topic": "Tool longevity"
+   }
+  },
+  {
+   "id": "2129668475761369146",
+   "name": "free red",
+   "display_name": "free red",
+   "handle": "@freered148299",
+   "views": 5034,
+   "views_label": "5,034",
+   "url": "https://x.com/freered148299/status/2129668475761369146",
+   "created_at": "2026-12-06T20:05:06.000Z",
+   "posted_at": "2026-12-06T20:05:06.000Z",
+   "text": "3 months learning to make anime with AI. My first finished scene: The Unfinished Letter.\nAI drew and coloured the frames; I planned every cut and timed every drawing. Piano by humans.\nWhat did you feel at the end?\n@flickartHQ AI Film Festival #anime #animation https://t.co/aeNwASs7Px",
+   "original_en": "3 months learning to make anime with AI. My first finished scene: The Unfinished Letter.\nAI drew and coloured the frames; I planned every cut and timed every drawing. Piano by humans.\nWhat did you feel at the end?\n@flickartHQ AI Film Festival #anime #animation https://t.co/aeNwASs7Px",
+   "lang": "en",
+   "hook": "Learning-journey post from a 7-follower account: '3 months learning to make anime with AI. My first finished scene' with the human/AI split spelled out - 5,034 views, 34 bookmarks.",
+   "video_tip": "Caption a finished scene with exactly what you did vs what the AI did (cuts, timing, music) and end with 'What did you feel at the end?'",
+   "media": "video",
+   "followers_count": 7,
+   "likes": 69,
+   "reposts": 3,
+   "bookmarks": 34,
+   "replies": 9,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 16,
+   "why_hit": {
+    "trend_match": 43,
+    "verdict": "visual",
+    "matched_keywords": [
+     "AI Film",
+     "anime"
+    ],
+    "media": "video",
+    "note": "",
+    "topic": "Fan IP as anime"
+   }
+  },
+  {
+   "id": "2129350101239771260",
+   "name": "Astro Greek",
+   "display_name": "Astro Greek",
+   "handle": "@astro_greek",
+   "views": 3787,
+   "views_label": "3,787",
+   "url": "https://x.com/astro_greek/status/2129350101239771260",
+   "created_at": "2026-12-05T23:00:00.000Z",
+   "posted_at": "2026-12-05T23:00:00.000Z",
+   "text": "Elon living like the main character in a luxury romance film.\n\n(Made with AI) https://t.co/5pQlJnjUEz",
+   "original_en": "Elon living like the main character in a luxury romance film.\n\n(Made with AI) https://t.co/5pQlJnjUEz",
+   "lang": "en",
+   "hook": "Celebrity parody 'main character in a luxury romance film' (Made with AI) - 3,787 views.",
+   "video_tip": "Skip celebrity likeness; use your own recurring characters in a genre-swap short instead.",
+   "media": "video",
+   "followers_count": 50466,
+   "likes": 90,
+   "reposts": 11,
+   "bookmarks": 19,
+   "replies": 41,
+   "quotes": 5,
+   "self_quote": false,
+   "board_rank": 17,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "note": "",
+    "topic": null
+   }
+  },
+  {
+   "id": "2129336972258705622",
+   "name": "Marco",
+   "display_name": "Marco",
+   "handle": "@ai_artworkgen",
+   "views": 3155,
+   "views_label": "3,155",
+   "url": "https://x.com/ai_artworkgen/status/2129336972258705622",
+   "created_at": "2026-12-05T22:07:50.000Z",
+   "posted_at": "2026-12-05T22:07:50.000Z",
+   "text": "SOTA models. 1st roll. Prompt Adherence Test.\n\nSeedream 5.5 get's it. \n\nIn this quick experiment, I tested it against Midjourney v8.2, Flux Image 3.1, and Nano Banana 2.1. \n\nIn my opinion, the Seedream 5.5 shot, which is top left in the grid below, is the only one that makes https://t.co/MTFTiXaJLX",
+   "original_en": "SOTA models. 1st roll. Prompt Adherence Test.\n\nSeedream 5.5 get's it. \n\nIn this quick experiment, I tested it against Midjourney v8.2, Flux Image 3.1, and Nano Banana 2.1. \n\nIn my opinion, the Seedream 5.5 shot, which is top left in the grid below, is the only one that makes https://t.co/MTFTiXaJLX",
+   "lang": "en",
+   "hook": "Four-model prompt-adherence grid (Seedream 5.5 vs Midjourney v8.2, Flux Image 3.1, Nano Banana 2.1), first roll - 3,155 views, 32 bookmarks.",
+   "video_tip": "Post a 2x2 grid of one prompt across four image models with the winner circled, then animate the winner for 5s.",
+   "media": "photo",
+   "followers_count": 23798,
+   "likes": 32,
+   "reposts": 2,
+   "bookmarks": 32,
+   "replies": 5,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 18,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "note": "",
+    "topic": "Show the craft"
+   }
+  },
+  {
+   "id": "2129519164671041804",
+   "name": "Miunn Elmatar",
+   "display_name": "Miunn Elmatar",
+   "handle": "@MiunnElmatar",
+   "views": 2469,
+   "views_label": "2,469",
+   "url": "https://x.com/MiunnElmatar/status/2129519164671041804",
+   "created_at": "2026-12-06T10:11:48.000Z",
+   "posted_at": "2026-12-06T10:11:48.000Z",
+   "text": "[Genshin Impact] - Hu Tao\n- Sweet smile, wicked intentions\n- Anime-style AI Animation\n#GenshinImpact https://t.co/6bgiswQ6gz",
+   "original_en": "[Genshin Impact] - Hu Tao\n- Sweet smile, wicked intentions\n- Anime-style AI Animation\n#GenshinImpact https://t.co/6bgiswQ6gz",
+   "lang": "en",
+   "hook": "Fan-IP anime clip (Genshin Impact, Hu Tao) with a mood subtitle - 2,469 views, 232 likes from 2,277 followers. Strong like-to-view ratio for known characters.",
+   "video_tip": "Known-IP fan pieces convert; for 40K, title by faction and mood ('Imperial Fists - the last wall holds') in the same format.",
+   "media": "video",
+   "followers_count": 2277,
+   "likes": 232,
+   "reposts": 13,
+   "bookmarks": 65,
+   "replies": 0,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 19,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "note": "",
+    "topic": "Fan IP as anime"
+   }
+  },
+  {
+   "id": "2129628186485158293",
+   "name": "Inspirado Projecto",
+   "display_name": "Inspirado Projecto",
+   "handle": "@InspiradoProjec",
+   "views": 1910,
+   "views_label": "1,910",
+   "url": "https://x.com/InspiradoProjec/status/2129628186485158293",
+   "created_at": "2026-12-06T17:25:00.000Z",
+   "posted_at": "2026-12-06T17:25:00.000Z",
+   "text": "Prediction: George Miller will work with the creators of “Gods Don’t Give Gifts” on his future installments of Mad Max projects \n\nhttps://t.co/eG2k4fSnk5",
+   "original_en": "Prediction: George Miller will work with the creators of “Gods Don’t Give Gifts” on his future installments of Mad Max projects \n\nhttps://t.co/eG2k4fSnk5",
+   "lang": "en",
+   "hook": "Prediction post linking 'Gods Don't Give Gifts' creators to George Miller's Mad Max work - 1,910 views.",
+   "video_tip": "Riff on industry speculation with your own 10s clip in that style instead of text only.",
+   "media": "text",
+   "followers_count": 381,
+   "likes": 13,
+   "reposts": 3,
+   "bookmarks": 1,
+   "replies": 0,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 20,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   }
+  },
+  {
+   "id": "2129592233099923746",
+   "name": "Heather Cooper",
+   "display_name": "Heather Cooper",
+   "handle": "@HBCoop_",
+   "views": 1842,
+   "views_label": "1,842",
+   "url": "https://x.com/HBCoop_/status/2129592233099923746",
+   "created_at": "2026-12-06T15:02:08.000Z",
+   "posted_at": "2026-12-06T15:02:08.000Z",
+   "text": "I made one car drift in Midjourney V8.2, reshot the same moment from five camera angles with Nano Banana 2.1 in Google Flow, then animated each angle in Kling 4.0: https://t.co/1AVDUe6gwt",
+   "original_en": "I made one car drift in Midjourney V8.2, reshot the same moment from five camera angles with Nano Banana 2.1 in Google Flow, then animated each angle in Kling 4.0: https://t.co/1AVDUe6gwt",
+   "lang": "en",
+   "hook": "Explicit multi-tool workflow: one car drift in Midjourney V8.2, five camera angles in Nano Banana 2.1 (Google Flow), animated in Kling 4.0 - 1,842 views.",
+   "video_tip": "Show one moment from five angles: generate the hero frame, reshoot the angles, animate each 2-3s and cut them as a sequence. Name each step in the caption.",
+   "media": "video",
+   "followers_count": 54631,
+   "likes": 37,
+   "reposts": 3,
+   "bookmarks": 10,
+   "replies": 14,
+   "quotes": 1,
+   "self_quote": false,
+   "board_rank": 21,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "note": "",
+    "topic": "Model and cost shootouts"
+   }
+  },
+  {
+   "id": "2129824953461576080",
+   "name": "God's Way Foundation",
+   "display_name": "God's Way Foundation",
+   "handle": "@godswayfoundinc",
+   "views": 1264,
+   "views_label": "1,264",
+   "url": "https://x.com/godswayfoundinc/status/2129824953461576080",
+   "created_at": "2026-12-07T06:26:53.000Z",
+   "posted_at": "2026-12-07T06:26:53.000Z",
+   "text": "This trick makes the BEST MODEL for character references even better 👇 \n\nMidjourney is slowly becoming our favorite for creating characters and creatures...BUT it can't get the small details right. Prisoner numbers come out garbled, logos turn to mush, and sometimes he's just https://t.co/ZktKngRfpf",
+   "original_en": "This trick makes the BEST MODEL for character references even better 👇 \n\nMidjourney is slowly becoming our favorite for creating characters and creatures...BUT it can't get the small details right. Prisoner numbers come out garbled, logos turn to mush, and sometimes he's just https://t.co/ZktKngRfpf",
+   "lang": "en",
+   "hook": "Character-reference trick thread: Midjourney for characters, fix garbled details (numbers, logos) - 7 images, 1,264 views, 22 bookmarks.",
+   "video_tip": "Post your turnaround-sheet process as a 7-image carousel: reference, raw sheet, fixed details, final in-shot frame.",
+   "media": "7 photos",
+   "followers_count": 3230,
+   "likes": 23,
+   "reposts": 0,
+   "bookmarks": 22,
+   "replies": 5,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 22,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "note": "",
+    "topic": "Show the craft"
+   }
+  },
+  {
+   "id": "2129765472442655099",
+   "name": "M I K E",
+   "display_name": "M I K E",
+   "handle": "@michaelricks",
+   "views": 1159,
+   "views_label": "1,159",
+   "url": "https://x.com/michaelricks/status/2129765472442655099",
+   "created_at": "2026-12-07T02:30:32.000Z",
+   "posted_at": "2026-12-07T02:30:32.000Z",
+   "text": "\"Holy Grok Imagine, Batman!\" \n\nUsing @alexutopia 's prompt look what @grok @imagine came up with!  It's got that Big Budget Hollywood Blockbuster look to it, doesn't it?",
+   "original_en": "\"Holy Grok Imagine, Batman!\" \n\nUsing @alexutopia 's prompt look what @grok @imagine came up with!  It's got that Big Budget Hollywood Blockbuster look to it, doesn't it?",
+   "lang": "en",
+   "hook": "'Holy Grok Imagine, Batman!' - borrowed prompt credited to its author, Hollywood-blockbuster look - 1,159 views.",
+   "video_tip": "Credit prompts you borrow and show the result; it builds goodwill with prompt creators who often repost.",
+   "media": "video",
+   "followers_count": 1942,
+   "likes": 13,
+   "reposts": 1,
+   "bookmarks": 6,
+   "replies": 3,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 23,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "note": "",
+    "topic": "Tool longevity"
+   }
+  },
+  {
+   "id": "2129313090378268733",
+   "name": "Ira",
+   "display_name": "Ira",
+   "handle": "@mvanthof28",
+   "views": 753,
+   "views_label": "753",
+   "url": "https://x.com/mvanthof28/status/2129313090378268733",
+   "created_at": "2026-12-05T20:32:56.000Z",
+   "posted_at": "2026-12-05T20:32:56.000Z",
+   "text": "Musk fires almost the entire Grok Imagine team\n\nIn March, OpenAI shut down Sora, and @elonmusk  immediately promised to double down on Grok Imagine. Nine months later, according to The Information, the video generation team was almost completely disbanded\n\nRendering video eats up tons of chips and electricity every day, so it's more profitable to move expensive servers off a flashy toy and onto services people pay more for. The freed-up hardware and budgets went to developer tools and @bot, a work-focused agent\n\nWe played director long enough - that's how Twitter's free-art charity ended",
+   "original_en": "Musk fires almost the entire Grok Imagine team\n\nIn March, OpenAI shut down Sora, and @elonmusk  immediately promised to double down on Grok Imagine. Nine months later, according to The Information, the video generation team was almost completely disbanded\n\nRendering video eats up tons of chips and electricity every day, so it's more profitable to move expensive servers off a flashy toy and onto services people pay more for. The freed-up hardware and budgets went to developer tools and @bot, a work-focused agent\n\nWe played director long enough - that's how Twitter's free-art charity ended",
+   "lang": "en",
+   "hook": "News recap: report (citing The Information) that most of the Grok Imagine team was disbanded nine months after Sora's shutdown - 753 views, 68 likes.",
+   "video_tip": "When tool news drops, post a 10s clip made with that tool plus one line on what you'd switch to; practical takes beat recaps.",
+   "media": "text",
+   "followers_count": 5946,
+   "likes": 68,
+   "reposts": 9,
+   "bookmarks": 3,
+   "replies": 50,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 24,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": "Tool longevity"
+   }
+  },
+  {
+   "id": "2129721346926260332",
+   "name": "David Michael Comfort",
+   "display_name": "David Michael Comfort",
+   "handle": "@DavidmComfort",
+   "views": 493,
+   "views_label": "493",
+   "url": "https://x.com/DavidmComfort/status/2129721346926260332",
+   "created_at": "2026-12-06T23:35:12.000Z",
+   "posted_at": "2026-12-06T23:35:12.000Z",
+   "text": "Mustafa Suleyman, the former Co-Founder of Google DeepMind on why everyone should go see the AI film, \"Gods Don't Give GIfts\" https://t.co/GBsQZDfW2u",
+   "original_en": "Mustafa Suleyman, the former Co-Founder of Google DeepMind on why everyone should go see the AI film, \"Gods Don't Give GIfts\" https://t.co/GBsQZDfW2u",
+   "lang": "en",
+   "hook": "Link to Mustafa Suleyman explaining why people should see 'Gods Don't Give Gifts' - 493 views. Same endorsement Gossip_Goblin quoted for 22K.",
+   "video_tip": "Shows the gap: the creator's own quote of the same news got 45x the views. Post endorsements of your own work from your own account.",
+   "media": "text",
+   "followers_count": 3795,
+   "likes": 7,
+   "reposts": 1,
+   "bookmarks": 4,
+   "replies": 1,
+   "quotes": 0,
+   "self_quote": false,
+   "board_rank": 25,
+   "why_hit": {
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "note": "",
+    "topic": null
+   }
+  }
+ ],
+ "virals_target": 20,
+ "virals_window": "last ~48h",
+ "virals_narrative": "Outsider lane (5.12-7.12): Seedance 2.5 hype clips, Seedance vs Kling 4.0 / HappyWan cost comparisons, copy-paste 50-AI-tools lists, Gods Don't Give Gifts review and endorsement wave, Grok Imagine shutdown worries. Led by @LunaTechAI 398,371, @Wivyai 187,944, @fableshowrunner 121,162, @codeby_abir 42,932, @BGKuaci 31,297",
+ "patterns": [
+  "Watchlist on 6.12 (Sunday): 5 hits, 2 stars - Gossip_Goblin 4 (quote of Mustafa Suleyman's premiere reaction 22,243; 'Full house in San Francisco' photo 13,684; quote of a long review 8,168; self-quote of the BTS mini-doc 6,826) and LudovicCreator 1 ('INK-WATER DIFFUSION' prompt template 5,989, 124 bookmarks)",
+  "No hits: andresvandal best 4,350 (Spanish 'princesa annunaki' series clip, sponsored), ojiji2025 best 2,168 from 4 originals, ChrisGwinnLA best 1,995 (western 'Welcome To California...Now Hands Up!!' + HappyWan remake), pixelbouncer best 457, billywoodward no posts",
+  "Bogdan: 15 originals, best 1,439 ('Imperial Fists on the move…'), 7,160 total - the highest daily total of the last few days, spread across many posts",
+  "Endorsement chain: outside voices (Microsoft AI CEO, critics) on 'Gods Don't Give Gifts' beat the creator's own claims; same Suleyman news got 493 views from an outsider vs 22K from the creator's quote",
+  "Seedance 2.5 hype captions dominate outsider volume: 'This AI animation is absolutely stunning' 398,371; 'Pure Art. Emotional…' 22,846 (329 bookmarks)",
+  "Cost and model comparisons: Seedance 2.5 vs Kling 4.0 per-second pricing 187,944; Black Falcon (HappyWan?) vs Seedance 2.5 from previs, 3x cheaper",
+  "Save-bait tool lists: '50 AI tools…' 42,932 views, 633 bookmarks, copy-pasted by 5+ accounts",
+  "Grok Imagine uncertainty: reported team cuts and 'will it shut down like Sora?' questions",
+  "Recurring keywords: Seedance 2.5, AI animation, Gods Don't Give Gifts, Kling 4.0, HappyWan / Black Falcon, Grok Imagine, Midjourney V8.2, Nano Banana 2.1, Seedream 5.5, prompt template, BTS"
+ ],
+ "no_hits": [
+  {
+   "handle": "@pixelbouncer",
+   "reason": "8 original posts on 2026-12-06; none reached 5,000 views (best 457).",
+   "max_views": 457
+  },
+  {
+   "handle": "@andresvandal",
+   "reason": "1 original posts on 2026-12-06; none reached 5,000 views (best 4,350).",
+   "max_views": 4350
+  },
+  {
+   "handle": "@ChrisGwinnLA",
+   "reason": "2 original posts on 2026-12-06; none reached 5,000 views (best 1,995).",
+   "max_views": 1995
+  },
+  {
+   "handle": "@billywoodward",
+   "reason": "No posts at all on 2026-12-06.",
+   "max_views": 0
+  },
+  {
+   "handle": "@ojiji2025",
+   "reason": "4 original posts on 2026-12-06; none reached 5,000 views (best 2,168).",
+   "max_views": 2168
+  }
+ ],
+ "day_roster": [
+  {
+   "handle": "@Gossip_Goblin",
+   "name": "Gossip Goblin",
+   "views": 22243,
+   "total_views": 50921,
+   "hit": true,
+   "posts": 4,
+   "best_url": "https://x.com/Gossip_Goblin/status/2129708024118087725"
+  },
+  {
+   "handle": "@LudovicCreator",
+   "name": "LudovicCreator",
+   "views": 5989,
+   "total_views": 12233,
+   "hit": true,
+   "posts": 5,
+   "best_url": "https://x.com/LudovicCreator/status/2129576682419855756"
+  },
+  {
+   "handle": "@andresvandal",
+   "name": "Andres Vandal",
+   "views": 4350,
+   "total_views": 4350,
+   "hit": false,
+   "posts": 1,
+   "best_url": "https://x.com/andresvandal/status/2129770672184254533"
+  },
+  {
+   "handle": "@ojiji2025",
+   "name": "ojiji",
+   "views": 2168,
+   "total_views": 6878,
+   "hit": false,
+   "posts": 4,
+   "best_url": "https://x.com/ojiji2025/status/2129461748176683028"
+  },
+  {
+   "handle": "@ChrisGwinnLA",
+   "name": "Christopher Gwinn | Grindhouse Glitch",
+   "views": 1995,
+   "total_views": 2909,
+   "hit": false,
+   "posts": 2,
+   "best_url": "https://x.com/ChrisGwinnLA/status/2129720703692030396"
+  },
+  {
+   "handle": "@pixelbouncer",
+   "name": "Ƥ!ЖΣLƁΘUNCΣR",
+   "views": 457,
+   "total_views": 2304,
+   "hit": false,
+   "posts": 8,
+   "best_url": "https://x.com/pixelbouncer/status/2129553902131417353"
+  },
+  {
+   "handle": "@billywoodward",
+   "name": "Billy Woodward",
+   "views": 0,
+   "total_views": 0,
+   "hit": false,
+   "posts": 0,
+   "best_url": null
+  }
+ ],
+ "you_rank": {
+  "best_views": 1439,
+  "total_views": 7160,
+  "best_url": "https://x.com/SMKP_Films/status/2129625385532842173",
+  "posts": 15,
+  "vs_5k": "pending",
+  "vs_10k": "pending",
+  "rank_among_watchlist": 6,
+  "total_accounts": 8
+ },
+ "narrative_synthesis": "The outsider lane over 5.12-7.12 was led by Seedance 2.5 hype. A two-line 'This AI animation is absolutely stunning' clip from LunaTechAI hit 398,371 views (316 bookmarks), and the emotional variant 'This AI Animation is Pure Art' got 22,846 with 329 bookmarks, far more saves than the copy-paste 'better than Disney' clones. Cost talk travelled: a Seedance 2.5 vs Kling 4.0 per-second price post reached 187,944, and JSFILMZ's honest Black Falcon (HappyWan?) vs Seedance 2.5 previs test called the new model 3x cheaper but not better. Save-bait '50 AI tools' lists (42,932 views, 633 bookmarks) were copy-pasted across at least five accounts. 'Gods Don't Give Gifts' stayed the story: a review pointer with the January 22 wide-release date hit 121,162, and Microsoft AI CEO Mustafa Suleyman's premiere praise spread. Grok Imagine drew doubt after reports of team cuts. On the watchlist, Gossip_Goblin owned the day again with four hits: the Suleyman quote (22,243), a 'Full house in San Francisco' photo (13,684), a quoted review (8,168) and a self-quote of the BTS mini-doc (6,826). LudovicCreator's 'INK-WATER DIFFUSION' prompt template added a fifth (5,989, 124 bookmarks). For Bogdan (best 1,439 on 'Imperial Fists on the move…', 7,160 total over 15 originals): fewer, stronger posts would concentrate reach - lead with the new animated 1970s sci-fi stills and add a short BTS or model-comparison clip.",
+ "trend_input_only": [],
+ "trend_input_only_posts": [],
+ "leaderboards": {
+  "as_of": "2026-12-06",
+  "tracking_start": "2026-11-04",
+  "days_included": [
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "month_days_included": [
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "week": {
+   "label": "Rolling week · Nov 30–Dec 6",
+   "range": [
+    "2026-11-30",
+    "2026-12-06"
+   ],
+   "entries": [
+    {
+     "handle": "@Gossip_Goblin",
+     "name": "Gossip Goblin",
+     "hits": 15,
+     "days": 7,
+     "views": 665941,
+     "best": 165878,
+     "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+    },
+    {
+     "handle": "@LudovicCreator",
+     "name": "LudovicCreator",
+     "hits": 2,
+     "days": 2,
+     "views": 17885,
+     "best": 11896,
+     "best_url": "https://x.com/LudovicCreator/status/2128489505376129160"
+    },
+    {
+     "handle": "@billywoodward",
+     "name": "Billy Woodward",
+     "hits": 1,
+     "days": 1,
+     "views": 16959,
+     "best": 16959,
+     "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+    },
+    {
+     "handle": "@ChrisGwinnLA",
+     "name": "Christopher Gwinn | Grindhouse Glitch",
+     "hits": 1,
+     "days": 1,
+     "views": 13979,
+     "best": 13979,
+     "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+    }
+   ]
+  },
+  "month": {
+   "label": "December 2026 · from Dec 1",
+   "range": [
+    "2026-12-01",
+    "2026-12-06"
+   ],
+   "entries": [
+    {
+     "handle": "@Gossip_Goblin",
+     "name": "Gossip Goblin",
+     "hits": 14,
+     "days": 6,
+     "views": 656180,
+     "best": 165878,
+     "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+    },
+    {
+     "handle": "@LudovicCreator",
+     "name": "LudovicCreator",
+     "hits": 2,
+     "days": 2,
+     "views": 17885,
+     "best": 11896,
+     "best_url": "https://x.com/LudovicCreator/status/2128489505376129160"
+    },
+    {
+     "handle": "@billywoodward",
+     "name": "Billy Woodward",
+     "hits": 1,
+     "days": 1,
+     "views": 16959,
+     "best": 16959,
+     "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+    },
+    {
+     "handle": "@ChrisGwinnLA",
+     "name": "Christopher Gwinn | Grindhouse Glitch",
+     "hits": 1,
+     "days": 1,
+     "views": 13979,
+     "best": 13979,
+     "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+    }
+   ]
+  }
+ },
+ "drafts_top10": [
+  {
+   "rank": 1,
+   "id": "2129427114231206399",
+   "handle": "@LunaTechAI",
+   "views": 398371,
+   "lane": "outsider"
+  },
+  {
+   "rank": 2,
+   "id": "2129289542456758726",
+   "handle": "@Wivyai",
+   "views": 187944,
+   "lane": "outsider"
+  },
+  {
+   "rank": 3,
+   "id": "2129333851071902016",
+   "handle": "@fableshowrunner",
+   "views": 121162,
+   "lane": "outsider"
+  },
+  {
+   "rank": 4,
+   "id": "2129585527532016062",
+   "handle": "@codeby_abir",
+   "views": 42932,
+   "lane": "outsider"
+  },
+  {
+   "rank": 5,
+   "id": "2129608459419304267",
+   "handle": "@BGKuaci",
+   "views": 31297,
+   "lane": "outsider"
+  },
+  {
+   "rank": 6,
+   "id": "2129289042780946858",
+   "handle": "@dollveloura",
+   "views": 23635,
+   "lane": "outsider"
+  },
+  {
+   "rank": 7,
+   "id": "2129676759692190071",
+   "handle": "@YaseenK7212",
+   "views": 22846,
+   "lane": "outsider"
+  },
+  {
+   "rank": 8,
+   "id": "2129708024118087725",
+   "handle": "@Gossip_Goblin",
+   "views": 22243,
+   "lane": "watchlist"
+  },
+  {
+   "rank": 9,
+   "id": "2129437612620353588",
+   "handle": "@ExpertValerIA",
+   "views": 21545,
+   "lane": "outsider"
+  },
+  {
+   "rank": 10,
+   "id": "2129750714444337181",
+   "handle": "@Gossip_Goblin",
+   "views": 13684,
+   "lane": "watchlist"
+  }
+ ],
+ "trend_keywords": {
+  "date": "2026-12-06",
+  "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+  "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+  "keywords": [
+   {
+    "keyword": "Seedance 2.5",
+    "rank": 1,
+    "score": 82.4,
+    "posts": 4,
+    "authors": 4
+   },
+   {
+    "keyword": "video",
+    "rank": 2,
+    "score": 66.1,
+    "posts": 6,
+    "authors": 6
+   },
+   {
+    "keyword": "Midjourney",
+    "rank": 3,
+    "score": 48.3,
+    "posts": 4,
+    "authors": 4
+   },
+   {
+    "keyword": "AI Animation",
+    "rank": 4,
+    "score": 47.9,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "Grok Imagine",
+    "rank": 5,
+    "score": 35.3,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "Gods",
+    "rank": 6,
+    "score": 31.4,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "Gifts",
+    "rank": 7,
+    "score": 31.4,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "AI Film",
+    "rank": 8,
+    "score": 30.9,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "Design",
+    "rank": 9,
+    "score": 27.1,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "AI tools",
+    "rank": 10,
+    "score": 25.6,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "models",
+    "rank": 11,
+    "score": 24.8,
+    "posts": 3,
+    "authors": 3
+   },
+   {
+    "keyword": "cinematic AI videos",
+    "rank": 12,
+    "score": 24.6,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Kling 4.0",
+    "rank": 13,
+    "score": 24.4,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Nano Banana 2.1",
+    "rank": 14,
+    "score": 23.7,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "AI coding",
+    "rank": 15,
+    "score": 19.7,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "ai AI",
+    "rank": 16,
+    "score": 19.7,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "AI agent",
+    "rank": 17,
+    "score": 19.7,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Midjourney v8.2",
+    "rank": 18,
+    "score": 19.3,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Mustafa",
+    "rank": 19,
+    "score": 16.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Research",
+    "rank": 20,
+    "score": 15.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Luma",
+    "rank": 21,
+    "score": 15.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Suno",
+    "rank": 22,
+    "score": 15.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "SciSpace",
+    "rank": 23,
+    "score": 15.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Sora",
+    "rank": 24,
+    "score": 14.9,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Flow",
+    "rank": 25,
+    "score": 13.3,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Image",
+    "rank": 26,
+    "score": 13.2,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "workflows",
+    "rank": 27,
+    "score": 12.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "automation",
+    "rank": 28,
+    "score": 12.1,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "anime",
+    "rank": 29,
+    "score": 10.9,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Google",
+    "rank": 30,
+    "score": 10.6,
+    "posts": 2,
+    "authors": 2
+   },
+   {
+    "keyword": "Pure Art",
+    "rank": 31,
+    "score": 9.2,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "San Francisco",
+    "rank": 32,
+    "score": 8.7,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "Ink-Water Diffusion",
+    "rank": 33,
+    "score": 8.0,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "Black Falcon",
+    "rank": 34,
+    "score": 8.0,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "3x cheaper",
+    "rank": 35,
+    "score": 8.0,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "Seedream 5.5",
+    "rank": 36,
+    "score": 7.4,
+    "posts": 1,
+    "authors": 1
+   },
+   {
+    "keyword": "Mustafa Suleyman",
+    "rank": 37,
+    "score": 6.3,
+    "posts": 1,
+    "authors": 1
+   }
+  ]
+ },
+ "trend_radar": {
+  "date": "2026-12-06",
+  "title": "Trends and post ideas",
+  "window": {
+   "end": "2026-12-07T10:39:29-05:00",
+   "label24": "06.12 10:39 - 07.12 10:39 UTC",
+   "label48": "05.12 10:39 - 07.12 10:39 UTC"
+  },
+  "corpus": {
+   "posts": 16,
+   "min_views": 5000,
+   "lanes": {
+    "watchlist": 5,
+    "outsider": 11,
+    "24h": 0,
+    "trend_input": 0
+   }
+  },
+  "summary": {
+   "top10_line": "TOP-10: 5/10 (50%) matched trends · trend 5, visual 3, author/audience 1, coincidence/other 1",
+   "headline": "6 of 25 board hits (24%) matched 24-48 h trends. Median views: trend 27.1K vs non-trend 5.0K (mean 87.2K vs 22.0K). Watchlist: 0/5 on trend. 10 hits with video, median 5.7K vs 6.8K without.",
+   "takeaway": "Post fewer, stronger pieces: animate the 70s sci-fi stills, ship a numbered Imperial Fists short, and show the craft behind it.",
+   "stats": {
+    "all": {
+     "n": 25,
+     "trend_n": 6,
+     "trend_pct": 24,
+     "avg_trend": 87216,
+     "avg_other": 21973,
+     "median_trend": 27072,
+     "median_other": 5034,
+     "verdicts": {
+      "trend": 6,
+      "visual": 11,
+      "author/audience": 3,
+      "coincidence/other": 5
+     }
+    },
+    "watchlist": {
+     "n": 5,
+     "trend_n": 0,
+     "trend_pct": 0,
+     "avg_trend": null,
+     "avg_other": 11382,
+     "median_trend": null,
+     "median_other": 8168,
+     "verdicts": {
+      "trend": 0,
+      "visual": 2,
+      "author/audience": 3,
+      "coincidence/other": 0
+     }
+    },
+    "outsiders": {
+     "n": 20,
+     "trend_n": 6,
+     "trend_pct": 30,
+     "avg_trend": 87216,
+     "avg_other": 25755,
+     "median_trend": 27072,
+     "median_other": 2812,
+     "verdicts": {
+      "trend": 6,
+      "visual": 9,
+      "author/audience": 0,
+      "coincidence/other": 5
+     }
+    },
+    "top10": {
+     "n": 10,
+     "trend_n": 5,
+     "trend_pct": 50,
+     "avg_trend": 103398,
+     "avg_other": 73734,
+     "median_trend": 31297,
+     "median_other": 23635,
+     "verdicts": {
+      "trend": 5,
+      "visual": 3,
+      "author/audience": 1,
+      "coincidence/other": 1
+     }
+    },
+    "media": {
+     "video_n": 10,
+     "median_video": 5670,
+     "other_n": 15,
+     "median_other": 6826
+    }
+   }
+  },
+  "topics": [
+   {
+    "name": "Model and cost shootouts",
+    "keywords": [
+     "Seedance",
+     "Kling"
+    ],
+    "posts_24h": 1,
+    "posts_48h": 5,
+    "views_24h": 22846,
+    "views_prev24h": 635554,
+    "views_48h": 658400,
+    "momentum": "cooling x0.23",
+    "heat_raw": 14.01,
+    "evidence": [
+     {
+      "handle": "@LunaTechAI",
+      "views": 398371,
+      "url": "https://x.com/LunaTechAI/status/2129427114231206399",
+      "hook": "Two-line hype caption on a Seedance 2.5 clip ('This AI animation is absolutely stunning! 🔥 Seedance 2.5 is on another level.') - 398,371 views, 894 likes, 316 b",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@Wivyai",
+      "views": 187944,
+      "url": "https://x.com/Wivyai/status/2129289542456758726",
+      "hook": "Price-comparison post: Seedance 2.5 vs Kling 4.0 per-second costs on one platform ($0.04/s vs $0.09/s) - 187,944 views from a 432-follower brand account. Cost m",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@codeby_abir",
+      "views": 42932,
+      "url": "https://x.com/codeby_abir/status/2129585527532016062",
+      "hook": "'50 AI tools that will save you hundreds of hours in 2026' numbered list - 42,932 views, 633 bookmarks (more saves than likes). The same list was copy-pasted by",
+      "lane": "outsider"
+     }
+    ],
+    "heat": 100
+   },
+   {
+    "name": "Fan IP as anime",
+    "keywords": [
+     "AI animation",
+     "anime"
+    ],
+    "posts_24h": 2,
+    "posts_48h": 4,
+    "views_24h": 27880,
+    "views_prev24h": 422006,
+    "views_48h": 449886,
+    "momentum": "steady x0.81",
+    "heat_raw": 13.05,
+    "evidence": [
+     {
+      "handle": "@LunaTechAI",
+      "views": 398371,
+      "url": "https://x.com/LunaTechAI/status/2129427114231206399",
+      "hook": "Two-line hype caption on a Seedance 2.5 clip ('This AI animation is absolutely stunning! 🔥 Seedance 2.5 is on another level.') - 398,371 views, 894 likes, 316 b",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@dollveloura",
+      "views": 23635,
+      "url": "https://x.com/dollveloura/status/2129289042780946858",
+      "hook": "Indie product launch for anime fans ('Anime After Hours'), built with AI-assisted coding - 23,635 views but 23 likes. Reach without engagement.",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@YaseenK7212",
+      "views": 22846,
+      "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+      "hook": "'This AI Animation is Pure Art. Emotional…' on a Seedance 2.5 clip - 22,846 views, 659 likes, 329 bookmarks. Emotional framing outperformed the 'better than Dis",
+      "lane": "outsider"
+     }
+    ],
+    "heat": 93
+   },
+   {
+    "name": "Tool longevity",
+    "keywords": [
+     "AI video",
+     "Grok Imagine"
+    ],
+    "posts_24h": 2,
+    "posts_48h": 4,
+    "views_24h": 37258,
+    "views_prev24h": 64477,
+    "views_48h": 101735,
+    "momentum": "steady x0.92",
+    "heat_raw": 12.75,
+    "evidence": [
+     {
+      "handle": "@codeby_abir",
+      "views": 42932,
+      "url": "https://x.com/codeby_abir/status/2129585527532016062",
+      "hook": "'50 AI tools that will save you hundreds of hours in 2026' numbered list - 42,932 views, 633 bookmarks (more saves than likes). The same list was copy-pasted by",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@BGKuaci",
+      "views": 31297,
+      "url": "https://x.com/BGKuaci/status/2129608459419304267",
+      "hook": "Story-first logline ('He stole her fish and her spear… then saved her from the river') closing a series 'The Long-Armed Thief', tagged to an AI film challenge -",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@ExpertValerIA",
+      "views": 21545,
+      "url": "https://x.com/ExpertValerIA/status/2129437612620353588",
+      "hook": "'50 AI Tools You Probably Haven't Discovered Yet' grouped by category - 21,545 views, 62 bookmarks. The 'lesser-known' angle differentiates a saturated list for",
+      "lane": "outsider"
+     }
+    ],
+    "heat": 91
+   },
+   {
+    "name": "Retro sci-fi in motion",
+    "keywords": [
+     "AI animation"
+    ],
+    "posts_24h": 1,
+    "posts_48h": 2,
+    "views_24h": 22846,
+    "views_prev24h": 398371,
+    "views_48h": 421217,
+    "momentum": "steady x0.78",
+    "heat_raw": 7.16,
+    "evidence": [
+     {
+      "handle": "@LunaTechAI",
+      "views": 398371,
+      "url": "https://x.com/LunaTechAI/status/2129427114231206399",
+      "hook": "Two-line hype caption on a Seedance 2.5 clip ('This AI animation is absolutely stunning! 🔥 Seedance 2.5 is on another level.') - 398,371 views, 894 likes, 316 b",
+      "lane": "outsider"
+     },
+     {
+      "handle": "@YaseenK7212",
+      "views": 22846,
+      "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+      "hook": "'This AI Animation is Pure Art. Emotional…' on a Seedance 2.5 clip - 22,846 views, 659 likes, 329 bookmarks. Emotional framing outperformed the 'better than Dis",
+      "lane": "outsider"
+     }
+    ],
+    "heat": 51
+   },
+   {
+    "name": "Show the craft",
+    "keywords": [
+     "Midjourney"
+    ],
+    "posts_24h": 0,
+    "posts_48h": 1,
+    "views_24h": 0,
+    "views_prev24h": 42932,
+    "views_48h": 42932,
+    "momentum": "down · previous 24 h only",
+    "heat_raw": 2.32,
+    "evidence": [
+     {
+      "handle": "@codeby_abir",
+      "views": 42932,
+      "url": "https://x.com/codeby_abir/status/2129585527532016062",
+      "hook": "'50 AI tools that will save you hundreds of hours in 2026' numbered list - 42,932 views, 633 bookmarks (more saves than likes). The same list was copy-pasted by",
+      "lane": "outsider"
+     }
+    ],
+    "heat": 17
+   }
+  ],
+  "ideas": [
+   {
+    "title": "70s sci-fi stills come alive",
+    "topic": "Retro sci-fi in motion",
+    "keywords": [
+     "image to video",
+     "AI animation"
+    ],
+    "format": "video",
+    "visual_type": "video",
+    "visual": "Animate 3-4 of the 1970s sci-fi stills for 4-6s each with image to video, cut to one synth sting, title card 'Part 1'.",
+    "angle": "Bogdan already posted 'Night watch on the bridge… Animating some of the 1970s Sci-fi stills' (510 views). AI animation is #1 (30,052) and image to video #9 (6,400) in the X keyword sample.",
+    "hook_en": "1970s sci-fi, but now it moves. Part 1.",
+    "why": "Turns the still series into video, the format behind most top posts.",
+    "x_keywords": [
+     "image to video",
+     "AI animation"
+    ],
+    "x_rank": 1,
+    "source": "x-keywords"
+   },
+   {
+    "title": "Warhammer as anime",
+    "topic": "Fan IP as anime",
+    "keywords": [
+     "anime",
+     "AI animation"
+    ],
+    "format": "video",
+    "visual_type": "video",
+    "visual": "15-20s anime-style version of one of your Space Marines: 2s of the turnaround sheet, then the anime shot.",
+    "angle": "anime is #4 (11,290) in the X keyword sample; a Genshin Impact fan AI animation earned 232 likes from a 2,277-follower account.",
+    "hook_en": "What if Warhammer 40K was a 90s anime? Same Space Marine, new style.",
+    "why": "Known IP plus a top-5 keyword.",
+    "x_keywords": [
+     "anime",
+     "AI animation"
+    ],
+    "x_rank": 1,
+    "source": "x-keywords"
+   },
+   {
+    "title": "40K short film, numbered",
+    "topic": "short film",
+    "keywords": [
+     "short film",
+     "AI filmmaking"
+    ],
+    "format": "video",
+    "visual_type": "video",
+    "visual": "A 45-60s finished Imperial Fists cut with a numbered title card and one music mood, readable muted in the first 2 seconds.",
+    "angle": "short film is #2 (29,151) in the X keyword sample and up x5.42 vs the previous 24h. Bogdan's best D post was 'Imperial Fists on the move…' (1,439).",
+    "hook_en": "Imperial Fists hold the line - Part I of a Warhammer short film, made with AI filmmaking end to end.",
+    "why": "Combines the top-performing own subject with the fastest-rising keyword.",
+    "x_keywords": [
+     "short film",
+     "AI filmmaking"
+    ],
+    "x_rank": 2,
+    "source": "x-keywords"
+   },
+   {
+    "title": "Same shot, three models",
+    "topic": "Model and cost shootouts",
+    "keywords": [
+     "Higgsfield",
+     "Seedance",
+     "Kling"
+    ],
+    "format": "video",
+    "visual_type": "video",
+    "visual": "Labeled split-screen: one 40K prompt and reference rendered via Higgsfield in Seedance and in Kling, with cost per second on screen.",
+    "angle": "Higgsfield is #3 (28,466, up x4.26) in the X keyword sample; a Seedance 2.5 vs Kling 4.0 price post hit 187,944 views and JSFILMZ's Black Falcon vs Seedance 2.5 test drew 32 bookmarks.",
+    "hook_en": "One prompt, two models, real cost per second. Which one nails the 40K look?",
+    "why": "Comparison posts with real numbers get saved and argued over.",
+    "x_keywords": [
+     "Higgsfield",
+     "Seedance",
+     "Kling"
+    ],
+    "x_rank": 3,
+    "source": "x-keywords"
+   },
+   {
+    "title": "Turnaround sheet BTS",
+    "topic": "Show the craft",
+    "keywords": [
+     "Midjourney",
+     "AI filmmaking"
+    ],
+    "format": "carousel",
+    "visual_type": "carousel",
+    "visual": "5-7 image carousel: reference photo, raw character sheet, fixed details, final in-shot frame.",
+    "angle": "Midjourney is #14 (4,050) in the X keyword sample; a Midjourney character-reference trick got 22 bookmarks, and Gossip_Goblin's BTS reshare added 6,826 views on D.",
+    "hook_en": "How I keep one character consistent through a whole short - my AI filmmaking turnaround sheet, step by step.",
+    "why": "Process proof answers the 'just AI' critics and gets saved.",
+    "x_keywords": [
+     "Midjourney",
+     "AI filmmaking"
+    ],
+    "x_rank": 11,
+    "source": "x-keywords"
+   },
+   {
+    "title": "Is Grok Imagine worth it now?",
+    "topic": "Tool longevity",
+    "keywords": [
+     "Grok Imagine",
+     "AI video"
+    ],
+    "format": "video",
+    "visual_type": "video",
+    "visual": "A 10s Grok Imagine clip of a 70s sci-fi scene next to the same scene in Seedance, with one either/or question on screen.",
+    "angle": "Grok Imagine is up x1.68 (4,392) in the X keyword sample; 'will it shut down like Sora did?' got 5,961 views.",
+    "hook_en": "Grok Imagine vs my usual AI video pipeline - same scene. Would you still build on it?",
+    "why": "Rides a live debate with your own footage instead of a hot take.",
+    "x_keywords": [
+     "Grok Imagine",
+     "AI video"
+    ],
+    "x_rank": 12,
+    "source": "x-keywords"
+   }
+  ],
+  "articles": [
+   {
+    "title": "Let others vouch: how an AI feature film turned endorsements into reach",
+    "thesis": "Gods Don't Give Gifts got more from quoting critics and a tech CEO than from its own claims - small studios can borrow that.",
+    "outline": [
+     "The Suleyman quote: 22,243 views for the creator vs 493 for an outsider sharing the same news",
+     "Reviews and 'full house' photos as social proof",
+     "Resharing BTS when new eyes arrive",
+     "A mini playbook for a client short release"
+    ],
+    "keywords": [
+     "AI filmmaking",
+     "short film"
+    ],
+    "visual": "Cover: a still from your own 40K short; inline: screenshots of the quoted endorsements.",
+    "why": "All 4 Gossip_Goblin hits on D were endorsements or social proof.",
+    "x_keywords": [
+     "AI filmmaking",
+     "short film"
+    ]
+   },
+   {
+    "title": "What a finished second costs: Seedance vs Kling vs the newcomers",
+    "thesis": "Price per second is now the headline in model talk; a real cost breakdown from a working studio cuts through promo posts.",
+    "outline": [
+     "The price claims: $0.04/s vs $0.09/s",
+     "Black Falcon (HappyWan?) - 3x cheaper but not better",
+     "Cost of one finished 40K shot, keepers vs rejects",
+     "When the cheap model is good enough"
+    ],
+    "keywords": [
+     "Seedance",
+     "Kling",
+     "Higgsfield"
+    ],
+    "visual": "Cover: split-screen frame of the same shot from two models with cost overlaid.",
+    "why": "The cost comparison post was the #2 board post (187,944 views).",
+    "x_keywords": [
+     "Seedance",
+     "Kling",
+     "Higgsfield"
+    ]
+   }
+  ],
+  "why_hit": [
+   {
+    "id": "2129708024118087725",
+    "handle": "@Gossip_Goblin",
+    "lane": "watchlist",
+    "views": 22243,
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 128987,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129750714444337181",
+    "handle": "@Gossip_Goblin",
+    "lane": "watchlist",
+    "views": 13684,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "followers": 128987,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129693179582816349",
+    "handle": "@Gossip_Goblin",
+    "lane": "watchlist",
+    "views": 8168,
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 128987,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129692075683725516",
+    "handle": "@Gossip_Goblin",
+    "lane": "watchlist",
+    "views": 6826,
+    "trend_match": 0,
+    "verdict": "author/audience",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 128987,
+    "topic": null,
+    "self_quote": true,
+    "note": ""
+   },
+   {
+    "id": "2129576682419855756",
+    "handle": "@LudovicCreator",
+    "lane": "watchlist",
+    "views": 5989,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "followers": 38282,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129427114231206399",
+    "handle": "@LunaTechAI",
+    "lane": "outsider",
+    "views": 398371,
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "AI Animation"
+    ],
+    "media": "video",
+    "followers": 27702,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129289542456758726",
+    "handle": "@Wivyai",
+    "lane": "outsider",
+    "views": 187944,
+    "trend_match": 35,
+    "verdict": "visual",
+    "matched_keywords": [
+     "Seedance 2.5"
+    ],
+    "media": "video",
+    "followers": 432,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129333851071902016",
+    "handle": "@fableshowrunner",
+    "lane": "outsider",
+    "views": 121162,
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 35276,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129585527532016062",
+    "handle": "@codeby_abir",
+    "lane": "outsider",
+    "views": 42932,
+    "trend_match": 95,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "Design",
+     "AI tools",
+     "AI coding",
+     "AI agent",
+     "Research",
+     "Luma",
+     "Suno",
+     "SciSpace",
+     "Image"
+    ],
+    "media": "text",
+    "followers": 12955,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129608459419304267",
+    "handle": "@BGKuaci",
+    "lane": "outsider",
+    "views": 31297,
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "AI Film"
+    ],
+    "media": "video",
+    "followers": 13653,
+    "topic": "Tool longevity",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129289042780946858",
+    "handle": "@dollveloura",
+    "lane": "outsider",
+    "views": 23635,
+    "trend_match": 12,
+    "verdict": "visual",
+    "matched_keywords": [
+     "anime"
+    ],
+    "media": "image",
+    "followers": 9125,
+    "topic": "Fan IP as anime",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129676759692190071",
+    "handle": "@YaseenK7212",
+    "lane": "outsider",
+    "views": 22846,
+    "trend_match": 58,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "AI Animation"
+    ],
+    "media": "video",
+    "followers": 50381,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129437612620353588",
+    "handle": "@ExpertValerIA",
+    "lane": "outsider",
+    "views": 21545,
+    "trend_match": 95,
+    "verdict": "trend",
+    "matched_keywords": [
+     "video",
+     "Design",
+     "AI tools",
+     "AI coding",
+     "AI agent",
+     "Research",
+     "Luma",
+     "Suno",
+     "SciSpace",
+     "Image"
+    ],
+    "media": "image",
+    "followers": 46510,
+    "topic": "Tool longevity",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129293304965587052",
+    "handle": "@JSFILMZ0412",
+    "lane": "outsider",
+    "views": 6307,
+    "trend_match": 73,
+    "verdict": "trend",
+    "matched_keywords": [
+     "Seedance 2.5",
+     "video",
+     "Design"
+    ],
+    "media": "video",
+    "followers": 12881,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129732954301596072",
+    "handle": "@testerlabor",
+    "lane": "outsider",
+    "views": 5961,
+    "trend_match": 35,
+    "verdict": "coincidence/other",
+    "matched_keywords": [
+     "video"
+    ],
+    "media": "text",
+    "followers": 14789,
+    "topic": "Tool longevity",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129668475761369146",
+    "handle": "@freered148299",
+    "lane": "outsider",
+    "views": 5034,
+    "trend_match": 43,
+    "verdict": "visual",
+    "matched_keywords": [
+     "AI Film",
+     "anime"
+    ],
+    "media": "video",
+    "followers": 7,
+    "topic": "Fan IP as anime",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129350101239771260",
+    "handle": "@astro_greek",
+    "lane": "outsider",
+    "views": 3787,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "followers": 50466,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129336972258705622",
+    "handle": "@ai_artworkgen",
+    "lane": "outsider",
+    "views": 3155,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "followers": 23798,
+    "topic": "Show the craft",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129519164671041804",
+    "handle": "@MiunnElmatar",
+    "lane": "outsider",
+    "views": 2469,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "followers": 2277,
+    "topic": "Fan IP as anime",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129628186485158293",
+    "handle": "@InspiradoProjec",
+    "lane": "outsider",
+    "views": 1910,
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 381,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129592233099923746",
+    "handle": "@HBCoop_",
+    "lane": "outsider",
+    "views": 1842,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "followers": 54631,
+    "topic": "Model and cost shootouts",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129824953461576080",
+    "handle": "@godswayfoundinc",
+    "lane": "outsider",
+    "views": 1264,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "image",
+    "followers": 3230,
+    "topic": "Show the craft",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129765472442655099",
+    "handle": "@michaelricks",
+    "lane": "outsider",
+    "views": 1159,
+    "trend_match": 0,
+    "verdict": "visual",
+    "matched_keywords": [],
+    "media": "video",
+    "followers": 1942,
+    "topic": "Tool longevity",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129313090378268733",
+    "handle": "@mvanthof28",
+    "lane": "outsider",
+    "views": 753,
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 5946,
+    "topic": "Tool longevity",
+    "self_quote": false,
+    "note": ""
+   },
+   {
+    "id": "2129721346926260332",
+    "handle": "@DavidmComfort",
+    "lane": "outsider",
+    "views": 493,
+    "trend_match": 0,
+    "verdict": "coincidence/other",
+    "matched_keywords": [],
+    "media": "text",
+    "followers": 3795,
+    "topic": null,
+    "self_quote": false,
+    "note": ""
+   }
+  ],
+  "labels": {
+   "trend": "trend",
+   "visual": "visual",
+   "author": "author/audience",
+   "other": "coincidence/other",
+   "nontrend": "non-trend",
+   "self_quote": "self-quote",
+   "no_data": "no data"
+  },
+  "x_keywords": {
+   "fetched_at": "2026-12-07T15:39:00+00:00",
+   "window_start": "2026-12-05T15:39:00Z",
+   "calls": 32,
+   "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+   "missing": [],
+   "sample": true,
+   "sample_size_per_call": 25,
+   "keywords": [
+    {
+     "keyword": "AI animation",
+     "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 30052,
+      "median": 46,
+      "top": {
+       "views": 22985,
+       "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+       "handle": "@YaseenK7212",
+       "text": "This AI Animation is Pure Art Emotional… Seedance 2.5 https://t.co/GviPp5ivez"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 953075,
+      "median": 90,
+      "top": {
+       "views": 539463,
+       "url": "https://x.com/xmliisu/status/2129525628324254183",
+       "handle": "@xmliisu",
+       "text": "This AI animation is so much better than Disney 🔥 One Punch Baby is here to save the world Seedance 2.5 https://t.co/hcd"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 983127,
+      "top": {
+       "views": 539463,
+       "url": "https://x.com/xmliisu/status/2129525628324254183",
+       "handle": "@xmliisu",
+       "text": "This AI animation is so much better than Disney 🔥 One Punch Baby is here to save the world Seedance 2.5 https://t.co/hcd"
+      }
+     },
+     "change": 0.03,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.76,
+     "rank": 1
+    },
+    {
+     "keyword": "short film",
+     "query": "\"short film\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 29151,
+      "median": 82,
+      "top": {
+       "views": 20088,
+       "url": "https://x.com/Sheep_VALORANT/status/2129945479685275766",
+       "handle": "@Sheep_VALORANT",
+       "text": "[OFFICIAL] Riot Games 👊 announces a 24-minute short film developed in collaboration with Fortiche 🇫🇷, the animation stud"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 5378,
+      "median": 84,
+      "top": {
+       "views": 1415,
+       "url": "https://x.com/fuckusernamejor/status/2129587573274419510",
+       "handle": "@fuckusernamejor",
+       "text": "Edited a short film! https://t.co/7JYpkBtyWY https://t.co/uepsUrYLWh"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 34529,
+      "top": {
+       "views": 20088,
+       "url": "https://x.com/Sheep_VALORANT/status/2129945479685275766",
+       "handle": "@Sheep_VALORANT",
+       "text": "[OFFICIAL] Riot Games 👊 announces a 24-minute short film developed in collaboration with Fortiche 🇫🇷, the animation stud"
+      }
+     },
+     "change": 5.42,
+     "trend": "up",
+     "partial": false,
+     "top_share": 0.69,
+     "rank": 2
+    },
+    {
+     "keyword": "Higgsfield",
+     "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 28466,
+      "median": 61,
+      "top": {
+       "views": 13614,
+       "url": "https://x.com/picassong_art/status/2129633498667585766",
+       "handle": "@picassong_art",
+       "text": "What a jerk for cheating… 💔 Thank goodness I have the best friends! 🤍 Tag a friend you’d like to watch this with!! 💌 Mad"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 6678,
+      "median": 51,
+      "top": {
+       "views": 1660,
+       "url": "https://x.com/Hussnai43354845/status/2129471946459107597",
+       "handle": "@Hussnai43354845",
+       "text": "Proud to share the official trailer of a series I directed and created using Higgsfield AI. 🎬 A new chapter in AI filmma"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 35144,
+      "top": {
+       "views": 13614,
+       "url": "https://x.com/picassong_art/status/2129633498667585766",
+       "handle": "@picassong_art",
+       "text": "What a jerk for cheating… 💔 Thank goodness I have the best friends! 🤍 Tag a friend you’d like to watch this with!! 💌 Mad"
+      }
+     },
+     "change": 4.26,
+     "trend": "up",
+     "partial": false,
+     "top_share": 0.48,
+     "rank": 3
+    },
+    {
+     "keyword": "anime",
+     "query": "\"anime\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 11290,
+      "median": 56,
+      "top": {
+       "views": 4416,
+       "url": "https://x.com/Light_88_/status/2129655906967138768",
+       "handle": "@Light_88_",
+       "text": "Why is the Pokémon anime keeping its weekly TV slot during the upcoming hiatus? 🤔 An interesting analysis from Japan hig"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 151434,
+      "median": 178,
+      "top": {
+       "views": 104313,
+       "url": "https://x.com/CBZero125/status/2129345293497827692",
+       "handle": "@CBZero125",
+       "text": "Ships turned into anime girls = Azur Lane &amp; Kancolle Guns turned into anime girls = Girls' Frontline Horses turned i"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 162724,
+      "top": {
+       "views": 104313,
+       "url": "https://x.com/CBZero125/status/2129345293497827692",
+       "handle": "@CBZero125",
+       "text": "Ships turned into anime girls = Azur Lane &amp; Kancolle Guns turned into anime girls = Girls' Frontline Horses turned i"
+      }
+     },
+     "change": 0.07,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.39,
+     "rank": 4
+    },
+    {
+     "keyword": "text to video",
+     "query": "\"text to video\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 9673,
+      "median": 63,
+      "top": {
+       "views": 2443,
+       "url": "https://x.com/DBug0o/status/2129757291356237860",
+       "handle": "@DBug0o",
+       "text": "this account drops insane Grok Imagine prompts 🤯 text-to-video only, and every one hits https://t.co/aDxuCij24U"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 89635,
+      "median": 254,
+      "top": {
+       "views": 66302,
+       "url": "https://x.com/ishuverse0/status/2129453089879118308",
+       "handle": "@ishuverse0",
+       "text": "FREEEEEEEEEEE AI video generator 😳 • 1 free video per day (no account needed) • No watermark • 4–30 second clips, up to "
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 99308,
+      "top": {
+       "views": 66302,
+       "url": "https://x.com/ishuverse0/status/2129453089879118308",
+       "handle": "@ishuverse0",
+       "text": "FREEEEEEEEEEE AI video generator 😳 • 1 free video per day (no account needed) • No watermark • 4–30 second clips, up to "
+      }
+     },
+     "change": 0.11,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.25,
+     "rank": 5
+    },
+    {
+     "keyword": "Sora",
+     "query": "\"Sora\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 8657,
+      "median": 99,
+      "top": {
+       "views": 5257,
+       "url": "https://x.com/Candasaurus/status/2129760664759799922",
+       "handle": "@Candasaurus",
+       "text": "Riku goes to Christmas Town to see if Santa could make it to Sora, wherever he is. Santa says that Sora is far out of hi"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 38498,
+      "median": 193,
+      "top": {
+       "views": 23231,
+       "url": "https://x.com/YTreasureSora/status/2129499535944864039",
+       "handle": "@YTreasureSora",
+       "text": "Locking Sora Popping Sora🩵😆261206 jp #소라 #SORA #西口空良 #A2OSOUL https://t.co/o0CcoJZ50L"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 47155,
+      "top": {
+       "views": 23231,
+       "url": "https://x.com/YTreasureSora/status/2129499535944864039",
+       "handle": "@YTreasureSora",
+       "text": "Locking Sora Popping Sora🩵😆261206 jp #소라 #SORA #西口空良 #A2OSOUL https://t.co/o0CcoJZ50L"
+      }
+     },
+     "change": 0.22,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.61,
+     "rank": 6
+    },
+    {
+     "keyword": "ComfyUI",
+     "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 8333,
+      "median": 166,
+      "top": {
+       "views": 2354,
+       "url": "https://x.com/aitoolboxnews/status/2129602774572662993",
+       "handle": "@aitoolboxnews",
+       "text": "Most useful open-source AI video and animation repos: 1. Wan2.2: text-to-video and image-to-video models, plus audio-dri"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 34371,
+      "median": 9,
+      "top": {
+       "views": 18253,
+       "url": "https://x.com/dextune/status/2129410247769162134",
+       "handle": "@dextune",
+       "text": "ComfyUI-PBR-Material-Generator Turn one image into PBR maps and inspect the material inside ComfyUI This custom node gen"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 42704,
+      "top": {
+       "views": 18253,
+       "url": "https://x.com/dextune/status/2129410247769162134",
+       "handle": "@dextune",
+       "text": "ComfyUI-PBR-Material-Generator Turn one image into PBR maps and inspect the material inside ComfyUI This custom node gen"
+      }
+     },
+     "change": 0.24,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.28,
+     "rank": 7
+    },
+    {
+     "keyword": "Seedance",
+     "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 7308,
+      "median": 39,
+      "top": {
+       "views": 2752,
+       "url": "https://x.com/atlas_cloud_ai/status/2129803088953323970",
+       "handle": "@atlas_cloud_ai",
+       "text": "$1M AI Giveback is live on Atlas Cloud. Same official models, up to 53% less than fal. 1️⃣ Seedance 2.5: $0.25/s at 720p"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 199152,
+      "median": 65,
+      "top": {
+       "views": 187963,
+       "url": "https://x.com/Wivyai/status/2129289542456758726",
+       "handle": "@Wivyai",
+       "text": "Seedance 2.5 vs Kling 4.0 On 90% of platforms, you see Kling as the cheaper alternative to Seedance But on Wivy, Seedanc"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 206460,
+      "top": {
+       "views": 187963,
+       "url": "https://x.com/Wivyai/status/2129289542456758726",
+       "handle": "@Wivyai",
+       "text": "Seedance 2.5 vs Kling 4.0 On 90% of platforms, you see Kling as the cheaper alternative to Seedance But on Wivy, Seedanc"
+      }
+     },
+     "change": 0.04,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.38,
+     "rank": 8
+    },
+    {
+     "keyword": "image to video",
+     "query": "\"image to video\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 24,
+      "total": 6400,
+      "median": 15,
+      "top": {
+       "views": 4803,
+       "url": "https://x.com/dvorahfr/status/2129614583182643500",
+       "handle": "@dvorahfr",
+       "text": "Magnificent output from Grok’s image-to-video generation. Which style do you prefer with Grok Imagine? https://t.co/nTLw"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 94108,
+      "median": 32,
+      "top": {
+       "views": 66302,
+       "url": "https://x.com/ishuverse0/status/2129453089879118308",
+       "handle": "@ishuverse0",
+       "text": "FREEEEEEEEEEE AI video generator 😳 • 1 free video per day (no account needed) • No watermark • 4–30 second clips, up to "
+      }
+     },
+     "w48": {
+      "n": 49,
+      "total": 100508,
+      "top": {
+       "views": 66302,
+       "url": "https://x.com/ishuverse0/status/2129453089879118308",
+       "handle": "@ishuverse0",
+       "text": "FREEEEEEEEEEE AI video generator 😳 • 1 free video per day (no account needed) • No watermark • 4–30 second clips, up to "
+      }
+     },
+     "change": 0.07,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.75,
+     "rank": 9
+    },
+    {
+     "keyword": "Runway",
+     "query": "\"Runway\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 5209,
+      "median": 19,
+      "top": {
+       "views": 1213,
+       "url": "https://x.com/rineethrebel/status/2129683506192409022",
+       "handle": "@rineethrebel",
+       "text": "Barbara Palvin on the runway for 2018 Victoria's Secret Fashion Show - Runway, Pier 94, New York, NY November 8, 2018. P"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 99709,
+      "median": 27,
+      "top": {
+       "views": 66802,
+       "url": "https://x.com/MCCCANM/status/2129315686124265752",
+       "handle": "@MCCCANM",
+       "text": "Pilots most often get judged by landings. I get it. What I’d like you to know is that a smooth landing is not a good lan"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 104918,
+      "top": {
+       "views": 66802,
+       "url": "https://x.com/MCCCANM/status/2129315686124265752",
+       "handle": "@MCCCANM",
+       "text": "Pilots most often get judged by landings. I get it. What I’d like you to know is that a smooth landing is not a good lan"
+      }
+     },
+     "change": 0.05,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.23,
+     "rank": 10
+    },
+    {
+     "keyword": "AI filmmaking",
+     "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 4996,
+      "median": 62,
+      "top": {
+       "views": 1465,
+       "url": "https://x.com/deplaydotfun/status/2129708973196775927",
+       "handle": "@deplaydotfun",
+       "text": "We’ve distilled the key takeaways from @Gossip_Goblin interview into a 6-minute clip. @JasonRink thank you for this insi"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 13469,
+      "median": 205,
+      "top": {
+       "views": 3774,
+       "url": "https://x.com/meh_agarwal/status/2129314498687512599",
+       "handle": "@meh_agarwal",
+       "text": "When talking about GenAI in filmmaking, it's extremely important that the AI replaces the camera and not the filmmaker b"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 18465,
+      "top": {
+       "views": 3774,
+       "url": "https://x.com/meh_agarwal/status/2129314498687512599",
+       "handle": "@meh_agarwal",
+       "text": "When talking about GenAI in filmmaking, it's extremely important that the AI replaces the camera and not the filmmaker b"
+      }
+     },
+     "change": 0.37,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.29,
+     "rank": 11
+    },
+    {
+     "keyword": "AI video",
+     "query": "\"AI video\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 4661,
+      "median": 29,
+      "top": {
+       "views": 2435,
+       "url": "https://x.com/Theweb3freak/status/2129885251249819715",
+       "handle": "@Theweb3freak",
+       "text": "AI video that looks designed, not generated. Most AI video feels generic, like it could belong to any brand. Arcade is a"
+      }
+     },
+     "prev24": {
+      "n": 24,
+      "total": 39483,
+      "median": 74,
+      "top": {
+       "views": 24926,
+       "url": "https://x.com/Xtep_12/status/2129451814818808078",
+       "handle": "@Xtep_12",
+       "text": "The AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks "
+      }
+     },
+     "w48": {
+      "n": 49,
+      "total": 44144,
+      "top": {
+       "views": 24926,
+       "url": "https://x.com/Xtep_12/status/2129451814818808078",
+       "handle": "@Xtep_12",
+       "text": "The AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks "
+      }
+     },
+     "change": 0.12,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.52,
+     "rank": 12
+    },
+    {
+     "keyword": "Grok Imagine",
+     "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 4392,
+      "median": 36,
+      "top": {
+       "views": 1160,
+       "url": "https://x.com/michaelricks/status/2129765472442655099",
+       "handle": "@michaelricks",
+       "text": "\"Holy Grok Imagine, Batman!\" Using @alexutopia 's prompt look what @grok @imagine came up with! It's got that Big Budget"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 2608,
+      "median": 28,
+      "top": {
+       "views": 604,
+       "url": "https://x.com/WizFrogmark/status/2129297511877935259",
+       "handle": "@WizFrogmark",
+       "text": "Checkmate. - @grok Imagine https://t.co/OsTKCG5DdL"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 7000,
+      "top": {
+       "views": 1160,
+       "url": "https://x.com/michaelricks/status/2129765472442655099",
+       "handle": "@michaelricks",
+       "text": "\"Holy Grok Imagine, Batman!\" Using @alexutopia 's prompt look what @grok @imagine came up with! It's got that Big Budget"
+      }
+     },
+     "change": 1.68,
+     "trend": "up",
+     "partial": false,
+     "top_share": 0.26,
+     "rank": 13
+    },
+    {
+     "keyword": "Midjourney",
+     "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 4050,
+      "median": 45,
+      "top": {
+       "views": 2275,
+       "url": "https://x.com/KnightWorlds/status/2129604351203143889",
+       "handle": "@KnightWorlds",
+       "text": "With the new 8.2 version of Midjourney, the structure of the hands is being severely damaged. I hope they will fix this "
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 4247,
+      "median": 39,
+      "top": {
+       "views": 959,
+       "url": "https://x.com/B_Chaos_/status/2129324616997105803",
+       "handle": "@B_Chaos_",
+       "text": "Midjourney sref share. This morning my moodboards were under construction so I chose an sref to do my good morning image"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 8297,
+      "top": {
+       "views": 2275,
+       "url": "https://x.com/KnightWorlds/status/2129604351203143889",
+       "handle": "@KnightWorlds",
+       "text": "With the new 8.2 version of Midjourney, the structure of the hands is being severely damaged. I hope they will fix this "
+      }
+     },
+     "change": 0.95,
+     "trend": "flat",
+     "partial": false,
+     "top_share": 0.56,
+     "rank": 14
+    },
+    {
+     "keyword": "Kling",
+     "query": "\"Kling\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 24,
+      "total": 2266,
+      "median": 11,
+      "top": {
+       "views": 956,
+       "url": "https://x.com/abs_crea8or/status/2129867898399146265",
+       "handle": "@abs_crea8or",
+       "text": "\"I'm in for the AZ8 × Kling Christmas Special Creating an original AI short film around 'The Unexpected Gift' — 30 secon"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 202183,
+      "median": 84,
+      "top": {
+       "views": 187963,
+       "url": "https://x.com/Wivyai/status/2129289542456758726",
+       "handle": "@Wivyai",
+       "text": "Seedance 2.5 vs Kling 4.0 On 90% of platforms, you see Kling as the cheaper alternative to Seedance But on Wivy, Seedanc"
+      }
+     },
+     "w48": {
+      "n": 49,
+      "total": 204449,
+      "top": {
+       "views": 187963,
+       "url": "https://x.com/Wivyai/status/2129289542456758726",
+       "handle": "@Wivyai",
+       "text": "Seedance 2.5 vs Kling 4.0 On 90% of platforms, you see Kling as the cheaper alternative to Seedance But on Wivy, Seedanc"
+      }
+     },
+     "change": 0.01,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.42,
+     "rank": 15
+    },
+    {
+     "keyword": "Veo",
+     "query": "\"Veo\" lang:en -is:retweet -is:reply",
+     "w24": {
+      "n": 25,
+      "total": 1674,
+      "median": 33,
+      "top": {
+       "views": 415,
+       "url": "https://x.com/P3rroL0co/status/2129655552347410481",
+       "handle": "@P3rroL0co",
+       "text": "cuando doy like a un tweet que esta flopeando pero veo que la persona no me sigue inmediatamente quito el like because w"
+      }
+     },
+     "prev24": {
+      "n": 25,
+      "total": 6216,
+      "median": 51,
+      "top": {
+       "views": 2333,
+       "url": "https://x.com/Vanillaflake/status/2129402901294719245",
+       "handle": "@Vanillaflake",
+       "text": "Me veo como evangelista. But I don’t want to be a hoe no more. https://t.co/VwVZXyYLpn"
+      }
+     },
+     "w48": {
+      "n": 50,
+      "total": 7890,
+      "top": {
+       "views": 2333,
+       "url": "https://x.com/Vanillaflake/status/2129402901294719245",
+       "handle": "@Vanillaflake",
+       "text": "Me veo como evangelista. But I don’t want to be a hoe no more. https://t.co/VwVZXyYLpn"
+      }
+     },
+     "change": 0.27,
+     "trend": "down",
+     "partial": false,
+     "top_share": 0.25,
+     "rank": 16
+    }
+   ]
+  },
+  "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+ }
+}
