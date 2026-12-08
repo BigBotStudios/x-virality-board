@@ -1,0 +1,3858 @@
+{
+  "title": "X Virality Score · 2026-12-07",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-07",
+  "updated": "2026-12-08T10:42:02-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-06",
+    "hits_count": 5,
+    "total_views": 56910,
+    "stars": 2,
+    "x_score": 50,
+    "top_hit": null
+  },
+  "hits": [
+    {
+      "id": "2129995444872761789",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 130762,
+      "views_label": "130,762",
+      "url": "https://x.com/Gossip_Goblin/status/2129995444872761789",
+      "created_at": "2026-12-07T17:44:22.000Z",
+      "posted_at": "2026-12-07T17:44:22.000Z",
+      "highlight": true,
+      "text": "The Abominable Claudette https://t.co/bZDnqDc6Ww",
+      "original_en": "The Abominable Claudette https://t.co/bZDnqDc6Ww",
+      "lang": "en",
+      "media": "video 2:36",
+      "likes": 2006,
+      "reposts": 130,
+      "bookmarks": 479,
+      "replies": 39,
+      "quotes": 13,
+      "followers_count": 129213,
+      "self_quote": false,
+      "hook": "Title-only post, three words ('The Abominable Claudette') on a new short video - 130,762 views, 2,006 likes, 479 bookmarks. A named character as the whole caption lets the clip do the work; during release week the audience already trusts the creator.",
+      "video_tip": "Cut a 20-40s standalone character piece and caption it with just the character's name, like a title card. Open on the most striking frame of the creature or face, no logo, no intro.",
+      "board_rank": 3,
+      "draft_en": "Meet Claudette. Abominable, and she knows it.\n\nA one-character AI Animation piece - title only, let the creature do the talking.",
+      "draft_keywords": [
+        "AI Animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.2,
+        "max_copied_run": 1
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2129910682590052511",
+      "name": "LudovicCreator",
+      "display_name": "LudovicCreator",
+      "handle": "@LudovicCreator",
+      "views": 106547,
+      "views_label": "106,547",
+      "url": "https://x.com/LudovicCreator/status/2129910682590052511",
+      "created_at": "2026-12-07T12:07:33.000Z",
+      "posted_at": "2026-12-07T12:07:33.000Z",
+      "highlight": true,
+      "text": "From viral YouTube shorts to his first feature film, Gossip Goblin is bringing his sci-fi universe to theaters on Jan 22. \n\nWhat stayed with me in Trailer 2 is the contrast: glowing, almost tender jungle creatures cut against weathered cybernetic faces and crowds of red-hooded believers, all with a grainy texture that feels like real film. \n\nGreat to see Dreamina supporting Gods Don’t Give Gifts on its way to the big screen. #DreaminaAI",
+      "original_en": "From viral YouTube shorts to his first feature film, Gossip Goblin is bringing his sci-fi universe to theaters on Jan 22. \n\nWhat stayed with me in Trailer 2 is the contrast: glowing, almost tender jungle creatures cut against weathered cybernetic faces and crowds of red-hooded believers, all with a grainy texture that feels like real film. \n\nGreat to see Dreamina supporting Gods Don’t Give Gifts on its way to the big screen. #DreaminaAI",
+      "lang": "en",
+      "media": "text",
+      "likes": 300,
+      "reposts": 9,
+      "bookmarks": 22,
+      "replies": 10,
+      "quotes": 1,
+      "followers_count": 38280,
+      "self_quote": false,
+      "hook": "Long quote of Dreamina's support post: a mini-review of Gods Don't Give Gifts Trailer 2 (jungle creatures vs cybernetic faces, red-hooded believers, film grain) plus Jan 22 release date and #DreaminaAI - 106,547 views but only 300 likes and 22 bookmarks, a views-to-engagement ratio that points to promoted / partner reach.",
+      "video_tip": "Write a 3-sentence reaction to a trailer you admire (what contrast or texture stayed with you) and pair it with a 10-15s homage clip in that style made with your own tools.",
+      "board_rank": 4,
+      "draft_en": "Gossip Goblin went from viral YouTube shorts to a first feature, and his sci-fi world reaches theaters Jan 22.\n\nTrailer 2 runs on contrast. Soft, glowing jungle creatures next to worn cybernetic faces, a sea of red hoods, and grain that reads like real film stock.\n\nGood to see Dreamina backing Gods Don't Give Gifts all the way to the big screen.",
+      "draft_keywords": [
+        "Gossip Goblin",
+        "Gods",
+        "Gifts"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.085,
+        "word_overlap": 0.632,
+        "max_copied_run": 5
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130015561677521402",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 19552,
+      "views_label": "19,552",
+      "url": "https://x.com/Gossip_Goblin/status/2130015561677521402",
+      "created_at": "2026-12-07T19:04:18.000Z",
+      "posted_at": "2026-12-07T19:04:18.000Z",
+      "highlight": true,
+      "text": "A fair and balanced interview (in which the man at the end conveniently ignores everything discussed) https://t.co/BBwLu5Tdly",
+      "original_en": "A fair and balanced interview (in which the man at the end conveniently ignores everything discussed) https://t.co/BBwLu5Tdly",
+      "lang": "en",
+      "media": "text",
+      "likes": 527,
+      "reposts": 28,
+      "bookmarks": 68,
+      "replies": 63,
+      "quotes": 1,
+      "followers_count": 129213,
+      "self_quote": false,
+      "hook": "Quote of a TV-style interview about the film with one dry line ('A fair and balanced interview (in which the man at the end conveniently ignores everything discussed)') - 19,552 views, 63 replies. A wry comment on mainstream coverage invites debate about AI in Hollywood.",
+      "video_tip": "When press covers your work, quote the clip and add one honest, slightly wry line of your own; if you have a cut of your own answer, attach the 15s that matters most.",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": null
+      },
+      "draft_en": "A TV crew interviewed the Gods Don't Give Gifts team about AI and Hollywood. Balanced, mostly - right up until the last guy, who seems to skip every point made before him."
+    },
+    {
+      "id": "2129935247823552578",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 13276,
+      "views_label": "13,276",
+      "url": "https://x.com/ojiji2025/status/2129935247823552578",
+      "created_at": "2026-12-07T13:45:10.000Z",
+      "posted_at": "2026-12-07T13:45:10.000Z",
+      "highlight": true,
+      "text": "Mechas rule the battlefield 💥 https://t.co/HLj4enM5B6",
+      "original_en": "Mechas rule the battlefield 💥 https://t.co/HLj4enM5B6",
+      "lang": "en",
+      "media": "video 0:15",
+      "likes": 571,
+      "reposts": 75,
+      "bookmarks": 108,
+      "replies": 28,
+      "quotes": 2,
+      "followers_count": 7660,
+      "self_quote": false,
+      "hook": "Four-word caption with emoji ('Mechas rule the battlefield 💥') on a mecha battle clip - 13,276 views, 571 likes, 108 bookmarks. Pure spectacle, big-scale anime-style action and a one-line caption.",
+      "video_tip": "Build a 10-20s battle beat around one giant machine: a wide establishing shot, a ground-level hero angle, then an impact; caption it in under five words.",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "draft_en": "Giant machines own this battlefield 💥"
+    },
+    {
+      "id": "2130093260576305462",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 10529,
+      "views_label": "10,529",
+      "url": "https://x.com/Gossip_Goblin/status/2130093260576305462",
+      "created_at": "2026-12-08T00:13:03.000Z",
+      "posted_at": "2026-12-08T00:13:03.000Z",
+      "highlight": true,
+      "text": "A solid review on Gods Don’t Give Gifts in Forbes - https://t.co/SbhIjk8zyg https://t.co/eh4rpjt7VJ",
+      "original_en": "A solid review on Gods Don’t Give Gifts in Forbes - https://t.co/SbhIjk8zyg https://t.co/eh4rpjt7VJ",
+      "lang": "en",
+      "media": "photo",
+      "likes": 346,
+      "reposts": 23,
+      "bookmarks": 17,
+      "replies": 20,
+      "quotes": 4,
+      "followers_count": 129213,
+      "self_quote": false,
+      "hook": "Press pointer with a photo: 'A solid review on Gods Don't Give Gifts in Forbes' plus link - 10,529 views. A big-name outlet as the hook is third-party proof without bragging.",
+      "video_tip": "Pair any press mention with a 10s cutdown of the scene the reviewer singles out, and put the outlet name as the first on-screen word.",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts",
+          "Forbes"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "draft_en": "Forbes reviewed Gods Don't Give Gifts, and it's a solid one. Link in the comments."
+    }
+  ],
+  "hits_count": 5,
+  "outsiders": [
+    {
+      "id": "2129668284660506929",
+      "name": "Showrunner Simulation",
+      "display_name": "Showrunner Simulation",
+      "handle": "@fableshowrunner",
+      "views": 175821,
+      "views_label": "175,821",
+      "url": "https://x.com/fableshowrunner/status/2129668284660506929",
+      "created_at": "2026-12-06T20:04:21.000Z",
+      "posted_at": "2026-12-06T20:04:21.000Z",
+      "text": "Amazing to see lines around the block  for @Gossip_Goblin Gods Don’t Give Gifts last night in SF! \n\nComing wide to theatres across the US January 22! https://t.co/KltDDInZGK",
+      "original_en": "Amazing to see lines around the block  for @Gossip_Goblin Gods Don’t Give Gifts last night in SF! \n\nComing wide to theatres across the US January 22! https://t.co/KltDDInZGK",
+      "lang": "en",
+      "hook": "Four photos of queues outside the SF screening with the US wide-release date (Jan 22) - 175,821 views. Real-world social proof for an AI feature travels further than any clip.",
+      "video_tip": "Film the line or the room at your own screening or event (6-10s handheld pan) and caption with the place and date only.",
+      "media": "4 photos",
+      "followers_count": 35285,
+      "likes": 251,
+      "reposts": 5,
+      "bookmarks": 35,
+      "replies": 12,
+      "quotes": 3,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Lines around the block in SF last night for the Gossip Goblin film Gods Don't Give Gifts. An AI feature with an actual queue outside.\n\nUS theatres get it wide on January 22.",
+      "draft_keywords": [
+        "Gossip Goblin",
+        "Gods",
+        "Gifts"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.067,
+        "word_overlap": 0.706,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2130056508612526544",
+      "name": "Showrunner Simulation",
+      "display_name": "Showrunner Simulation",
+      "handle": "@fableshowrunner",
+      "views": 133441,
+      "views_label": "133,441",
+      "url": "https://x.com/fableshowrunner/status/2130056508612526544",
+      "created_at": "2026-12-07T21:47:00.000Z",
+      "posted_at": "2026-12-07T21:47:00.000Z",
+      "text": "Early review for Gods Don’t Give Gifts by @Gossip_Goblin from @Forbes !\n\nLink in comment! https://t.co/iAdZj8oeuu",
+      "original_en": "Early review for Gods Don’t Give Gifts by @Gossip_Goblin from @Forbes !\n\nLink in comment! https://t.co/iAdZj8oeuu",
+      "lang": "en",
+      "hook": "'Early review ... from @Forbes! Link in comment!' with one photo - 133,441 views, 696 likes, 121 bookmarks. Press name + link-in-comment keeps the post clean.",
+      "video_tip": "Put the outlet name in the first line and the link in the first reply; attach one hero still or a 10s clip of the reviewed scene.",
+      "media": "photo",
+      "followers_count": 35285,
+      "likes": 696,
+      "reposts": 18,
+      "bookmarks": 121,
+      "replies": 18,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Forbes has an early review up for Gods Don't Give Gifts, the Gossip Goblin feature. Worth reading before release - I put the link in the comments.",
+      "draft_keywords": [
+        "Forbes",
+        "Gods",
+        "Gifts",
+        "Gossip Goblin"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.087,
+        "word_overlap": 0.6,
+        "max_copied_run": 5
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2130002745193386179",
+      "name": "Md Santo",
+      "display_name": "Md Santo",
+      "handle": "@codeMdSanto",
+      "views": 89366,
+      "views_label": "89,366",
+      "url": "https://x.com/codeMdSanto/status/2130002745193386179",
+      "created_at": "2026-12-07T18:13:22.000Z",
+      "posted_at": "2026-12-07T18:13:22.000Z",
+      "text": "I often know the one thing I want to change after I’ve seen the first version.\n\nHappyWan has landed on CapCut. Its face and outfit edits follow references while helping preserve untouched areas. HappyWan also handles layered prompts, fluid movement, consistent character details, and readable reference text. For content built around people speaking, its nuanced expressions and natural English voice matter too.\n\nHappyWan supports up to 45 seconds and up to 70 image, video, and audio references. CapCut already offers Seedance 2.5, Google Veo 3.1, and GPT Image 2.6; PixVerse and Kling are still to come. I can try models for image and video, then assemble the best bits with CapCut’s edits, effects, music, and sounds.\nFind HappyWan in Video Studio or Video Editor on CapCut Web. Availability depends on your market. It's also available on CapCut PC through AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nMake the edit yours:https://t.co/pRHNAu79lW\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "I often know the one thing I want to change after I’ve seen the first version.\n\nHappyWan has landed on CapCut. Its face and outfit edits follow references while helping preserve untouched areas. HappyWan also handles layered prompts, fluid movement, consistent character details, and readable reference text. For content built around people speaking, its nuanced expressions and natural English voice matter too.\n\nHappyWan supports up to 45 seconds and up to 70 image, video, and audio references. CapCut already offers Seedance 2.5, Google Veo 3.1, and GPT Image 2.6; PixVerse and Kling are still to come. I can try models for image and video, then assemble the best bits with CapCut’s edits, effects, music, and sounds.\nFind HappyWan in Video Studio or Video Editor on CapCut Web. Availability depends on your market. It's also available on CapCut PC through AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nMake the edit yours:https://t.co/pRHNAu79lW\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "Paid-partnership post for HappyWan on CapCut (face/outfit edits, 45s, references) - 89,366 views but 34 likes and 1 bookmark. Part of a coordinated launch wave.",
+      "video_tip": "If you test a new model, show one before/after edit of the same shot (face or outfit change) in 10s instead of listing features.",
+      "media": "video",
+      "followers_count": 34172,
+      "likes": 34,
+      "reposts": 19,
+      "bookmarks": 1,
+      "replies": 20,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "HappyWan is now inside CapCut, and the editing is what got me: swap a face or an outfit from a reference and the rest of the frame stays put.\n\nOn top of that - layered prompts, steady character details, fluid motion, legible reference text, plus nuanced expressions and natural English voice for talking scenes. Clips go up to 45 seconds with as many as 70 image, video and audio references.\n\nIt joins GPT Image 2.6, Google Veo 3.1 and Seedance 2.5 there, while Kling and PixVerse are still on the way. Open it from CapCut Web (Video Editor or Video Studio), from CapCut PC under AI Video and Omni Agent, or via the CapCut plugin on ChatGPT Desktop. Depends on your market.",
+      "draft_keywords": [
+        "HappyWan",
+        "CapCut Web",
+        "Video Editor",
+        "Video Studio",
+        "CapCut PC",
+        "Omni Agent",
+        "CapCut plugin",
+        "ChatGPT Desktop",
+        "Google Veo 3.1",
+        "GPT Image 2.6",
+        "Seedance 2.5",
+        "English"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.119,
+        "word_overlap": 0.702,
+        "max_copied_run": 6
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2130156256228978943",
+      "name": "Ahmed\"Vibe",
+      "display_name": "Ahmed\"Vibe",
+      "handle": "@0x_zyven",
+      "views": 81777,
+      "views_label": "81,777",
+      "url": "https://x.com/0x_zyven/status/2130156256228978943",
+      "created_at": "2026-12-08T04:23:22.000Z",
+      "posted_at": "2026-12-08T04:23:22.000Z",
+      "text": "I make AI videos almost every day, and honestly the most boring part is writing prompts for every scene 😅\n\nSo I build my own tool with @EnterProAI , name is PROMPT STUDIO 🎬\n\nYou just write one idea, and it make full plan for your video:\n\n• scene by scene video prompt\n• camera shot and movement for every scene\n• character sheet, so your character look same in all scene\n• voiceover script + captions\n• thumbnail prompt also\n• 6 styles (cinematic, anime, horror, ad, documentary, music video)\n• works for Seedance, Kling, Veo, Framia, Runway\n• 4 languages: English, Bangla, Chinese, Japanese\n• export TXT, JSON, PDF\n• free, no login needed\n\nI tested with a small story of a boy sharing lunch with old man, and it give me full shot list in seconds. Now I use it for my own videos.\n\nTry it and tell me what idea you will make 👇\n\n#EnterCreator #EnterPro",
+      "original_en": "I make AI videos almost every day, and honestly the most boring part is writing prompts for every scene 😅\n\nSo I build my own tool with @EnterProAI , name is PROMPT STUDIO 🎬\n\nYou just write one idea, and it make full plan for your video:\n\n• scene by scene video prompt\n• camera shot and movement for every scene\n• character sheet, so your character look same in all scene\n• voiceover script + captions\n• thumbnail prompt also\n• 6 styles (cinematic, anime, horror, ad, documentary, music video)\n• works for Seedance, Kling, Veo, Framia, Runway\n• 4 languages: English, Bangla, Chinese, Japanese\n• export TXT, JSON, PDF\n• free, no login needed\n\nI tested with a small story of a boy sharing lunch with old man, and it give me full shot list in seconds. Now I use it for my own videos.\n\nTry it and tell me what idea you will make 👇\n\n#EnterCreator #EnterPro",
+      "lang": "en",
+      "hook": "Paid-partnership tool demo: 'PROMPT STUDIO' turns one idea into scene prompts, shots, character sheet, VO - 81,777 views, 375 likes, 2 bookmarks.",
+      "video_tip": "Show your own idea-to-shot-list workflow as a 20s screen capture ending on the finished clip; real workflows earn bookmarks.",
+      "media": "video",
+      "followers_count": 5892,
+      "likes": 375,
+      "reposts": 92,
+      "bookmarks": 2,
+      "replies": 159,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "Writing a prompt for every single scene is the dullest part of making AI video. PROMPT STUDIO, built with @EnterProAI, takes that job: type one idea and get the whole plan back.\n\nYou get per-scene prompts, a camera shot and move for each, a character sheet to keep your lead consistent, voiceover plus captions, even a thumbnail prompt.\n\n6 looks, from cinematic and horror to anime, documentary, ads and music videos. Built for Seedance, Kling, Veo, Framia and Runway. Speaks English, Bangla, Chinese and Japanese. Export as TXT, JSON or PDF. Free and no login.\n\nA tiny story about a boy sharing lunch with an old man came back as a full shot list in seconds.\n\nWhich idea would you feed it first?",
+      "draft_keywords": [
+        "AI video",
+        "Kling",
+        "Veo",
+        "English"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.05,
+        "word_overlap": 0.701,
+        "max_copied_run": 5
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2129979968478421162",
+      "name": "Caltin Joan",
+      "display_name": "Caltin Joan",
+      "handle": "@JoanCaltin",
+      "views": 80698,
+      "views_label": "80,698",
+      "url": "https://x.com/JoanCaltin/status/2129979968478421162",
+      "created_at": "2026-12-07T16:42:52.000Z",
+      "posted_at": "2026-12-07T16:42:52.000Z",
+      "text": "Different creative ideas call for different AI capabilities. A scene built around fan interactions, autograph signing and warm character expressions is a great example of why natural emotional performances matter.\n\nThat's where HappyWan comes in. Its expressive facial details and natural emotional performances give creators another option for bringing lifelike characters and interactions to life.\n\nIt's now part of CapCut's growing AI model lineup, alongside Seedance 2.5, Google Veo 3.1 and GPT Image 2.6, with PixVerse and Kling coming next. Generate images and videos with different models, then bring everything together with CapCut's editing tools, effects, music and sound library.\n\nTry HappyWan on CapCut Web through Video Studio or Video Editor, or on PC via AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nExplore more: https://t.co/XDPgdsX5DF\nAvailability varies by market.\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "Different creative ideas call for different AI capabilities. A scene built around fan interactions, autograph signing and warm character expressions is a great example of why natural emotional performances matter.\n\nThat's where HappyWan comes in. Its expressive facial details and natural emotional performances give creators another option for bringing lifelike characters and interactions to life.\n\nIt's now part of CapCut's growing AI model lineup, alongside Seedance 2.5, Google Veo 3.1 and GPT Image 2.6, with PixVerse and Kling coming next. Generate images and videos with different models, then bring everything together with CapCut's editing tools, effects, music and sound library.\n\nTry HappyWan on CapCut Web through Video Studio or Video Editor, or on PC via AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nExplore more: https://t.co/XDPgdsX5DF\nAvailability varies by market.\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "HappyWan on CapCut via a fan/autograph scene, emphasising natural emotional performances - 80,698 views, 39 bookmarks.",
+      "video_tip": "Make a 15s two-character emotional beat (a meeting, a goodbye) and let the faces carry it; it shows performance, the thing new models are pitched on.",
+      "media": "video",
+      "followers_count": 92595,
+      "likes": 103,
+      "reposts": 66,
+      "bookmarks": 39,
+      "replies": 22,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "Picture a fan meeting: an autograph, a warm smile, people reacting to each other. Scenes like that live or die on emotional performance, and that is the pitch for HappyWan - expressive faces and lifelike interactions.\n\nIt is now in the CapCut model lineup with GPT Image 2.6, Google Veo 3.1 and Seedance 2.5, and Kling plus PixVerse come next. Make images and clips across models, then finish with CapCut edits, effects, music and sound.\n\nFind it on CapCut Web in Video Editor or Video Studio, on PC under AI Video and Omni Agent, or from ChatGPT Desktop with the CapCut plugin. Market availability differs.",
+      "draft_keywords": [
+        "HappyWan",
+        "GPT Image 2.6",
+        "Google Veo 3.1",
+        "Seedance 2.5",
+        "CapCut Web",
+        "Omni Agent",
+        "CapCut plugin",
+        "ChatGPT Desktop"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.04,
+        "word_overlap": 0.673,
+        "max_copied_run": 5
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2129845631212753189",
+      "name": "PixVerse",
+      "display_name": "PixVerse",
+      "handle": "@PixVerse",
+      "views": 63080,
+      "views_label": "63,080",
+      "url": "https://x.com/PixVerse/status/2129845631212753189",
+      "created_at": "2026-12-07T07:49:03.000Z",
+      "posted_at": "2026-12-07T07:49:03.000Z",
+      "text": "Final hours of Black Friday on PixVerse.\n\nUnlimited Nano Banana + Nano Banana Pro.\nWan 3.0 and MiniMax H3 video generation at 0 credits.\n\nEnds soon. Link below. https://t.co/Y6NeU5RQZI",
+      "original_en": "Final hours of Black Friday on PixVerse.\n\nUnlimited Nano Banana + Nano Banana Pro.\nWan 3.0 and MiniMax H3 video generation at 0 credits.\n\nEnds soon. Link below. https://t.co/Y6NeU5RQZI",
+      "lang": "en",
+      "hook": "PixVerse brand post: final hours of Black Friday, unlimited Nano Banana, Wan 3.0 and MiniMax H3 at 0 credits - 63,080 views.",
+      "video_tip": "When a platform runs a free window, post a 10s clip you made in it and say exactly which model and that it cost 0 credits.",
+      "media": "video",
+      "followers_count": 32678,
+      "likes": 49,
+      "reposts": 9,
+      "bookmarks": 8,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "PixVerse is closing out its sale in the next few hours. Grab image runs on Nano Banana and Nano Banana Pro with no cap, and MiniMax H3 or Wan 3.0 video generation free at 0 credits while it lasts.\n\nLink below.",
+      "draft_keywords": [
+        "PixVerse",
+        "Wan",
+        "video generation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.6,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8
+    },
+    {
+      "id": "2129608459419304267",
+      "name": "BGKuaci",
+      "display_name": "BGKuaci",
+      "handle": "@BGKuaci",
+      "views": 41557,
+      "views_label": "41,557",
+      "url": "https://x.com/BGKuaci/status/2129608459419304267",
+      "created_at": "2026-12-06T16:06:37.000Z",
+      "posted_at": "2026-12-06T16:06:37.000Z",
+      "text": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+      "original_en": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+      "lang": "en",
+      "hook": "Story-driven AI short finale ('He stole her fish and her spear… then saved her from the river') for an AKOOL challenge - 41,557 views, 214 likes, 50 bookmarks.",
+      "video_tip": "Lead with a one-sentence story twist as the caption and give the clip a clear beginning, reversal and end within 30-60s.",
+      "media": "video",
+      "followers_count": 13711,
+      "likes": 214,
+      "reposts": 11,
+      "bookmarks": 50,
+      "replies": 14,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "A story told as Cinematic AI video, start to finish: a thief grabs a girl's catch and weapon, and later rescues her from rushing water. This is how The Long-Armed Thief wraps up, with Cantika, Ember, and a villain who was never evil, just starving for food.\n\nBuilt with @AkoolInc as an entry for its AKOOL AI FILM CHALLENGE.",
+      "draft_keywords": [
+        "Cinematic AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.018,
+        "word_overlap": 0.333,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9
+    },
+    {
+      "id": "2129974316884267278",
+      "name": "Emma Sterling Ai",
+      "display_name": "Emma Sterling Ai",
+      "handle": "@Emma_Sterling12",
+      "views": 40500,
+      "views_label": "40,500",
+      "url": "https://x.com/Emma_Sterling12/status/2129974316884267278",
+      "created_at": "2026-12-07T16:20:24.000Z",
+      "posted_at": "2026-12-07T16:20:24.000Z",
+      "text": "From a curious tap on the screen to a full-on GTA chase. What a plot twist!\nHappy Wan brings more natural voice performances and realistic audio to AI videos. It also handles dynamic movement well, helping characters and objects stay stable as the action unfolds.\nYou can explore Sora 2 for cinematic AI video generation too. Once you've generated your footage, use CapCut's editing tools, effects and audio library to finish the video.\nAnd for Happy Wan, head to Video Editor or Video Studio on CapCut Web now, or call it through the ChatGPT plugin. It's also available on CapCut PC through AI Video and Omni Agent.\nhttps://t.co/D7Wx2JHi9B\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "From a curious tap on the screen to a full-on GTA chase. What a plot twist!\nHappy Wan brings more natural voice performances and realistic audio to AI videos. It also handles dynamic movement well, helping characters and objects stay stable as the action unfolds.\nYou can explore Sora 2 for cinematic AI video generation too. Once you've generated your footage, use CapCut's editing tools, effects and audio library to finish the video.\nAnd for Happy Wan, head to Video Editor or Video Studio on CapCut Web now, or call it through the ChatGPT plugin. It's also available on CapCut PC through AI Video and Omni Agent.\nhttps://t.co/D7Wx2JHi9B\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "HappyWan on CapCut with a 'curious tap to GTA chase' plot-twist clip - 40,500 views, 63 bookmarks; voice and audio realism as the pitch.",
+      "video_tip": "Open on an ordinary moment and escalate to action within 3 seconds; the twist is the hook.",
+      "media": "video",
+      "followers_count": 38212,
+      "likes": 87,
+      "reposts": 84,
+      "bookmarks": 63,
+      "replies": 51,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "One curious tap on a phone, and suddenly we are in a full GTA chase. That twist is the kind of thing Happy Wan is pitched for: believable voice acting, real-sounding audio, and people and props that hold steady through fast action.\n\nPrefer Sora 2 for Cinematic AI video? That is in there too. Polish the result with CapCut editing, effects and its sound library. Happy Wan lives in Video Studio and Video Editor on CapCut Web, inside the ChatGPT plugin, and on CapCut PC under AI Video and Omni Agent.",
+      "draft_keywords": [
+        "Sora",
+        "Cinematic AI video",
+        "CapCut Web",
+        "CapCut PC",
+        "Omni Agent",
+        "Video Studio",
+        "Video Editor"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.057,
+        "word_overlap": 0.571,
+        "max_copied_run": 6
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2129676759692190071",
+      "name": "Yaseen Khan Gul",
+      "display_name": "Yaseen Khan Gul",
+      "handle": "@YaseenK7212",
+      "views": 36794,
+      "views_label": "36,794",
+      "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+      "created_at": "2026-12-06T20:38:01.000Z",
+      "posted_at": "2026-12-06T20:38:01.000Z",
+      "text": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+      "original_en": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+      "lang": "en",
+      "hook": "'This AI Animation is Pure Art / Emotional… / Seedance 2.5' - 36,794 views, 968 likes, 431 bookmarks: the emotional variant of the model-hype caption keeps winning saves.",
+      "video_tip": "Post your most emotional 10-20s animated moment with the model name and one feeling word; keep the caption under 10 words.",
+      "media": "video",
+      "followers_count": 50408,
+      "likes": 968,
+      "reposts": 125,
+      "bookmarks": 431,
+      "replies": 24,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 11
+    },
+    {
+      "id": "2130201941829689541",
+      "name": "Tim Jayas",
+      "display_name": "Tim Jayas",
+      "handle": "@TimJayas",
+      "views": 20518,
+      "views_label": "20,518",
+      "url": "https://x.com/TimJayas/status/2130201941829689541",
+      "created_at": "2026-12-08T07:24:54.000Z",
+      "posted_at": "2026-12-08T07:24:54.000Z",
+      "text": "Nano Banana 3 (left) vs GPT Image 2.6 (right)\n\ni got my first nano banana 3 output which is being testing inside Arena under name gemini-nano-banana-2.1\n\nnano banana looks so much juicier and tastier while gpt still struggles with noise https://t.co/mLFWWcx9NC",
+      "original_en": "Nano Banana 3 (left) vs GPT Image 2.6 (right)\n\ni got my first nano banana 3 output which is being testing inside Arena under name gemini-nano-banana-2.1\n\nnano banana looks so much juicier and tastier while gpt still struggles with noise https://t.co/mLFWWcx9NC",
+      "lang": "en",
+      "hook": "Side-by-side 'Nano Banana 3 (left) vs GPT Image 2.6 (right)' from an Arena stealth model - 20,518 views. First-look comparisons ride leak news.",
+      "video_tip": "Run one prompt through two models and post the split-screen still or a 6s wipe between them, naming both in the first line.",
+      "media": "2 photos",
+      "followers_count": 5926,
+      "likes": 192,
+      "reposts": 9,
+      "bookmarks": 24,
+      "replies": 30,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 12
+    },
+    {
+      "id": "2130072644246462506",
+      "name": "lyra",
+      "display_name": "lyra",
+      "handle": "@lyraxana",
+      "views": 20217,
+      "views_label": "20,217",
+      "url": "https://x.com/lyraxana/status/2130072644246462506",
+      "created_at": "2026-12-07T22:51:07.000Z",
+      "posted_at": "2026-12-07T22:51:07.000Z",
+      "text": "Nano Banana 3 is currently routing under `gemini-nano-banana-2.1` on LMArena.\n\nGoogle also updated the Gemini API definitions with SVG_LAYERING, native UPSCALE up to 4K, TRANSPARENT IMAGE_PNG output, and MASK editing.",
+      "original_en": "Nano Banana 3 is currently routing under `gemini-nano-banana-2.1` on LMArena.\n\nGoogle also updated the Gemini API definitions with SVG_LAYERING, native UPSCALE up to 4K, TRANSPARENT IMAGE_PNG output, and MASK editing.",
+      "lang": "en",
+      "hook": "Leak report: Nano Banana 3 routing as gemini-nano-banana-2.1 on LMArena, plus new Gemini API features (SVG layering, 4K upscale, transparent PNG, mask editing) - 20,217 views, 515 likes.",
+      "video_tip": "When a new image model leaks, test what matters for video (character consistency across 4 stills) and show the grid.",
+      "media": "photo",
+      "followers_count": 20813,
+      "likes": 515,
+      "reposts": 16,
+      "bookmarks": 53,
+      "replies": 26,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 13
+    },
+    {
+      "id": "2130257967614419251",
+      "name": "Manish Kumar Shah",
+      "display_name": "Manish Kumar Shah",
+      "handle": "@manishkumar_dev",
+      "views": 20090,
+      "views_label": "20,090",
+      "url": "https://x.com/manishkumar_dev/status/2130257967614419251",
+      "created_at": "2026-12-08T11:07:32.000Z",
+      "posted_at": "2026-12-08T11:07:32.000Z",
+      "text": "AI video generation is evolving FAST.\n\nAlibaba’s new AI video model, HappyWan (@HappyWanAI), is bringing some interesting upgrades to the table.\n\nFrom generating 45-second videos in one go to working with 70 reference inputs, here’s what makes it worth checking out.\n\nA thread https://t.co/h4bDoOFYkB",
+      "original_en": "AI video generation is evolving FAST.\n\nAlibaba’s new AI video model, HappyWan (@HappyWanAI), is bringing some interesting upgrades to the table.\n\nFrom generating 45-second videos in one go to working with 70 reference inputs, here’s what makes it worth checking out.\n\nA thread https://t.co/h4bDoOFYkB",
+      "lang": "en",
+      "hook": "Explainer thread on Alibaba's HappyWan (45s in one go, 70 references) - 20,090 views.",
+      "video_tip": "If you explain a model, make the first post a 15s clip of its best output and list the specs in the thread below.",
+      "media": "video",
+      "followers_count": 52718,
+      "likes": 83,
+      "reposts": 16,
+      "bookmarks": 6,
+      "replies": 24,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 14
+    },
+    {
+      "id": "2130046697887912094",
+      "name": "Lex",
+      "display_name": "Lex",
+      "handle": "@lexx_aura",
+      "views": 10422,
+      "views_label": "10,422",
+      "url": "https://x.com/lexx_aura/status/2130046697887912094",
+      "created_at": "2026-12-07T21:08:01.000Z",
+      "posted_at": "2026-12-07T21:08:01.000Z",
+      "text": "This AI Animation is absolutely amazing 🔥\n\nHiggsfield HappyWan https://t.co/24tHMIPahi",
+      "original_en": "This AI Animation is absolutely amazing 🔥\n\nHiggsfield HappyWan https://t.co/24tHMIPahi",
+      "lang": "en",
+      "hook": "'This AI Animation is absolutely amazing 🔥 / Higgsfield HappyWan' - 10,422 views, 175 bookmarks: the same hype template moved from Seedance to HappyWan in a day.",
+      "video_tip": "Ride a new model's launch day with your best 10s test and the model name in the caption.",
+      "media": "video",
+      "followers_count": 27925,
+      "likes": 318,
+      "reposts": 25,
+      "bookmarks": 175,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2130208973458665604",
+      "name": "X Freeze",
+      "display_name": "X Freeze",
+      "handle": "@XFreeze",
+      "views": 9281,
+      "views_label": "9,281",
+      "url": "https://x.com/XFreeze/status/2130208973458665604",
+      "created_at": "2026-12-08T07:52:51.000Z",
+      "posted_at": "2026-12-08T07:52:51.000Z",
+      "text": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• https://t.co/XsYtktRk4m",
+      "original_en": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• https://t.co/XsYtktRk4m",
+      "lang": "en",
+      "hook": "Stat post: Grok Imagine still #1 on Vercel's AI Gateway video share (16.1% on Dec 7) - 9,281 views. Counters the 'Grok Imagine shutting down' worry.",
+      "video_tip": "Share which model you actually used for your last short and why, with a 10s sample, rather than market-share charts.",
+      "media": "photo",
+      "followers_count": 307041,
+      "likes": 196,
+      "reposts": 18,
+      "bookmarks": 12,
+      "replies": 23,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 19
+    },
+    {
+      "id": "2130147305441403095",
+      "name": "Stats Wire",
+      "display_name": "Stats Wire",
+      "handle": "@StatsWire",
+      "views": 7368,
+      "views_label": "7,368",
+      "url": "https://x.com/StatsWire/status/2130147305441403095",
+      "created_at": "2026-12-08T03:47:48.000Z",
+      "posted_at": "2026-12-08T03:47:48.000Z",
+      "text": "BREAKING: Gemini Nano Banana 3 has been spotted in Google's Vertex AI quota registry!\n\nModel ID: 'gemini-nano-banana-3'\n\nLooks like the wait is almost over. https://t.co/OeRVWX5mg9",
+      "original_en": "BREAKING: Gemini Nano Banana 3 has been spotted in Google's Vertex AI quota registry!\n\nModel ID: 'gemini-nano-banana-3'\n\nLooks like the wait is almost over. https://t.co/OeRVWX5mg9",
+      "lang": "en",
+      "hook": "'BREAKING: Gemini Nano Banana 3 spotted in Vertex AI quota registry' - 7,368 views. Leak-watch format.",
+      "video_tip": "Pair model news with something you made today so the post stays useful once the news is old.",
+      "media": "photo",
+      "followers_count": 4546,
+      "likes": 194,
+      "reposts": 8,
+      "bookmarks": 16,
+      "replies": 7,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2129955418772578621",
+      "name": "Harboris",
+      "display_name": "Harboris",
+      "handle": "@harboriis",
+      "views": 4090,
+      "views_label": "4,090",
+      "url": "https://x.com/harboriis/status/2129955418772578621",
+      "created_at": "2026-12-07T15:05:19.000Z",
+      "posted_at": "2026-12-07T15:05:19.000Z",
+      "text": "Tiny rider, giant kitchen, endless adventures\n\nMade with Seedance 2.5 on @higgsfield \n\nPrompt: \nSubject\nA miniature hand-drawn 2D animated boy with curly brown hair, a purple hoodie, mustard yellow joggers, mismatched sneakers, and a green messenger bag, riding a tiny blue scooter across real-world kitchen counter items.\n\nStyle\nMixed-reality hybrid animation blending 2D hand-drawn doodle character art with a realistic live-action kitchen environment. Features bouncy cartoon physics, crisp ink-line animation, and upbeat acoustic background music layered with tiny scooter wheel whirs, clinks, and splashes.\n\nCamera & Framing\nExtreme macro close-ups, sweeping overhead crane shots, and shallow depth-of-field with warm window light, keeping focus on the tiny scooter rider as he navigates oversized everyday objects.\n\nAudio & Scene Breakdown\n\n00:00 - 00:02\nVisual: Macro shot of the tiny 2D rider perched on the lip of a giant salt shaker, tightening his bag strap before kicking off.\n\n00:03 - 00:05\nVisual: Low-angle tracking shot as he zooms down a stack of wooden cutting boards and launches off the edge into a spinning mid-air stunt.\n\n00:06 - 00:08\nVisual: Side-profile shot as he rails along the handle of a stainless steel spoon and rockets up a curved slice of bread crust like a ramp.\n\n00:09 - 00:14\nVisual: Dynamic spiral camera as he circles the inside of a glass bowl filled with cereal and milk, splashing through droplets before popping back out.\n\n00:15 - 00:20\nVisual: Tracking shot as a human hand slides a line of dry spaghetti across the counter, and he balances along each strand, hopping over a row of colorful magnets stuck to the fridge door.\n\n00:21 - 00:24\nVisual: Overhead air shot as he leaps off a tilting cookbook, spinning mid-air above a toaster and a bowl of fresh fruit.\n\n00:25 - 00:30\nVisual: Close-up as he launches off a banana peel ramp, performs a double backflip with his scooter, and lands perfectly back on top of the salt shaker where he began, striking a victory pose.\n\nWant me to tweak the tone (cozier, more chaotic, more cinematic) or adapt it for a specific video model like Veo or Sora?",
+      "original_en": "Tiny rider, giant kitchen, endless adventures\n\nMade with Seedance 2.5 on @higgsfield \n\nPrompt: \nSubject\nA miniature hand-drawn 2D animated boy with curly brown hair, a purple hoodie, mustard yellow joggers, mismatched sneakers, and a green messenger bag, riding a tiny blue scooter across real-world kitchen counter items.\n\nStyle\nMixed-reality hybrid animation blending 2D hand-drawn doodle character art with a realistic live-action kitchen environment. Features bouncy cartoon physics, crisp ink-line animation, and upbeat acoustic background music layered with tiny scooter wheel whirs, clinks, and splashes.\n\nCamera & Framing\nExtreme macro close-ups, sweeping overhead crane shots, and shallow depth-of-field with warm window light, keeping focus on the tiny scooter rider as he navigates oversized everyday objects.\n\nAudio & Scene Breakdown\n\n00:00 - 00:02\nVisual: Macro shot of the tiny 2D rider perched on the lip of a giant salt shaker, tightening his bag strap before kicking off.\n\n00:03 - 00:05\nVisual: Low-angle tracking shot as he zooms down a stack of wooden cutting boards and launches off the edge into a spinning mid-air stunt.\n\n00:06 - 00:08\nVisual: Side-profile shot as he rails along the handle of a stainless steel spoon and rockets up a curved slice of bread crust like a ramp.\n\n00:09 - 00:14\nVisual: Dynamic spiral camera as he circles the inside of a glass bowl filled with cereal and milk, splashing through droplets before popping back out.\n\n00:15 - 00:20\nVisual: Tracking shot as a human hand slides a line of dry spaghetti across the counter, and he balances along each strand, hopping over a row of colorful magnets stuck to the fridge door.\n\n00:21 - 00:24\nVisual: Overhead air shot as he leaps off a tilting cookbook, spinning mid-air above a toaster and a bowl of fresh fruit.\n\n00:25 - 00:30\nVisual: Close-up as he launches off a banana peel ramp, performs a double backflip with his scooter, and lands perfectly back on top of the salt shaker where he began, striking a victory pose.\n\nWant me to tweak the tone (cozier, more chaotic, more cinematic) or adapt it for a specific video model like Veo or Sora?",
+      "lang": "en",
+      "hook": "Mixed 2D-doodle-on-live-action clip ('Tiny rider, giant kitchen') with the full structured prompt (Subject / Style / ...) - 4,090 views, 63 bookmarks.",
+      "video_tip": "Post a short hybrid-style clip and paste the full prompt in sections; structured prompts get saved.",
+      "media": "video",
+      "followers_count": 11047,
+      "likes": 106,
+      "reposts": 6,
+      "bookmarks": 63,
+      "replies": 16,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2130061921173074111",
+      "name": "Mrs D",
+      "display_name": "Mrs D",
+      "handle": "@Denosko1",
+      "views": 3580,
+      "views_label": "3,580",
+      "url": "https://x.com/Denosko1/status/2130061921173074111",
+      "created_at": "2026-12-07T22:08:31.000Z",
+      "posted_at": "2026-12-07T22:08:31.000Z",
+      "text": "The first fully AI movie just hit theaters. “Gods Don’t Give Gifts” is a dark sci-fi that critiques AI and technology while every single visual was made by AI. \n\nRoughly 30 people worked on it. Voices and music stayed human. \n\nThe Academy already said it doesn’t qualify for the animation Oscar because animation has to be a human craft.\n\nI use AI tools to make images and videos so I see the upside. At the same time a full feature built this way that warns us about the very tech used to create it feels like a preview of where things are headed. \n\nWho ends up writing the stories once the machines can do most of the work?\n\nCurious what you all make of this. \n\nAre we watching the start of something useful or the slow handoff of creative control?",
+      "original_en": "The first fully AI movie just hit theaters. “Gods Don’t Give Gifts” is a dark sci-fi that critiques AI and technology while every single visual was made by AI. \n\nRoughly 30 people worked on it. Voices and music stayed human. \n\nThe Academy already said it doesn’t qualify for the animation Oscar because animation has to be a human craft.\n\nI use AI tools to make images and videos so I see the upside. At the same time a full feature built this way that warns us about the very tech used to create it feels like a preview of where things are headed. \n\nWho ends up writing the stories once the machines can do most of the work?\n\nCurious what you all make of this. \n\nAre we watching the start of something useful or the slow handoff of creative control?",
+      "lang": "en",
+      "hook": "Context post on Gods Don't Give Gifts: about 30 people, human voices and music, Academy says it can't qualify for the animation Oscar - 3,580 views.",
+      "video_tip": "If you share a take on AI film, attach 10s of your own work that shows the human part (voice, edit, music).",
+      "media": "photo",
+      "followers_count": 51587,
+      "likes": 8,
+      "reposts": 3,
+      "bookmarks": 4,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2130124554802741747",
+      "name": "Alex Utopia",
+      "display_name": "Alex Utopia",
+      "handle": "@alexutopia",
+      "views": 3482,
+      "views_label": "3,482",
+      "url": "https://x.com/alexutopia/status/2130124554802741747",
+      "created_at": "2026-12-08T02:17:24.000Z",
+      "posted_at": "2026-12-08T02:17:24.000Z",
+      "text": "Grok imagine vs. HappyWan\n\nI ran the exact same prompt through\nGrok imagine for comparison.\n\nGrok was faster and more accurate,\ngenerating this in under a minute. https://t.co/kse9IhNUlt https://t.co/Q6IXehyHIS",
+      "original_en": "Grok imagine vs. HappyWan\n\nI ran the exact same prompt through\nGrok imagine for comparison.\n\nGrok was faster and more accurate,\ngenerating this in under a minute. https://t.co/kse9IhNUlt https://t.co/Q6IXehyHIS",
+      "lang": "en",
+      "hook": "'Grok imagine vs. HappyWan' same-prompt test, Grok faster and more accurate in under a minute - 3,482 views.",
+      "video_tip": "Do a same-prompt A/B of two models as a 2-up split and state one concrete winner metric (speed or accuracy).",
+      "media": "video",
+      "followers_count": 20206,
+      "likes": 86,
+      "reposts": 5,
+      "bookmarks": 10,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 23
+    },
+    {
+      "id": "2130135685185339509",
+      "name": "Alex Ibragimov",
+      "display_name": "Alex Ibragimov",
+      "handle": "@alexwtlf",
+      "views": 2677,
+      "views_label": "2,677",
+      "url": "https://x.com/alexwtlf/status/2130135685185339509",
+      "created_at": "2026-12-08T03:01:38.000Z",
+      "posted_at": "2026-12-08T03:01:38.000Z",
+      "text": "This AI short film got 24M views.\n\nI wrote down the whole method: character sheets, location stills, the 14 blocks of the prompt, and everything that broke on the way. https://t.co/6ebHkwmPMc",
+      "original_en": "This AI short film got 24M views.\n\nI wrote down the whole method: character sheets, location stills, the 14 blocks of the prompt, and everything that broke on the way. https://t.co/6ebHkwmPMc",
+      "lang": "en",
+      "hook": "Method write-up: 'This AI short film got 24M views' - character sheets, location stills, 14 prompt blocks, what broke - 2,677 views, 41 bookmarks (high save rate).",
+      "video_tip": "Turn your own workflow (character turnaround sheets, location stills) into a 20s process montage ending on the final shot.",
+      "media": "text",
+      "followers_count": 3690,
+      "likes": 24,
+      "reposts": 0,
+      "bookmarks": 41,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24
+    },
+    {
+      "id": "2129914350584451286",
+      "name": "IPO Newsroom",
+      "display_name": "IPO Newsroom",
+      "handle": "@IPONewsroom_",
+      "views": 2560,
+      "views_label": "2,560",
+      "url": "https://x.com/IPONewsroom_/status/2129914350584451286",
+      "created_at": "2026-12-07T12:22:07.000Z",
+      "posted_at": "2026-12-07T12:22:07.000Z",
+      "text": "AI video startup Higgsfield is preparing to close new funding at a valuation of about $15 billion, according to Bloomberg, citing people familiar with the matter.\n\nThat would almost triple the company's valuation in four months. Higgsfield makes AI tools that let creators generate video.",
+      "original_en": "AI video startup Higgsfield is preparing to close new funding at a valuation of about $15 billion, according to Bloomberg, citing people familiar with the matter.\n\nThat would almost triple the company's valuation in four months. Higgsfield makes AI tools that let creators generate video.",
+      "lang": "en",
+      "hook": "News: Higgsfield reportedly raising at about a $15B valuation (Bloomberg) - 2,560 views. Industry-money news for the AI video niche.",
+      "video_tip": "Pair industry news with your own 10s clip made on that platform plus one line of honest take.",
+      "media": "photo",
+      "followers_count": 31943,
+      "likes": 10,
+      "reposts": 2,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2129668284660506929",
+      "name": "Showrunner Simulation",
+      "display_name": "Showrunner Simulation",
+      "handle": "@fableshowrunner",
+      "views": 175821,
+      "views_label": "175,821",
+      "url": "https://x.com/fableshowrunner/status/2129668284660506929",
+      "created_at": "2026-12-06T20:04:21.000Z",
+      "posted_at": "2026-12-06T20:04:21.000Z",
+      "text": "Amazing to see lines around the block  for @Gossip_Goblin Gods Don’t Give Gifts last night in SF! \n\nComing wide to theatres across the US January 22! https://t.co/KltDDInZGK",
+      "original_en": "Amazing to see lines around the block  for @Gossip_Goblin Gods Don’t Give Gifts last night in SF! \n\nComing wide to theatres across the US January 22! https://t.co/KltDDInZGK",
+      "lang": "en",
+      "hook": "Four photos of queues outside the SF screening with the US wide-release date (Jan 22) - 175,821 views. Real-world social proof for an AI feature travels further than any clip.",
+      "video_tip": "Film the line or the room at your own screening or event (6-10s handheld pan) and caption with the place and date only.",
+      "media": "4 photos",
+      "followers_count": 35285,
+      "likes": 251,
+      "reposts": 5,
+      "bookmarks": 35,
+      "replies": 12,
+      "quotes": 3,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Lines around the block in SF last night for the Gossip Goblin film Gods Don't Give Gifts. An AI feature with an actual queue outside.\n\nUS theatres get it wide on January 22.",
+      "draft_keywords": [
+        "Gossip Goblin",
+        "Gods",
+        "Gifts"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.067,
+        "word_overlap": 0.706,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130056508612526544",
+      "name": "Showrunner Simulation",
+      "display_name": "Showrunner Simulation",
+      "handle": "@fableshowrunner",
+      "views": 133441,
+      "views_label": "133,441",
+      "url": "https://x.com/fableshowrunner/status/2130056508612526544",
+      "created_at": "2026-12-07T21:47:00.000Z",
+      "posted_at": "2026-12-07T21:47:00.000Z",
+      "text": "Early review for Gods Don’t Give Gifts by @Gossip_Goblin from @Forbes !\n\nLink in comment! https://t.co/iAdZj8oeuu",
+      "original_en": "Early review for Gods Don’t Give Gifts by @Gossip_Goblin from @Forbes !\n\nLink in comment! https://t.co/iAdZj8oeuu",
+      "lang": "en",
+      "hook": "'Early review ... from @Forbes! Link in comment!' with one photo - 133,441 views, 696 likes, 121 bookmarks. Press name + link-in-comment keeps the post clean.",
+      "video_tip": "Put the outlet name in the first line and the link in the first reply; attach one hero still or a 10s clip of the reviewed scene.",
+      "media": "photo",
+      "followers_count": 35285,
+      "likes": 696,
+      "reposts": 18,
+      "bookmarks": 121,
+      "replies": 18,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Forbes has an early review up for Gods Don't Give Gifts, the Gossip Goblin feature. Worth reading before release - I put the link in the comments.",
+      "draft_keywords": [
+        "Forbes",
+        "Gods",
+        "Gifts",
+        "Gossip Goblin"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.087,
+        "word_overlap": 0.6,
+        "max_copied_run": 5
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts",
+          "Forbes"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130002745193386179",
+      "name": "Md Santo",
+      "display_name": "Md Santo",
+      "handle": "@codeMdSanto",
+      "views": 89366,
+      "views_label": "89,366",
+      "url": "https://x.com/codeMdSanto/status/2130002745193386179",
+      "created_at": "2026-12-07T18:13:22.000Z",
+      "posted_at": "2026-12-07T18:13:22.000Z",
+      "text": "I often know the one thing I want to change after I’ve seen the first version.\n\nHappyWan has landed on CapCut. Its face and outfit edits follow references while helping preserve untouched areas. HappyWan also handles layered prompts, fluid movement, consistent character details, and readable reference text. For content built around people speaking, its nuanced expressions and natural English voice matter too.\n\nHappyWan supports up to 45 seconds and up to 70 image, video, and audio references. CapCut already offers Seedance 2.5, Google Veo 3.1, and GPT Image 2.6; PixVerse and Kling are still to come. I can try models for image and video, then assemble the best bits with CapCut’s edits, effects, music, and sounds.\nFind HappyWan in Video Studio or Video Editor on CapCut Web. Availability depends on your market. It's also available on CapCut PC through AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nMake the edit yours:https://t.co/pRHNAu79lW\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "I often know the one thing I want to change after I’ve seen the first version.\n\nHappyWan has landed on CapCut. Its face and outfit edits follow references while helping preserve untouched areas. HappyWan also handles layered prompts, fluid movement, consistent character details, and readable reference text. For content built around people speaking, its nuanced expressions and natural English voice matter too.\n\nHappyWan supports up to 45 seconds and up to 70 image, video, and audio references. CapCut already offers Seedance 2.5, Google Veo 3.1, and GPT Image 2.6; PixVerse and Kling are still to come. I can try models for image and video, then assemble the best bits with CapCut’s edits, effects, music, and sounds.\nFind HappyWan in Video Studio or Video Editor on CapCut Web. Availability depends on your market. It's also available on CapCut PC through AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nMake the edit yours:https://t.co/pRHNAu79lW\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "Paid-partnership post for HappyWan on CapCut (face/outfit edits, 45s, references) - 89,366 views but 34 likes and 1 bookmark. Part of a coordinated launch wave.",
+      "video_tip": "If you test a new model, show one before/after edit of the same shot (face or outfit change) in 10s instead of listing features.",
+      "media": "video",
+      "followers_count": 34172,
+      "likes": 34,
+      "reposts": 19,
+      "bookmarks": 1,
+      "replies": 20,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "HappyWan is now inside CapCut, and the editing is what got me: swap a face or an outfit from a reference and the rest of the frame stays put.\n\nOn top of that - layered prompts, steady character details, fluid motion, legible reference text, plus nuanced expressions and natural English voice for talking scenes. Clips go up to 45 seconds with as many as 70 image, video and audio references.\n\nIt joins GPT Image 2.6, Google Veo 3.1 and Seedance 2.5 there, while Kling and PixVerse are still on the way. Open it from CapCut Web (Video Editor or Video Studio), from CapCut PC under AI Video and Omni Agent, or via the CapCut plugin on ChatGPT Desktop. Depends on your market.",
+      "draft_keywords": [
+        "HappyWan",
+        "CapCut Web",
+        "Video Editor",
+        "Video Studio",
+        "CapCut PC",
+        "Omni Agent",
+        "CapCut plugin",
+        "ChatGPT Desktop",
+        "Google Veo 3.1",
+        "GPT Image 2.6",
+        "Seedance 2.5",
+        "English"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.119,
+        "word_overlap": 0.702,
+        "max_copied_run": 6
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "Seedance 2.5",
+          "GPT Image 2.6",
+          "Veo",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2130156256228978943",
+      "name": "Ahmed\"Vibe",
+      "display_name": "Ahmed\"Vibe",
+      "handle": "@0x_zyven",
+      "views": 81777,
+      "views_label": "81,777",
+      "url": "https://x.com/0x_zyven/status/2130156256228978943",
+      "created_at": "2026-12-08T04:23:22.000Z",
+      "posted_at": "2026-12-08T04:23:22.000Z",
+      "text": "I make AI videos almost every day, and honestly the most boring part is writing prompts for every scene 😅\n\nSo I build my own tool with @EnterProAI , name is PROMPT STUDIO 🎬\n\nYou just write one idea, and it make full plan for your video:\n\n• scene by scene video prompt\n• camera shot and movement for every scene\n• character sheet, so your character look same in all scene\n• voiceover script + captions\n• thumbnail prompt also\n• 6 styles (cinematic, anime, horror, ad, documentary, music video)\n• works for Seedance, Kling, Veo, Framia, Runway\n• 4 languages: English, Bangla, Chinese, Japanese\n• export TXT, JSON, PDF\n• free, no login needed\n\nI tested with a small story of a boy sharing lunch with old man, and it give me full shot list in seconds. Now I use it for my own videos.\n\nTry it and tell me what idea you will make 👇\n\n#EnterCreator #EnterPro",
+      "original_en": "I make AI videos almost every day, and honestly the most boring part is writing prompts for every scene 😅\n\nSo I build my own tool with @EnterProAI , name is PROMPT STUDIO 🎬\n\nYou just write one idea, and it make full plan for your video:\n\n• scene by scene video prompt\n• camera shot and movement for every scene\n• character sheet, so your character look same in all scene\n• voiceover script + captions\n• thumbnail prompt also\n• 6 styles (cinematic, anime, horror, ad, documentary, music video)\n• works for Seedance, Kling, Veo, Framia, Runway\n• 4 languages: English, Bangla, Chinese, Japanese\n• export TXT, JSON, PDF\n• free, no login needed\n\nI tested with a small story of a boy sharing lunch with old man, and it give me full shot list in seconds. Now I use it for my own videos.\n\nTry it and tell me what idea you will make 👇\n\n#EnterCreator #EnterPro",
+      "lang": "en",
+      "hook": "Paid-partnership tool demo: 'PROMPT STUDIO' turns one idea into scene prompts, shots, character sheet, VO - 81,777 views, 375 likes, 2 bookmarks.",
+      "video_tip": "Show your own idea-to-shot-list workflow as a 20s screen capture ending on the finished clip; real workflows earn bookmarks.",
+      "media": "video",
+      "followers_count": 5892,
+      "likes": 375,
+      "reposts": 92,
+      "bookmarks": 2,
+      "replies": 159,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "Writing a prompt for every single scene is the dullest part of making AI video. PROMPT STUDIO, built with @EnterProAI, takes that job: type one idea and get the whole plan back.\n\nYou get per-scene prompts, a camera shot and move for each, a character sheet to keep your lead consistent, voiceover plus captions, even a thumbnail prompt.\n\n6 looks, from cinematic and horror to anime, documentary, ads and music videos. Built for Seedance, Kling, Veo, Framia and Runway. Speaks English, Bangla, Chinese and Japanese. Export as TXT, JSON or PDF. Free and no login.\n\nA tiny story about a boy sharing lunch with an old man came back as a full shot list in seconds.\n\nWhich idea would you feed it first?",
+      "draft_keywords": [
+        "AI video",
+        "Kling",
+        "Veo",
+        "English"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.05,
+        "word_overlap": 0.701,
+        "max_copied_run": 5
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 65,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "Veo",
+          "Kling",
+          "English"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2129979968478421162",
+      "name": "Caltin Joan",
+      "display_name": "Caltin Joan",
+      "handle": "@JoanCaltin",
+      "views": 80698,
+      "views_label": "80,698",
+      "url": "https://x.com/JoanCaltin/status/2129979968478421162",
+      "created_at": "2026-12-07T16:42:52.000Z",
+      "posted_at": "2026-12-07T16:42:52.000Z",
+      "text": "Different creative ideas call for different AI capabilities. A scene built around fan interactions, autograph signing and warm character expressions is a great example of why natural emotional performances matter.\n\nThat's where HappyWan comes in. Its expressive facial details and natural emotional performances give creators another option for bringing lifelike characters and interactions to life.\n\nIt's now part of CapCut's growing AI model lineup, alongside Seedance 2.5, Google Veo 3.1 and GPT Image 2.6, with PixVerse and Kling coming next. Generate images and videos with different models, then bring everything together with CapCut's editing tools, effects, music and sound library.\n\nTry HappyWan on CapCut Web through Video Studio or Video Editor, or on PC via AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nExplore more: https://t.co/XDPgdsX5DF\nAvailability varies by market.\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "Different creative ideas call for different AI capabilities. A scene built around fan interactions, autograph signing and warm character expressions is a great example of why natural emotional performances matter.\n\nThat's where HappyWan comes in. Its expressive facial details and natural emotional performances give creators another option for bringing lifelike characters and interactions to life.\n\nIt's now part of CapCut's growing AI model lineup, alongside Seedance 2.5, Google Veo 3.1 and GPT Image 2.6, with PixVerse and Kling coming next. Generate images and videos with different models, then bring everything together with CapCut's editing tools, effects, music and sound library.\n\nTry HappyWan on CapCut Web through Video Studio or Video Editor, or on PC via AI Video and Omni Agent. You can also access it through the CapCut plugin on ChatGPT Desktop.\n\nExplore more: https://t.co/XDPgdsX5DF\nAvailability varies by market.\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "HappyWan on CapCut via a fan/autograph scene, emphasising natural emotional performances - 80,698 views, 39 bookmarks.",
+      "video_tip": "Make a 15s two-character emotional beat (a meeting, a goodbye) and let the faces carry it; it shows performance, the thing new models are pitched on.",
+      "media": "video",
+      "followers_count": 92595,
+      "likes": 103,
+      "reposts": 66,
+      "bookmarks": 39,
+      "replies": 22,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "Picture a fan meeting: an autograph, a warm smile, people reacting to each other. Scenes like that live or die on emotional performance, and that is the pitch for HappyWan - expressive faces and lifelike interactions.\n\nIt is now in the CapCut model lineup with GPT Image 2.6, Google Veo 3.1 and Seedance 2.5, and Kling plus PixVerse come next. Make images and clips across models, then finish with CapCut edits, effects, music and sound.\n\nFind it on CapCut Web in Video Editor or Video Studio, on PC under AI Video and Omni Agent, or from ChatGPT Desktop with the CapCut plugin. Market availability differs.",
+      "draft_keywords": [
+        "HappyWan",
+        "GPT Image 2.6",
+        "Google Veo 3.1",
+        "Seedance 2.5",
+        "CapCut Web",
+        "Omni Agent",
+        "CapCut plugin",
+        "ChatGPT Desktop"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.04,
+        "word_overlap": 0.673,
+        "max_copied_run": 5
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "Seedance 2.5",
+          "GPT Image 2.6",
+          "Veo",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2129845631212753189",
+      "name": "PixVerse",
+      "display_name": "PixVerse",
+      "handle": "@PixVerse",
+      "views": 63080,
+      "views_label": "63,080",
+      "url": "https://x.com/PixVerse/status/2129845631212753189",
+      "created_at": "2026-12-07T07:49:03.000Z",
+      "posted_at": "2026-12-07T07:49:03.000Z",
+      "text": "Final hours of Black Friday on PixVerse.\n\nUnlimited Nano Banana + Nano Banana Pro.\nWan 3.0 and MiniMax H3 video generation at 0 credits.\n\nEnds soon. Link below. https://t.co/Y6NeU5RQZI",
+      "original_en": "Final hours of Black Friday on PixVerse.\n\nUnlimited Nano Banana + Nano Banana Pro.\nWan 3.0 and MiniMax H3 video generation at 0 credits.\n\nEnds soon. Link below. https://t.co/Y6NeU5RQZI",
+      "lang": "en",
+      "hook": "PixVerse brand post: final hours of Black Friday, unlimited Nano Banana, Wan 3.0 and MiniMax H3 at 0 credits - 63,080 views.",
+      "video_tip": "When a platform runs a free window, post a 10s clip you made in it and say exactly which model and that it cost 0 credits.",
+      "media": "video",
+      "followers_count": 32678,
+      "likes": 49,
+      "reposts": 9,
+      "bookmarks": 8,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "PixVerse is closing out its sale in the next few hours. Grab image runs on Nano Banana and Nano Banana Pro with no cap, and MiniMax H3 or Wan 3.0 video generation free at 0 credits while it lasts.\n\nLink below.",
+      "draft_keywords": [
+        "PixVerse",
+        "Wan",
+        "video generation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.6,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 46,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video generation",
+          "PixVerse",
+          "Wan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2129608459419304267",
+      "name": "BGKuaci",
+      "display_name": "BGKuaci",
+      "handle": "@BGKuaci",
+      "views": 41557,
+      "views_label": "41,557",
+      "url": "https://x.com/BGKuaci/status/2129608459419304267",
+      "created_at": "2026-12-06T16:06:37.000Z",
+      "posted_at": "2026-12-06T16:06:37.000Z",
+      "text": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+      "original_en": "He stole her fish and her spear… then saved her from the river. 🔥🦍\nThe final chapter of The Long-Armed Thief: Cantika, Ember, and an enemy who was only hungry all along.\n\nCinematic AI video generated with @AkoolInc\n\nJoin the AKOOL AI FILM CHALLENGE! 🎬 Win your share of https://t.co/s7AyUd7IJV",
+      "lang": "en",
+      "hook": "Story-driven AI short finale ('He stole her fish and her spear… then saved her from the river') for an AKOOL challenge - 41,557 views, 214 likes, 50 bookmarks.",
+      "video_tip": "Lead with a one-sentence story twist as the caption and give the clip a clear beginning, reversal and end within 30-60s.",
+      "media": "video",
+      "followers_count": 13711,
+      "likes": 214,
+      "reposts": 11,
+      "bookmarks": 50,
+      "replies": 14,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "A story told as Cinematic AI video, start to finish: a thief grabs a girl's catch and weapon, and later rescues her from rushing water. This is how The Long-Armed Thief wraps up, with Cantika, Ember, and a villain who was never evil, just starving for food.\n\nBuilt with @AkoolInc as an entry for its AKOOL AI FILM CHALLENGE.",
+      "draft_keywords": [
+        "Cinematic AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.018,
+        "word_overlap": 0.333,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 43,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI video",
+          "Cinematic AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2129974316884267278",
+      "name": "Emma Sterling Ai",
+      "display_name": "Emma Sterling Ai",
+      "handle": "@Emma_Sterling12",
+      "views": 40500,
+      "views_label": "40,500",
+      "url": "https://x.com/Emma_Sterling12/status/2129974316884267278",
+      "created_at": "2026-12-07T16:20:24.000Z",
+      "posted_at": "2026-12-07T16:20:24.000Z",
+      "text": "From a curious tap on the screen to a full-on GTA chase. What a plot twist!\nHappy Wan brings more natural voice performances and realistic audio to AI videos. It also handles dynamic movement well, helping characters and objects stay stable as the action unfolds.\nYou can explore Sora 2 for cinematic AI video generation too. Once you've generated your footage, use CapCut's editing tools, effects and audio library to finish the video.\nAnd for Happy Wan, head to Video Editor or Video Studio on CapCut Web now, or call it through the ChatGPT plugin. It's also available on CapCut PC through AI Video and Omni Agent.\nhttps://t.co/D7Wx2JHi9B\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "original_en": "From a curious tap on the screen to a full-on GTA chase. What a plot twist!\nHappy Wan brings more natural voice performances and realistic audio to AI videos. It also handles dynamic movement well, helping characters and objects stay stable as the action unfolds.\nYou can explore Sora 2 for cinematic AI video generation too. Once you've generated your footage, use CapCut's editing tools, effects and audio library to finish the video.\nAnd for Happy Wan, head to Video Editor or Video Studio on CapCut Web now, or call it through the ChatGPT plugin. It's also available on CapCut PC through AI Video and Omni Agent.\nhttps://t.co/D7Wx2JHi9B\n#CapCut #CapCutDidThat #CapCutHappyWan #CapCutGPTPlugin",
+      "lang": "en",
+      "hook": "HappyWan on CapCut with a 'curious tap to GTA chase' plot-twist clip - 40,500 views, 63 bookmarks; voice and audio realism as the pitch.",
+      "video_tip": "Open on an ordinary moment and escalate to action within 3 seconds; the twist is the hook.",
+      "media": "video",
+      "followers_count": 38212,
+      "likes": 87,
+      "reposts": 84,
+      "bookmarks": 63,
+      "replies": 51,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "One curious tap on a phone, and suddenly we are in a full GTA chase. That twist is the kind of thing Happy Wan is pitched for: believable voice acting, real-sounding audio, and people and props that hold steady through fast action.\n\nPrefer Sora 2 for Cinematic AI video? That is in there too. Polish the result with CapCut editing, effects and its sound library. Happy Wan lives in Video Studio and Video Editor on CapCut Web, inside the ChatGPT plugin, and on CapCut PC under AI Video and Omni Agent.",
+      "draft_keywords": [
+        "Sora",
+        "Cinematic AI video",
+        "CapCut Web",
+        "CapCut PC",
+        "Omni Agent",
+        "Video Studio",
+        "Video Editor"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.057,
+        "word_overlap": 0.571,
+        "max_copied_run": 6
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 91,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "video generation",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent",
+          "CapCut's editing tools",
+          "Cinematic AI video",
+          "AI video generation",
+          "CapCut PC"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2129676759692190071",
+      "name": "Yaseen Khan Gul",
+      "display_name": "Yaseen Khan Gul",
+      "handle": "@YaseenK7212",
+      "views": 36794,
+      "views_label": "36,794",
+      "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+      "created_at": "2026-12-06T20:38:01.000Z",
+      "posted_at": "2026-12-06T20:38:01.000Z",
+      "text": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+      "original_en": "This AI Animation is Pure Art \n\nEmotional…\n\nSeedance 2.5 https://t.co/GviPp5ivez",
+      "lang": "en",
+      "hook": "'This AI Animation is Pure Art / Emotional… / Seedance 2.5' - 36,794 views, 968 likes, 431 bookmarks: the emotional variant of the model-hype caption keeps winning saves.",
+      "video_tip": "Post your most emotional 10-20s animated moment with the model name and one feeling word; keep the caption under 10 words.",
+      "media": "video",
+      "followers_count": 50408,
+      "likes": 968,
+      "reposts": 125,
+      "bookmarks": 431,
+      "replies": 24,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "Animation",
+          "AI Animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Same prompt, two models"
+      }
+    },
+    {
+      "id": "2130201941829689541",
+      "name": "Tim Jayas",
+      "display_name": "Tim Jayas",
+      "handle": "@TimJayas",
+      "views": 20518,
+      "views_label": "20,518",
+      "url": "https://x.com/TimJayas/status/2130201941829689541",
+      "created_at": "2026-12-08T07:24:54.000Z",
+      "posted_at": "2026-12-08T07:24:54.000Z",
+      "text": "Nano Banana 3 (left) vs GPT Image 2.6 (right)\n\ni got my first nano banana 3 output which is being testing inside Arena under name gemini-nano-banana-2.1\n\nnano banana looks so much juicier and tastier while gpt still struggles with noise https://t.co/mLFWWcx9NC",
+      "original_en": "Nano Banana 3 (left) vs GPT Image 2.6 (right)\n\ni got my first nano banana 3 output which is being testing inside Arena under name gemini-nano-banana-2.1\n\nnano banana looks so much juicier and tastier while gpt still struggles with noise https://t.co/mLFWWcx9NC",
+      "lang": "en",
+      "hook": "Side-by-side 'Nano Banana 3 (left) vs GPT Image 2.6 (right)' from an Arena stealth model - 20,518 views. First-look comparisons ride leak news.",
+      "video_tip": "Run one prompt through two models and post the split-screen still or a 6s wipe between them, naming both in the first line.",
+      "media": "2 photos",
+      "followers_count": 5926,
+      "likes": 192,
+      "reposts": 9,
+      "bookmarks": 24,
+      "replies": 30,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "GPT Image 2.6",
+          "Nano Banana 3",
+          "gemini-nano-banana-2.1",
+          "Gemini"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130072644246462506",
+      "name": "lyra",
+      "display_name": "lyra",
+      "handle": "@lyraxana",
+      "views": 20217,
+      "views_label": "20,217",
+      "url": "https://x.com/lyraxana/status/2130072644246462506",
+      "created_at": "2026-12-07T22:51:07.000Z",
+      "posted_at": "2026-12-07T22:51:07.000Z",
+      "text": "Nano Banana 3 is currently routing under `gemini-nano-banana-2.1` on LMArena.\n\nGoogle also updated the Gemini API definitions with SVG_LAYERING, native UPSCALE up to 4K, TRANSPARENT IMAGE_PNG output, and MASK editing.",
+      "original_en": "Nano Banana 3 is currently routing under `gemini-nano-banana-2.1` on LMArena.\n\nGoogle also updated the Gemini API definitions with SVG_LAYERING, native UPSCALE up to 4K, TRANSPARENT IMAGE_PNG output, and MASK editing.",
+      "lang": "en",
+      "hook": "Leak report: Nano Banana 3 routing as gemini-nano-banana-2.1 on LMArena, plus new Gemini API features (SVG layering, 4K upscale, transparent PNG, mask editing) - 20,217 views, 515 likes.",
+      "video_tip": "When a new image model leaks, test what matters for video (character consistency across 4 stills) and show the grid.",
+      "media": "photo",
+      "followers_count": 20813,
+      "likes": 515,
+      "reposts": 16,
+      "bookmarks": 53,
+      "replies": 26,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 50,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "gemini-nano-banana-2.1",
+          "Gemini"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130257967614419251",
+      "name": "Manish Kumar Shah",
+      "display_name": "Manish Kumar Shah",
+      "handle": "@manishkumar_dev",
+      "views": 20090,
+      "views_label": "20,090",
+      "url": "https://x.com/manishkumar_dev/status/2130257967614419251",
+      "created_at": "2026-12-08T11:07:32.000Z",
+      "posted_at": "2026-12-08T11:07:32.000Z",
+      "text": "AI video generation is evolving FAST.\n\nAlibaba’s new AI video model, HappyWan (@HappyWanAI), is bringing some interesting upgrades to the table.\n\nFrom generating 45-second videos in one go to working with 70 reference inputs, here’s what makes it worth checking out.\n\nA thread https://t.co/h4bDoOFYkB",
+      "original_en": "AI video generation is evolving FAST.\n\nAlibaba’s new AI video model, HappyWan (@HappyWanAI), is bringing some interesting upgrades to the table.\n\nFrom generating 45-second videos in one go to working with 70 reference inputs, here’s what makes it worth checking out.\n\nA thread https://t.co/h4bDoOFYkB",
+      "lang": "en",
+      "hook": "Explainer thread on Alibaba's HappyWan (45s in one go, 70 references) - 20,090 views.",
+      "video_tip": "If you explain a model, make the first post a 15s clip of its best output and list the specs in the thread below.",
+      "media": "video",
+      "followers_count": 52718,
+      "likes": 83,
+      "reposts": 16,
+      "bookmarks": 6,
+      "replies": 24,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 85,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "video generation",
+          "video model",
+          "AI video generation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    },
+    {
+      "id": "2130046697887912094",
+      "name": "Lex",
+      "display_name": "Lex",
+      "handle": "@lexx_aura",
+      "views": 10422,
+      "views_label": "10,422",
+      "url": "https://x.com/lexx_aura/status/2130046697887912094",
+      "created_at": "2026-12-07T21:08:01.000Z",
+      "posted_at": "2026-12-07T21:08:01.000Z",
+      "text": "This AI Animation is absolutely amazing 🔥\n\nHiggsfield HappyWan https://t.co/24tHMIPahi",
+      "original_en": "This AI Animation is absolutely amazing 🔥\n\nHiggsfield HappyWan https://t.co/24tHMIPahi",
+      "lang": "en",
+      "hook": "'This AI Animation is absolutely amazing 🔥 / Higgsfield HappyWan' - 10,422 views, 175 bookmarks: the same hype template moved from Seedance to HappyWan in a day.",
+      "video_tip": "Ride a new model's launch day with your best 10s test and the model name in the caption.",
+      "media": "video",
+      "followers_count": 27925,
+      "likes": 318,
+      "reposts": 25,
+      "bookmarks": 175,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Animation",
+          "AI Animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Title-only character clips"
+      }
+    },
+    {
+      "id": "2130208973458665604",
+      "name": "X Freeze",
+      "display_name": "X Freeze",
+      "handle": "@XFreeze",
+      "views": 9281,
+      "views_label": "9,281",
+      "url": "https://x.com/XFreeze/status/2130208973458665604",
+      "created_at": "2026-12-08T07:52:51.000Z",
+      "posted_at": "2026-12-08T07:52:51.000Z",
+      "text": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• https://t.co/XsYtktRk4m",
+      "original_en": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos generated using Grok’s video models\n\nOn December 7:\n\n• Grok Imagine — 16.1% market share, ranked #1\n• Grok Imagine Video 1.5 Lite — 3.6% market share\n• https://t.co/XsYtktRk4m",
+      "lang": "en",
+      "hook": "Stat post: Grok Imagine still #1 on Vercel's AI Gateway video share (16.1% on Dec 7) - 9,281 views. Counters the 'Grok Imagine shutting down' worry.",
+      "video_tip": "Share which model you actually used for your last short and why, with a 10s sample, rather than market-share charts.",
+      "media": "photo",
+      "followers_count": 307041,
+      "likes": 196,
+      "reposts": 18,
+      "bookmarks": 12,
+      "replies": 23,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 60,
+        "verdict": "trend",
+        "matched_keywords": [
+          "model",
+          "video generation",
+          "video model"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Same prompt, two models"
+      }
+    },
+    {
+      "id": "2130147305441403095",
+      "name": "Stats Wire",
+      "display_name": "Stats Wire",
+      "handle": "@StatsWire",
+      "views": 7368,
+      "views_label": "7,368",
+      "url": "https://x.com/StatsWire/status/2130147305441403095",
+      "created_at": "2026-12-08T03:47:48.000Z",
+      "posted_at": "2026-12-08T03:47:48.000Z",
+      "text": "BREAKING: Gemini Nano Banana 3 has been spotted in Google's Vertex AI quota registry!\n\nModel ID: 'gemini-nano-banana-3'\n\nLooks like the wait is almost over. https://t.co/OeRVWX5mg9",
+      "original_en": "BREAKING: Gemini Nano Banana 3 has been spotted in Google's Vertex AI quota registry!\n\nModel ID: 'gemini-nano-banana-3'\n\nLooks like the wait is almost over. https://t.co/OeRVWX5mg9",
+      "lang": "en",
+      "hook": "'BREAKING: Gemini Nano Banana 3 spotted in Vertex AI quota registry' - 7,368 views. Leak-watch format.",
+      "video_tip": "Pair model news with something you made today so the post stays useful once the news is old.",
+      "media": "photo",
+      "followers_count": 4546,
+      "likes": 194,
+      "reposts": 8,
+      "bookmarks": 16,
+      "replies": 7,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "model",
+          "Nano Banana 3",
+          "Gemini"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2129955418772578621",
+      "name": "Harboris",
+      "display_name": "Harboris",
+      "handle": "@harboriis",
+      "views": 4090,
+      "views_label": "4,090",
+      "url": "https://x.com/harboriis/status/2129955418772578621",
+      "created_at": "2026-12-07T15:05:19.000Z",
+      "posted_at": "2026-12-07T15:05:19.000Z",
+      "text": "Tiny rider, giant kitchen, endless adventures\n\nMade with Seedance 2.5 on @higgsfield \n\nPrompt: \nSubject\nA miniature hand-drawn 2D animated boy with curly brown hair, a purple hoodie, mustard yellow joggers, mismatched sneakers, and a green messenger bag, riding a tiny blue scooter across real-world kitchen counter items.\n\nStyle\nMixed-reality hybrid animation blending 2D hand-drawn doodle character art with a realistic live-action kitchen environment. Features bouncy cartoon physics, crisp ink-line animation, and upbeat acoustic background music layered with tiny scooter wheel whirs, clinks, and splashes.\n\nCamera & Framing\nExtreme macro close-ups, sweeping overhead crane shots, and shallow depth-of-field with warm window light, keeping focus on the tiny scooter rider as he navigates oversized everyday objects.\n\nAudio & Scene Breakdown\n\n00:00 - 00:02\nVisual: Macro shot of the tiny 2D rider perched on the lip of a giant salt shaker, tightening his bag strap before kicking off.\n\n00:03 - 00:05\nVisual: Low-angle tracking shot as he zooms down a stack of wooden cutting boards and launches off the edge into a spinning mid-air stunt.\n\n00:06 - 00:08\nVisual: Side-profile shot as he rails along the handle of a stainless steel spoon and rockets up a curved slice of bread crust like a ramp.\n\n00:09 - 00:14\nVisual: Dynamic spiral camera as he circles the inside of a glass bowl filled with cereal and milk, splashing through droplets before popping back out.\n\n00:15 - 00:20\nVisual: Tracking shot as a human hand slides a line of dry spaghetti across the counter, and he balances along each strand, hopping over a row of colorful magnets stuck to the fridge door.\n\n00:21 - 00:24\nVisual: Overhead air shot as he leaps off a tilting cookbook, spinning mid-air above a toaster and a bowl of fresh fruit.\n\n00:25 - 00:30\nVisual: Close-up as he launches off a banana peel ramp, performs a double backflip with his scooter, and lands perfectly back on top of the salt shaker where he began, striking a victory pose.\n\nWant me to tweak the tone (cozier, more chaotic, more cinematic) or adapt it for a specific video model like Veo or Sora?",
+      "original_en": "Tiny rider, giant kitchen, endless adventures\n\nMade with Seedance 2.5 on @higgsfield \n\nPrompt: \nSubject\nA miniature hand-drawn 2D animated boy with curly brown hair, a purple hoodie, mustard yellow joggers, mismatched sneakers, and a green messenger bag, riding a tiny blue scooter across real-world kitchen counter items.\n\nStyle\nMixed-reality hybrid animation blending 2D hand-drawn doodle character art with a realistic live-action kitchen environment. Features bouncy cartoon physics, crisp ink-line animation, and upbeat acoustic background music layered with tiny scooter wheel whirs, clinks, and splashes.\n\nCamera & Framing\nExtreme macro close-ups, sweeping overhead crane shots, and shallow depth-of-field with warm window light, keeping focus on the tiny scooter rider as he navigates oversized everyday objects.\n\nAudio & Scene Breakdown\n\n00:00 - 00:02\nVisual: Macro shot of the tiny 2D rider perched on the lip of a giant salt shaker, tightening his bag strap before kicking off.\n\n00:03 - 00:05\nVisual: Low-angle tracking shot as he zooms down a stack of wooden cutting boards and launches off the edge into a spinning mid-air stunt.\n\n00:06 - 00:08\nVisual: Side-profile shot as he rails along the handle of a stainless steel spoon and rockets up a curved slice of bread crust like a ramp.\n\n00:09 - 00:14\nVisual: Dynamic spiral camera as he circles the inside of a glass bowl filled with cereal and milk, splashing through droplets before popping back out.\n\n00:15 - 00:20\nVisual: Tracking shot as a human hand slides a line of dry spaghetti across the counter, and he balances along each strand, hopping over a row of colorful magnets stuck to the fridge door.\n\n00:21 - 00:24\nVisual: Overhead air shot as he leaps off a tilting cookbook, spinning mid-air above a toaster and a bowl of fresh fruit.\n\n00:25 - 00:30\nVisual: Close-up as he launches off a banana peel ramp, performs a double backflip with his scooter, and lands perfectly back on top of the salt shaker where he began, striking a victory pose.\n\nWant me to tweak the tone (cozier, more chaotic, more cinematic) or adapt it for a specific video model like Veo or Sora?",
+      "lang": "en",
+      "hook": "Mixed 2D-doodle-on-live-action clip ('Tiny rider, giant kitchen') with the full structured prompt (Subject / Style / ...) - 4,090 views, 63 bookmarks.",
+      "video_tip": "Post a short hybrid-style clip and paste the full prompt in sections; structured prompts get saved.",
+      "media": "video",
+      "followers_count": 11047,
+      "likes": 106,
+      "reposts": 6,
+      "bookmarks": 63,
+      "replies": 16,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Same prompt, two models"
+      }
+    },
+    {
+      "id": "2130061921173074111",
+      "name": "Mrs D",
+      "display_name": "Mrs D",
+      "handle": "@Denosko1",
+      "views": 3580,
+      "views_label": "3,580",
+      "url": "https://x.com/Denosko1/status/2130061921173074111",
+      "created_at": "2026-12-07T22:08:31.000Z",
+      "posted_at": "2026-12-07T22:08:31.000Z",
+      "text": "The first fully AI movie just hit theaters. “Gods Don’t Give Gifts” is a dark sci-fi that critiques AI and technology while every single visual was made by AI. \n\nRoughly 30 people worked on it. Voices and music stayed human. \n\nThe Academy already said it doesn’t qualify for the animation Oscar because animation has to be a human craft.\n\nI use AI tools to make images and videos so I see the upside. At the same time a full feature built this way that warns us about the very tech used to create it feels like a preview of where things are headed. \n\nWho ends up writing the stories once the machines can do most of the work?\n\nCurious what you all make of this. \n\nAre we watching the start of something useful or the slow handoff of creative control?",
+      "original_en": "The first fully AI movie just hit theaters. “Gods Don’t Give Gifts” is a dark sci-fi that critiques AI and technology while every single visual was made by AI. \n\nRoughly 30 people worked on it. Voices and music stayed human. \n\nThe Academy already said it doesn’t qualify for the animation Oscar because animation has to be a human craft.\n\nI use AI tools to make images and videos so I see the upside. At the same time a full feature built this way that warns us about the very tech used to create it feels like a preview of where things are headed. \n\nWho ends up writing the stories once the machines can do most of the work?\n\nCurious what you all make of this. \n\nAre we watching the start of something useful or the slow handoff of creative control?",
+      "lang": "en",
+      "hook": "Context post on Gods Don't Give Gifts: about 30 people, human voices and music, Academy says it can't qualify for the animation Oscar - 3,580 views.",
+      "video_tip": "If you share a take on AI film, attach 10s of your own work that shows the human part (voice, edit, music).",
+      "media": "photo",
+      "followers_count": 51587,
+      "likes": 8,
+      "reposts": 3,
+      "bookmarks": 4,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130124554802741747",
+      "name": "Alex Utopia",
+      "display_name": "Alex Utopia",
+      "handle": "@alexutopia",
+      "views": 3482,
+      "views_label": "3,482",
+      "url": "https://x.com/alexutopia/status/2130124554802741747",
+      "created_at": "2026-12-08T02:17:24.000Z",
+      "posted_at": "2026-12-08T02:17:24.000Z",
+      "text": "Grok imagine vs. HappyWan\n\nI ran the exact same prompt through\nGrok imagine for comparison.\n\nGrok was faster and more accurate,\ngenerating this in under a minute. https://t.co/kse9IhNUlt https://t.co/Q6IXehyHIS",
+      "original_en": "Grok imagine vs. HappyWan\n\nI ran the exact same prompt through\nGrok imagine for comparison.\n\nGrok was faster and more accurate,\ngenerating this in under a minute. https://t.co/kse9IhNUlt https://t.co/Q6IXehyHIS",
+      "lang": "en",
+      "hook": "'Grok imagine vs. HappyWan' same-prompt test, Grok faster and more accurate in under a minute - 3,482 views.",
+      "video_tip": "Do a same-prompt A/B of two models as a 2-up split and state one concrete winner metric (speed or accuracy).",
+      "media": "video",
+      "followers_count": 20206,
+      "likes": 86,
+      "reposts": 5,
+      "bookmarks": 10,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Same prompt, two models"
+      }
+    },
+    {
+      "id": "2130135685185339509",
+      "name": "Alex Ibragimov",
+      "display_name": "Alex Ibragimov",
+      "handle": "@alexwtlf",
+      "views": 2677,
+      "views_label": "2,677",
+      "url": "https://x.com/alexwtlf/status/2130135685185339509",
+      "created_at": "2026-12-08T03:01:38.000Z",
+      "posted_at": "2026-12-08T03:01:38.000Z",
+      "text": "This AI short film got 24M views.\n\nI wrote down the whole method: character sheets, location stills, the 14 blocks of the prompt, and everything that broke on the way. https://t.co/6ebHkwmPMc",
+      "original_en": "This AI short film got 24M views.\n\nI wrote down the whole method: character sheets, location stills, the 14 blocks of the prompt, and everything that broke on the way. https://t.co/6ebHkwmPMc",
+      "lang": "en",
+      "hook": "Method write-up: 'This AI short film got 24M views' - character sheets, location stills, 14 prompt blocks, what broke - 2,677 views, 41 bookmarks (high save rate).",
+      "video_tip": "Turn your own workflow (character turnaround sheets, location stills) into a 20s process montage ending on the final shot.",
+      "media": "text",
+      "followers_count": 3690,
+      "likes": 24,
+      "reposts": 0,
+      "bookmarks": 41,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2129914350584451286",
+      "name": "IPO Newsroom",
+      "display_name": "IPO Newsroom",
+      "handle": "@IPONewsroom_",
+      "views": 2560,
+      "views_label": "2,560",
+      "url": "https://x.com/IPONewsroom_/status/2129914350584451286",
+      "created_at": "2026-12-07T12:22:07.000Z",
+      "posted_at": "2026-12-07T12:22:07.000Z",
+      "text": "AI video startup Higgsfield is preparing to close new funding at a valuation of about $15 billion, according to Bloomberg, citing people familiar with the matter.\n\nThat would almost triple the company's valuation in four months. Higgsfield makes AI tools that let creators generate video.",
+      "original_en": "AI video startup Higgsfield is preparing to close new funding at a valuation of about $15 billion, according to Bloomberg, citing people familiar with the matter.\n\nThat would almost triple the company's valuation in four months. Higgsfield makes AI tools that let creators generate video.",
+      "lang": "en",
+      "hook": "News: Higgsfield reportedly raising at about a $15B valuation (Bloomberg) - 2,560 views. Industry-money news for the AI video niche.",
+      "video_tip": "Pair industry news with your own 10s clip made on that platform plus one line of honest take.",
+      "media": "photo",
+      "followers_count": 31943,
+      "likes": 10,
+      "reposts": 2,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": "Big-scale battle beats"
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Outsider lane (6.12-8.12): Gods Don't Give Gifts release-week halo (SF queues, Forbes review), a coordinated HappyWan-on-CapCut launch wave (many paid partnerships, high views, few saves), Seedance 2.5 / HappyWan hype clips, Nano Banana 3 leak posts, Grok Imagine market-share stat. Led by @fableshowrunner 175,821, @fableshowrunner 133,441, @codeMdSanto 89,366, @0x_zyven 81,777, @JoanCaltin 80,698",
+  "patterns": [
+    "Watchlist on 7.12 (Monday): 5 hits, all 5 stars - Gossip_Goblin 3 ('The Abominable Claudette' 130,762; quote of a TV interview 19,552; Forbes review pointer 10,529), LudovicCreator 1 (Dreamina-partner quote reviewing GDGG Trailer 2, 106,547 but low engagement) and ojiji2025 1 ('Mechas rule the battlefield 💥' 13,276)",
+    "No hits: ChrisGwinnLA best 1,538 (HappyWan recreation of his Giallo scene), andresvandal best 798 (HappyWan tests), pixelbouncer best 183, billywoodward no posts",
+    "Bogdan: 9 originals, best 756 ('Walking through Hell… Chais Space Marines of Khorne!'), 3,092 total",
+    "Release-week halo: everything around Gods Don't Give Gifts (queues in SF, Forbes review, interviews) keeps topping both lanes",
+    "Launch wave: HappyWan arrived on CapCut and Higgsfield on 7.12; dozens of near-identical, many paid-partnership posts (45s, 70 references, 'Day 0 access') with high views and very low saves",
+    "Caption pattern: minimal title or 3-5 word caption on a strong clip ('The Abominable Claudette', 'Mechas rule the battlefield') beats long copy on the watchlist",
+    "Model-hype template ('This AI Animation is ... 🔥 / <model>') jumped from Seedance 2.5 to HappyWan within a day; the emotional variant earns the most bookmarks",
+    "Leak watch: Nano Banana 3 routing on LMArena / Vertex quota registry, first side-by-sides vs GPT Image 2.6",
+    "Keywords: Gods Don't Give Gifts, HappyWan, CapCut, Seedance 2.5, Nano Banana 3, Grok Imagine, Higgsfield, Forbes, references, 45 seconds, AI animation, mecha"
+  ],
+  "no_hits": [
+    {
+      "handle": "@pixelbouncer",
+      "reason": "3 original posts on 2026-12-07; none reached 5,000 views (best 183).",
+      "max_views": 183
+    },
+    {
+      "handle": "@andresvandal",
+      "reason": "3 original posts on 2026-12-07; none reached 5,000 views (best 798).",
+      "max_views": 798
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "reason": "1 original posts on 2026-12-07; none reached 5,000 views (best 1,538).",
+      "max_views": 1538
+    },
+    {
+      "handle": "@billywoodward",
+      "reason": "No posts at all on 2026-12-07.",
+      "max_views": 0
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "views": 130762,
+      "total_views": 160843,
+      "hit": true,
+      "posts": 3,
+      "best_url": "https://x.com/Gossip_Goblin/status/2129995444872761789"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "views": 106547,
+      "total_views": 114049,
+      "hit": true,
+      "posts": 6,
+      "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+    },
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "views": 13276,
+      "total_views": 19174,
+      "hit": true,
+      "posts": 4,
+      "best_url": "https://x.com/ojiji2025/status/2129935247823552578"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "views": 1538,
+      "total_views": 1538,
+      "hit": false,
+      "posts": 1,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2130078329760080047"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "views": 798,
+      "total_views": 2324,
+      "hit": false,
+      "posts": 3,
+      "best_url": "https://x.com/andresvandal/status/2130036801310241005"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "views": 183,
+      "total_views": 462,
+      "hit": false,
+      "posts": 3,
+      "best_url": "https://x.com/pixelbouncer/status/2129931370348589182"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "views": 0,
+      "total_views": 0,
+      "hit": false,
+      "posts": 0,
+      "best_url": null
+    }
+  ],
+  "you_rank": {
+    "best_views": 756,
+    "total_views": 3092,
+    "best_url": "https://x.com/SMKP_Films/status/2129998187754573940",
+    "posts": 9,
+    "vs_5k": "pending",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 6,
+    "total_accounts": 8
+  },
+  "narrative_synthesis": "The outsider lane over 6.12-8.12 had two stories. First, the Gods Don't Give Gifts release-week halo: Showrunner Simulation's photos of lines around the block in San Francisco hit 175,821 views and its Forbes early-review pointer 133,441 (121 bookmarks), while context posts noted roughly 30 people worked on it with human voices and music. Second, a HappyWan launch wave: Alibaba's model landed on CapCut and Higgsfield, and dozens of near-identical, often paid-partnership posts (45-second generations, up to 70 references, 'Day 0 access') pulled 20,000-90,000 views each with almost no bookmarks - reach bought, not earned. Organic signals were smaller but stickier: the 'This AI Animation is Pure Art / Seedance 2.5' clip reached 36,794 with 431 bookmarks, and the same hype template moved to 'Higgsfield HappyWan' the next day (10,422, 175 bookmarks). Nano Banana 3 leak posts (LMArena routing, Vertex quota registry) and a Grok Imagine market-share stat (#1 on Vercel's gateway, 16.1% on Dec 7) countered last week's shutdown worries; a Grok-vs-HappyWan same-prompt test favoured Grok on speed. Higgsfield was reported raising at about a $15B valuation. On the watchlist, Gossip_Goblin owned the day again with three stars: 'The Abominable Claudette' (130,762, 479 bookmarks), a wry quote of a TV interview (19,552) and the Forbes review pointer (10,529). LudovicCreator's Dreamina-partner trailer review got 106,547 views but only 300 likes, and ojiji2025's 'Mechas rule the battlefield 💥' added a fifth star (13,276, 108 bookmarks). For Bogdan (best 756 on 'Walking through Hell… Chais Space Marines of Khorne!', 3,092 total over 9 originals): a short, title-only Warhammer or mecha-scale video clip is the format the day rewarded, and a same-prompt Seedance vs HappyWan test would ride the launch wave with something original.",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-07",
+    "tracking_start": "2026-11-04",
+    "days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 1–Dec 7",
+      "range": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 17,
+          "days": 7,
+          "views": 817023,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 3,
+          "days": 3,
+          "views": 124432,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 1,
+          "days": 1,
+          "views": 13979,
+          "best": 13979,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 1,
+          "days": 1,
+          "views": 13276,
+          "best": 13276,
+          "best_url": "https://x.com/ojiji2025/status/2129935247823552578"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-07"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 17,
+          "days": 7,
+          "views": 817023,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 3,
+          "days": 3,
+          "views": 124432,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 1,
+          "days": 1,
+          "views": 13979,
+          "best": 13979,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2128400894995960148"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 1,
+          "days": 1,
+          "views": 13276,
+          "best": 13276,
+          "best_url": "https://x.com/ojiji2025/status/2129935247823552578"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2129668284660506929",
+      "handle": "@fableshowrunner",
+      "views": 175821,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2130056508612526544",
+      "handle": "@fableshowrunner",
+      "views": 133441,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2129995444872761789",
+      "handle": "@Gossip_Goblin",
+      "views": 130762,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 4,
+      "id": "2129910682590052511",
+      "handle": "@LudovicCreator",
+      "views": 106547,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 5,
+      "id": "2130002745193386179",
+      "handle": "@codeMdSanto",
+      "views": 89366,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2130156256228978943",
+      "handle": "@0x_zyven",
+      "views": 81777,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2129979968478421162",
+      "handle": "@JoanCaltin",
+      "views": 80698,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2129845631212753189",
+      "handle": "@PixVerse",
+      "views": 63080,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2129608459419304267",
+      "handle": "@BGKuaci",
+      "views": 41557,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2129974316884267278",
+      "handle": "@Emma_Sterling12",
+      "views": 40500,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-07",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "AI video",
+        "rank": 1,
+        "score": 159.7,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "model",
+        "rank": 2,
+        "score": 91.5,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "HappyWan",
+        "rank": 3,
+        "score": 84.7,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 4,
+        "score": 78.1,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Gods",
+        "rank": 5,
+        "score": 76.5,
+        "posts": 5,
+        "authors": 4
+      },
+      {
+        "keyword": "Gifts",
+        "rank": 6,
+        "score": 76.5,
+        "posts": 5,
+        "authors": 4
+      },
+      {
+        "keyword": "GPT Image 2.6",
+        "rank": 7,
+        "score": 62.6,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Nano Banana 3",
+        "rank": 8,
+        "score": 55.2,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Animation",
+        "rank": 9,
+        "score": 52.5,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "CapCut CapCutDidThat CapCutHappyWan",
+        "rank": 10,
+        "score": 49.2,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "CapCutDidThat CapCutHappyWan CapCutGPTPlugin",
+        "rank": 11,
+        "score": 49.2,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Veo",
+        "rank": 12,
+        "score": 47.1,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "video generation",
+        "rank": 13,
+        "score": 47.1,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Video Studio",
+        "rank": 14,
+        "score": 40.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Video Editor",
+        "rank": 15,
+        "score": 40.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "CapCut Web",
+        "rank": 16,
+        "score": 40.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Omni Agent",
+        "rank": 17,
+        "score": 40.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Gossip Goblin",
+        "rank": 18,
+        "score": 33.8,
+        "posts": 3,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling",
+        "rank": 19,
+        "score": 31.4,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "PixVerse",
+        "rank": 20,
+        "score": 31.1,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.5 Google",
+        "rank": 21,
+        "score": 26.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "2.5 Google Veo",
+        "rank": 22,
+        "score": 26.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Google Veo 3.1",
+        "rank": 23,
+        "score": 26.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "video model",
+        "rank": 24,
+        "score": 26.3,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "CapCut's editing tools",
+        "rank": 25,
+        "score": 25.7,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Cinematic AI video",
+        "rank": 26,
+        "score": 24.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI Animation",
+        "rank": 27,
+        "score": 24.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video generation",
+        "rank": 28,
+        "score": 24.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "CapCut plugin",
+        "rank": 29,
+        "score": 21.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "ChatGPT Desktop",
+        "rank": 30,
+        "score": 21.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "CapCut PC",
+        "rank": 31,
+        "score": 21.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Wan",
+        "rank": 32,
+        "score": 20.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Forbes",
+        "rank": 33,
+        "score": 20.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "English",
+        "rank": 34,
+        "score": 16.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Higgsfield",
+        "rank": 35,
+        "score": 16.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI tools",
+        "rank": 36,
+        "score": 15.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "video generated",
+        "rank": 37,
+        "score": 15.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "gemini-nano-banana-2.1",
+        "rank": 38,
+        "score": 14.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Sora",
+        "rank": 39,
+        "score": 13.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Gemini",
+        "rank": 40,
+        "score": 13.8,
+        "posts": 2,
+        "authors": 2
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-07",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-08T10:38:23-05:00",
+      "label24": "07.12 10:38 - 08.12 10:38 UTC",
+      "label48": "06.12 10:38 - 08.12 10:38 UTC"
+    },
+    "corpus": {
+      "posts": 20,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 5,
+        "outsider": 15,
+        "24h": 0,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 7/10 (70%) matched trends · trend 7, visual 3",
+      "headline": "15 of 25 board hits (60%) matched 24-48 h trends. Median views: trend 36.8K vs non-trend 8.7K (mean 56.2K vs 28.5K). Watchlist: 2/5 on trend. 13 hits with video, median 40.5K vs 15.0K without.",
+      "takeaway": "Ship one title-only video a day (Khorne or a mecha-scale beat), and add a same-prompt Seedance vs Grok Imagine test to ride the model wave with original footage.",
+      "stats": {
+        "all": {
+          "n": 25,
+          "trend_n": 15,
+          "trend_pct": 60,
+          "avg_trend": 56225,
+          "avg_other": 28462,
+          "median_trend": 36794,
+          "median_other": 8683,
+          "verdicts": {
+            "trend": 15,
+            "visual": 8,
+            "author/audience": 1,
+            "coincidence/other": 1
+          }
+        },
+        "watchlist": {
+          "n": 5,
+          "trend_n": 2,
+          "trend_pct": 40,
+          "avg_trend": 58538,
+          "avg_other": 54530,
+          "median_trend": 58538,
+          "median_other": 19552,
+          "verdicts": {
+            "trend": 2,
+            "visual": 2,
+            "author/audience": 1,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 13,
+          "trend_pct": 65,
+          "avg_trend": 55869,
+          "avg_other": 17289,
+          "median_trend": 36794,
+          "median_other": 3580,
+          "verdicts": {
+            "trend": 13,
+            "visual": 6,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 7,
+          "trend_pct": 70,
+          "avg_trend": 101164,
+          "avg_other": 78466,
+          "median_trend": 89366,
+          "median_other": 63080,
+          "verdicts": {
+            "trend": 7,
+            "visual": 3,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 13,
+          "median_video": 40500,
+          "other_n": 12,
+          "median_other": 15040
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Big-scale battle beats",
+        "keywords": [
+          "AI video",
+          "anime"
+        ],
+        "posts_24h": 5,
+        "posts_48h": 6,
+        "views_24h": 312431,
+        "views_prev24h": 41557,
+        "views_48h": 353988,
+        "momentum": "up x5.13",
+        "heat_raw": 25.99,
+        "evidence": [
+          {
+            "handle": "@codeMdSanto",
+            "views": 89366,
+            "url": "https://x.com/codeMdSanto/status/2130002745193386179",
+            "hook": "Paid-partnership post for HappyWan on CapCut (face/outfit edits, 45s, references) - 89,366 views but 34 likes and 1 bookmark. Part of a coordinated launch wave.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@0x_zyven",
+            "views": 81777,
+            "url": "https://x.com/0x_zyven/status/2130156256228978943",
+            "hook": "Paid-partnership tool demo: 'PROMPT STUDIO' turns one idea into scene prompts, shots, character sheet, VO - 81,777 views, 375 likes, 2 bookmarks.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@JoanCaltin",
+            "views": 80698,
+            "url": "https://x.com/JoanCaltin/status/2129979968478421162",
+            "hook": "HappyWan on CapCut via a fan/autograph scene, emphasising natural emotional performances - 80,698 views, 39 bookmarks.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Same prompt, two models",
+        "keywords": [
+          "Seedance",
+          "Grok Imagine"
+        ],
+        "posts_24h": 4,
+        "posts_48h": 5,
+        "views_24h": 261122,
+        "views_prev24h": 36794,
+        "views_48h": 297916,
+        "momentum": "up x4.10",
+        "heat_raw": 21.02,
+        "evidence": [
+          {
+            "handle": "@codeMdSanto",
+            "views": 89366,
+            "url": "https://x.com/codeMdSanto/status/2130002745193386179",
+            "hook": "Paid-partnership post for HappyWan on CapCut (face/outfit edits, 45s, references) - 89,366 views but 34 likes and 1 bookmark. Part of a coordinated launch wave.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@0x_zyven",
+            "views": 81777,
+            "url": "https://x.com/0x_zyven/status/2130156256228978943",
+            "hook": "Paid-partnership tool demo: 'PROMPT STUDIO' turns one idea into scene prompts, shots, character sheet, VO - 81,777 views, 375 likes, 2 bookmarks.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@JoanCaltin",
+            "views": 80698,
+            "url": "https://x.com/JoanCaltin/status/2129979968478421162",
+            "hook": "HappyWan on CapCut via a fan/autograph scene, emphasising natural emotional performances - 80,698 views, 39 bookmarks.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 81
+      },
+      {
+        "name": "Title-only character clips",
+        "keywords": [
+          "AI animation"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 2,
+        "views_24h": 10422,
+        "views_prev24h": 36794,
+        "views_48h": 47216,
+        "momentum": "steady x0.88",
+        "heat_raw": 6.3,
+        "evidence": [
+          {
+            "handle": "@YaseenK7212",
+            "views": 36794,
+            "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+            "hook": "'This AI Animation is Pure Art / Emotional… / Seedance 2.5' - 36,794 views, 968 likes, 431 bookmarks: the emotional variant of the model-hype caption keeps winn",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@lexx_aura",
+            "views": 10422,
+            "url": "https://x.com/lexx_aura/status/2130046697887912094",
+            "hook": "'This AI Animation is absolutely amazing 🔥 / Higgsfield HappyWan' - 10,422 views, 175 bookmarks: the same hype template moved from Seedance to HappyWan in a day",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 24
+      },
+      {
+        "name": "Show the workflow",
+        "keywords": [
+          "Higgsfield"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 1,
+        "views_24h": 10422,
+        "views_prev24h": 0,
+        "views_48h": 10422,
+        "momentum": "new · 24 h only",
+        "heat_raw": 4.02,
+        "evidence": [
+          {
+            "handle": "@lexx_aura",
+            "views": 10422,
+            "url": "https://x.com/lexx_aura/status/2130046697887912094",
+            "hook": "'This AI Animation is absolutely amazing 🔥 / Higgsfield HappyWan' - 10,422 views, 175 bookmarks: the same hype template moved from Seedance to HappyWan in a day",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 15
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Seedance vs Grok Imagine, one 40K prompt",
+        "topic": "Same prompt, two models",
+        "keywords": [
+          "Seedance",
+          "Grok Imagine"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Labeled 2-up split: the same Warhammer prompt rendered in Seedance and Grok Imagine, render time on screen.",
+        "angle": "Seedance is #1 in the X keyword sample (227,320, up x39.19) and Grok Imagine #4 (28,381, up x2.99). A Grok-vs-HappyWan same-prompt test got 3,482 views.",
+        "hook_en": "Same 40K prompt, two models. Which one gets the armour right?",
+        "why": "Rides the two fastest-rising model keywords with original footage.",
+        "x_keywords": [
+          "Seedance",
+          "Grok Imagine"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Turnaround sheet to shot, in 20s",
+        "topic": "Show the workflow",
+        "keywords": [
+          "ComfyUI",
+          "AI filmmaking"
+        ],
+        "format": "screencast",
+        "visual_type": "screencast",
+        "visual": "20s screen-capture montage: character turnaround sheet, location still, prompt blocks, final shot.",
+        "angle": "ComfyUI is #2 (43,052, up x3.03) in the X keyword sample. A '24M views' method write-up drew 41 bookmarks on 2,677 views - a high save rate. Shows the AI filmmaking craft behind the shot.",
+        "hook_en": "How one Warhammer shot gets made - from turnaround sheet to final frame.",
+        "why": "Workflow posts earn bookmarks, and Bogdan already builds turnaround sheets.",
+        "x_keywords": [
+          "ComfyUI",
+          "AI filmmaking"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Khorne, title only",
+        "topic": "Title-only character clips",
+        "keywords": [
+          "AI animation",
+          "image to video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Animate the 'Walking through Hell' Khorne still into a 15-25s slow push-in with image to video; caption is just the unit name.",
+        "angle": "Gossip_Goblin's three-word 'The Abominable Claudette' clip hit 130,762 views. AI animation is #3 (42,216) in the X keyword sample. Bogdan's best D post was the Khorne still (756). Built with image to video from the existing still.",
+        "hook_en": "Space Marines of Khorne.",
+        "why": "Moves Bogdan's best-performing subject from still to video with the minimal caption the day rewarded.",
+        "x_keywords": [
+          "AI animation",
+          "image to video"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "1970s sci-fi, now moving",
+        "topic": "Title-only character clips",
+        "keywords": [
+          "image to video",
+          "Runway"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Animate 'The Explorers, 1970s sci-fi' still for 6-8s with image to video, add film grain and one synth note.",
+        "angle": "image to video is #7 (16,157, up x2.27) and Runway #5 (18,505, up x2.39) in the X keyword sample. 'The Explorers' got 378 views as a still.",
+        "hook_en": "The Explorers, 1970s sci-fi - now it moves.",
+        "why": "Turns the still series into video, the format behind most top posts.",
+        "x_keywords": [
+          "image to video",
+          "Runway"
+        ],
+        "x_rank": 5,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Screening-night proof for your own short",
+        "topic": "short film",
+        "keywords": [
+          "AI filmmaking",
+          "short film"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "6-10s phone pan of a client or crew screening of a BigBot short, cut to one hero frame; caption with place only.",
+        "angle": "'Lines around the block' photos for Gods Don't Give Gifts hit 175,821 and the Forbes review pointer 133,441. AI filmmaking is #8 (15,130) in the X keyword sample. Works for any finished short film release.",
+        "hook_en": "First screening in Toronto. Full room.",
+        "why": "Social proof beat feature claims across both lanes on D. Only post it if the screening happened.",
+        "x_keywords": [
+          "AI filmmaking",
+          "short film"
+        ],
+        "x_rank": 8,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Mecha-scale battle beat",
+        "topic": "Big-scale battle beats",
+        "keywords": [
+          "AI video",
+          "anime"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "10-20s Titan or Dreadnought battle beat: wide, ground-level hero angle, impact. Under five words of caption.",
+        "angle": "ojiji2025's 'Mechas rule the battlefield 💥' got 13,276 views and 108 bookmarks. AI video is #9 (11,819) in the X keyword sample. Mecha and anime-style scale reads instantly.",
+        "hook_en": "Titans don't retreat 💥",
+        "why": "Spectacle plus a tiny caption was the watchlist's other star format.",
+        "x_keywords": [
+          "AI video",
+          "anime"
+        ],
+        "x_rank": 9,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Bought reach vs earned saves: what the HappyWan launch wave shows",
+        "thesis": "Dozens of near-identical partner posts got 20,000-90,000 views with almost no bookmarks, while small organic clips earned hundreds of saves.",
+        "outline": [
+          "The launch wave: 45 seconds, 70 references, Day 0 access",
+          "Views vs bookmarks: 89,366 views and 1 bookmark vs 36,794 views and 431",
+          "Why the hype-caption template keeps working",
+          "What a studio should post instead: an honest same-prompt test"
+        ],
+        "keywords": [
+          "Seedance",
+          "Higgsfield",
+          "AI video"
+        ],
+        "visual": "Cover: split-screen frame of the same 40K shot from two models.",
+        "why": "The launch wave dominated the outsider lane on D.",
+        "x_keywords": [
+          "Seedance",
+          "Higgsfield",
+          "AI video"
+        ]
+      },
+      {
+        "title": "Three words and a clip: the minimal caption playbook",
+        "thesis": "The watchlist's biggest posts on D used captions of 3-5 words; the clip carried the post.",
+        "outline": [
+          "'The Abominable Claudette' - 130,762 views",
+          "'Mechas rule the battlefield 💥' - 13,276 views",
+          "When long copy helps (reviews, workflows) and when it hurts",
+          "Applying it to a Warhammer series"
+        ],
+        "keywords": [
+          "AI animation",
+          "short film"
+        ],
+        "visual": "Cover: a still from your own Khorne short with a three-word title card.",
+        "why": "4 of 5 watchlist stars on D were short-caption posts.",
+        "x_keywords": [
+          "AI animation",
+          "short film"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2129995444872761789",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 130762,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 129213,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129910682590052511",
+        "handle": "@LudovicCreator",
+        "lane": "watchlist",
+        "views": 106547,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts"
+        ],
+        "media": "text",
+        "followers": 38280,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130015561677521402",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 19552,
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 129213,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129935247823552578",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 13276,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 7660,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130093260576305462",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 10529,
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts",
+          "Forbes"
+        ],
+        "media": "image",
+        "followers": 129213,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129668284660506929",
+        "handle": "@fableshowrunner",
+        "lane": "outsider",
+        "views": 175821,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts"
+        ],
+        "media": "image",
+        "followers": 35285,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130056508612526544",
+        "handle": "@fableshowrunner",
+        "lane": "outsider",
+        "views": 133441,
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Gods",
+          "Gifts",
+          "Forbes"
+        ],
+        "media": "image",
+        "followers": 35285,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130002745193386179",
+        "handle": "@codeMdSanto",
+        "lane": "outsider",
+        "views": 89366,
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "Seedance 2.5",
+          "GPT Image 2.6",
+          "Veo",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent"
+        ],
+        "media": "video",
+        "followers": 34172,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130156256228978943",
+        "handle": "@0x_zyven",
+        "lane": "outsider",
+        "views": 81777,
+        "trend_match": 65,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "Veo",
+          "Kling",
+          "English"
+        ],
+        "media": "video",
+        "followers": 5892,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129979968478421162",
+        "handle": "@JoanCaltin",
+        "lane": "outsider",
+        "views": 80698,
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "Seedance 2.5",
+          "GPT Image 2.6",
+          "Veo",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent"
+        ],
+        "media": "video",
+        "followers": 92595,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129845631212753189",
+        "handle": "@PixVerse",
+        "lane": "outsider",
+        "views": 63080,
+        "trend_match": 46,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video generation",
+          "PixVerse",
+          "Wan"
+        ],
+        "media": "video",
+        "followers": 32678,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129608459419304267",
+        "handle": "@BGKuaci",
+        "lane": "outsider",
+        "views": 41557,
+        "trend_match": 43,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI video",
+          "Cinematic AI video"
+        ],
+        "media": "video",
+        "followers": 13711,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129974316884267278",
+        "handle": "@Emma_Sterling12",
+        "lane": "outsider",
+        "views": 40500,
+        "trend_match": 91,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "video generation",
+          "Video Studio",
+          "Video Editor",
+          "CapCut Web",
+          "Omni Agent",
+          "CapCut's editing tools",
+          "Cinematic AI video",
+          "AI video generation",
+          "CapCut PC"
+        ],
+        "media": "video",
+        "followers": 38212,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129676759692190071",
+        "handle": "@YaseenK7212",
+        "lane": "outsider",
+        "views": 36794,
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "Animation",
+          "AI Animation"
+        ],
+        "media": "video",
+        "followers": 50408,
+        "topic": "Same prompt, two models",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130201941829689541",
+        "handle": "@TimJayas",
+        "lane": "outsider",
+        "views": 20518,
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "GPT Image 2.6",
+          "Nano Banana 3",
+          "gemini-nano-banana-2.1",
+          "Gemini"
+        ],
+        "media": "image",
+        "followers": 5926,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130072644246462506",
+        "handle": "@lyraxana",
+        "lane": "outsider",
+        "views": 20217,
+        "trend_match": 50,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "gemini-nano-banana-2.1",
+          "Gemini"
+        ],
+        "media": "image",
+        "followers": 20813,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130257967614419251",
+        "handle": "@manishkumar_dev",
+        "lane": "outsider",
+        "views": 20090,
+        "trend_match": 85,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "model",
+          "HappyWan",
+          "video generation",
+          "video model",
+          "AI video generation"
+        ],
+        "media": "video",
+        "followers": 52718,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130046697887912094",
+        "handle": "@lexx_aura",
+        "lane": "outsider",
+        "views": 10422,
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Animation",
+          "AI Animation"
+        ],
+        "media": "video",
+        "followers": 27925,
+        "topic": "Title-only character clips",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130208973458665604",
+        "handle": "@XFreeze",
+        "lane": "outsider",
+        "views": 9281,
+        "trend_match": 60,
+        "verdict": "trend",
+        "matched_keywords": [
+          "model",
+          "video generation",
+          "video model"
+        ],
+        "media": "image",
+        "followers": 307041,
+        "topic": "Same prompt, two models",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130147305441403095",
+        "handle": "@StatsWire",
+        "lane": "outsider",
+        "views": 7368,
+        "trend_match": 63,
+        "verdict": "trend",
+        "matched_keywords": [
+          "model",
+          "Nano Banana 3",
+          "Gemini"
+        ],
+        "media": "image",
+        "followers": 4546,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129955418772578621",
+        "handle": "@harboriis",
+        "lane": "outsider",
+        "views": 4090,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 11047,
+        "topic": "Same prompt, two models",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130061921173074111",
+        "handle": "@Denosko1",
+        "lane": "outsider",
+        "views": 3580,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 51587,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130124554802741747",
+        "handle": "@alexutopia",
+        "lane": "outsider",
+        "views": 3482,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 20206,
+        "topic": "Same prompt, two models",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130135685185339509",
+        "handle": "@alexwtlf",
+        "lane": "outsider",
+        "views": 2677,
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 3690,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2129914350584451286",
+        "handle": "@IPONewsroom_",
+        "lane": "outsider",
+        "views": 2560,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 31943,
+        "topic": "Big-scale battle beats",
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-08T15:38:00+00:00",
+      "window_start": "2026-12-06T15:38:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 227320,
+            "median": 62,
+            "top": {
+              "views": 108771,
+              "url": "https://x.com/shedntcare_/status/2129985619762004308",
+              "handle": "@shedntcare_",
+              "text": "🚨 BREAKING: ByteDance is making two moves at once. → Word is a new Seedance version and SeedWorld, its world model, are "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5801,
+            "median": 64,
+            "top": {
+              "views": 2489,
+              "url": "https://x.com/mikefutia/status/2129713159925559560",
+              "handle": "@mikefutia",
+              "text": "Seedance 2.5 yapper ads are so freaking good 🤯 full 9-minute walkthrough inside ScaleBot's AI Video Lab 👇 → pick your AI"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 233121,
+            "top": {
+              "views": 108771,
+              "url": "https://x.com/shedntcare_/status/2129985619762004308",
+              "handle": "@shedntcare_",
+              "text": "🚨 BREAKING: ByteDance is making two moves at once. → Word is a new Seedance version and SeedWorld, its world model, are "
+            }
+          },
+          "change": 39.19,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.48,
+          "rank": 1
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 43052,
+            "median": 85,
+            "top": {
+              "views": 35248,
+              "url": "https://x.com/TheZexax/status/2129986992301809932",
+              "handle": "@TheZexax",
+              "text": "Midnight -EP.2 NSFW 🔞🔞🔞🔞 #MiniMaxH3 #ComfyUI #AIVideo #18Plus #H3 #NSFW https://t.co/ka4AD3I0sb"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 14190,
+            "median": 169,
+            "top": {
+              "views": 3455,
+              "url": "https://x.com/dextune/status/2129946535177707792",
+              "handle": "@dextune",
+              "text": "ComfyUI-Steppe Upscale images and video without another base model sampling pass Steppe supports 2×/4× upscaling in Wan "
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 57242,
+            "top": {
+              "views": 35248,
+              "url": "https://x.com/TheZexax/status/2129986992301809932",
+              "handle": "@TheZexax",
+              "text": "Midnight -EP.2 NSFW 🔞🔞🔞🔞 #MiniMaxH3 #ComfyUI #AIVideo #18Plus #H3 #NSFW https://t.co/ka4AD3I0sb"
+            }
+          },
+          "change": 3.03,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.82,
+          "rank": 2
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 42216,
+            "median": 69,
+            "top": {
+              "views": 20350,
+              "url": "https://x.com/xEmiliayy/status/2130036114887258620",
+              "handle": "@xEmiliayy",
+              "text": "This is truly next level AI animation. Seedance 2.5 https://t.co/v9bNmVvc3g"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 45293,
+            "median": 68,
+            "top": {
+              "views": 36796,
+              "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+              "handle": "@YaseenK7212",
+              "text": "This AI Animation is Pure Art Emotional… Seedance 2.5 https://t.co/GviPp5ivez"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 87509,
+            "top": {
+              "views": 36796,
+              "url": "https://x.com/YaseenK7212/status/2129676759692190071",
+              "handle": "@YaseenK7212",
+              "text": "This AI Animation is Pure Art Emotional… Seedance 2.5 https://t.co/GviPp5ivez"
+            }
+          },
+          "change": 0.93,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.48,
+          "rank": 3
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 28381,
+            "median": 115,
+            "top": {
+              "views": 9296,
+              "url": "https://x.com/XFreeze/status/2130208973458665604",
+              "handle": "@XFreeze",
+              "text": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos ge"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 9507,
+            "median": 26,
+            "top": {
+              "views": 4116,
+              "url": "https://x.com/STFUnion/status/2129932222597661108",
+              "handle": "@STFUnion",
+              "text": "Grok Imagine has so much potential, it's hard to believe this was from the same Grok Imagine I was using a few weeks ago"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 37888,
+            "top": {
+              "views": 9296,
+              "url": "https://x.com/XFreeze/status/2130208973458665604",
+              "handle": "@XFreeze",
+              "text": "Grok Imagine is still the #1 most-used video generation model on Vercel’s SI Gateway, with nearly 1 in every 5 videos ge"
+            }
+          },
+          "change": 2.99,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.33,
+          "rank": 4
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 18505,
+            "median": 38,
+            "top": {
+              "views": 11574,
+              "url": "https://x.com/aeg_wam/status/2130061315414913502",
+              "handle": "@aeg_wam",
+              "text": "𝘼ぇ! 𝙜𝙧𝙤𝙪𝙥 𝙇𝙄𝙑𝙀 𝙏𝙊𝙐𝙍 𝟮𝟬𝟮𝟲 𝙍𝙪𝙣𝙬𝙖𝙮 ⠀⠀⠀⠀╲⠀⠀ ⠀⠀⠀⠀⠀⠀⠀𖤐⠀⠀⠀⠀⠀⠀ ╲ ╲⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𖤐⋆. ⠀⠀𖤐꙳⋆⠀⠀⠀⠀╲ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𖤐. #AぇRunway https://t"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7756,
+            "median": 54,
+            "top": {
+              "views": 2025,
+              "url": "https://x.com/rineethrebel/status/2129683506192409022",
+              "handle": "@rineethrebel",
+              "text": "Barbara Palvin on the runway for 2018 Victoria's Secret Fashion Show - Runway, Pier 94, New York, NY November 8, 2018. P"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 26261,
+            "top": {
+              "views": 11574,
+              "url": "https://x.com/aeg_wam/status/2130061315414913502",
+              "handle": "@aeg_wam",
+              "text": "𝘼ぇ! 𝙜𝙧𝙤𝙪𝙥 𝙇𝙄𝙑𝙀 𝙏𝙊𝙐𝙍 𝟮𝟬𝟮𝟲 𝙍𝙪𝙣𝙬𝙖𝙮 ⠀⠀⠀⠀╲⠀⠀ ⠀⠀⠀⠀⠀⠀⠀𖤐⠀⠀⠀⠀⠀⠀ ╲ ╲⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𖤐⋆. ⠀⠀𖤐꙳⋆⠀⠀⠀⠀╲ ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀𖤐. #AぇRunway https://t"
+            }
+          },
+          "change": 2.39,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.63,
+          "rank": 5
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 16814,
+            "median": 288,
+            "top": {
+              "views": 5204,
+              "url": "https://x.com/maarcoofdezz/status/2129989125470384578",
+              "handle": "@maarcoofdezz",
+              "text": "I'M NOT OKAY AFTER THIS ONE 😭 a whole love story in 45 seconds. that's Higgsfield HappyWan the workflow: open the Higgsf"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 84021,
+            "median": 21,
+            "top": {
+              "views": 37540,
+              "url": "https://x.com/aitrackerbot/status/2129665787208036794",
+              "handle": "@aitrackerbot",
+              "text": "Update: Higgsfield just swapped Wan 4.0 for Happy Wan in their frontend — and scrubbed every Wan 4.0 reference out of Bl"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 100835,
+            "top": {
+              "views": 37540,
+              "url": "https://x.com/aitrackerbot/status/2129665787208036794",
+              "handle": "@aitrackerbot",
+              "text": "Update: Higgsfield just swapped Wan 4.0 for Happy Wan in their frontend — and scrubbed every Wan 4.0 reference out of Bl"
+            }
+          },
+          "change": 0.2,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 6
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 24,
+            "total": 16157,
+            "median": 15,
+            "top": {
+              "views": 14456,
+              "url": "https://x.com/ArtificialAnlys/status/2130195008649093617",
+              "handle": "@ArtificialAnlys",
+              "text": "HiDream-O1-Video-1.1 ranks #4 without audio (1131 Elo) and #9 with audio (1129 Elo) on our Image to Video leaderboards. "
+            }
+          },
+          "prev24": {
+            "n": 22,
+            "total": 7121,
+            "median": 26,
+            "top": {
+              "views": 5074,
+              "url": "https://x.com/dvorahfr/status/2129614583182643500",
+              "handle": "@dvorahfr",
+              "text": "Magnificent output from Grok’s image-to-video generation. Which style do you prefer with Grok Imagine? https://t.co/nTLw"
+            }
+          },
+          "w48": {
+            "n": 46,
+            "total": 23278,
+            "top": {
+              "views": 14456,
+              "url": "https://x.com/ArtificialAnlys/status/2130195008649093617",
+              "handle": "@ArtificialAnlys",
+              "text": "HiDream-O1-Video-1.1 ranks #4 without audio (1131 Elo) and #9 with audio (1129 Elo) on our Image to Video leaderboards. "
+            }
+          },
+          "change": 2.27,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.89,
+          "rank": 7
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 15130,
+            "median": 162,
+            "top": {
+              "views": 5959,
+              "url": "https://x.com/Itswsm105f/status/2129975770554773819",
+              "handle": "@Itswsm105f",
+              "text": "Longer AI video generations at half the price of Seedance 2.5? HappyWan might make experimenting with AI filmmaking a lo"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 16747,
+            "median": 143,
+            "top": {
+              "views": 4964,
+              "url": "https://x.com/DavidmComfort/status/2129951449115242711",
+              "handle": "@DavidmComfort",
+              "text": "A movie director doesn't act, light the set or run the camera. We still call it their film. AI filmmaking is movie direc"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 31877,
+            "top": {
+              "views": 5959,
+              "url": "https://x.com/Itswsm105f/status/2129975770554773819",
+              "handle": "@Itswsm105f",
+              "text": "Longer AI video generations at half the price of Seedance 2.5? HappyWan might make experimenting with AI filmmaking a lo"
+            }
+          },
+          "change": 0.9,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.39,
+          "rank": 8
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 11819,
+            "median": 88,
+            "top": {
+              "views": 7537,
+              "url": "https://x.com/ShamiWeb3/status/2130188148240187652",
+              "handle": "@ShamiWeb3",
+              "text": "A 30-second AI video for just $1.20? 👀 HappyWan is now on @YouArtStudio, starting at $0.04/s — 63% cheaper than Higgsfie"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15485,
+            "median": 44,
+            "top": {
+              "views": 12081,
+              "url": "https://x.com/Theweb3freak/status/2129885251249819715",
+              "handle": "@Theweb3freak",
+              "text": "AI video that looks designed, not generated. Most AI video feels generic, like it could belong to any brand. Arcade is a"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 27304,
+            "top": {
+              "views": 12081,
+              "url": "https://x.com/Theweb3freak/status/2129885251249819715",
+              "handle": "@Theweb3freak",
+              "text": "AI video that looks designed, not generated. Most AI video feels generic, like it could belong to any brand. Arcade is a"
+            }
+          },
+          "change": 0.76,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.64,
+          "rank": 9
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 10348,
+            "median": 143,
+            "top": {
+              "views": 5181,
+              "url": "https://x.com/seosonoona/status/2129975247256629631",
+              "handle": "@seosonoona",
+              "text": ":between moon, sora and gaku, who would you choose to be your travel buddy? sono: sora! (😂) cr.https://t.co/nSgRAAXAjW #"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 23688,
+            "median": 137,
+            "top": {
+              "views": 9279,
+              "url": "https://x.com/ArwenCuack/status/2129768241392431247",
+              "handle": "@ArwenCuack",
+              "text": "💗Kairi and Sora💗 I really wanted to draw Sora with Kairi! :'D #kingdomhearts #kingdomheartsfanart https://t.co/Du6dAEcdo"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 34036,
+            "top": {
+              "views": 9279,
+              "url": "https://x.com/ArwenCuack/status/2129768241392431247",
+              "handle": "@ArwenCuack",
+              "text": "💗Kairi and Sora💗 I really wanted to draw Sora with Kairi! :'D #kingdomhearts #kingdomheartsfanart https://t.co/Du6dAEcdo"
+            }
+          },
+          "change": 0.44,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.5,
+          "rank": 10
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 7687,
+            "median": 40,
+            "top": {
+              "views": 4625,
+              "url": "https://x.com/alexutopia/status/2130086582937960692",
+              "handle": "@alexutopia",
+              "text": "\"First time on Mars?\" Testing Alibaba's new HappyWan model. 1080p text-to-video with native audio. https://t.co/M72iqOHD"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 17122,
+            "median": 73,
+            "top": {
+              "views": 4613,
+              "url": "https://x.com/dvorahfr/status/2129877757186159098",
+              "handle": "@dvorahfr",
+              "text": "How to build a story using text-to-video and Grok bot : \"What begins as a peaceful journey toward the ISS turns into a g"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 24809,
+            "top": {
+              "views": 4625,
+              "url": "https://x.com/alexutopia/status/2130086582937960692",
+              "handle": "@alexutopia",
+              "text": "\"First time on Mars?\" Testing Alibaba's new HappyWan model. 1080p text-to-video with native audio. https://t.co/M72iqOHD"
+            }
+          },
+          "change": 0.45,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.6,
+          "rank": 11
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6574,
+            "median": 28,
+            "top": {
+              "views": 2413,
+              "url": "https://x.com/iamansh__/status/2130270752603816080",
+              "handle": "@iamansh__",
+              "text": "Worked in this short film at many roles... And glad to learn so much ! Watch THE FOLKLORE my first ever short film on Yo"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 73778,
+            "median": 122,
+            "top": {
+              "views": 62320,
+              "url": "https://x.com/Sheep_VALORANT/status/2129945479685275766",
+              "handle": "@Sheep_VALORANT",
+              "text": "[OFFICIAL] Riot Games 👊 announces a 24-minute short film developed in collaboration with Fortiche 🇫🇷, the animation stud"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 80352,
+            "top": {
+              "views": 62320,
+              "url": "https://x.com/Sheep_VALORANT/status/2129945479685275766",
+              "handle": "@Sheep_VALORANT",
+              "text": "[OFFICIAL] Riot Games 👊 announces a 24-minute short film developed in collaboration with Fortiche 🇫🇷, the animation stud"
+            }
+          },
+          "change": 0.09,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 12
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6439,
+            "median": 19,
+            "top": {
+              "views": 1910,
+              "url": "https://x.com/RichKleinAI/status/2130116897093865485",
+              "handle": "@RichKleinAI",
+              "text": "Veo 3.1 Fast and Quality are being sunset today! I still remember the feeling of using Veo 3 for the first time with nat"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 3368,
+            "median": 49,
+            "top": {
+              "views": 1442,
+              "url": "https://x.com/ClitheroeFC/status/2129622146934595809",
+              "handle": "@ClitheroeFC",
+              "text": "See the three goals from yesterday’s 3-0 victory against Newcastle Town! *our veo must enjoy holding onto rain drops, ap"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 9807,
+            "top": {
+              "views": 1910,
+              "url": "https://x.com/RichKleinAI/status/2130116897093865485",
+              "handle": "@RichKleinAI",
+              "text": "Veo 3.1 Fast and Quality are being sunset today! I still remember the feeling of using Veo 3 for the first time with nat"
+            }
+          },
+          "change": 1.91,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.3,
+          "rank": 13
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3721,
+            "median": 16,
+            "top": {
+              "views": 1667,
+              "url": "https://x.com/AZ8_official/status/2130235430498881761",
+              "handle": "@AZ8_official",
+              "text": "🎅 3 days left to register! Santa’s got something special in his bag this year. The AZ8 × Kling AI Short Film Challenge —"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 3095,
+            "median": 22,
+            "top": {
+              "views": 1178,
+              "url": "https://x.com/abs_crea8or/status/2129867898399146265",
+              "handle": "@abs_crea8or",
+              "text": "\"I'm in for the AZ8 × Kling Christmas Special Creating an original AI short film around 'The Unexpected Gift' — 30 secon"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 6816,
+            "top": {
+              "views": 1667,
+              "url": "https://x.com/AZ8_official/status/2130235430498881761",
+              "handle": "@AZ8_official",
+              "text": "🎅 3 days left to register! Santa’s got something special in his bag this year. The AZ8 × Kling AI Short Film Challenge —"
+            }
+          },
+          "change": 1.2,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.45,
+          "rank": 14
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3526,
+            "median": 43,
+            "top": {
+              "views": 1224,
+              "url": "https://x.com/jarretdevv/status/2130001095028031599",
+              "handle": "@jarretdevv",
+              "text": "2024 Bowman '55 Anime Ohtani SuperFractor 1/1, PSA 10: $637,450 at Goldin last night. Anime is a real chase now. I'd hol"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 12516,
+            "median": 71,
+            "top": {
+              "views": 5018,
+              "url": "https://x.com/Light_88_/status/2129655906967138768",
+              "handle": "@Light_88_",
+              "text": "Why is the Pokémon anime keeping its weekly TV slot during the upcoming hiatus? 🤔 An interesting analysis from Japan hig"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 16042,
+            "top": {
+              "views": 5018,
+              "url": "https://x.com/Light_88_/status/2129655906967138768",
+              "handle": "@Light_88_",
+              "text": "Why is the Pokémon anime keeping its weekly TV slot during the upcoming hiatus? 🤔 An interesting analysis from Japan hig"
+            }
+          },
+          "change": 0.28,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 15
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1745,
+            "median": 32,
+            "top": {
+              "views": 596,
+              "url": "https://x.com/ryanstellar/status/2130006365716508778",
+              "handle": "@ryanstellar",
+              "text": "What's going on with the Midjourney luxury scan tub spas?"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5810,
+            "median": 73,
+            "top": {
+              "views": 2374,
+              "url": "https://x.com/KnightWorlds/status/2129604351203143889",
+              "handle": "@KnightWorlds",
+              "text": "With the new 8.2 version of Midjourney, the structure of the hands is being severely damaged. I hope they will fix this "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 7555,
+            "top": {
+              "views": 2374,
+              "url": "https://x.com/KnightWorlds/status/2129604351203143889",
+              "handle": "@KnightWorlds",
+              "text": "With the new 8.2 version of Midjourney, the structure of the hands is being severely damaged. I hope they will fix this "
+            }
+          },
+          "change": 0.3,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
