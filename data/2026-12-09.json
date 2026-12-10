@@ -1,0 +1,3671 @@
+{
+  "title": "X Virality Score · 2026-12-09",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-09",
+  "updated": "2026-12-10T10:34:37-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-08",
+    "hits_count": 6,
+    "total_views": 177884,
+    "stars": 2,
+    "x_score": 78,
+    "top_hit": null
+  },
+  "hits": [
+    {
+      "id": "2130666185762963617",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "display_name": "Mark Lalonde (Digital Ascension Pictures)",
+      "handle": "@MarkLalonde68",
+      "views": 213270,
+      "views_label": "213,270",
+      "url": "https://x.com/MarkLalonde68/status/2130666185762963617",
+      "created_at": "2026-12-09T14:09:39.000Z",
+      "posted_at": "2026-12-09T14:09:39.000Z",
+      "highlight": true,
+      "text": "Here's my Batman short film (fan film) set in 1886 Edinburgh, Scotland.  \n\nI spent 14 work days on this film from conception to posting.  \n\nDedicated to the epic Frank Miller who passed away earlier this week. I owe him so much as a creative inspiration. https://t.co/eboGrdP1yQ",
+      "original_en": "Here's my Batman short film (fan film) set in 1886 Edinburgh, Scotland.  \n\nI spent 14 work days on this film from conception to posting.  \n\nDedicated to the epic Frank Miller who passed away earlier this week. I owe him so much as a creative inspiration. https://t.co/eboGrdP1yQ",
+      "lang": "en",
+      "media": "video 15:20",
+      "likes": 2147,
+      "reposts": 321,
+      "bookmarks": 1282,
+      "replies": 208,
+      "quotes": 52,
+      "followers_count": 2953,
+      "self_quote": false,
+      "hook": "A 15-minute Batman fan film set in 1886 Edinburgh, framed with the effort ('14 work days, conception to posting') and a tribute to Frank Miller, who died earlier this week - 213,270 views, 2,147 likes, 1,282 bookmarks from a 2,953-follower account. Timely tribute + a known IP in a fresh period setting + a stated labour cost made it a must-save.",
+      "video_tip": "When a creator or icon you love is in the news, finish a tribute short in your own style and say how long it took. Open on a period title card ('Edinburgh, 1886'-style) and a single iconic silhouette shot within 3 seconds.",
+      "board_rank": 1,
+      "draft_en": "Batman, Victorian edition: Edinburgh, Scotland, 1886.\n\nThis fan-made short took 14 work days from first idea to release, and it's a tribute to Frank Miller, who passed away this week. Watch the video and you can feel how much his work still drives creators.",
+      "draft_keywords": [
+        "Frank Miller",
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.049,
+        "word_overlap": 0.455,
+        "max_copied_run": 5
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Tribute short films"
+      }
+    },
+    {
+      "id": "2130826956660990237",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "display_name": "Christopher Gwinn | Grindhouse Glitch",
+      "handle": "@ChrisGwinnLA",
+      "views": 15138,
+      "views_label": "15,138",
+      "url": "https://x.com/ChrisGwinnLA/status/2130826956660990237",
+      "created_at": "2026-12-10T00:48:29.000Z",
+      "posted_at": "2026-12-10T00:48:29.000Z",
+      "highlight": true,
+      "text": "Testing out the new Midjourney v9 - here are some gritty 1970s cinematic stills. https://t.co/jJdW7yBYcz",
+      "original_en": "Testing out the new Midjourney v9 - here are some gritty 1970s cinematic stills. https://t.co/jJdW7yBYcz",
+      "lang": "en",
+      "media": "4 photos",
+      "likes": 198,
+      "reposts": 8,
+      "bookmarks": 62,
+      "replies": 24,
+      "quotes": 2,
+      "followers_count": 6536,
+      "self_quote": false,
+      "hook": "Day-one Midjourney v9 test: four gritty 1970s cinematic stills, one plain line of caption - 15,138 views, 198 likes, 62 bookmarks. Being first with a clear look (70s grain) on a brand-new model release pulls the curious.",
+      "video_tip": "On a model release day, post a tight 4-image set in one consistent era look (e.g. 70s grindhouse 40K), then animate the best still within 24 hours as a follow-up.",
+      "board_rank": 8,
+      "draft_en": "First look at Midjourney v9: grimy film stills that feel pulled straight out of a 1970s reel.",
+      "draft_keywords": [
+        "Midjourney v9"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.3,
+        "max_copied_run": 2
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Midjourney",
+          "Midjourney v9"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Still then motion"
+      }
+    },
+    {
+      "id": "2130781767904944187",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 11769,
+      "views_label": "11,769",
+      "url": "https://x.com/Gossip_Goblin/status/2130781767904944187",
+      "created_at": "2026-12-09T21:48:56.000Z",
+      "posted_at": "2026-12-09T21:48:56.000Z",
+      "highlight": true,
+      "text": "Watch this!! https://t.co/IC5HANdGBk",
+      "original_en": "Watch this!! https://t.co/IC5HANdGBk",
+      "lang": "en",
+      "media": "text",
+      "likes": 240,
+      "reposts": 14,
+      "bookmarks": 53,
+      "replies": 18,
+      "quotes": 1,
+      "followers_count": 129609,
+      "self_quote": false,
+      "hook": "Two-word quote ('Watch this!!') boosting another creator's cinéma vérité short 'Between Six to Seven' - 11,769 views, 53 bookmarks. A big account's plain enthusiasm works as a curator stamp.",
+      "video_tip": "Quote a peer's new short with one honest line and a 5-10s clip of your favourite moment in a reply-free standalone post.",
+      "board_rank": 9,
+      "draft_en": "This video deserves your next few minutes. Go watch it.",
+      "draft_keywords": [
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.25,
+        "max_copied_run": 1
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130790339740901516",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 10929,
+      "views_label": "10,929",
+      "url": "https://x.com/Gossip_Goblin/status/2130790339740901516",
+      "created_at": "2026-12-09T22:22:59.000Z",
+      "posted_at": "2026-12-09T22:22:59.000Z",
+      "highlight": true,
+      "text": "(You can’t see the screen, but it’s AI!) https://t.co/T53amt9Y1P",
+      "original_en": "(You can’t see the screen, but it’s AI!) https://t.co/T53amt9Y1P",
+      "lang": "en",
+      "media": "photo",
+      "likes": 488,
+      "reposts": 18,
+      "bookmarks": 14,
+      "replies": 28,
+      "quotes": 0,
+      "followers_count": 129609,
+      "self_quote": false,
+      "hook": "Behind-the-scenes photo with a joke caption ('You can't see the screen, but it's AI!') - 10,929 views, 488 likes. Humanising the AI-filmmaker life in a single candid image drives likes more than saves.",
+      "video_tip": "Post a candid 5-8s phone clip of your edit station or render queue with a self-aware one-liner; no prompt, no tutorial.",
+      "board_rank": 10,
+      "draft_en": "The screen is out of frame here, but trust me - what's on it came out of AI models.",
+      "draft_keywords": [
+        "AI models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.167,
+        "max_copied_run": 2
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130880912640614687",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "display_name": "Christopher Gwinn | Grindhouse Glitch",
+      "handle": "@ChrisGwinnLA",
+      "views": 10354,
+      "views_label": "10,354",
+      "url": "https://x.com/ChrisGwinnLA/status/2130880912640614687",
+      "created_at": "2026-12-10T04:22:54.000Z",
+      "posted_at": "2026-12-10T04:22:54.000Z",
+      "highlight": true,
+      "text": "Testing a Midjourney 9 image in motion with HappyWan. \nAI 70s Giallo clip, made on @VeniceAI https://t.co/knsytd3nsY https://t.co/qmw7H5JowD",
+      "original_en": "Testing a Midjourney 9 image in motion with HappyWan. \nAI 70s Giallo clip, made on @VeniceAI https://t.co/knsytd3nsY https://t.co/qmw7H5JowD",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 260,
+      "reposts": 20,
+      "bookmarks": 149,
+      "replies": 22,
+      "quotes": 1,
+      "followers_count": 6536,
+      "self_quote": true,
+      "hook": "Self-quote follow-up: the Midjourney 9 still from his own post animated with HappyWan into a 45s 70s giallo clip on VeniceAI - 10,354 views, 260 likes, 149 bookmarks. Still-then-motion in two posts doubled his reach on one look.",
+      "video_tip": "Animate your best still from a previous post and quote it: show the frame first, then the 30-45s clip. Name the image model and the video model in one line.",
+      "self_quote_label": "self-quote",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Midjourney"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Still then motion"
+      },
+      "draft_en": "One Midjourney 9 still, brought to life with HappyWan - a short 70s giallo clip, made on @VeniceAI."
+    },
+    {
+      "id": "2130785063839338976",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 8794,
+      "views_label": "8,794",
+      "url": "https://x.com/andresvandal/status/2130785063839338976",
+      "created_at": "2026-12-09T22:02:01.000Z",
+      "posted_at": "2026-12-09T22:02:01.000Z",
+      "highlight": false,
+      "text": "I've been experimenting with some 80s-style dark fantasy using the new engine on Higgsfield, and I have to say, I'm really liking the results. 👀⚔️🔥\n\nThat old-school fantasy cinema look works surprisingly well with it.\n\nWhat do you guys think?\n\nMade with Higgsfield HappyWan https://t.co/mR6nUPK9Hx",
+      "original_en": "I've been experimenting with some 80s-style dark fantasy using the new engine on Higgsfield, and I have to say, I'm really liking the results. 👀⚔️🔥\n\nThat old-school fantasy cinema look works surprisingly well with it.\n\nWhat do you guys think?\n\nMade with Higgsfield HappyWan https://t.co/mR6nUPK9Hx",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 308,
+      "reposts": 25,
+      "bookmarks": 80,
+      "replies": 13,
+      "quotes": 2,
+      "followers_count": 27335,
+      "self_quote": false,
+      "hook": "80s dark-fantasy look on Higgsfield's new HappyWan engine, framed as an honest test with a question ('What do you guys think?') - 8,794 views, 308 likes, 80 bookmarks. A nostalgic film era + new-model curiosity + a reply prompt.",
+      "video_tip": "Pick one retro cinema look (80s sword-and-sorcery 40K) and cut a 30-45s mood trailer; end the caption with a direct question to pull replies.",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Higgsfield HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "draft_en": "80s dark fantasy on Higgsfield's new HappyWan engine works better than you'd expect. That old-school fantasy cinema feel really comes through.\n\nWould you watch more of this?"
+    }
+  ],
+  "hits_count": 6,
+  "outsiders": [
+    {
+      "id": "2130879044338188481",
+      "name": "Devin",
+      "display_name": "Devin",
+      "handle": "@devin_mr161",
+      "views": 55394,
+      "views_label": "55,394",
+      "url": "https://x.com/devin_mr161/status/2130879044338188481",
+      "created_at": "2026-12-10T04:15:28.000Z",
+      "posted_at": "2026-12-10T04:15:28.000Z",
+      "text": "Look closely at the bottom half of 0:18. Seedance 2.5 captures the subtle blue EyeSight shimmer, authentic lens distortion, precise Apple pinch gestures, and cinematic studio details. HappyWan misses these nuances. Seedance feels like a real Cupertino launch film.\n\n#Seedance https://t.co/76G4l6pJRC",
+      "original_en": "Look closely at the bottom half of 0:18. Seedance 2.5 captures the subtle blue EyeSight shimmer, authentic lens distortion, precise Apple pinch gestures, and cinematic studio details. HappyWan misses these nuances. Seedance feels like a real Cupertino launch film.\n\n#Seedance https://t.co/76G4l6pJRC",
+      "lang": "en",
+      "hook": "Seedance 2.5 vs HappyWan Apple-launch-style comparison with a precise pointer ('look at the bottom half of 0:18') - 55,394 views, 0 bookmarks. Part of the model-comparison wave; reach without saves.",
+      "video_tip": "In a comparison clip, tell viewers exactly where to look (timestamp + region) and label each model on screen.",
+      "media": "video",
+      "followers_count": 88767,
+      "likes": 60,
+      "reposts": 55,
+      "bookmarks": 0,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Pause at 0:18 and watch the lower half of the frame.\n\nIn this launch-film test, Seedance 2.5 gets the faint blue EyeSight glow, real lens distortion, exact Apple pinch gestures and the studio polish. HappyWan drops those small touches. Only one of them looks like an actual Cupertino keynote video.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan",
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.021,
+        "word_overlap": 0.438,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2130985831766933942",
+      "name": "Ozan Sihay",
+      "display_name": "Ozan Sihay",
+      "handle": "@ozansihay",
+      "views": 46295,
+      "views_label": "46,295",
+      "url": "https://x.com/ozansihay/status/2130985831766933942",
+      "created_at": "2026-12-10T11:19:48.000Z",
+      "posted_at": "2026-12-10T11:19:48.000Z",
+      "text": "Dev Karşılaştırma Geldi!\nMidjourney v9 - Nano Banana 3 - GPT Image 2.6 https://t.co/pisEEOimxN",
+      "original_en": "The big comparison is here! Midjourney v9 - Nano Banana 3 - GPT Image 2.6",
+      "lang": "tr",
+      "original_lang": "tr",
+      "translated": true,
+      "hook": "8-image Midjourney v9 vs Nano Banana 3 vs GPT Image 2.6 shootout on release day - 46,295 views, 166 bookmarks. Same-prompt grids are the most saved format of the week.",
+      "video_tip": "Run one 40K prompt through three models and post a labelled 3-up grid, one row per prompt.",
+      "media": "8 photos",
+      "followers_count": 79480,
+      "likes": 246,
+      "reposts": 4,
+      "bookmarks": 166,
+      "replies": 70,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Three image models, one showdown: Midjourney v9, Nano Banana 3 and GPT Image 2.6, side by side.\n\nWhich one would you pick?",
+      "draft_keywords": [
+        "Midjourney v9",
+        "Nano Banana 3",
+        "GPT Image 2.6",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.105,
+        "word_overlap": 0.545,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2130329640627794138",
+      "name": "Maria Watson",
+      "display_name": "Maria Watson",
+      "handle": "@maria_wats8492",
+      "views": 31327,
+      "views_label": "31,327",
+      "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+      "created_at": "2026-12-08T15:52:20.000Z",
+      "posted_at": "2026-12-08T15:52:20.000Z",
+      "text": "More than text-to-video.\nHappyWan supports image-to-video, first/last-frame guidance, editing, and video extension.\nA useful set of tools for anyone exploring AI filmmaking.\nNow on @Deevid_AI. https://t.co/vVAMPnhIZ2 https://t.co/dsIaeqMA63",
+      "original_en": "More than text-to-video.\nHappyWan supports image-to-video, first/last-frame guidance, editing, and video extension.\nA useful set of tools for anyone exploring AI filmmaking.\nNow on @Deevid_AI. https://t.co/vVAMPnhIZ2 https://t.co/dsIaeqMA63",
+      "lang": "en",
+      "hook": "HappyWan feature rundown (image-to-video, first/last frame, editing, extension) on Deevid - 31,327 views, 33 bookmarks. Launch-wave partner content.",
+      "video_tip": "Show first/last-frame guidance with your own two keyframes side by side, then the generated in-between.",
+      "media": "video",
+      "followers_count": 9087,
+      "likes": 72,
+      "reposts": 68,
+      "bookmarks": 33,
+      "replies": 28,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "HappyWan does a lot more than turn text into clips now.\n\nAnimate an image, steer a shot with a first and last frame, edit footage, extend a scene. Worth a look if you're getting into AI video. It's live on @Deevid_AI.",
+      "draft_keywords": [
+        "HappyWan",
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.143,
+        "max_copied_run": 3
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2130671703718269112",
+      "name": "K",
+      "display_name": "K",
+      "handle": "@ChillaiKalan__",
+      "views": 29935,
+      "views_label": "29,935",
+      "url": "https://x.com/ChillaiKalan__/status/2130671703718269112",
+      "created_at": "2026-12-09T14:31:34.000Z",
+      "posted_at": "2026-12-09T14:31:34.000Z",
+      "text": "The runway has a new king and he's not human. \n\nMade with Nano Banana 3 + Higgsfield HappyWan https://t.co/1MuLU7HUgN",
+      "original_en": "The runway has a new king and he's not human. \n\nMade with Nano Banana 3 + Higgsfield HappyWan https://t.co/1MuLU7HUgN",
+      "lang": "en",
+      "hook": "'The runway has a new king and he's not human' - fashion-runway clip made with Nano Banana 3 + HappyWan - 29,935 views, 242 likes, 99 bookmarks. A punchy double-meaning hook on a clean visual.",
+      "video_tip": "Write a one-line double-meaning caption for a single striking 10-15s scene (e.g. a Space Marine catwalk).",
+      "media": "video",
+      "followers_count": 15714,
+      "likes": 242,
+      "reposts": 6,
+      "bookmarks": 99,
+      "replies": 16,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "He rules the catwalk now, and he isn't human.\n\nBuilt using Nano Banana 3 and Higgsfield HappyWan.",
+      "draft_keywords": [
+        "Nano Banana 3",
+        "Higgsfield HappyWan"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.625,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2130831308851228867",
+      "name": "Anish Jaitwar",
+      "display_name": "Anish Jaitwar",
+      "handle": "@AnishJaitwar",
+      "views": 19288,
+      "views_label": "19,288",
+      "url": "https://x.com/AnishJaitwar/status/2130831308851228867",
+      "created_at": "2026-12-10T01:05:47.000Z",
+      "posted_at": "2026-12-10T01:05:47.000Z",
+      "text": "Ballroom party scene: HappyWan vs. Seedance 2.5 (sound on).\n\nBoth capture the glamorous chandelier setting, though Seedance 2.5 feels noticeably smoother: the toast, applause, and waltz flow naturally, while HappyWan’s acting looks a bit stiff with slightly awkward hand gestures https://t.co/lLSfS0vxoX",
+      "original_en": "Ballroom party scene: HappyWan vs. Seedance 2.5 (sound on).\n\nBoth capture the glamorous chandelier setting, though Seedance 2.5 feels noticeably smoother: the toast, applause, and waltz flow naturally, while HappyWan’s acting looks a bit stiff with slightly awkward hand gestures https://t.co/lLSfS0vxoX",
+      "lang": "en",
+      "hook": "Ballroom scene HappyWan vs Seedance 2.5 judged on acting and hands - 19,288 views, 0 bookmarks. Performance quality is the new comparison axis.",
+      "video_tip": "Compare models on one dialogue beat and judge the acting (hands, timing), not just the look.",
+      "media": "video",
+      "followers_count": 44290,
+      "likes": 42,
+      "reposts": 21,
+      "bookmarks": 0,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "One ballroom party, two models: HappyWan and Seedance 2.5. Sound on for this one.\n\nThe chandeliers and the glamour come through in both. Seedance 2.5 just moves smoother - the toast, the clapping and the waltz all feel natural. HappyWan's acting reads stiffer, with some clumsy hand gestures.",
+      "draft_keywords": [
+        "HappyWan",
+        "Seedance 2.5",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.023,
+        "word_overlap": 0.542,
+        "max_copied_run": 4
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2130353469727080959",
+      "name": "Soze",
+      "display_name": "Soze",
+      "handle": "@SozeDidIt",
+      "views": 18362,
+      "views_label": "18,362",
+      "url": "https://x.com/SozeDidIt/status/2130353469727080959",
+      "created_at": "2026-12-08T17:27:01.000Z",
+      "posted_at": "2026-12-08T17:27:01.000Z",
+      "text": "Timeless by DJ Rocswell | AI Music Video | Created by SozeDidIt https://t.co/fobjgtgOM2",
+      "original_en": "Timeless by DJ Rocswell | AI Music Video | Created by SozeDidIt https://t.co/fobjgtgOM2",
+      "lang": "en",
+      "hook": "AI music video 'Timeless' for DJ Rocswell - 18,362 views from a 655-follower account. Music videos travel beyond the creator's follower base.",
+      "video_tip": "Cut a 60s AI music video to a licensed or original track; open on the strongest beat drop.",
+      "media": "video",
+      "followers_count": 655,
+      "likes": 8,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "New AI music video out: Timeless, the DJ Rocswell track, with visuals by SozeDidIt.",
+      "draft_keywords": [
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.714,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2130941584443142462",
+      "name": "Temi",
+      "display_name": "Temi",
+      "handle": "@Famous_Ade001",
+      "views": 10872,
+      "views_label": "10,872",
+      "url": "https://x.com/Famous_Ade001/status/2130941584443142462",
+      "created_at": "2026-12-10T08:23:59.000Z",
+      "posted_at": "2026-12-10T08:23:59.000Z",
+      "text": "Would you actually put your brand's name on your AI video? There's a free plan.\n\nThe AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks designed, not generated. It works from your real brand and product, so every video looks like you. Edit any scene, by chat or by hand. #ad \nhttps://t.co/WQlYlllBOG #ad",
+      "original_en": "Would you actually put your brand's name on your AI video? There's a free plan.\n\nThe AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks designed, not generated. It works from your real brand and product, so every video looks like you. Edit any scene, by chat or by hand. #ad \nhttps://t.co/WQlYlllBOG #ad",
+      "lang": "en",
+      "hook": "#ad for Arcade's AI video playground for marketing teams - 10,872 views, 0 bookmarks. Paid reach.",
+      "video_tip": "Skip; if you do brand work, show one real product turned into a 15s spot with a before/after.",
+      "media": "video",
+      "followers_count": 534,
+      "likes": 64,
+      "reposts": 3,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 11
+    },
+    {
+      "id": "2130905531673919681",
+      "name": "DIADEM",
+      "display_name": "DIADEM",
+      "handle": "@DiademUTD",
+      "views": 7479,
+      "views_label": "7,479",
+      "url": "https://x.com/DiademUTD/status/2130905531673919681",
+      "created_at": "2026-12-10T06:00:43.000Z",
+      "posted_at": "2026-12-10T06:00:43.000Z",
+      "text": "free goldmine for AI VIDEO creators. 🤯\n\n2 powerful AI video generation tools you can use completely free.\n\nSave this for later. https://t.co/3aTVYfKWxy",
+      "original_en": "free goldmine for AI VIDEO creators. 🤯\n\n2 powerful AI video generation tools you can use completely free.\n\nSave this for later. https://t.co/3aTVYfKWxy",
+      "lang": "en",
+      "hook": "'Free goldmine' list of 2 free AI video tools with a 'Save this for later' CTA - 7,479 views, 201 bookmarks. Free-tool lists still earn the most saves per view.",
+      "video_tip": "Make a 20-30s screen-recorded 'my free stack' clip and end with a save CTA.",
+      "media": "video",
+      "followers_count": 7840,
+      "likes": 186,
+      "reposts": 21,
+      "bookmarks": 201,
+      "replies": 46,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 14
+    },
+    {
+      "id": "2130661744443810201",
+      "name": "Zeus0⚡",
+      "display_name": "Zeus0⚡",
+      "handle": "@0x_Zeus0",
+      "views": 6355,
+      "views_label": "6,355",
+      "url": "https://x.com/0x_Zeus0/status/2130661744443810201",
+      "created_at": "2026-12-09T13:52:00.000Z",
+      "posted_at": "2026-12-09T13:52:00.000Z",
+      "text": "Draconia Malfoid: Arcana Tale💚 | Filler02 \"Pair Up\" | AI Anime\n\nFind a partner. No Muggles, she said. Guess who was left.\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.\n#malfoid\nmade with @PixVerse https://t.co/7AlcYTs164",
+      "original_en": "Draconia Malfoid: Arcana Tale💚 | Filler02 \"Pair Up\" | AI Anime\n\nFind a partner. No Muggles, she said. Guess who was left.\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.\n#malfoid\nmade with @PixVerse https://t.co/7AlcYTs164",
+      "lang": "en",
+      "hook": "Fan-made AI anime series 'Draconia Malfoid' filler episode with a one-line comedic beat - 6,355 views, 445 likes, 163 bookmarks from 2,583 followers. Serial episodes keep outperforming follower count.",
+      "video_tip": "Number your episodes and open each with the episode title card plus a one-line setup.",
+      "media": "video",
+      "followers_count": 2583,
+      "likes": 445,
+      "reposts": 57,
+      "bookmarks": 163,
+      "replies": 12,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 15
+    },
+    {
+      "id": "2130575126752018561",
+      "name": "Ruth 🌹",
+      "display_name": "Ruth 🌹",
+      "handle": "@Ruth_Celyn",
+      "views": 6051,
+      "views_label": "6,051",
+      "url": "https://x.com/Ruth_Celyn/status/2130575126752018561",
+      "created_at": "2026-12-09T08:07:49.000Z",
+      "posted_at": "2026-12-09T08:07:49.000Z",
+      "text": "$25,000 AI Film Contest 🎬\n\n10 creators will share $25K in cash prizes:\n\n🥇 1st place: $8,000\n🥈 2nd place: $5,000\n🥉 3rd place: $3,000\n🎖️ 2 winners: $2,000 each\n🎖️ 5 winners: $1,000 each\n\n🎁 Plus, 10 more winners get a 2-month Ultra Elite subscription.\n\nThe challenge is to create a 60–180-second AI short film about a New Year’s wish that comes true in an unexpected way.\n\nDeadline: December 15, 2026, at 12 PM GMT+3.\n\nLink in comments.",
+      "original_en": "$25,000 AI Film Contest 🎬\n\n10 creators will share $25K in cash prizes:\n\n🥇 1st place: $8,000\n🥈 2nd place: $5,000\n🥉 3rd place: $3,000\n🎖️ 2 winners: $2,000 each\n🎖️ 5 winners: $1,000 each\n\n🎁 Plus, 10 more winners get a 2-month Ultra Elite subscription.\n\nThe challenge is to create a 60–180-second AI short film about a New Year’s wish that comes true in an unexpected way.\n\nDeadline: December 15, 2026, at 12 PM GMT+3.\n\nLink in comments.",
+      "lang": "en",
+      "hook": "$25K AI film contest roundup (60-180s short about a New Year's wish, deadline Dec 15) - 6,051 views, 111 bookmarks. Contest info gets saved.",
+      "video_tip": "If you enter, post a 10s teaser with 'my entry' framing and the theme in the caption.",
+      "media": "photo",
+      "followers_count": 3652,
+      "likes": 110,
+      "reposts": 28,
+      "bookmarks": 111,
+      "replies": 49,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 16
+    },
+    {
+      "id": "2130938923543040133",
+      "name": "Julien Ducerf",
+      "display_name": "Julien Ducerf",
+      "handle": "@julien_ducerf",
+      "views": 5362,
+      "views_label": "5,362",
+      "url": "https://x.com/julien_ducerf/status/2130938923543040133",
+      "created_at": "2026-12-10T08:13:24.000Z",
+      "posted_at": "2026-12-10T08:13:24.000Z",
+      "text": "Je n'arrive pas à savoir quoi penser de Midjourney.\nJe teste des modèles de gen d'image depuis le début; dont les leurs.\nEt ils sont incroyables. \nLe dernier est hyper réaliste (leur spécialité) et produit un visuel en 3s littéralement.\nMais comment peuvent ils continuer à se positionner face aux modèles Gemini Nano ou GPT-5; voir avec certains modèles Chinois?\nMaintenant qu'ils ont tous leurs interfaces d'édition et le réalisme, avec un bon prompt, est presque similaire...\nVoici 3 images du même prompt... \nD'après vous laquelle a été faite sur Midjourney et sur Gemini Nano Banana Pro et sur Gemini Nano Banana 3?",
+      "original_en": "I can't figure out what to think of Midjourney. I've been testing image-gen models since the beginning, including theirs, and they're incredible. The latest is hyper-realistic (their specialty) and produces an image in literally 3 seconds. But how can they keep positioning themselves against models like Gemini Nano or GPT-5, or even some Chinese models? Now that they all have editing interfaces and realism, with a good prompt it's almost the same... Here are 3 images from the same prompt... Which do you think was made on Midjourney, which on Gemini Nano Banana Pro and which on Gemini Nano Banana 3?",
+      "lang": "fr",
+      "original_lang": "fr",
+      "translated": true,
+      "hook": "French blind test: guess which of 3 images is Midjourney, Nano Banana Pro or Nano Banana 3 - 5,362 views. A guessing game drives replies.",
+      "video_tip": "Post a blind 3-image 'which model made this?' set and reveal in a follow-up.",
+      "media": "3 photos",
+      "followers_count": 2039,
+      "likes": 17,
+      "reposts": 0,
+      "bookmarks": 15,
+      "replies": 9,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 17
+    },
+    {
+      "id": "2130878575989477768",
+      "name": "Chris",
+      "display_name": "Chris",
+      "handle": "@ChrisGPT",
+      "views": 2963,
+      "views_label": "2,963",
+      "url": "https://x.com/ChrisGPT/status/2130878575989477768",
+      "created_at": "2026-12-10T04:13:36.000Z",
+      "posted_at": "2026-12-10T04:13:36.000Z",
+      "text": "Dreamina's video lineup just got bigger: HappyWan is now available alongside Seedance, with PixVerse coming soon!\nCreate with HappyWan on Dreamina for 77% less than on Higgsfield. Pair it with Seedance 2.5 to save 33% vs. Seedance 2.5 alone.\n\nThink of these models as part of the https://t.co/GnT4wimP0F",
+      "original_en": "Dreamina's video lineup just got bigger: HappyWan is now available alongside Seedance, with PixVerse coming soon!\nCreate with HappyWan on Dreamina for 77% less than on Higgsfield. Pair it with Seedance 2.5 to save 33% vs. Seedance 2.5 alone.\n\nThink of these models as part of the https://t.co/GnT4wimP0F",
+      "lang": "en",
+      "hook": "HappyWan now on Dreamina, '77% less than Higgsfield' - 2,963 views. Price-war messaging across platforms.",
+      "video_tip": "Not a format to copy; note the pricing for your own tool choice.",
+      "media": "video",
+      "followers_count": 73940,
+      "likes": 7,
+      "reposts": 0,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2130338321100570839",
+      "name": "NewsForce",
+      "display_name": "NewsForce",
+      "handle": "@Newsforce",
+      "views": 2733,
+      "views_label": "2,733",
+      "url": "https://x.com/Newsforce/status/2130338321100570839",
+      "created_at": "2026-12-08T16:26:50.000Z",
+      "posted_at": "2026-12-08T16:26:50.000Z",
+      "text": "@Grok @Imagine from @elonmusk’s xAI now ranks No. 1 in both videos generated and requests on @Vercel’s AI Gateway leaderboard.\n\nIt leads Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings. https://t.co/Af2M91SMgd https://t.co/U7nh7Yxyi0",
+      "original_en": "@Grok @Imagine from @elonmusk’s xAI now ranks No. 1 in both videos generated and requests on @Vercel’s AI Gateway leaderboard.\n\nIt leads Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings. https://t.co/Af2M91SMgd https://t.co/U7nh7Yxyi0",
+      "lang": "en",
+      "hook": "News: Grok Imagine ranks #1 in videos generated and requests on Vercel's AI Gateway, ahead of Seedance 2.5, Veo 3.1, Wan and Kling - 2,733 views, echoed by many accounts.",
+      "video_tip": "Ride the news with your own Grok Imagine 40K clip, captioned with the ranking fact.",
+      "media": "video",
+      "followers_count": 670967,
+      "likes": 1,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19
+    },
+    {
+      "id": "2130717124851032569",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 2294,
+      "views_label": "2,294",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2130717124851032569",
+      "created_at": "2026-12-09T17:32:04.000Z",
+      "posted_at": "2026-12-09T17:32:04.000Z",
+      "text": "Nano Banana 3 is out, but Midjourney is still the King https://t.co/cMa9UmOpHa",
+      "original_en": "Nano Banana 3 is out, but Midjourney is still the King https://t.co/cMa9UmOpHa",
+      "lang": "en",
+      "hook": "'Nano Banana 3 is out, but Midjourney is still the King' - 5-image aesthetic verdict - 2,294 views. Taking a side in the model debate.",
+      "video_tip": "Give a one-line verdict and back it with a 4-5 image carousel.",
+      "media": "5 photos",
+      "followers_count": 31658,
+      "likes": 71,
+      "reposts": 1,
+      "bookmarks": 6,
+      "replies": 7,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2130666745148956692",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 2139,
+      "views_label": "2,139",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2130666745148956692",
+      "created_at": "2026-12-09T14:11:52.000Z",
+      "posted_at": "2026-12-09T14:11:52.000Z",
+      "text": "If AI animation were as easy as typing a single prompt, we'd all be running Pixar by now.\n\nLearning how to direct AI models, figure out why a generation fails, and fix what went wrong takes practice.\n\nIf you're learning AI animation, feel free to experiment with my prompt and https://t.co/8h0ekLHcRy",
+      "original_en": "If AI animation were as easy as typing a single prompt, we'd all be running Pixar by now.\n\nLearning how to direct AI models, figure out why a generation fails, and fix what went wrong takes practice.\n\nIf you're learning AI animation, feel free to experiment with my prompt and https://t.co/8h0ekLHcRy",
+      "lang": "en",
+      "hook": "AI animation is directing, not one prompt - shares a prompt for learners - 2,139 views. Craft framing plus a giveaway.",
+      "video_tip": "Share a 15s clip plus the exact prompt as an image in the second slot.",
+      "media": "video",
+      "followers_count": 31658,
+      "likes": 41,
+      "reposts": 2,
+      "bookmarks": 14,
+      "replies": 10,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2130567867544515007",
+      "name": "Yono@AIアニメ・AIコスメ動画・小説とnote",
+      "display_name": "Yono@AIアニメ・AIコスメ動画・小説とnote",
+      "handle": "@Yonohitomi",
+      "views": 1537,
+      "views_label": "1,537",
+      "url": "https://x.com/Yonohitomi/status/2130567867544515007",
+      "created_at": "2026-12-09T07:38:58.000Z",
+      "posted_at": "2026-12-09T07:38:58.000Z",
+      "text": "HappyWanで制作テスト。今度はAI俳優の朱炎様です✨\nストーリーボード無しで文字からここまで映像化してくれるの凄いと思う。\n\nやっぱり朱炎様のほうがベテランっぽさある？😎\n\nMade with Higgsfield HappyWan\nNano Banana 3 is now available on Higgsfield https://t.co/DEUUKd8PQU",
+      "original_en": "Production test with HappyWan. This time it's AI actor Lord Shuen ✨ Amazing that it turns text into this much footage without a storyboard. Does Lord Shuen look more like a veteran after all? 😎 Made with Higgsfield HappyWan. Nano Banana 3 is now available on Higgsfield.",
+      "lang": "en",
+      "original_lang": "ja",
+      "translated": true,
+      "hook": "Japanese creator's HappyWan test with a recurring AI actor, no storyboard - 1,537 views. Recurring AI actors build familiarity.",
+      "video_tip": "Reuse one recurring character from your model sheet across tests so followers recognise them.",
+      "media": "video",
+      "followers_count": 9356,
+      "likes": 37,
+      "reposts": 1,
+      "bookmarks": 7,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2130973898732888314",
+      "name": "Sania",
+      "display_name": "Sania",
+      "handle": "@AiWithSania",
+      "views": 1297,
+      "views_label": "1,297",
+      "url": "https://x.com/AiWithSania/status/2130973898732888314",
+      "created_at": "2026-12-10T10:32:23.000Z",
+      "posted_at": "2026-12-10T10:32:23.000Z",
+      "text": "This AI Animation is absolutely amazing 🔥\n\nSeedance 2.5 https://t.co/h1OO6QjQpf",
+      "original_en": "This AI Animation is absolutely amazing 🔥\n\nSeedance 2.5 https://t.co/h1OO6QjQpf",
+      "lang": "en",
+      "hook": "'This AI Animation is absolutely amazing' Seedance 2.5 clip - 1,297 views. Generic hype caption; the clip carries it.",
+      "video_tip": "Let one strong 10s animated clip stand alone with the model named.",
+      "media": "video",
+      "followers_count": 7120,
+      "likes": 17,
+      "reposts": 0,
+      "bookmarks": 4,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23
+    },
+    {
+      "id": "2130893576657907727",
+      "name": "Akshay Dawra",
+      "display_name": "Akshay Dawra",
+      "handle": "@IronSage_",
+      "views": 1212,
+      "views_label": "1,212",
+      "url": "https://x.com/IronSage_/status/2130893576657907727",
+      "created_at": "2026-12-10T05:13:13.000Z",
+      "posted_at": "2026-12-10T05:13:13.000Z",
+      "text": "\"Same prompt, two completely different universes:\n\n• Top (HappyWan): stiff robotic torso bounce in a static frame.\n• Bottom (Seedance 2.5 Flash): fluid K-pop rehearsal energy with dynamic push-ins and zero limb warping.\n\nStill can't wrap my head around this being the https://t.co/i3uftOA3Bb",
+      "original_en": "\"Same prompt, two completely different universes:\n\n• Top (HappyWan): stiff robotic torso bounce in a static frame.\n• Bottom (Seedance 2.5 Flash): fluid K-pop rehearsal energy with dynamic push-ins and zero limb warping.\n\nStill can't wrap my head around this being the https://t.co/i3uftOA3Bb",
+      "lang": "en",
+      "hook": "Same prompt split-screen: HappyWan stiff vs Seedance 2.5 Flash fluid K-pop rehearsal - 1,212 views. Split-screen with bullet verdicts.",
+      "video_tip": "Stack two models top/bottom on the same prompt with two bullet verdicts in the caption.",
+      "media": "video",
+      "followers_count": 74224,
+      "likes": 84,
+      "reposts": 27,
+      "bookmarks": 3,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24
+    },
+    {
+      "id": "2131033413599600944",
+      "name": "Ege",
+      "display_name": "Ege",
+      "handle": "@egeberkina",
+      "views": 898,
+      "views_label": "898",
+      "url": "https://x.com/egeberkina/status/2131033413599600944",
+      "created_at": "2026-12-10T14:28:53.000Z",
+      "posted_at": "2026-12-10T14:28:53.000Z",
+      "text": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "original_en": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "lang": "en",
+      "hook": "Price breakdown: $2.16 for 45s of HappyWan at 720p on Dreamina vs Higgsfield - 898 views. Cost math content.",
+      "video_tip": "If cost matters to your audience, overlay the per-clip cost on your test video.",
+      "media": "video",
+      "followers_count": 100029,
+      "likes": 5,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25
+    },
+    {
+      "id": "2130958339500585066",
+      "name": "Stacy More",
+      "display_name": "Stacy More",
+      "handle": "@kukaretika",
+      "views": 358,
+      "views_label": "358",
+      "url": "https://x.com/kukaretika/status/2130958339500585066",
+      "created_at": "2026-12-10T09:30:34.000Z",
+      "posted_at": "2026-12-10T09:30:34.000Z",
+      "text": "This is why I love Midjourney so much.\nSame prompt (I needed a oil painting tree for project).\nFirst image: Midjourney 9, second image: Seedream 5.5, third image: Nano Banana 2.1 https://t.co/F9x1alPTgH",
+      "original_en": "This is why I love Midjourney so much.\nSame prompt (I needed a oil painting tree for project).\nFirst image: Midjourney 9, second image: Seedream 5.5, third image: Nano Banana 2.1 https://t.co/F9x1alPTgH",
+      "lang": "en",
+      "hook": "Same oil-painting tree prompt across Midjourney 9, Seedream 5.5 and Nano Banana 2.1 - 358 views. Small account, same comparison format.",
+      "video_tip": "Use a practical project need as the reason for your comparison.",
+      "media": "3 photos",
+      "followers_count": 1266,
+      "likes": 13,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 26
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2130879044338188481",
+      "name": "Devin",
+      "display_name": "Devin",
+      "handle": "@devin_mr161",
+      "views": 55394,
+      "views_label": "55,394",
+      "url": "https://x.com/devin_mr161/status/2130879044338188481",
+      "created_at": "2026-12-10T04:15:28.000Z",
+      "posted_at": "2026-12-10T04:15:28.000Z",
+      "text": "Look closely at the bottom half of 0:18. Seedance 2.5 captures the subtle blue EyeSight shimmer, authentic lens distortion, precise Apple pinch gestures, and cinematic studio details. HappyWan misses these nuances. Seedance feels like a real Cupertino launch film.\n\n#Seedance https://t.co/76G4l6pJRC",
+      "original_en": "Look closely at the bottom half of 0:18. Seedance 2.5 captures the subtle blue EyeSight shimmer, authentic lens distortion, precise Apple pinch gestures, and cinematic studio details. HappyWan misses these nuances. Seedance feels like a real Cupertino launch film.\n\n#Seedance https://t.co/76G4l6pJRC",
+      "lang": "en",
+      "hook": "Seedance 2.5 vs HappyWan Apple-launch-style comparison with a precise pointer ('look at the bottom half of 0:18') - 55,394 views, 0 bookmarks. Part of the model-comparison wave; reach without saves.",
+      "video_tip": "In a comparison clip, tell viewers exactly where to look (timestamp + region) and label each model on screen.",
+      "media": "video",
+      "followers_count": 88767,
+      "likes": 60,
+      "reposts": 55,
+      "bookmarks": 0,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Pause at 0:18 and watch the lower half of the frame.\n\nIn this launch-film test, Seedance 2.5 gets the faint blue EyeSight glow, real lens distortion, exact Apple pinch gestures and the studio polish. HappyWan drops those small touches. Only one of them looks like an actual Cupertino keynote video.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan",
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.021,
+        "word_overlap": 0.438,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130985831766933942",
+      "name": "Ozan Sihay",
+      "display_name": "Ozan Sihay",
+      "handle": "@ozansihay",
+      "views": 46295,
+      "views_label": "46,295",
+      "url": "https://x.com/ozansihay/status/2130985831766933942",
+      "created_at": "2026-12-10T11:19:48.000Z",
+      "posted_at": "2026-12-10T11:19:48.000Z",
+      "text": "Dev Karşılaştırma Geldi!\nMidjourney v9 - Nano Banana 3 - GPT Image 2.6 https://t.co/pisEEOimxN",
+      "original_en": "The big comparison is here! Midjourney v9 - Nano Banana 3 - GPT Image 2.6",
+      "lang": "tr",
+      "original_lang": "tr",
+      "translated": true,
+      "hook": "8-image Midjourney v9 vs Nano Banana 3 vs GPT Image 2.6 shootout on release day - 46,295 views, 166 bookmarks. Same-prompt grids are the most saved format of the week.",
+      "video_tip": "Run one 40K prompt through three models and post a labelled 3-up grid, one row per prompt.",
+      "media": "8 photos",
+      "followers_count": 79480,
+      "likes": 246,
+      "reposts": 4,
+      "bookmarks": 166,
+      "replies": 70,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Three image models, one showdown: Midjourney v9, Nano Banana 3 and GPT Image 2.6, side by side.\n\nWhich one would you pick?",
+      "draft_keywords": [
+        "Midjourney v9",
+        "Nano Banana 3",
+        "GPT Image 2.6",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.105,
+        "word_overlap": 0.545,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "Midjourney",
+          "Midjourney v9"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Still then motion"
+      }
+    },
+    {
+      "id": "2130329640627794138",
+      "name": "Maria Watson",
+      "display_name": "Maria Watson",
+      "handle": "@maria_wats8492",
+      "views": 31327,
+      "views_label": "31,327",
+      "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+      "created_at": "2026-12-08T15:52:20.000Z",
+      "posted_at": "2026-12-08T15:52:20.000Z",
+      "text": "More than text-to-video.\nHappyWan supports image-to-video, first/last-frame guidance, editing, and video extension.\nA useful set of tools for anyone exploring AI filmmaking.\nNow on @Deevid_AI. https://t.co/vVAMPnhIZ2 https://t.co/dsIaeqMA63",
+      "original_en": "More than text-to-video.\nHappyWan supports image-to-video, first/last-frame guidance, editing, and video extension.\nA useful set of tools for anyone exploring AI filmmaking.\nNow on @Deevid_AI. https://t.co/vVAMPnhIZ2 https://t.co/dsIaeqMA63",
+      "lang": "en",
+      "hook": "HappyWan feature rundown (image-to-video, first/last frame, editing, extension) on Deevid - 31,327 views, 33 bookmarks. Launch-wave partner content.",
+      "video_tip": "Show first/last-frame guidance with your own two keyframes side by side, then the generated in-between.",
+      "media": "video",
+      "followers_count": 9087,
+      "likes": 72,
+      "reposts": 68,
+      "bookmarks": 33,
+      "replies": 28,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "HappyWan does a lot more than turn text into clips now.\n\nAnimate an image, steer a shot with a first and last frame, edit footage, extend a scene. Worth a look if you're getting into AI video. It's live on @Deevid_AI.",
+      "draft_keywords": [
+        "HappyWan",
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.143,
+        "max_copied_run": 3
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Tribute short films"
+      }
+    },
+    {
+      "id": "2130671703718269112",
+      "name": "K",
+      "display_name": "K",
+      "handle": "@ChillaiKalan__",
+      "views": 29935,
+      "views_label": "29,935",
+      "url": "https://x.com/ChillaiKalan__/status/2130671703718269112",
+      "created_at": "2026-12-09T14:31:34.000Z",
+      "posted_at": "2026-12-09T14:31:34.000Z",
+      "text": "The runway has a new king and he's not human. \n\nMade with Nano Banana 3 + Higgsfield HappyWan https://t.co/1MuLU7HUgN",
+      "original_en": "The runway has a new king and he's not human. \n\nMade with Nano Banana 3 + Higgsfield HappyWan https://t.co/1MuLU7HUgN",
+      "lang": "en",
+      "hook": "'The runway has a new king and he's not human' - fashion-runway clip made with Nano Banana 3 + HappyWan - 29,935 views, 242 likes, 99 bookmarks. A punchy double-meaning hook on a clean visual.",
+      "video_tip": "Write a one-line double-meaning caption for a single striking 10-15s scene (e.g. a Space Marine catwalk).",
+      "media": "video",
+      "followers_count": 15714,
+      "likes": 242,
+      "reposts": 6,
+      "bookmarks": 99,
+      "replies": 16,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "He rules the catwalk now, and he isn't human.\n\nBuilt using Nano Banana 3 and Higgsfield HappyWan.",
+      "draft_keywords": [
+        "Nano Banana 3",
+        "Higgsfield HappyWan"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.625,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Nano Banana 3",
+          "Higgsfield HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130831308851228867",
+      "name": "Anish Jaitwar",
+      "display_name": "Anish Jaitwar",
+      "handle": "@AnishJaitwar",
+      "views": 19288,
+      "views_label": "19,288",
+      "url": "https://x.com/AnishJaitwar/status/2130831308851228867",
+      "created_at": "2026-12-10T01:05:47.000Z",
+      "posted_at": "2026-12-10T01:05:47.000Z",
+      "text": "Ballroom party scene: HappyWan vs. Seedance 2.5 (sound on).\n\nBoth capture the glamorous chandelier setting, though Seedance 2.5 feels noticeably smoother: the toast, applause, and waltz flow naturally, while HappyWan’s acting looks a bit stiff with slightly awkward hand gestures https://t.co/lLSfS0vxoX",
+      "original_en": "Ballroom party scene: HappyWan vs. Seedance 2.5 (sound on).\n\nBoth capture the glamorous chandelier setting, though Seedance 2.5 feels noticeably smoother: the toast, applause, and waltz flow naturally, while HappyWan’s acting looks a bit stiff with slightly awkward hand gestures https://t.co/lLSfS0vxoX",
+      "lang": "en",
+      "hook": "Ballroom scene HappyWan vs Seedance 2.5 judged on acting and hands - 19,288 views, 0 bookmarks. Performance quality is the new comparison axis.",
+      "video_tip": "Compare models on one dialogue beat and judge the acting (hands, timing), not just the look.",
+      "media": "video",
+      "followers_count": 44290,
+      "likes": 42,
+      "reposts": 21,
+      "bookmarks": 0,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "One ballroom party, two models: HappyWan and Seedance 2.5. Sound on for this one.\n\nThe chandeliers and the glamour come through in both. Seedance 2.5 just moves smoother - the toast, the clapping and the waltz all feel natural. HappyWan's acting reads stiffer, with some clumsy hand gestures.",
+      "draft_keywords": [
+        "HappyWan",
+        "Seedance 2.5",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.023,
+        "word_overlap": 0.542,
+        "max_copied_run": 4
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130353469727080959",
+      "name": "Soze",
+      "display_name": "Soze",
+      "handle": "@SozeDidIt",
+      "views": 18362,
+      "views_label": "18,362",
+      "url": "https://x.com/SozeDidIt/status/2130353469727080959",
+      "created_at": "2026-12-08T17:27:01.000Z",
+      "posted_at": "2026-12-08T17:27:01.000Z",
+      "text": "Timeless by DJ Rocswell | AI Music Video | Created by SozeDidIt https://t.co/fobjgtgOM2",
+      "original_en": "Timeless by DJ Rocswell | AI Music Video | Created by SozeDidIt https://t.co/fobjgtgOM2",
+      "lang": "en",
+      "hook": "AI music video 'Timeless' for DJ Rocswell - 18,362 views from a 655-follower account. Music videos travel beyond the creator's follower base.",
+      "video_tip": "Cut a 60s AI music video to a licensed or original track; open on the strongest beat drop.",
+      "media": "video",
+      "followers_count": 655,
+      "likes": 8,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "New AI music video out: Timeless, the DJ Rocswell track, with visuals by SozeDidIt.",
+      "draft_keywords": [
+        "video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.714,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130941584443142462",
+      "name": "Temi",
+      "display_name": "Temi",
+      "handle": "@Famous_Ade001",
+      "views": 10872,
+      "views_label": "10,872",
+      "url": "https://x.com/Famous_Ade001/status/2130941584443142462",
+      "created_at": "2026-12-10T08:23:59.000Z",
+      "posted_at": "2026-12-10T08:23:59.000Z",
+      "text": "Would you actually put your brand's name on your AI video? There's a free plan.\n\nThe AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks designed, not generated. It works from your real brand and product, so every video looks like you. Edit any scene, by chat or by hand. #ad \nhttps://t.co/WQlYlllBOG #ad",
+      "original_en": "Would you actually put your brand's name on your AI video? There's a free plan.\n\nThe AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks designed, not generated. It works from your real brand and product, so every video looks like you. Edit any scene, by chat or by hand. #ad \nhttps://t.co/WQlYlllBOG #ad",
+      "lang": "en",
+      "hook": "#ad for Arcade's AI video playground for marketing teams - 10,872 views, 0 bookmarks. Paid reach.",
+      "video_tip": "Skip; if you do brand work, show one real product turned into a 15s spot with a before/after.",
+      "media": "video",
+      "followers_count": 534,
+      "likes": 64,
+      "reposts": 3,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130905531673919681",
+      "name": "DIADEM",
+      "display_name": "DIADEM",
+      "handle": "@DiademUTD",
+      "views": 7479,
+      "views_label": "7,479",
+      "url": "https://x.com/DiademUTD/status/2130905531673919681",
+      "created_at": "2026-12-10T06:00:43.000Z",
+      "posted_at": "2026-12-10T06:00:43.000Z",
+      "text": "free goldmine for AI VIDEO creators. 🤯\n\n2 powerful AI video generation tools you can use completely free.\n\nSave this for later. https://t.co/3aTVYfKWxy",
+      "original_en": "free goldmine for AI VIDEO creators. 🤯\n\n2 powerful AI video generation tools you can use completely free.\n\nSave this for later. https://t.co/3aTVYfKWxy",
+      "lang": "en",
+      "hook": "'Free goldmine' list of 2 free AI video tools with a 'Save this for later' CTA - 7,479 views, 201 bookmarks. Free-tool lists still earn the most saves per view.",
+      "video_tip": "Make a 20-30s screen-recorded 'my free stack' clip and end with a save CTA.",
+      "media": "video",
+      "followers_count": 7840,
+      "likes": 186,
+      "reposts": 21,
+      "bookmarks": 201,
+      "replies": 46,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130661744443810201",
+      "name": "Zeus0⚡",
+      "display_name": "Zeus0⚡",
+      "handle": "@0x_Zeus0",
+      "views": 6355,
+      "views_label": "6,355",
+      "url": "https://x.com/0x_Zeus0/status/2130661744443810201",
+      "created_at": "2026-12-09T13:52:00.000Z",
+      "posted_at": "2026-12-09T13:52:00.000Z",
+      "text": "Draconia Malfoid: Arcana Tale💚 | Filler02 \"Pair Up\" | AI Anime\n\nFind a partner. No Muggles, she said. Guess who was left.\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.\n#malfoid\nmade with @PixVerse https://t.co/7AlcYTs164",
+      "original_en": "Draconia Malfoid: Arcana Tale💚 | Filler02 \"Pair Up\" | AI Anime\n\nFind a partner. No Muggles, she said. Guess who was left.\n\n🐍Draconia Malfoid: Arcana Tale is a fan made AI anime series. A comedy-romance with real anime action.\n#malfoid\nmade with @PixVerse https://t.co/7AlcYTs164",
+      "lang": "en",
+      "hook": "Fan-made AI anime series 'Draconia Malfoid' filler episode with a one-line comedic beat - 6,355 views, 445 likes, 163 bookmarks from 2,583 followers. Serial episodes keep outperforming follower count.",
+      "video_tip": "Number your episodes and open each with the episode title card plus a one-line setup.",
+      "media": "video",
+      "followers_count": 2583,
+      "likes": 445,
+      "reposts": 57,
+      "bookmarks": 163,
+      "replies": 12,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130575126752018561",
+      "name": "Ruth 🌹",
+      "display_name": "Ruth 🌹",
+      "handle": "@Ruth_Celyn",
+      "views": 6051,
+      "views_label": "6,051",
+      "url": "https://x.com/Ruth_Celyn/status/2130575126752018561",
+      "created_at": "2026-12-09T08:07:49.000Z",
+      "posted_at": "2026-12-09T08:07:49.000Z",
+      "text": "$25,000 AI Film Contest 🎬\n\n10 creators will share $25K in cash prizes:\n\n🥇 1st place: $8,000\n🥈 2nd place: $5,000\n🥉 3rd place: $3,000\n🎖️ 2 winners: $2,000 each\n🎖️ 5 winners: $1,000 each\n\n🎁 Plus, 10 more winners get a 2-month Ultra Elite subscription.\n\nThe challenge is to create a 60–180-second AI short film about a New Year’s wish that comes true in an unexpected way.\n\nDeadline: December 15, 2026, at 12 PM GMT+3.\n\nLink in comments.",
+      "original_en": "$25,000 AI Film Contest 🎬\n\n10 creators will share $25K in cash prizes:\n\n🥇 1st place: $8,000\n🥈 2nd place: $5,000\n🥉 3rd place: $3,000\n🎖️ 2 winners: $2,000 each\n🎖️ 5 winners: $1,000 each\n\n🎁 Plus, 10 more winners get a 2-month Ultra Elite subscription.\n\nThe challenge is to create a 60–180-second AI short film about a New Year’s wish that comes true in an unexpected way.\n\nDeadline: December 15, 2026, at 12 PM GMT+3.\n\nLink in comments.",
+      "lang": "en",
+      "hook": "$25K AI film contest roundup (60-180s short about a New Year's wish, deadline Dec 15) - 6,051 views, 111 bookmarks. Contest info gets saved.",
+      "video_tip": "If you enter, post a 10s teaser with 'my entry' framing and the theme in the caption.",
+      "media": "photo",
+      "followers_count": 3652,
+      "likes": 110,
+      "reposts": 28,
+      "bookmarks": 111,
+      "replies": 49,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": "Tribute short films"
+      }
+    },
+    {
+      "id": "2130938923543040133",
+      "name": "Julien Ducerf",
+      "display_name": "Julien Ducerf",
+      "handle": "@julien_ducerf",
+      "views": 5362,
+      "views_label": "5,362",
+      "url": "https://x.com/julien_ducerf/status/2130938923543040133",
+      "created_at": "2026-12-10T08:13:24.000Z",
+      "posted_at": "2026-12-10T08:13:24.000Z",
+      "text": "Je n'arrive pas à savoir quoi penser de Midjourney.\nJe teste des modèles de gen d'image depuis le début; dont les leurs.\nEt ils sont incroyables. \nLe dernier est hyper réaliste (leur spécialité) et produit un visuel en 3s littéralement.\nMais comment peuvent ils continuer à se positionner face aux modèles Gemini Nano ou GPT-5; voir avec certains modèles Chinois?\nMaintenant qu'ils ont tous leurs interfaces d'édition et le réalisme, avec un bon prompt, est presque similaire...\nVoici 3 images du même prompt... \nD'après vous laquelle a été faite sur Midjourney et sur Gemini Nano Banana Pro et sur Gemini Nano Banana 3?",
+      "original_en": "I can't figure out what to think of Midjourney. I've been testing image-gen models since the beginning, including theirs, and they're incredible. The latest is hyper-realistic (their specialty) and produces an image in literally 3 seconds. But how can they keep positioning themselves against models like Gemini Nano or GPT-5, or even some Chinese models? Now that they all have editing interfaces and realism, with a good prompt it's almost the same... Here are 3 images from the same prompt... Which do you think was made on Midjourney, which on Gemini Nano Banana Pro and which on Gemini Nano Banana 3?",
+      "lang": "fr",
+      "original_lang": "fr",
+      "translated": true,
+      "hook": "French blind test: guess which of 3 images is Midjourney, Nano Banana Pro or Nano Banana 3 - 5,362 views. A guessing game drives replies.",
+      "video_tip": "Post a blind 3-image 'which model made this?' set and reveal in a follow-up.",
+      "media": "3 photos",
+      "followers_count": 2039,
+      "likes": 17,
+      "reposts": 0,
+      "bookmarks": 15,
+      "replies": 9,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "Midjourney"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Still then motion"
+      }
+    },
+    {
+      "id": "2130878575989477768",
+      "name": "Chris",
+      "display_name": "Chris",
+      "handle": "@ChrisGPT",
+      "views": 2963,
+      "views_label": "2,963",
+      "url": "https://x.com/ChrisGPT/status/2130878575989477768",
+      "created_at": "2026-12-10T04:13:36.000Z",
+      "posted_at": "2026-12-10T04:13:36.000Z",
+      "text": "Dreamina's video lineup just got bigger: HappyWan is now available alongside Seedance, with PixVerse coming soon!\nCreate with HappyWan on Dreamina for 77% less than on Higgsfield. Pair it with Seedance 2.5 to save 33% vs. Seedance 2.5 alone.\n\nThink of these models as part of the https://t.co/GnT4wimP0F",
+      "original_en": "Dreamina's video lineup just got bigger: HappyWan is now available alongside Seedance, with PixVerse coming soon!\nCreate with HappyWan on Dreamina for 77% less than on Higgsfield. Pair it with Seedance 2.5 to save 33% vs. Seedance 2.5 alone.\n\nThink of these models as part of the https://t.co/GnT4wimP0F",
+      "lang": "en",
+      "hook": "HappyWan now on Dreamina, '77% less than Higgsfield' - 2,963 views. Price-war messaging across platforms.",
+      "video_tip": "Not a format to copy; note the pricing for your own tool choice.",
+      "media": "video",
+      "followers_count": 73940,
+      "likes": 7,
+      "reposts": 0,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130338321100570839",
+      "name": "NewsForce",
+      "display_name": "NewsForce",
+      "handle": "@Newsforce",
+      "views": 2733,
+      "views_label": "2,733",
+      "url": "https://x.com/Newsforce/status/2130338321100570839",
+      "created_at": "2026-12-08T16:26:50.000Z",
+      "posted_at": "2026-12-08T16:26:50.000Z",
+      "text": "@Grok @Imagine from @elonmusk’s xAI now ranks No. 1 in both videos generated and requests on @Vercel’s AI Gateway leaderboard.\n\nIt leads Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings. https://t.co/Af2M91SMgd https://t.co/U7nh7Yxyi0",
+      "original_en": "@Grok @Imagine from @elonmusk’s xAI now ranks No. 1 in both videos generated and requests on @Vercel’s AI Gateway leaderboard.\n\nIt leads Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings. https://t.co/Af2M91SMgd https://t.co/U7nh7Yxyi0",
+      "lang": "en",
+      "hook": "News: Grok Imagine ranks #1 in videos generated and requests on Vercel's AI Gateway, ahead of Seedance 2.5, Veo 3.1, Wan and Kling - 2,733 views, echoed by many accounts.",
+      "video_tip": "Ride the news with your own Grok Imagine 40K clip, captioned with the ranking fact.",
+      "media": "video",
+      "followers_count": 670967,
+      "likes": 1,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130717124851032569",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 2294,
+      "views_label": "2,294",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2130717124851032569",
+      "created_at": "2026-12-09T17:32:04.000Z",
+      "posted_at": "2026-12-09T17:32:04.000Z",
+      "text": "Nano Banana 3 is out, but Midjourney is still the King https://t.co/cMa9UmOpHa",
+      "original_en": "Nano Banana 3 is out, but Midjourney is still the King https://t.co/cMa9UmOpHa",
+      "lang": "en",
+      "hook": "'Nano Banana 3 is out, but Midjourney is still the King' - 5-image aesthetic verdict - 2,294 views. Taking a side in the model debate.",
+      "video_tip": "Give a one-line verdict and back it with a 4-5 image carousel.",
+      "media": "5 photos",
+      "followers_count": 31658,
+      "likes": 71,
+      "reposts": 1,
+      "bookmarks": 6,
+      "replies": 7,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": "Still then motion"
+      }
+    },
+    {
+      "id": "2130666745148956692",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 2139,
+      "views_label": "2,139",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2130666745148956692",
+      "created_at": "2026-12-09T14:11:52.000Z",
+      "posted_at": "2026-12-09T14:11:52.000Z",
+      "text": "If AI animation were as easy as typing a single prompt, we'd all be running Pixar by now.\n\nLearning how to direct AI models, figure out why a generation fails, and fix what went wrong takes practice.\n\nIf you're learning AI animation, feel free to experiment with my prompt and https://t.co/8h0ekLHcRy",
+      "original_en": "If AI animation were as easy as typing a single prompt, we'd all be running Pixar by now.\n\nLearning how to direct AI models, figure out why a generation fails, and fix what went wrong takes practice.\n\nIf you're learning AI animation, feel free to experiment with my prompt and https://t.co/8h0ekLHcRy",
+      "lang": "en",
+      "hook": "AI animation is directing, not one prompt - shares a prompt for learners - 2,139 views. Craft framing plus a giveaway.",
+      "video_tip": "Share a 15s clip plus the exact prompt as an image in the second slot.",
+      "media": "video",
+      "followers_count": 31658,
+      "likes": 41,
+      "reposts": 2,
+      "bookmarks": 14,
+      "replies": 10,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130567867544515007",
+      "name": "Yono@AIアニメ・AIコスメ動画・小説とnote",
+      "display_name": "Yono@AIアニメ・AIコスメ動画・小説とnote",
+      "handle": "@Yonohitomi",
+      "views": 1537,
+      "views_label": "1,537",
+      "url": "https://x.com/Yonohitomi/status/2130567867544515007",
+      "created_at": "2026-12-09T07:38:58.000Z",
+      "posted_at": "2026-12-09T07:38:58.000Z",
+      "text": "HappyWanで制作テスト。今度はAI俳優の朱炎様です✨\nストーリーボード無しで文字からここまで映像化してくれるの凄いと思う。\n\nやっぱり朱炎様のほうがベテランっぽさある？😎\n\nMade with Higgsfield HappyWan\nNano Banana 3 is now available on Higgsfield https://t.co/DEUUKd8PQU",
+      "original_en": "Production test with HappyWan. This time it's AI actor Lord Shuen ✨ Amazing that it turns text into this much footage without a storyboard. Does Lord Shuen look more like a veteran after all? 😎 Made with Higgsfield HappyWan. Nano Banana 3 is now available on Higgsfield.",
+      "lang": "en",
+      "original_lang": "ja",
+      "translated": true,
+      "hook": "Japanese creator's HappyWan test with a recurring AI actor, no storyboard - 1,537 views. Recurring AI actors build familiarity.",
+      "video_tip": "Reuse one recurring character from your model sheet across tests so followers recognise them.",
+      "media": "video",
+      "followers_count": 9356,
+      "likes": 37,
+      "reposts": 1,
+      "bookmarks": 7,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130973898732888314",
+      "name": "Sania",
+      "display_name": "Sania",
+      "handle": "@AiWithSania",
+      "views": 1297,
+      "views_label": "1,297",
+      "url": "https://x.com/AiWithSania/status/2130973898732888314",
+      "created_at": "2026-12-10T10:32:23.000Z",
+      "posted_at": "2026-12-10T10:32:23.000Z",
+      "text": "This AI Animation is absolutely amazing 🔥\n\nSeedance 2.5 https://t.co/h1OO6QjQpf",
+      "original_en": "This AI Animation is absolutely amazing 🔥\n\nSeedance 2.5 https://t.co/h1OO6QjQpf",
+      "lang": "en",
+      "hook": "'This AI Animation is absolutely amazing' Seedance 2.5 clip - 1,297 views. Generic hype caption; the clip carries it.",
+      "video_tip": "Let one strong 10s animated clip stand alone with the model named.",
+      "media": "video",
+      "followers_count": 7120,
+      "likes": 17,
+      "reposts": 0,
+      "bookmarks": 4,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2130893576657907727",
+      "name": "Akshay Dawra",
+      "display_name": "Akshay Dawra",
+      "handle": "@IronSage_",
+      "views": 1212,
+      "views_label": "1,212",
+      "url": "https://x.com/IronSage_/status/2130893576657907727",
+      "created_at": "2026-12-10T05:13:13.000Z",
+      "posted_at": "2026-12-10T05:13:13.000Z",
+      "text": "\"Same prompt, two completely different universes:\n\n• Top (HappyWan): stiff robotic torso bounce in a static frame.\n• Bottom (Seedance 2.5 Flash): fluid K-pop rehearsal energy with dynamic push-ins and zero limb warping.\n\nStill can't wrap my head around this being the https://t.co/i3uftOA3Bb",
+      "original_en": "\"Same prompt, two completely different universes:\n\n• Top (HappyWan): stiff robotic torso bounce in a static frame.\n• Bottom (Seedance 2.5 Flash): fluid K-pop rehearsal energy with dynamic push-ins and zero limb warping.\n\nStill can't wrap my head around this being the https://t.co/i3uftOA3Bb",
+      "lang": "en",
+      "hook": "Same prompt split-screen: HappyWan stiff vs Seedance 2.5 Flash fluid K-pop rehearsal - 1,212 views. Split-screen with bullet verdicts.",
+      "video_tip": "Stack two models top/bottom on the same prompt with two bullet verdicts in the caption.",
+      "media": "video",
+      "followers_count": 74224,
+      "likes": 84,
+      "reposts": 27,
+      "bookmarks": 3,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Model acting tests"
+      }
+    },
+    {
+      "id": "2131033413599600944",
+      "name": "Ege",
+      "display_name": "Ege",
+      "handle": "@egeberkina",
+      "views": 898,
+      "views_label": "898",
+      "url": "https://x.com/egeberkina/status/2131033413599600944",
+      "created_at": "2026-12-10T14:28:53.000Z",
+      "posted_at": "2026-12-10T14:28:53.000Z",
+      "text": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "original_en": "$2.16 for a full 45 second HappyWan video at 720p.\n\nHere's the price breakdown:\n\nHiggsfield: $0.206/sec\nDreamina: $0.048/sec\n\nHappyWan costs 77% less on Dreamina than on Higgsfield. Dreamina’s $5 Basic plan also unlocks a full week of unlimited Nano Banana 3.\n\nTop AI models with https://t.co/SdmECL02Fe",
+      "lang": "en",
+      "hook": "Price breakdown: $2.16 for 45s of HappyWan at 720p on Dreamina vs Higgsfield - 898 views. Cost math content.",
+      "video_tip": "If cost matters to your audience, overlay the per-clip cost on your test video.",
+      "media": "video",
+      "followers_count": 100029,
+      "likes": 5,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 2,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2130958339500585066",
+      "name": "Stacy More",
+      "display_name": "Stacy More",
+      "handle": "@kukaretika",
+      "views": 358,
+      "views_label": "358",
+      "url": "https://x.com/kukaretika/status/2130958339500585066",
+      "created_at": "2026-12-10T09:30:34.000Z",
+      "posted_at": "2026-12-10T09:30:34.000Z",
+      "text": "This is why I love Midjourney so much.\nSame prompt (I needed a oil painting tree for project).\nFirst image: Midjourney 9, second image: Seedream 5.5, third image: Nano Banana 2.1 https://t.co/F9x1alPTgH",
+      "original_en": "This is why I love Midjourney so much.\nSame prompt (I needed a oil painting tree for project).\nFirst image: Midjourney 9, second image: Seedream 5.5, third image: Nano Banana 2.1 https://t.co/F9x1alPTgH",
+      "lang": "en",
+      "hook": "Same oil-painting tree prompt across Midjourney 9, Seedream 5.5 and Nano Banana 2.1 - 358 views. Small account, same comparison format.",
+      "video_tip": "Use a practical project need as the reason for your comparison.",
+      "media": "3 photos",
+      "followers_count": 1266,
+      "likes": 13,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 3,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 26,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": "Still then motion"
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Outsider lane (8.12-10.12): Midjourney v9 release and v9 vs Nano Banana 3 vs GPT Image 2.6 shootouts, HappyWan vs Seedance 2.5 split-screen wave (big views, no saves), HappyWan price war across Dreamina/Higgsfield, Grok Imagine #1 on Vercel's AI Gateway; saves went to free-tool lists, serial AI anime and contests. Led by @devin_mr161 55,394, @ozansihay 46,295, @maria_wats8492 31,327, @ChillaiKalan__ 29,935, @AnishJaitwar 19,288",
+  "patterns": [
+    "Watchlist on 9.12 (Wednesday): 6 hits, 5 stars - MarkLalonde68 1 (Batman 1886 Edinburgh fan film, Frank Miller tribute, 213,270 ★, 1,282 bookmarks), ChrisGwinnLA 2 (Midjourney v9 70s stills 15,138 ★; self-quote HappyWan giallo clip 10,354 ★), Gossip_Goblin 2 ('Watch this!!' quote of a peer short 11,769 ★; 'You can't see the screen, but it's AI!' 10,929 ★), andresvandal 1 (80s dark fantasy on HappyWan 8,794)",
+    "No hits: ojiji2025 best 2,801 ('Space is too crowded 💥'), LudovicCreator best 2,120 (imaginary tokens, MJ 8.2), pixelbouncer best 387, billywoodward no posts",
+    "Bogdan: 3 originals, best 578 (first Midjourney V9 Battle Sister test), 909 total",
+    "Tribute + effort framing wins big: a long fan film tied to a news moment (Frank Miller) with '14 work days' disclosed got 20x the account's follower count in views",
+    "Midjourney v9 release day: day-one tests (ChrisGwinnLA, LudovicCreator, Bogdan) and v9 vs Nano Banana 3 vs GPT Image 2.6 shootouts (46,295 views, 166 bookmarks)",
+    "Still-then-motion: post the stills, then animate one with HappyWan and self-quote - doubled reach on one look",
+    "HappyWan vs Seedance 2.5 comparison wave: big views (19K-55K) with zero bookmarks; price-war posts (Dreamina '77% less')",
+    "Saves go to free-tool lists (201 bookmarks), serial AI anime episodes (163 bookmarks from 2.6K followers) and contest info"
+  ],
+  "no_hits": [
+    {
+      "handle": "@pixelbouncer",
+      "reason": "2 original posts on 2026-12-09; none reached 5,000 views (best 387).",
+      "max_views": 387
+    },
+    {
+      "handle": "@LudovicCreator",
+      "reason": "5 original posts on 2026-12-09; none reached 5,000 views (best 2,120).",
+      "max_views": 2120
+    },
+    {
+      "handle": "@billywoodward",
+      "reason": "No posts at all on 2026-12-09.",
+      "max_views": 0
+    },
+    {
+      "handle": "@ojiji2025",
+      "reason": "3 original posts on 2026-12-09; none reached 5,000 views (best 2,801).",
+      "max_views": 2801
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "views": 213270,
+      "total_views": 213270,
+      "hit": true,
+      "posts": 1,
+      "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "views": 15138,
+      "total_views": 26855,
+      "hit": true,
+      "posts": 3,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2130826956660990237"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "views": 11769,
+      "total_views": 22698,
+      "hit": true,
+      "posts": 2,
+      "best_url": "https://x.com/Gossip_Goblin/status/2130781767904944187"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "views": 8794,
+      "total_views": 17773,
+      "hit": true,
+      "posts": 4,
+      "best_url": "https://x.com/andresvandal/status/2130785063839338976"
+    },
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "views": 2801,
+      "total_views": 5206,
+      "hit": false,
+      "posts": 3,
+      "best_url": "https://x.com/ojiji2025/status/2130654237734662631"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "views": 2120,
+      "total_views": 7951,
+      "hit": false,
+      "posts": 5,
+      "best_url": "https://x.com/LudovicCreator/status/2130595815542468649"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "views": 387,
+      "total_views": 521,
+      "hit": false,
+      "posts": 2,
+      "best_url": "https://x.com/pixelbouncer/status/2130768714182307845"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "views": 0,
+      "total_views": 0,
+      "hit": false,
+      "posts": 0,
+      "best_url": null
+    }
+  ],
+  "you_rank": {
+    "best_views": 578,
+    "total_views": 909,
+    "best_url": "https://x.com/SMKP_Films/status/2130809878318903330",
+    "posts": 3,
+    "vs_5k": "pending",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 7,
+    "total_accounts": 9
+  },
+  "narrative_synthesis": "The outsider lane over 8.12-10.12 was dominated by model shootouts. Midjourney v9 dropped on 9.12 and was instantly lined up against Nano Banana 3 and GPT Image 2.6: a Turkish 8-image comparison reached 46,295 views with 166 bookmarks, a French blind 'guess the model' test got 5,362, and 'Nano Banana 3 is out, but Midjourney is still the King' took a side. In video, HappyWan vs Seedance 2.5 split-screens (Apple-launch film 55,394; ballroom acting 19,288; K-pop rehearsal) pulled big reach with zero bookmarks, while platforms fought on price (HappyWan on Dreamina '77% less than Higgsfield', $2.16 per 45s clip). News that Grok Imagine ranks #1 on Vercel's AI Gateway video leaderboard was echoed widely. Organic saves went elsewhere: a free AI video tools list (201 bookmarks), the fan-made AI anime series Draconia Malfoid (163 bookmarks from 2,583 followers) and a $25K AI film contest about a New Year's wish (deadline Dec 15). On the watchlist, MarkLalonde68's 15-minute Batman fan film set in 1886 Edinburgh, dedicated to Frank Miller, was the day's breakout (213,270 views, 1,282 bookmarks from 2,953 followers). ChrisGwinnLA scored twice with Midjourney v9 70s stills and a self-quoted HappyWan giallo clip, Gossip_Goblin twice with short-caption posts, and andresvandal with an 80s dark fantasy HappyWan test. For Bogdan (best 578 on his first Midjourney V9 Battle Sister test, 909 total over 3 originals): animate that V9 Battle Sister still into a short clip and self-quote it, or build a longer 40K tribute-style short with the effort stated up front.",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-09",
+    "tracking_start": "2026-11-04",
+    "days_included": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 3–Dec 9",
+      "range": [
+        "2026-12-03",
+        "2026-12-09"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 21,
+          "days": 7,
+          "views": 806533,
+          "best": 165338,
+          "best_url": "https://x.com/Gossip_Goblin/status/2129334042306760877"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 3,
+          "days": 3,
+          "views": 124432,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 3,
+          "days": 2,
+          "views": 39471,
+          "best": 15138,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2130826956660990237"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 2,
+          "days": 2,
+          "views": 20492,
+          "best": 13276,
+          "best_url": "https://x.com/ojiji2025/status/2129935247823552578"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 1,
+          "days": 1,
+          "views": 8794,
+          "best": 8794,
+          "best_url": "https://x.com/andresvandal/status/2130785063839338976"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-09"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 24,
+          "days": 9,
+          "views": 1010389,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 3,
+          "days": 3,
+          "views": 124432,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 3,
+          "days": 2,
+          "views": 39471,
+          "best": 15138,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2130826956660990237"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 2,
+          "days": 2,
+          "views": 20492,
+          "best": 13276,
+          "best_url": "https://x.com/ojiji2025/status/2129935247823552578"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 1,
+          "days": 1,
+          "views": 8794,
+          "best": 8794,
+          "best_url": "https://x.com/andresvandal/status/2130785063839338976"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2130666185762963617",
+      "handle": "@MarkLalonde68",
+      "views": 213270,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 2,
+      "id": "2130879044338188481",
+      "handle": "@devin_mr161",
+      "views": 55394,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2130985831766933942",
+      "handle": "@ozansihay",
+      "views": 46295,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2130329640627794138",
+      "handle": "@maria_wats8492",
+      "views": 31327,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2130671703718269112",
+      "handle": "@ChillaiKalan__",
+      "views": 29935,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2130831308851228867",
+      "handle": "@AnishJaitwar",
+      "views": 19288,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2130353469727080959",
+      "handle": "@SozeDidIt",
+      "views": 18362,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2130826956660990237",
+      "handle": "@ChrisGwinnLA",
+      "views": 15138,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 9,
+      "id": "2130781767904944187",
+      "handle": "@Gossip_Goblin",
+      "views": 11769,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 10,
+      "id": "2130790339740901516",
+      "handle": "@Gossip_Goblin",
+      "views": 10929,
+      "lane": "watchlist"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-09",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "HappyWan",
+        "rank": 1,
+        "score": 261.0,
+        "posts": 10,
+        "authors": 10
+      },
+      {
+        "keyword": "Nano Banana 3",
+        "rank": 2,
+        "score": 160.3,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 3,
+        "score": 128.6,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "Midjourney",
+        "rank": 4,
+        "score": 89.5,
+        "posts": 6,
+        "authors": 5
+      },
+      {
+        "keyword": "video",
+        "rank": 5,
+        "score": 82.4,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "Higgsfield HappyWan",
+        "rank": 6,
+        "score": 32.1,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "models",
+        "rank": 7,
+        "score": 27.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Midjourney v9",
+        "rank": 8,
+        "score": 25.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video",
+        "rank": 9,
+        "score": 17.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Midjourney 9",
+        "rank": 10,
+        "score": 15.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Dreamina",
+        "rank": 11,
+        "score": 14.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI animation",
+        "rank": 12,
+        "score": 14.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI models",
+        "rank": 13,
+        "score": 13.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Pair",
+        "rank": 14,
+        "score": 12.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "PixVerse",
+        "rank": 15,
+        "score": 12.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "GPT Image 2.6",
+        "rank": 16,
+        "score": 12.1,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Frank Miller",
+        "rank": 17,
+        "score": 11.3,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Giallo clip",
+        "rank": 18,
+        "score": 8.5,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "AI Anime",
+        "rank": 19,
+        "score": 8.0,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-09",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-10T10:34:28-05:00",
+      "label24": "09.12 10:34 - 10.12 10:34 UTC",
+      "label48": "08.12 10:34 - 10.12 10:34 UTC"
+    },
+    "corpus": {
+      "posts": 18,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 6,
+        "outsider": 11,
+        "24h": 1,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 6/10 (60%) matched trends · trend 6, visual 3, author/audience 1",
+      "headline": "11 of 26 board hits (42%) matched 24-48 h trends. Median views: trend 15.1K vs non-trend 2.7K (mean 21.8K vs 18.8K). Watchlist: 3/6 on trend. 18 hits with video, median 8.1K vs 8.5K without.",
+      "takeaway": "Neither trend nor video decided it alone: keep the top radar topic, bet on a strong hook and usefulness (Model acting tests).",
+      "stats": {
+        "all": {
+          "n": 26,
+          "trend_n": 11,
+          "trend_pct": 42,
+          "avg_trend": 21840,
+          "avg_other": 18811,
+          "median_trend": 15138,
+          "median_other": 2733,
+          "verdicts": {
+            "trend": 11,
+            "visual": 14,
+            "author/audience": 1,
+            "coincidence/other": 0
+          }
+        },
+        "watchlist": {
+          "n": 6,
+          "trend_n": 3,
+          "trend_pct": 50,
+          "avg_trend": 11429,
+          "avg_other": 78656,
+          "median_trend": 10354,
+          "median_other": 11769,
+          "verdicts": {
+            "trend": 3,
+            "visual": 2,
+            "author/audience": 1,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 8,
+          "trend_pct": 40,
+          "avg_trend": 25744,
+          "avg_other": 3850,
+          "median_trend": 24612,
+          "median_other": 2216,
+          "verdicts": {
+            "trend": 8,
+            "visual": 12,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 6,
+          "trend_pct": 60,
+          "avg_trend": 32896,
+          "avg_other": 63582,
+          "median_trend": 30631,
+          "median_other": 15066,
+          "verdicts": {
+            "trend": 6,
+            "visual": 3,
+            "author/audience": 1,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 18,
+          "median_video": 8136,
+          "other_n": 8,
+          "median_other": 8490
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Model acting tests",
+        "keywords": [
+          "AI video",
+          "Seedance"
+        ],
+        "posts_24h": 4,
+        "posts_48h": 4,
+        "views_24h": 93033,
+        "views_prev24h": 0,
+        "views_48h": 93033,
+        "momentum": "new · 24 h only",
+        "heat_raw": 16.94,
+        "evidence": [
+          {
+            "handle": "@devin_mr161",
+            "views": 55394,
+            "url": "https://x.com/devin_mr161/status/2130879044338188481",
+            "hook": "Seedance 2.5 vs HappyWan Apple-launch-style comparison with a precise pointer ('look at the bottom half of 0:18') - 55,394 views, 0 bookmarks. Part of the model",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@AnishJaitwar",
+            "views": 19288,
+            "url": "https://x.com/AnishJaitwar/status/2130831308851228867",
+            "hook": "Ballroom scene HappyWan vs Seedance 2.5 judged on acting and hands - 19,288 views, 0 bookmarks. Performance quality is the new comparison axis.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Famous_Ade001",
+            "views": 10872,
+            "url": "https://x.com/Famous_Ade001/status/2130941584443142462",
+            "hook": "#ad for Arcade's AI video playground for marketing teams - 10,872 views, 0 bookmarks. Paid reach.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Still then motion",
+        "keywords": [
+          "Midjourney"
+        ],
+        "posts_24h": 4,
+        "posts_48h": 4,
+        "views_24h": 77149,
+        "views_prev24h": 0,
+        "views_48h": 77149,
+        "momentum": "new · 24 h only",
+        "heat_raw": 16.59,
+        "evidence": [
+          {
+            "handle": "@ozansihay",
+            "views": 46295,
+            "url": "https://x.com/ozansihay/status/2130985831766933942",
+            "hook": "8-image Midjourney v9 vs Nano Banana 3 vs GPT Image 2.6 shootout on release day - 46,295 views, 166 bookmarks. Same-prompt grids are the most saved format of th",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@ChrisGwinnLA",
+            "views": 15138,
+            "url": "https://x.com/ChrisGwinnLA/status/2130826956660990237",
+            "hook": "Day-one Midjourney v9 test: four gritty 1970s cinematic stills, one plain line of caption - 15,138 views, 198 likes, 62 bookmarks. Being first with a clear look",
+            "lane": "watchlist"
+          },
+          {
+            "handle": "@ChrisGwinnLA",
+            "views": 10354,
+            "url": "https://x.com/ChrisGwinnLA/status/2130880912640614687",
+            "hook": "Self-quote follow-up: the Midjourney 9 still from his own post animated with HappyWan into a 45s 70s giallo clip on VeniceAI - 10,354 views, 260 likes, 149 book",
+            "lane": "watchlist"
+          }
+        ],
+        "heat": 98
+      },
+      {
+        "name": "Free tool stacks",
+        "keywords": [
+          "AI video"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 2,
+        "views_24h": 18351,
+        "views_prev24h": 0,
+        "views_48h": 18351,
+        "momentum": "new · 24 h only",
+        "heat_raw": 7.91,
+        "evidence": [
+          {
+            "handle": "@Famous_Ade001",
+            "views": 10872,
+            "url": "https://x.com/Famous_Ade001/status/2130941584443142462",
+            "hook": "#ad for Arcade's AI video playground for marketing teams - 10,872 views, 0 bookmarks. Paid reach.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@DiademUTD",
+            "views": 7479,
+            "url": "https://x.com/DiademUTD/status/2130905531673919681",
+            "hook": "'Free goldmine' list of 2 free AI video tools with a 'Save this for later' CTA - 7,479 views, 201 bookmarks. Free-tool lists still earn the most saves per view.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 47
+      },
+      {
+        "name": "Tribute short films",
+        "keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 3,
+        "views_24h": 0,
+        "views_prev24h": 250648,
+        "views_48h": 250648,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 6.8,
+        "evidence": [
+          {
+            "handle": "@MarkLalonde68",
+            "views": 213270,
+            "url": "https://x.com/MarkLalonde68/status/2130666185762963617",
+            "hook": "A 15-minute Batman fan film set in 1886 Edinburgh, framed with the effort ('14 work days, conception to posting') and a tribute to Frank Miller, who died earlie",
+            "lane": "watchlist"
+          },
+          {
+            "handle": "@maria_wats8492",
+            "views": 31327,
+            "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+            "hook": "HappyWan feature rundown (image-to-video, first/last frame, editing, extension) on Deevid - 31,327 views, 33 bookmarks. Launch-wave partner content.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Ruth_Celyn",
+            "views": 6051,
+            "url": "https://x.com/Ruth_Celyn/status/2130575126752018561",
+            "hook": "$25K AI film contest roundup (60-180s short about a New Year's wish, deadline Dec 15) - 6,051 views, 111 bookmarks. Contest info gets saved.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 40
+      },
+      {
+        "name": "Retro film looks",
+        "keywords": [
+          "AI filmmaking"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 1,
+        "views_24h": 0,
+        "views_prev24h": 31327,
+        "views_48h": 31327,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 2.25,
+        "evidence": [
+          {
+            "handle": "@maria_wats8492",
+            "views": 31327,
+            "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+            "hook": "HappyWan feature rundown (image-to-video, first/last frame, editing, extension) on Deevid - 31,327 views, 33 bookmarks. Launch-wave partner content.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 13
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Seedance vs HappyWan acting test",
+        "topic": "Model acting tests",
+        "keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Split-screen of one Battle Sister dialogue line in Seedance and HappyWan, model names on screen, sound on.",
+        "angle": "HappyWan vs Seedance 2.5 comparisons reached 55,394 and 19,288 views on D. Seedance is #1 in the X keyword sample (202,020).",
+        "hook_en": "Same Battle Sister line in Seedance vs HappyWan. An AI video acting test - judge the performance, not the armour.",
+        "why": "Comparison clips get reach; judging performance fits Bogdan's dialogue work.",
+        "x_keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "My free AI video stack",
+        "topic": "Free tool stacks",
+        "keywords": [
+          "ComfyUI",
+          "AI video"
+        ],
+        "format": "screencast",
+        "visual_type": "screencast",
+        "visual": "20-30s screen recording of the free tools behind one 40K shot, ending on a save prompt.",
+        "angle": "A free AI video tools list got 201 bookmarks on 7,479 views. ComfyUI is 12,960 in the X keyword sample.",
+        "hook_en": "The free tools behind my 40K shorts, in 30 seconds. Save it for later.",
+        "why": "Utility lists keep earning the most saves per view.",
+        "x_keywords": [
+          "ComfyUI",
+          "AI video"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "A 40K tribute short film",
+        "topic": "Tribute short films",
+        "keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Longer Warhammer 40K short with a period-style title card and one iconic silhouette in the first 3 seconds; state the production time in the caption.",
+        "angle": "MarkLalonde68's Batman fan film got 213,270 views and 1,282 bookmarks from 2,953 followers. short film is up x2.7 in the X keyword sample (16,207).",
+        "hook_en": "My Warhammer 40K short film, start to finish - AI filmmaking, and how long it really took.",
+        "why": "Effort plus a timely tribute was the day's breakout format.",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Midjourney v9 vs Nano Banana 3, one 40K prompt",
+        "topic": "Still then motion",
+        "keywords": [
+          "Midjourney",
+          "AI filmmaking"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "visual": "Labelled 3-image carousel of the same Space Marine prompt in Midjourney v9, Nano Banana 3 and GPT Image 2.6.",
+        "angle": "A Midjourney v9 vs Nano Banana 3 vs GPT Image 2.6 shootout got 46,295 views and 166 bookmarks. Midjourney is 9,736 in the X keyword sample.",
+        "hook_en": "One 40K prompt, three image models: Midjourney v9, Nano Banana 3, GPT Image 2.6. AI filmmaking starts with the still.",
+        "why": "Same-prompt grids were the most saved outsider format.",
+        "x_keywords": [
+          "Midjourney",
+          "AI filmmaking"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "40K shot like a 1970s grindhouse trailer",
+        "topic": "Retro film looks",
+        "keywords": [
+          "AI filmmaking",
+          "image to video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30-45s grainy 70s-style trailer of a 40K story with a retro title card and scratched-film overlay.",
+        "angle": "Retro looks hit twice on D: ChrisGwinnLA's 1970s stills (15,138) and andresvandal's 80s dark fantasy (8,794). AI filmmaking is 52,611 in the X keyword sample.",
+        "hook_en": "Warhammer 40K, shot like a 1970s grindhouse trailer - every still turned image to video.",
+        "why": "Nostalgic film eras plus a new model drew both views and saves.",
+        "x_keywords": [
+          "AI filmmaking",
+          "image to video"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Animate the V9 Battle Sister",
+        "topic": "Still then motion",
+        "keywords": [
+          "Midjourney",
+          "image to video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Self-quote your Midjourney V9 Battle Sister still: frame first, then a 20-40s image to video clip of the same shot.",
+        "angle": "ChrisGwinnLA's self-quoted Midjourney 9 still-to-motion clip got 10,354 views and 149 bookmarks right after his stills post hit 15,138. Bogdan's V9 test got 578.",
+        "hook_en": "Yesterday's Midjourney V9 Battle Sister, now moving. Same frame, image to video.",
+        "why": "Still-then-motion doubled reach on one look on D.",
+        "x_keywords": [
+          "Midjourney",
+          "image to video"
+        ],
+        "x_rank": 5,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Reach without saves: the HappyWan vs Seedance wave",
+        "thesis": "Model comparison clips pulled big views with zero bookmarks, while utility and serial posts earned the saves.",
+        "outline": [
+          "The split-screen template: 55,394 and 19,288 views, 0 bookmarks",
+          "Price-war posts across Dreamina and Higgsfield",
+          "What got saved instead: a free tools list (201) and a serial AI anime (163)",
+          "How a studio should run a fair test"
+        ],
+        "keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "visual": "Cover: views vs bookmarks chart of D's outsider posts.",
+        "why": "Comparisons filled most of the outsider lane on D.",
+        "x_keywords": [
+          "Seedance",
+          "AI video"
+        ]
+      },
+      {
+        "title": "Why a fan film beat every launch post",
+        "thesis": "A 15-minute Batman fan film with stated effort and a timely tribute out-performed all model news.",
+        "outline": [
+          "213,270 views and 1,282 bookmarks from 2,953 followers",
+          "Tribute timing: Frank Miller",
+          "Stating the work: 14 work days",
+          "Planning a 40K short film the same way"
+        ],
+        "keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "visual": "Cover: title card from your own 40K short.",
+        "why": "The day's biggest post by far was a long-form short film.",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2130666185762963617",
+        "handle": "@MarkLalonde68",
+        "lane": "watchlist",
+        "views": 213270,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 2953,
+        "topic": "Tribute short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130826956660990237",
+        "handle": "@ChrisGwinnLA",
+        "lane": "watchlist",
+        "views": 15138,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Midjourney",
+          "Midjourney v9"
+        ],
+        "media": "image",
+        "followers": 6536,
+        "topic": "Still then motion",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130781767904944187",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 11769,
+        "trend_match": 0,
+        "verdict": "author/audience",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 129609,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130790339740901516",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 10929,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 129609,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130880912640614687",
+        "handle": "@ChrisGwinnLA",
+        "lane": "watchlist",
+        "views": 10354,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Midjourney"
+        ],
+        "media": "video",
+        "followers": 6536,
+        "topic": "Still then motion",
+        "self_quote": true,
+        "note": ""
+      },
+      {
+        "id": "2130785063839338976",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 8794,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Higgsfield HappyWan"
+        ],
+        "media": "video",
+        "followers": 27335,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130879044338188481",
+        "handle": "@devin_mr161",
+        "lane": "outsider",
+        "views": 55394,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "followers": 88767,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130985831766933942",
+        "handle": "@ozansihay",
+        "lane": "outsider",
+        "views": 46295,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "Midjourney",
+          "Midjourney v9"
+        ],
+        "media": "image",
+        "followers": 79480,
+        "topic": "Still then motion",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130329640627794138",
+        "handle": "@maria_wats8492",
+        "lane": "outsider",
+        "views": 31327,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "video"
+        ],
+        "media": "video",
+        "followers": 9087,
+        "topic": "Tribute short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130671703718269112",
+        "handle": "@ChillaiKalan__",
+        "lane": "outsider",
+        "views": 29935,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Nano Banana 3",
+          "Higgsfield HappyWan"
+        ],
+        "media": "video",
+        "followers": 15714,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130831308851228867",
+        "handle": "@AnishJaitwar",
+        "lane": "outsider",
+        "views": 19288,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "HappyWan",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "followers": 44290,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130353469727080959",
+        "handle": "@SozeDidIt",
+        "lane": "outsider",
+        "views": 18362,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "video",
+        "followers": 655,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130941584443142462",
+        "handle": "@Famous_Ade001",
+        "lane": "outsider",
+        "views": 10872,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "followers": 534,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130905531673919681",
+        "handle": "@DiademUTD",
+        "lane": "outsider",
+        "views": 7479,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "followers": 7840,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130661744443810201",
+        "handle": "@0x_Zeus0",
+        "lane": "outsider",
+        "views": 6355,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 2583,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130575126752018561",
+        "handle": "@Ruth_Celyn",
+        "lane": "outsider",
+        "views": 6051,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 3652,
+        "topic": "Tribute short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130938923543040133",
+        "handle": "@julien_ducerf",
+        "lane": "outsider",
+        "views": 5362,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Nano Banana 3",
+          "Midjourney"
+        ],
+        "media": "image",
+        "followers": 2039,
+        "topic": "Still then motion",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130878575989477768",
+        "handle": "@ChrisGPT",
+        "lane": "outsider",
+        "views": 2963,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 73940,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130338321100570839",
+        "handle": "@Newsforce",
+        "lane": "outsider",
+        "views": 2733,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 670967,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130717124851032569",
+        "handle": "@NEXUS_TO_NOVA",
+        "lane": "outsider",
+        "views": 2294,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 31658,
+        "topic": "Still then motion",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130666745148956692",
+        "handle": "@NEXUS_TO_NOVA",
+        "lane": "outsider",
+        "views": 2139,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 31658,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130567867544515007",
+        "handle": "@Yonohitomi",
+        "lane": "outsider",
+        "views": 1537,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 9356,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130973898732888314",
+        "handle": "@AiWithSania",
+        "lane": "outsider",
+        "views": 1297,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 7120,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130893576657907727",
+        "handle": "@IronSage_",
+        "lane": "outsider",
+        "views": 1212,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 74224,
+        "topic": "Model acting tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2131033413599600944",
+        "handle": "@egeberkina",
+        "lane": "outsider",
+        "views": 898,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 100029,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2130958339500585066",
+        "handle": "@kukaretika",
+        "lane": "outsider",
+        "views": 358,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 1266,
+        "topic": "Still then motion",
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-10T15:31:00+00:00",
+      "window_start": "2026-12-08T15:31:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 202020,
+            "median": 416,
+            "top": {
+              "views": 55395,
+              "url": "https://x.com/devin_mr161/status/2130879044338188481",
+              "handle": "@devin_mr161",
+              "text": "Look closely at the bottom half of 0:18. Seedance 2.5 captures the subtle blue EyeSight shimmer, authentic lens distorti"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 671480,
+            "median": 25449,
+            "top": {
+              "views": 60285,
+              "url": "https://x.com/TheoBuildsAI/status/2130357832302154192",
+              "handle": "@TheoBuildsAI",
+              "text": "Mafia office interrogation test: HappyWan vs. Seedance (audio on). HappyWan sits around Seedance 2.3 level here, with th"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 873500,
+            "top": {
+              "views": 60285,
+              "url": "https://x.com/TheoBuildsAI/status/2130357832302154192",
+              "handle": "@TheoBuildsAI",
+              "text": "Mafia office interrogation test: HappyWan vs. Seedance (audio on). HappyWan sits around Seedance 2.3 level here, with th"
+            }
+          },
+          "change": 0.3,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.27,
+          "rank": 1
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 85364,
+            "median": 26,
+            "top": {
+              "views": 32653,
+              "url": "https://x.com/Xtep_12/status/2130896994004549936",
+              "handle": "@Xtep_12",
+              "text": "The AI video playground for marketing teams. Arcade turns your idea into polished video in minutes. AI video that looks "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 471812,
+            "median": 240,
+            "top": {
+              "views": 357223,
+              "url": "https://x.com/suyeon_yoo_/status/2130334819620168148",
+              "handle": "@suyeon_yoo_",
+              "text": "Not cheaper. Zero extra charges. Ludyte: $0.0035 per second of AI video. 98.45% lower. And every retry costs $0. Teams c"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 557176,
+            "top": {
+              "views": 357223,
+              "url": "https://x.com/suyeon_yoo_/status/2130334819620168148",
+              "handle": "@suyeon_yoo_",
+              "text": "Not cheaper. Zero extra charges. Ludyte: $0.0035 per second of AI video. 98.45% lower. And every retry costs $0. Teams c"
+            }
+          },
+          "change": 0.18,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.38,
+          "rank": 2
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 52611,
+            "median": 111,
+            "top": {
+              "views": 18417,
+              "url": "https://x.com/iam_mian7/status/2130739868921889185",
+              "handle": "@iam_mian7",
+              "text": "Created a 1990s Hollywood-style Christmas revenge comedy with @Wivyai And the pricing makes AI filmmaking even more exci"
+            }
+          },
+          "prev24": {
+            "n": 22,
+            "total": 196740,
+            "median": 40,
+            "top": {
+              "views": 186108,
+              "url": "https://x.com/ItsDrShabbir/status/2130619961332867167",
+              "handle": "@ItsDrShabbir",
+              "text": "AI filmmaking is entering a whole new era 🎬 Made possible with Seedance 2.5 🔥 https://t.co/Z9Jo4RK97V"
+            }
+          },
+          "w48": {
+            "n": 47,
+            "total": 249351,
+            "top": {
+              "views": 186108,
+              "url": "https://x.com/ItsDrShabbir/status/2130619961332867167",
+              "handle": "@ItsDrShabbir",
+              "text": "AI filmmaking is entering a whole new era 🎬 Made possible with Seedance 2.5 🔥 https://t.co/Z9Jo4RK97V"
+            }
+          },
+          "change": 0.27,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 3
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 51945,
+            "median": 70,
+            "top": {
+              "views": 41040,
+              "url": "https://x.com/TheIntelFrog/status/2130817500354924578",
+              "handle": "@TheIntelFrog",
+              "text": "Newark Airport Runway 22L is closed after a U.S. Navy F-35 as HAWK11 blew a tire on landing and became disabled on the r"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 141826,
+            "median": 36,
+            "top": {
+              "views": 73558,
+              "url": "https://x.com/OdishaRail/status/2130597518782476339",
+              "handle": "@OdishaRail",
+              "text": "Minimum runway required for takeoff for A350-1000 is 2900 metres. Biju Pattnaik International Airport runway length is 2"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 193771,
+            "top": {
+              "views": 73558,
+              "url": "https://x.com/OdishaRail/status/2130597518782476339",
+              "handle": "@OdishaRail",
+              "text": "Minimum runway required for takeoff for A350-1000 is 2900 metres. Biju Pattnaik International Airport runway length is 2"
+            }
+          },
+          "change": 0.37,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.79,
+          "rank": 4
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 28791,
+            "median": 48,
+            "top": {
+              "views": 21031,
+              "url": "https://x.com/Ciri_ai/status/2130737707756458424",
+              "handle": "@Ciri_ai",
+              "text": "Flux 3.1 video just dropped. #1 on multi-image to video, about $0.13 a second in quality mode. interesting times. https:"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 88249,
+            "median": 51,
+            "top": {
+              "views": 31327,
+              "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+              "handle": "@maria_wats8492",
+              "text": "More than text-to-video. HappyWan supports image-to-video, first/last-frame guidance, editing, and video extension. A us"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 117040,
+            "top": {
+              "views": 31327,
+              "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+              "handle": "@maria_wats8492",
+              "text": "More than text-to-video. HappyWan supports image-to-video, first/last-frame guidance, editing, and video extension. A us"
+            }
+          },
+          "change": 0.33,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.73,
+          "rank": 5
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 16207,
+            "median": 20,
+            "top": {
+              "views": 10273,
+              "url": "https://x.com/BadSpit/status/2130822306536518071",
+              "handle": "@BadSpit",
+              "text": "A Herb Alpert &amp; the Tijuana Brass Double Feature is a 1966 animated short film directed + written by John and Faith "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5995,
+            "median": 49,
+            "top": {
+              "views": 1891,
+              "url": "https://x.com/arash_tehran/status/2130500458540118294",
+              "handle": "@arash_tehran",
+              "text": "See this crucial, beautiful, timely short film https://t.co/ClPlnPbTcF"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 22202,
+            "top": {
+              "views": 10273,
+              "url": "https://x.com/BadSpit/status/2130822306536518071",
+              "handle": "@BadSpit",
+              "text": "A Herb Alpert &amp; the Tijuana Brass Double Feature is a 1966 animated short film directed + written by John and Faith "
+            }
+          },
+          "change": 2.7,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.63,
+          "rank": 6
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 12960,
+            "median": 30,
+            "top": {
+              "views": 8298,
+              "url": "https://x.com/ideogram_ai/status/2130715655951274493",
+              "handle": "@ideogram_ai",
+              "text": "Ideogram 4.6 is live in @ComfyUI. Show us your new workflows! 🔥 https://t.co/Swb7Peed6h"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 18469,
+            "median": 56,
+            "top": {
+              "views": 9403,
+              "url": "https://x.com/ComfyUI/status/2130452185595142286",
+              "handle": "@ComfyUI",
+              "text": "Comfy Desktop now has Apps: ready-made tools built on ComfyUI. Open one, add your input, and hit run. All the power of C"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 31429,
+            "top": {
+              "views": 9403,
+              "url": "https://x.com/ComfyUI/status/2130452185595142286",
+              "handle": "@ComfyUI",
+              "text": "Comfy Desktop now has Apps: ready-made tools built on ComfyUI. Open one, add your input, and hit run. All the power of C"
+            }
+          },
+          "change": 0.7,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.64,
+          "rank": 7
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 9736,
+            "median": 115,
+            "top": {
+              "views": 3158,
+              "url": "https://x.com/mark_k/status/2130779010913411379",
+              "handle": "@mark_k",
+              "text": "Midjourney V9 is here! And for the first time, Midjourney is bringing a dedicated \"Thinking Mode\" to its image generatio"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 12792,
+            "median": 48,
+            "top": {
+              "views": 4605,
+              "url": "https://x.com/AndyMasley/status/2130417210753433874",
+              "handle": "@AndyMasley",
+              "text": "I'm consistently impressed with how much better midjourney is on aesthetics. Left is nano banana, other 3 are midjourney"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 22528,
+            "top": {
+              "views": 4605,
+              "url": "https://x.com/AndyMasley/status/2130417210753433874",
+              "handle": "@AndyMasley",
+              "text": "I'm consistently impressed with how much better midjourney is on aesthetics. Left is nano banana, other 3 are midjourney"
+            }
+          },
+          "change": 0.76,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.32,
+          "rank": 8
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 8845,
+            "median": 218,
+            "top": {
+              "views": 1481,
+              "url": "https://x.com/sOul_sora/status/2130944567247782311",
+              "handle": "@sOul_sora",
+              "text": "PRE-DEBUT #SORA #A2OSOUL #西口空良 #にしぐちそら ✅Serving visuals effortlessly ✨ ✅Never fails to stun in every frame 📸 ✅Blue looks"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 23333,
+            "median": 144,
+            "top": {
+              "views": 7305,
+              "url": "https://x.com/auzziejlee/status/2130371825314201909",
+              "handle": "@auzziejlee",
+              "text": "this shit is HILARIOUS &gt; riku switches up on sora &gt; donald and goofy ditch sora after the keyblade pisses off (tem"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 32178,
+            "top": {
+              "views": 7305,
+              "url": "https://x.com/auzziejlee/status/2130371825314201909",
+              "handle": "@auzziejlee",
+              "text": "this shit is HILARIOUS &gt; riku switches up on sora &gt; donald and goofy ditch sora after the keyblade pisses off (tem"
+            }
+          },
+          "change": 0.38,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.17,
+          "rank": 9
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 7758,
+            "median": 5,
+            "top": {
+              "views": 1595,
+              "url": "https://x.com/Sofey_AI/status/2130687641695985878",
+              "handle": "@Sofey_AI",
+              "text": "This AI animation is so funny 🤣 Seedance 2.5 https://t.co/UB1pAomMxp"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 218255,
+            "median": 702,
+            "top": {
+              "views": 108282,
+              "url": "https://x.com/usijeditz/status/2130519377346970011",
+              "handle": "@usijeditz",
+              "text": "THE DIFFERENCE BETWEEN FAN ANIMATION AND AI ANIMATION IS CRAZY, MAN! 💀😭 https://t.co/6066Pqkop4"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 226013,
+            "top": {
+              "views": 108282,
+              "url": "https://x.com/usijeditz/status/2130519377346970011",
+              "handle": "@usijeditz",
+              "text": "THE DIFFERENCE BETWEEN FAN ANIMATION AND AI ANIMATION IS CRAZY, MAN! 💀😭 https://t.co/6066Pqkop4"
+            }
+          },
+          "change": 0.04,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.21,
+          "rank": 10
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 7391,
+            "median": 26,
+            "top": {
+              "views": 3770,
+              "url": "https://x.com/lexciidoll/status/2130928397056688174",
+              "handle": "@lexciidoll",
+              "text": "que cute me veo , love soft girly shit xo https://t.co/O2hRqRjIBG"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 164113,
+            "median": 95,
+            "top": {
+              "views": 148587,
+              "url": "https://x.com/jeffwilcox/status/2130505438181703790",
+              "handle": "@jeffwilcox",
+              "text": "After 21 years at Microsoft, I am declining my VEO offer. 🤷‍♂️"
+            }
+          },
+          "w48": {
+            "n": 48,
+            "total": 171504,
+            "top": {
+              "views": 148587,
+              "url": "https://x.com/jeffwilcox/status/2130505438181703790",
+              "handle": "@jeffwilcox",
+              "text": "After 21 years at Microsoft, I am declining my VEO offer. 🤷‍♂️"
+            }
+          },
+          "change": 0.05,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.51,
+          "rank": 11
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5086,
+            "median": 41,
+            "top": {
+              "views": 1835,
+              "url": "https://x.com/MadMax_Series/status/2130714453465579583",
+              "handle": "@MadMax_Series",
+              "text": "Text to video Prompt in the comment below 👇 Made with Happy Wan on @higgsfield Disclosure : Receiving credits for the po"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 57958,
+            "median": 147,
+            "top": {
+              "views": 31327,
+              "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+              "handle": "@maria_wats8492",
+              "text": "More than text-to-video. HappyWan supports image-to-video, first/last-frame guidance, editing, and video extension. A us"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 63044,
+            "top": {
+              "views": 31327,
+              "url": "https://x.com/maria_wats8492/status/2130329640627794138",
+              "handle": "@maria_wats8492",
+              "text": "More than text-to-video. HappyWan supports image-to-video, first/last-frame guidance, editing, and video extension. A us"
+            }
+          },
+          "change": 0.09,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.36,
+          "rank": 12
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4311,
+            "median": 70,
+            "top": {
+              "views": 1166,
+              "url": "https://x.com/karatademada/status/2130737592849306087",
+              "handle": "@karatademada",
+              "text": "Grok Imagine now ranks #1 for both videos generated and total requests on Vercel’s AI Gateway video leaderboard. That pu"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 9168,
+            "median": 134,
+            "top": {
+              "views": 3415,
+              "url": "https://x.com/NURM_Dima/status/2130669042541482179",
+              "handle": "@NURM_Dima",
+              "text": "Grok Imagine is #1, so it got its own 90s commercial 📺✨ Elon called it, the numbers agree Slopcore music video I made wi"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 13479,
+            "top": {
+              "views": 3415,
+              "url": "https://x.com/NURM_Dima/status/2130669042541482179",
+              "handle": "@NURM_Dima",
+              "text": "Grok Imagine is #1, so it got its own 90s commercial 📺✨ Elon called it, the numbers agree Slopcore music video I made wi"
+            }
+          },
+          "change": 0.47,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.27,
+          "rank": 13
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 2049,
+            "median": 22,
+            "top": {
+              "views": 783,
+              "url": "https://x.com/kurahu_capten/status/2130883060354982322",
+              "handle": "@kurahu_capten",
+              "text": "Joining the AZ8 × Kling Creative Contest — \"The Unexpected Gift\" 🎁 I'll be creating an original AI short film with Kling"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5835,
+            "median": 57,
+            "top": {
+              "views": 2055,
+              "url": "https://x.com/0xForem/status/2130678861935329619",
+              "handle": "@0xForem",
+              "text": "THIS MONK BOUNCED OFF BAMBOO POLES ABOVE THE CLOUDS. NONE OF IT IS REAL one prompt. 29 seconds. made with Kling 3.0 insi"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 7884,
+            "top": {
+              "views": 2055,
+              "url": "https://x.com/0xForem/status/2130678861935329619",
+              "handle": "@0xForem",
+              "text": "THIS MONK BOUNCED OFF BAMBOO POLES ABOVE THE CLOUDS. NONE OF IT IS REAL one prompt. 29 seconds. made with Kling 3.0 insi"
+            }
+          },
+          "change": 0.35,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.38,
+          "rank": 14
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1996,
+            "median": 28,
+            "top": {
+              "views": 584,
+              "url": "https://x.com/Blorperoni/status/2131030000229044340",
+              "handle": "@Blorperoni",
+              "text": "i disagree that anime face proportions are inspired from cats, I think the kawaii face portions in anime are inspired fr"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 38881,
+            "median": 50,
+            "top": {
+              "views": 30626,
+              "url": "https://x.com/stacked_upX/status/2130499437675896937",
+              "handle": "@stacked_upX",
+              "text": "Tengen Got All the 👯‍♀️ 🎬 | @Mark Phillips RDCWorld1’s Anime House series AI recreation Tengen Uzui pulls up to the Anim"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 40877,
+            "top": {
+              "views": 30626,
+              "url": "https://x.com/stacked_upX/status/2130499437675896937",
+              "handle": "@stacked_upX",
+              "text": "Tengen Got All the 👯‍♀️ 🎬 | @Mark Phillips RDCWorld1’s Anime House series AI recreation Tengen Uzui pulls up to the Anim"
+            }
+          },
+          "change": 0.05,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.29,
+          "rank": 15
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 691,
+            "median": 9,
+            "top": {
+              "views": 150,
+              "url": "https://x.com/vinnygenerates/status/2130995116940873793",
+              "handle": "@vinnygenerates",
+              "text": "Amsterdam, 1969. A man in black, a detective on his heels, and a green bag nobody gets to open. 🟢 HIGGSFIELD GREEN BAG —"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 4957,
+            "median": 17,
+            "top": {
+              "views": 3103,
+              "url": "https://x.com/andresvandal/status/2130530519716942114",
+              "handle": "@andresvandal",
+              "text": "Nano Banana 3 for the look, Higgsfield HappyWan for the motion. One rapper, two Dobermans, one garage after midnight. 🐕‍"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 5648,
+            "top": {
+              "views": 3103,
+              "url": "https://x.com/andresvandal/status/2130530519716942114",
+              "handle": "@andresvandal",
+              "text": "Nano Banana 3 for the look, Higgsfield HappyWan for the motion. One rapper, two Dobermans, one garage after midnight. 🐕‍"
+            }
+          },
+          "change": 0.14,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.22,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
