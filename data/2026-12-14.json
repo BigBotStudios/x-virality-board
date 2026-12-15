@@ -1,0 +1,3665 @@
+{
+  "title": "X Virality Score · 2026-12-14",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-14",
+  "updated": "2026-12-15T10:40:46-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-13",
+    "hits_count": 4,
+    "total_views": 44880,
+    "stars": 1,
+    "x_score": 40,
+    "top_hit": null
+  },
+  "hits": [
+    {
+      "id": "2132518443437953511",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 83822,
+      "views_label": "83,822",
+      "url": "https://x.com/Gossip_Goblin/status/2132518443437953511",
+      "created_at": "2026-12-14T16:49:51.000Z",
+      "posted_at": "2026-12-14T16:49:51.000Z",
+      "highlight": true,
+      "text": "Weasel Smashers https://t.co/75MXHexBjP",
+      "original_en": "Weasel Smashers https://t.co/75MXHexBjP",
+      "lang": "en",
+      "media": "video 2:49",
+      "likes": 1732,
+      "reposts": 107,
+      "bookmarks": 362,
+      "replies": 55,
+      "quotes": 14,
+      "followers_count": 129926,
+      "self_quote": false,
+      "hook": "Two-word absurd title 'Weasel Smashers' on a 2:49 video - 83,822 views, 1,732 likes, 362 bookmarks, 107 reposts. A silly, specific premise in the caption and a long clip that pays it off.",
+      "video_tip": "Make a 2-3 minute 40K comedy-action short with an absurd two-word title ('Grot Smashers', 'Servitor Rodeo'): one escalating gag, three beats, a punchline shot at the end. Caption it with just the title.",
+      "draft": "Grot Smashers.\n\nThree minutes of the Emperor's finest dealing with a pest problem the only way they know how. Sound on.",
+      "draft_en": "Weasel Smashers.\n\nThat's the title, and honestly the video explains itself better than any caption could. Press play.",
+      "board_rank": 2,
+      "draft_keywords": [
+        "Weasel Smashers"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.2,
+        "max_copied_run": 2
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132458613843345474",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 23500,
+      "views_label": "23,500",
+      "url": "https://x.com/ojiji2025/status/2132458613843345474",
+      "created_at": "2026-12-14T12:52:07.000Z",
+      "posted_at": "2026-12-14T12:52:07.000Z",
+      "highlight": true,
+      "text": "Not quite the first people on Mars 🚀 \nMade with Kling 4.5 Preview from @Kling_ai https://t.co/VpU1SfT6uN",
+      "original_en": "Not quite the first people on Mars 🚀 \nMade with Kling 4.5 Preview from @Kling_ai https://t.co/VpU1SfT6uN",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 219,
+      "reposts": 13,
+      "bookmarks": 36,
+      "replies": 13,
+      "quotes": 1,
+      "followers_count": 7883,
+      "self_quote": false,
+      "hook": "Twist premise 'Not quite the first people on Mars 🚀' plus 'Made with Kling 4.5 Preview' on a 45s clip - 23,500 views, 219 likes, 36 bookmarks. A one-line premise that flips expectations, plus the launch-week model tag.",
+      "video_tip": "45s Kling 4.5 Preview clip: Imperial explorators land on a 'virgin' world and find Ork graffiti already there. One reveal, one reaction shot. Caption: 'Not quite the first ones here 🚀 Made with Kling 4.5 Preview'.",
+      "draft": "Not quite the first ones to reach this world 🚀\n\nThe explorators planted the Imperial banner, then saw what was already painted on the rocks. Made with Kling 4.5 Preview.",
+      "draft_en": "Turns out they weren't the first ones to set foot on Mars after all 🚀\n\nBuilt in Kling 4.5 Preview (@Kling_ai).",
+      "board_rank": 6,
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.4,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132552406919471522",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 11175,
+      "views_label": "11,175",
+      "url": "https://x.com/Gossip_Goblin/status/2132552406919471522",
+      "created_at": "2026-12-14T19:04:49.000Z",
+      "posted_at": "2026-12-14T19:04:49.000Z",
+      "highlight": true,
+      "text": "Have you seen the double moon rise? https://t.co/ZYfNuDX9Ce",
+      "original_en": "Have you seen the double moon rise? https://t.co/ZYfNuDX9Ce",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 284,
+      "reposts": 15,
+      "bookmarks": 46,
+      "replies": 22,
+      "quotes": 0,
+      "followers_count": 129926,
+      "self_quote": false,
+      "hook": "Question hook 'Have you seen the double moon rise?' on a 45s video - 11,175 views, 284 likes, 46 bookmarks, 22 replies. Invites the viewer into a world as if it were real.",
+      "video_tip": "45s slow worldbuilding shot: two moons rising over a hive-world skyline or a Cadian trench at dusk, one slow push-in, ambient sound only. Caption as an in-world question.",
+      "draft": "Have you ever watched the twin moons rise over Cadia?\n\nForty-five seconds of quiet before the guns start.",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132630804651987076",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 5640,
+      "views_label": "5,640",
+      "url": "https://x.com/andresvandal/status/2132630804651987076",
+      "created_at": "2026-12-15T00:16:20.000Z",
+      "posted_at": "2026-12-15T00:16:20.000Z",
+      "highlight": false,
+      "text": "The arrow shots in this one hit different. Turn the sound on.\n\nI was invited to try the new Higgsfield Kling 4.5. You all know my style is a different world, but if you work in animation, this is going to be a great tool for you.\n\nAnd Higgsfield has the lowest prices on the market for it.",
+      "original_en": "The arrow shots in this one hit different. Turn the sound on.\n\nI was invited to try the new Higgsfield Kling 4.5. You all know my style is a different world, but if you work in animation, this is going to be a great tool for you.\n\nAnd Higgsfield has the lowest prices on the market for it.",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 123,
+      "reposts": 13,
+      "bookmarks": 48,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 29530,
+      "self_quote": false,
+      "hook": "Story hook first ('The arrow shots in this one hit different. Turn the sound on.') then the sponsored Higgsfield Kling 4.5 line - 5,640 views, 123 likes, 48 bookmarks. His other seven Kling 4.5 promos that day led with the price line and stalled at 800-1,483.",
+      "video_tip": "45s 40K ranged-combat sequence (Eldar Rangers or Vindicare sniper) built around 3-4 hero shots with sound design on the impacts. Lead the caption with the shot, not the tool; put the model credit in the last line.",
+      "draft": "The sniper shots in this one land hard. Turn the sound on.\n\nA Vindicare, one rooftop and three targets who never saw it coming. If you work in animation, the new Kling 4.5 is worth a serious look.",
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation",
+          "Higgsfield"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    }
+  ],
+  "hits_count": 4,
+  "outsiders": [
+    {
+      "id": "2132142162989174816",
+      "name": "852話(hakoniwa)",
+      "display_name": "852話(hakoniwa)",
+      "handle": "@8co28",
+      "views": 248323,
+      "views_label": "248,323",
+      "url": "https://x.com/8co28/status/2132142162989174816",
+      "created_at": "2026-12-13T15:54:39.000Z",
+      "posted_at": "2026-12-13T15:54:39.000Z",
+      "text": "Kling 4.5 Preview \nOriginal AI Animation test https://t.co/nXLtb4D2Yh",
+      "original_en": "Kling 4.5 Preview \nOriginal AI Animation test https://t.co/nXLtb4D2Yh",
+      "lang": "en",
+      "hook": "Two-line caption 'Kling 4.5 Preview / Original AI Animation test' on a 45s anime clip - 248,323 views, 2,873 likes, 596 bookmarks. Still the reach leader two days in: original-looking animation, model tag, nothing else.",
+      "video_tip": "Make a 45s original-style animation test (painterly or hand-drawn look) of a Battle Sister duel; caption only with the model name and 'Original AI Animation test'.",
+      "media": "video 0:44",
+      "followers_count": 433568,
+      "likes": 2873,
+      "reposts": 145,
+      "bookmarks": 596,
+      "replies": 19,
+      "quotes": 19,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "What does animation look like when it isn't borrowing a famous style? Here's an original test, built in Kling 4.5 Preview. Watch it through.",
+      "draft_keywords": [
+        "animation",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2132675027111960759",
+      "name": "Fotor",
+      "display_name": "Fotor",
+      "handle": "@fotor_com",
+      "views": 63695,
+      "views_label": "63,695",
+      "url": "https://x.com/fotor_com/status/2132675027111960759",
+      "created_at": "2026-12-15T03:12:04.000Z",
+      "posted_at": "2026-12-15T03:12:04.000Z",
+      "text": "KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!\n\nReady to explore the next level of AI video creation?\n\nBring your creative ideas to life with Kling 4.5 Preview on Fotor. Experiment with new possibilities, create captivating visuals, and see where your imagination takes you.\n\nYour next https://t.co/NFT0EqPgFz",
+      "original_en": "KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!\n\nReady to explore the next level of AI video creation?\n\nBring your creative ideas to life with Kling 4.5 Preview on Fotor. Experiment with new possibilities, create captivating visuals, and see where your imagination takes you.\n\nYour next https://t.co/NFT0EqPgFz",
+      "lang": "en",
+      "hook": "Brand launch post 'KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!' on a 43s reel - 63,695 views but 1 bookmark and 9 likes. Paid-style reach, almost no saves.",
+      "video_tip": "Don't copy the launch format; instead, show one before/after clip of the same 40K shot in your old model vs Kling 4.5 Preview.",
+      "media": "video 0:43",
+      "followers_count": 11293,
+      "likes": 9,
+      "reposts": 2,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Fotor just switched on Kling 4.5 Preview.\n\nIf you've been waiting for the next step in AI video creation, it's a place to try it: test new ideas, make visuals that grab attention and find out how far your imagination stretches.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.429,
+        "max_copied_run": 3
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2132172065528828033",
+      "name": "Félix Sanz",
+      "display_name": "Félix Sanz",
+      "handle": "@felixsanzm",
+      "views": 28344,
+      "views_label": "28,344",
+      "url": "https://x.com/felixsanzm/status/2132172065528828033",
+      "created_at": "2026-12-13T17:53:28.000Z",
+      "posted_at": "2026-12-13T17:53:28.000Z",
+      "text": "David Attenborough meets Worms Armageddon (Kling 4.5 Preview by @Kling_ai ) https://t.co/LEDNz2gXfi",
+      "original_en": "David Attenborough meets Worms Armageddon (Kling 4.5 Preview by @Kling_ai ) https://t.co/LEDNz2gXfi",
+      "lang": "en",
+      "hook": "Mashup premise 'David Attenborough meets Worms Armageddon' with a Kling 4.5 Preview tag - 28,344 views, 1,764 likes, 423 bookmarks. A two-reference collision anyone gets instantly.",
+      "video_tip": "45s nature-documentary parody: hushed narrator voice following a wild Ork mob 'in its natural habitat'. Caption: 'Nature documentary meets the 41st millennium'.",
+      "media": "video 0:45",
+      "followers_count": 654,
+      "likes": 1764,
+      "reposts": 135,
+      "bookmarks": 423,
+      "replies": 11,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "What if David Attenborough narrated a round of Worms Armageddon?\n\nThat's the whole premise of this clip, made in Kling 4.5 Preview by @Kling_ai.",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.136,
+        "word_overlap": 0.583,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2132359864274026502",
+      "name": "Anna Ai",
+      "display_name": "Anna Ai",
+      "handle": "@AnnaAitech01",
+      "views": 24112,
+      "views_label": "24,112",
+      "url": "https://x.com/AnnaAitech01/status/2132359864274026502",
+      "created_at": "2026-12-14T06:19:43.000Z",
+      "posted_at": "2026-12-14T06:19:43.000Z",
+      "text": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild.\n\nHappyWan slaps a generic orchestral track over the whole thing and kills the zero-gravity tension, with flat lighting and a stiff float toward the lens.\n\nSeedance 2.5 actually understands https://t.co/jtIsrObAwh",
+      "original_en": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild.\n\nHappyWan slaps a generic orchestral track over the whole thing and kills the zero-gravity tension, with flat lighting and a stiff float toward the lens.\n\nSeedance 2.5 actually understands https://t.co/jtIsrObAwh",
+      "lang": "en",
+      "hook": "'Unmute this' A/B audio comparison, HappyWan vs Seedance 2.5 in a zero-gravity space clip - 24,112 views, 152 likes. A sound-first comparison invites viewers to judge.",
+      "video_tip": "Split-screen 30s: same Space Marine boarding shot rendered in two models, audio on, caption asks which one sells the tension.",
+      "media": "video 0:30",
+      "followers_count": 51354,
+      "likes": 152,
+      "reposts": 47,
+      "bookmarks": 3,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Sound on for this one.\n\nSame space clip, two models. HappyWan lays a generic orchestral score over everything and the zero-gravity tension disappears - flat lighting, a stiff drift toward the camera.\n\nSeedance 2.5 is the one that actually gets it...",
+      "draft_keywords": [
+        "models",
+        "HappyWan",
+        "Seedance 2.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.636,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2132555695954301335",
+      "name": "Wivy",
+      "display_name": "Wivy",
+      "handle": "@Wivyai",
+      "views": 21255,
+      "views_label": "21,255",
+      "url": "https://x.com/Wivyai/status/2132555695954301335",
+      "created_at": "2026-12-14T19:17:53.000Z",
+      "posted_at": "2026-12-14T19:17:53.000Z",
+      "text": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "original_en": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "lang": "en",
+      "hook": "Price comparison card 'Seedance 2.5 vs HappyWan | Side by side' with per-second costs - 21,255 views, 45 bookmarks.",
+      "video_tip": "Post your own side-by-side of one 15s 40K shot in Seedance 2.5 and HappyWan; label only what you actually paid.",
+      "media": "video 0:15",
+      "followers_count": 1312,
+      "likes": 70,
+      "reposts": 11,
+      "bookmarks": 45,
+      "replies": 29,
+      "quotes": 5,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "Price check on two top-tier models.\n\nOn Wivy, a 15s HappyWan clip comes to $0.45 ($0.03/s). The same length in Seedance 2.5 lands at $0.60 ($0.04/s).\n\nCloser than most people assume - Seedance is affordable there as well, and both render faster. Your call. Link in bio.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.615,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2132581645941432532",
+      "name": "小洛~(努力赚钱)",
+      "display_name": "小洛~(努力赚钱)",
+      "handle": "@lwssfxhj",
+      "views": 18823,
+      "views_label": "18,823",
+      "url": "https://x.com/lwssfxhj/status/2132581645941432532",
+      "created_at": "2026-12-14T21:01:00.000Z",
+      "posted_at": "2026-12-14T21:01:00.000Z",
+      "text": "🚨 Muse 究极进化！这次直接把它改造成一座 AI 内容生产工厂！🤯🔥🔥\n\nOpenAI 官方技能库＋192GB 免费 GPU 显存＋一整套开源工具！\n\n从找选题、写剧本、制作视频到网站部署，让 Muse 不再只会陪你聊天，而是尝试独立完成一整套创作工作流！👇\n\n🔥 第一部分：给 Muse 配齐20项专业技能\n\nOpenAI 公开过的",
+      "original_en": "🚨 Muse's ultimate evolution! This time it's been turned straight into an AI content production factory! 🤯🔥🔥\n\nOpenAI's official skills library + 192GB of free GPU memory + a whole set of open-source tools!\n\nFrom finding topics and writing scripts to making videos and deploying websites, Muse no longer just chats with you - it tries to complete an entire creative workflow on its own! 👇\n\n🔥 Part 1: Equip Muse with 20 professional skills\n\nOpenAI has publicly released... [the API returned only this opening of the post]",
+      "lang": "en",
+      "original_lang": "zh",
+      "translated": true,
+      "hook": "Chinese long-form 'Muse ultimate evolution' workflow thread (skills library + free GPU + open-source tools) - 18,823 views, 212 bookmarks. Workflow lists get saved.",
+      "video_tip": "Screen-record your full AI short pipeline (script, stills, Seedance, edit) in 30s as a time-lapse with labels; bookmark bait for creators.",
+      "media": "text",
+      "followers_count": 13439,
+      "likes": 120,
+      "reposts": 12,
+      "bookmarks": 212,
+      "replies": 18,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "Muse just got rebuilt into a full AI content factory 🤯\n\nWhat's under the hood: a skills library published by OpenAI, 192GB of GPU memory at no cost, plus a stack of open-source tools. The point is to move past chatting and have it attempt an end-to-end creative workflow alone - topic hunting, scriptwriting, making AI video, even putting a website live.\n\nPart 1: loading Muse with 20 pro skills 👇",
+      "draft_keywords": [
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.385,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8
+    },
+    {
+      "id": "2132192164897796275",
+      "name": "Ozan Sihay",
+      "display_name": "Ozan Sihay",
+      "handle": "@ozansihay",
+      "views": 15269,
+      "views_label": "15,269",
+      "url": "https://x.com/ozansihay/status/2132192164897796275",
+      "created_at": "2026-12-13T19:13:20.000Z",
+      "posted_at": "2026-12-13T19:13:20.000Z",
+      "text": "Üçüncü boyutuna kavuşmak isteyen 2 boyutlu bir kağıt karakterin hikayesi…\n\nKling 4.5 Preview ile 1080p testlerime devam ediyorum. Yeni model, tek bir prompt ile 45 saniyeye kadar çoklu sahne, farklı kamera açıları, senkron diyalog ve sinematik geçişler üretebiliyor.\n\nKling 4.5 https://t.co/egezo8v8Nn",
+      "original_en": "The story of a 2D paper character who wants to gain its third dimension...\n\nI'm continuing my 1080p tests with Kling 4.5 Preview. The new model can generate up to 45 seconds of multi-scene footage, different camera angles, synced dialogue and cinematic transitions from a single prompt.\n\nThe Kling 4.5 flagship model is coming very soon!\n\n@Kling_AI\n\n#KlingAI45Preview #KlingAICPP promotion",
+      "lang": "tr",
+      "original_lang": "tr",
+      "translated": true,
+      "hook": "Turkish story premise: a 2D paper character that wants a third dimension, Kling 4.5 Preview 1080p test - 15,269 views, 139 likes, 69 bookmarks.",
+      "video_tip": "45s 'flat to 3D' gag: a 2D illuminated-manuscript Space Marine climbs off the page into a 3D scriptorium.",
+      "media": "video 0:45",
+      "followers_count": 80653,
+      "likes": 139,
+      "reposts": 5,
+      "bookmarks": 69,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "A flat paper figure dreaming of a third dimension - that's the little story here.\n\nStill pushing 1080p tests in Kling 4.5 Preview. One prompt, up to 45 seconds out: several scenes, shifting angles, lip-synced lines and film-style transitions between shots.\n\nThe full flagship Kling 4.5 lands very soon. @Kling_AI",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.517,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9
+    },
+    {
+      "id": "2132224524632658042",
+      "name": "MayorkingAI",
+      "display_name": "MayorkingAI",
+      "handle": "@MayorKingAI",
+      "views": 14418,
+      "views_label": "14,418",
+      "url": "https://x.com/MayorKingAI/status/2132224524632658042",
+      "created_at": "2026-12-13T21:21:56.000Z",
+      "posted_at": "2026-12-13T21:21:56.000Z",
+      "text": "My first video with Kling 4.5 Preview. I got early access, and so far I’m impressed by the image quality, how closely it follows the prompt, and how naturally the characters convey emotion.\n\nThe flagship Kling 4.5 model is coming soon.\n\n@Kling_AI #KlingAI45Preview #KlingAICPP https://t.co/eUPifvfBXa",
+      "original_en": "My first video with Kling 4.5 Preview. I got early access, and so far I’m impressed by the image quality, how closely it follows the prompt, and how naturally the characters convey emotion.\n\nThe flagship Kling 4.5 model is coming soon.\n\n@Kling_AI #KlingAI45Preview #KlingAICPP https://t.co/eUPifvfBXa",
+      "lang": "en",
+      "hook": "Early-access first impressions of Kling 4.5 Preview (image quality, prompt following, emotion) - 14,418 views, 41 bookmarks.",
+      "video_tip": "First-impression clip focused on one emotional close-up (a dying Guardsman's last line) to test acting, not spectacle.",
+      "media": "video 0:45",
+      "followers_count": 37087,
+      "likes": 118,
+      "reposts": 7,
+      "bookmarks": 41,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Early-access videos from Kling 4.5 Preview are starting to land, and this one stands out: sharp image quality, tight prompt following and characters whose emotion reads naturally.\n\nThe flagship Kling 4.5 model is still on the way. @Kling_AI",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.083,
+        "word_overlap": 0.524,
+        "max_copied_run": 6
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2132139282727100849",
+      "name": "Akx",
+      "display_name": "Akx",
+      "handle": "@akxstcyy",
+      "views": 14271,
+      "views_label": "14,271",
+      "url": "https://x.com/akxstcyy/status/2132139282727100849",
+      "created_at": "2026-12-13T15:43:12.000Z",
+      "posted_at": "2026-12-13T15:43:12.000Z",
+      "text": "ran a side by side test across higgsfield, kie, and revana for AI image + video gen APIs\n\n​thought I'd drop the real numbers since a lot of people are quietly overpaying on AI videos right now (ran a mix of styles: AI drama clips, pixar-style song ads, and 3d animation shots) https://t.co/40HIQsZGro",
+      "original_en": "ran a side by side test across higgsfield, kie, and revana for AI image + video gen APIs\n\n​thought I'd drop the real numbers since a lot of people are quietly overpaying on AI videos right now (ran a mix of styles: AI drama clips, pixar-style song ads, and 3d animation shots) https://t.co/40HIQsZGro",
+      "lang": "en",
+      "hook": "Long cost breakdown of Seedance 2.5 across three API resellers - 14,271 views, 11 bookmarks. Real numbers, but a reseller pitch.",
+      "video_tip": "Not a video idea for you; use it as a reminder to track your own per-clip cost and share it once with a 40K clip.",
+      "media": "video 0:42",
+      "followers_count": 658,
+      "likes": 5,
+      "reposts": 2,
+      "bookmarks": 11,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 11
+    },
+    {
+      "id": "2132160583084487104",
+      "name": "Kwirk AI",
+      "display_name": "Kwirk AI",
+      "handle": "@kwirk_ai",
+      "views": 10172,
+      "views_label": "10,172",
+      "url": "https://x.com/kwirk_ai/status/2132160583084487104",
+      "created_at": "2026-12-13T17:07:51.000Z",
+      "posted_at": "2026-12-13T17:07:51.000Z",
+      "text": "Seedance 2.6 is coming to Kwirk next week.\n\n-&gt; 90 seconds output\n-&gt; 1.8 cents/sec exclusive on Kwirk\n-&gt; up to 70 references input\n\nSeedance 2.5 is 1.8 cents/sec on Kwirk rn too. \n\nHappyWan is still cheaper at 1.5 cents/sec only on Kwirk right now. \n\nWho will win the battle?\n\nTry https://t.co/ZNQGZBRlsk",
+      "original_en": "Seedance 2.6 is coming to Kwirk next week.\n\n-&gt; 90 seconds output\n-&gt; 1.8 cents/sec exclusive on Kwirk\n-&gt; up to 70 references input\n\nSeedance 2.5 is 1.8 cents/sec on Kwirk rn too. \n\nHappyWan is still cheaper at 1.5 cents/sec only on Kwirk right now. \n\nWho will win the battle?\n\nTry https://t.co/ZNQGZBRlsk",
+      "lang": "en",
+      "hook": "Teaser 'Seedance 2.6 is coming to Kwirk next week' (90s output, up to 70 references) - 10,172 views, 46 bookmarks.",
+      "video_tip": "When Seedance 2.6 lands, be early with a 60-90s single-generation 40K scene; prep the references now.",
+      "media": "video 0:32",
+      "followers_count": 338,
+      "likes": 119,
+      "reposts": 7,
+      "bookmarks": 46,
+      "replies": 37,
+      "quotes": 3,
+      "self_quote": false,
+      "board_rank": 13
+    },
+    {
+      "id": "2132150511684182388",
+      "name": "Amira Zairi",
+      "display_name": "Amira Zairi",
+      "handle": "@azed_ai",
+      "views": 9028,
+      "views_label": "9,028",
+      "url": "https://x.com/azed_ai/status/2132150511684182388",
+      "created_at": "2026-12-13T16:27:50.000Z",
+      "posted_at": "2026-12-13T16:27:50.000Z",
+      "text": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
+      "original_en": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
+      "lang": "en",
+      "hook": "Playful everyday prompt 'Let's make some pasta with Kling 4.5 preview' - 9,028 views, 141 likes.",
+      "video_tip": "Absurd domestic scene: a Space Marine cooking in a tiny kitchen, 45s, deadpan; caption 'Let's make some rations with Kling 4.5'.",
+      "media": "video 0:45",
+      "followers_count": 62843,
+      "likes": 141,
+      "reposts": 13,
+      "bookmarks": 20,
+      "replies": 31,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 14
+    },
+    {
+      "id": "2132605699767320751",
+      "name": "Fenix",
+      "display_name": "Fenix",
+      "handle": "@FenixTechX",
+      "views": 7865,
+      "views_label": "7,865",
+      "url": "https://x.com/FenixTechX/status/2132605699767320751",
+      "created_at": "2026-12-14T22:36:35.000Z",
+      "posted_at": "2026-12-14T22:36:35.000Z",
+      "text": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "original_en": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "lang": "en",
+      "hook": "'AI video platforms are NOT going to like this' price-drop hook with Seedance 2.5 per-second price list - 7,865 views, 0 bookmarks.",
+      "video_tip": "Skip; price posts get reach but no saves for a creator account.",
+      "media": "video 0:11",
+      "followers_count": 125146,
+      "likes": 55,
+      "reposts": 7,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 15
+    },
+    {
+      "id": "2132437972263784700",
+      "name": "Cuddler",
+      "display_name": "Cuddler",
+      "handle": "@CuddlerAI",
+      "views": 7461,
+      "views_label": "7,461",
+      "url": "https://x.com/CuddlerAI/status/2132437972263784700",
+      "created_at": "2026-12-14T11:30:06.000Z",
+      "posted_at": "2026-12-14T11:30:06.000Z",
+      "text": "🎬 The Cuddler AI Short Film Awards are now open!\n\nCreate an original AI short film with Cuddler for a chance to win US$1,500.\n\n🥇 1st Place — US$1,500\n🥈 2nd Place — US$500\n🏅 Honorable Mentions — US$200 each\n\nAny genre. Solo or team. Your story, your way.\n\nSubmit by Jan 13 https://t.co/s1aiVkSKKF",
+      "original_en": "🎬 The Cuddler AI Short Film Awards are now open!\n\nCreate an original AI short film with Cuddler for a chance to win US$1,500.\n\n🥇 1st Place — US$1,500\n🥈 2nd Place — US$500\n🏅 Honorable Mentions — US$200 each\n\nAny genre. Solo or team. Your story, your way.\n\nSubmit by Jan 13 https://t.co/s1aiVkSKKF",
+      "lang": "en",
+      "hook": "Contest announcement: Cuddler AI Short Film Awards, $1,500 first prize, deadline Jan 13 (PT) - 7,461 views, 300 bookmarks. Contests get bookmarked.",
+      "video_tip": "Consider entering a 40K-inspired original short; post the entry with a 'made for the Cuddler awards' line.",
+      "media": "video 0:36",
+      "followers_count": 863,
+      "likes": 232,
+      "reposts": 30,
+      "bookmarks": 300,
+      "replies": 25,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 16
+    },
+    {
+      "id": "2132227266578903348",
+      "name": "Julie W. Design",
+      "display_name": "Julie W. Design",
+      "handle": "@juliewdesign_",
+      "views": 6794,
+      "views_label": "6,794",
+      "url": "https://x.com/juliewdesign_/status/2132227266578903348",
+      "created_at": "2026-12-13T21:32:49.000Z",
+      "posted_at": "2026-12-13T21:32:49.000Z",
+      "text": "ONCE BITTEN...\n\nthe latest version of midjourney paired with seedance is so cinematic 😮‍💨\n\n→ img: midjourney v9\n→ music: suno v6\n→ vid: seedance 2.5\n→ edit: splice + lightroom https://t.co/eGDU3yDnGq",
+      "original_en": "ONCE BITTEN...\n\nthe latest version of midjourney paired with seedance is so cinematic 😮‍💨\n\n→ img: midjourney v9\n→ music: suno v6\n→ vid: seedance 2.5\n→ edit: splice + lightroom https://t.co/eGDU3yDnGq",
+      "lang": "en",
+      "hook": "Stack credit post 'ONCE BITTEN...' Midjourney v9 + Suno v6 + Seedance 2.5 - 6,794 views, 133 likes, 76 bookmarks. Title + tool stack list.",
+      "video_tip": "Post a 40-60s moody short with a short title in caps and a 4-line tool stack (img / music / vid / edit).",
+      "media": "video 0:57",
+      "followers_count": 40698,
+      "likes": 133,
+      "reposts": 9,
+      "bookmarks": 76,
+      "replies": 17,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 17
+    },
+    {
+      "id": "2132165329954476421",
+      "name": "Ori Silver",
+      "display_name": "Ori Silver",
+      "handle": "@OriSilver",
+      "views": 6192,
+      "views_label": "6,192",
+      "url": "https://x.com/OriSilver/status/2132165329954476421",
+      "created_at": "2026-12-13T17:26:43.000Z",
+      "posted_at": "2026-12-13T17:26:43.000Z",
+      "text": "HappyWAN is 100% a Seedance killer and I put it to the test on real ad scripts and real ads \n\nGuys I would not be surprised if ByteDance releases some \"early\" version of the next Seedance quick... \n\nAlso how to fix the music issue, framerate issue and the morphing of characters https://t.co/V32u8DLqKv",
+      "original_en": "HappyWAN is 100% a Seedance killer and I put it to the test on real ad scripts and real ads \n\nGuys I would not be surprised if ByteDance releases some \"early\" version of the next Seedance quick... \n\nAlso how to fix the music issue, framerate issue and the morphing of characters https://t.co/V32u8DLqKv",
+      "lang": "en",
+      "hook": "Opinion hook 'HappyWAN is 100% a Seedance killer' tested on real ad scripts - 6,192 views, 29 bookmarks.",
+      "video_tip": "Run one real client-style ad script through two models and post the honest result; useful for BigBot Studios positioning.",
+      "media": "video 0:30",
+      "followers_count": 9264,
+      "likes": 28,
+      "reposts": 2,
+      "bookmarks": 29,
+      "replies": 7,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2132579642854805698",
+      "name": "jambenok",
+      "display_name": "jambenok",
+      "handle": "@jambenok",
+      "views": 4634,
+      "views_label": "4,634",
+      "url": "https://x.com/jambenok/status/2132579642854805698",
+      "created_at": "2026-12-14T20:53:02.000Z",
+      "posted_at": "2026-12-14T20:53:02.000Z",
+      "text": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "original_en": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "lang": "en",
+      "hook": "'HAPPYWAN VS SEEDANCE 2.5' cost and time comparison for the same scene - 4,634 views, 16 bookmarks.",
+      "video_tip": "Same-scene A/B with time and cost on screen, 20s.",
+      "media": "video 0:22",
+      "followers_count": 31,
+      "likes": 21,
+      "reposts": 5,
+      "bookmarks": 16,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2132582665803255990",
+      "name": "Kevin Ngo",
+      "display_name": "Kevin Ngo",
+      "handle": "@kevin_t_ngo",
+      "views": 4320,
+      "views_label": "4,320",
+      "url": "https://x.com/kevin_t_ngo/status/2132582665803255990",
+      "created_at": "2026-12-14T21:05:03.000Z",
+      "posted_at": "2026-12-14T21:05:03.000Z",
+      "text": "@gokayfem made AI animation with just shader code https://t.co/NApvIxsMb9",
+      "original_en": "@gokayfem made AI animation with just shader code https://t.co/NApvIxsMb9",
+      "lang": "en",
+      "hook": "Quote of an AI animation made only with shader code - 4,320 views.",
+      "video_tip": "Not directly useful; note shader-style looks as a possible stylized texture for a test.",
+      "media": "text",
+      "followers_count": 36539,
+      "likes": 26,
+      "reposts": 0,
+      "bookmarks": 7,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2132587936453415382",
+      "name": "God's Way Foundation",
+      "display_name": "God's Way Foundation",
+      "handle": "@godswayfoundinc",
+      "views": 3395,
+      "views_label": "3,395",
+      "url": "https://x.com/godswayfoundinc/status/2132587936453415382",
+      "created_at": "2026-12-14T21:26:00.000Z",
+      "posted_at": "2026-12-14T21:26:00.000Z",
+      "text": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what we noticed:\n\n🎨 Midjourney V9 is unmatched when it comes to realism. It has a lovely balance of randomness that makes the whole image feel the most organic. https://t.co/ETJT96j1lS",
+      "original_en": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what we noticed:\n\n🎨 Midjourney V9 is unmatched when it comes to realism. It has a lovely balance of randomness that makes the whole image feel the most organic. https://t.co/ETJT96j1lS",
+      "lang": "en",
+      "hook": "Same-prompt image comparison: Midjourney V9 vs GPT Image 2.6 vs Seedream 5.5, with a verdict per use case - 3,395 views, 47 bookmarks.",
+      "video_tip": "Carousel: one 40K character prompt in Midjourney V9 vs two other models, with your verdict per image.",
+      "media": "6 photos",
+      "followers_count": 3247,
+      "likes": 57,
+      "reposts": 5,
+      "bookmarks": 47,
+      "replies": 4,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2132148677846471152",
+      "name": "siuser小伟",
+      "display_name": "siuser小伟",
+      "handle": "@xiaoweiAgents",
+      "views": 3117,
+      "views_label": "3,117",
+      "url": "https://x.com/xiaoweiAgents/status/2132148677846471152",
+      "created_at": "2026-12-13T16:20:32.000Z",
+      "posted_at": "2026-12-13T16:20:32.000Z",
+      "text": "下午在参会，然后ocar再帮我跑脚本顺便接了一个Seedance 2.5 × HappyWan 横评\n\n要宣传Seedance 2.5\n\n但是HappyWan效果就是比Seedance 2.5效果好啊\n\n是我剧本有问题吗？",
+      "original_en": "Was at a conference this afternoon, then had ocar run the scripts for me and picked up a Seedance 2.5 × HappyWan comparison review on the side\n\nI'm supposed to be promoting Seedance 2.5\n\nBut HappyWan's results are just better than Seedance 2.5's\n\nIs something wrong with my script?",
+      "lang": "en",
+      "original_lang": "zh",
+      "translated": true,
+      "hook": "Chinese post: hired to promote Seedance 2.5 but finds HappyWan looks better in a side-by-side - 3,117 views.",
+      "video_tip": "Honest 'I expected X, got Y' comparisons build trust; do one with your own 40K scene.",
+      "media": "text",
+      "followers_count": 4810,
+      "likes": 12,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23
+    },
+    {
+      "id": "2132419602110095771",
+      "name": "Meenakshi Yadav",
+      "display_name": "Meenakshi Yadav",
+      "handle": "@MeenakshiYACS",
+      "views": 2591,
+      "views_label": "2,591",
+      "url": "https://x.com/MeenakshiYACS/status/2132419602110095771",
+      "created_at": "2026-12-14T10:17:06.000Z",
+      "posted_at": "2026-12-14T10:17:06.000Z",
+      "text": "Two photos. Two identity swaps. One cinematic AI video!\n\nWant to recreate an existing video with completely different characters while keeping the original choreography and storyline?\n\nAI video creation keeps pushing creative boundaries. \n\nMade with Wizstar AI - Your creative https://t.co/kmnS8AKNY1",
+      "original_en": "Two photos. Two identity swaps. One cinematic AI video!\n\nWant to recreate an existing video with completely different characters while keeping the original choreography and storyline?\n\nAI video creation keeps pushing creative boundaries. \n\nMade with Wizstar AI - Your creative https://t.co/kmnS8AKNY1",
+      "lang": "en",
+      "hook": "Identity-swap demo: two photos, two swaps, one cinematic video keeping the original choreography - 2,591 views.",
+      "video_tip": "Character-swap test: recast a short dialogue scene from Short film 53 with your turnaround sheets to check consistency.",
+      "media": "video 0:13",
+      "followers_count": 7843,
+      "likes": 63,
+      "reposts": 17,
+      "bookmarks": 7,
+      "replies": 13,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2132142162989174816",
+      "name": "852話(hakoniwa)",
+      "display_name": "852話(hakoniwa)",
+      "handle": "@8co28",
+      "views": 248323,
+      "views_label": "248,323",
+      "url": "https://x.com/8co28/status/2132142162989174816",
+      "created_at": "2026-12-13T15:54:39.000Z",
+      "posted_at": "2026-12-13T15:54:39.000Z",
+      "text": "Kling 4.5 Preview \nOriginal AI Animation test https://t.co/nXLtb4D2Yh",
+      "original_en": "Kling 4.5 Preview \nOriginal AI Animation test https://t.co/nXLtb4D2Yh",
+      "lang": "en",
+      "hook": "Two-line caption 'Kling 4.5 Preview / Original AI Animation test' on a 45s anime clip - 248,323 views, 2,873 likes, 596 bookmarks. Still the reach leader two days in: original-looking animation, model tag, nothing else.",
+      "video_tip": "Make a 45s original-style animation test (painterly or hand-drawn look) of a Battle Sister duel; caption only with the model name and 'Original AI Animation test'.",
+      "media": "video 0:44",
+      "followers_count": 433568,
+      "likes": 2873,
+      "reposts": 145,
+      "bookmarks": 596,
+      "replies": 19,
+      "quotes": 19,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "What does animation look like when it isn't borrowing a famous style? Here's an original test, built in Kling 4.5 Preview. Watch it through.",
+      "draft_keywords": [
+        "animation",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "animation",
+          "Original AI"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132675027111960759",
+      "name": "Fotor",
+      "display_name": "Fotor",
+      "handle": "@fotor_com",
+      "views": 63695,
+      "views_label": "63,695",
+      "url": "https://x.com/fotor_com/status/2132675027111960759",
+      "created_at": "2026-12-15T03:12:04.000Z",
+      "posted_at": "2026-12-15T03:12:04.000Z",
+      "text": "KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!\n\nReady to explore the next level of AI video creation?\n\nBring your creative ideas to life with Kling 4.5 Preview on Fotor. Experiment with new possibilities, create captivating visuals, and see where your imagination takes you.\n\nYour next https://t.co/NFT0EqPgFz",
+      "original_en": "KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!\n\nReady to explore the next level of AI video creation?\n\nBring your creative ideas to life with Kling 4.5 Preview on Fotor. Experiment with new possibilities, create captivating visuals, and see where your imagination takes you.\n\nYour next https://t.co/NFT0EqPgFz",
+      "lang": "en",
+      "hook": "Brand launch post 'KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!' on a 43s reel - 63,695 views but 1 bookmark and 9 likes. Paid-style reach, almost no saves.",
+      "video_tip": "Don't copy the launch format; instead, show one before/after clip of the same 40K shot in your old model vs Kling 4.5 Preview.",
+      "media": "video 0:43",
+      "followers_count": 11293,
+      "likes": 9,
+      "reposts": 2,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "Fotor just switched on Kling 4.5 Preview.\n\nIf you've been waiting for the next step in AI video creation, it's a place to try it: test new ideas, make visuals that grab attention and find out how far your imagination stretches.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI video creation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.429,
+        "max_copied_run": 3
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132172065528828033",
+      "name": "Félix Sanz",
+      "display_name": "Félix Sanz",
+      "handle": "@felixsanzm",
+      "views": 28344,
+      "views_label": "28,344",
+      "url": "https://x.com/felixsanzm/status/2132172065528828033",
+      "created_at": "2026-12-13T17:53:28.000Z",
+      "posted_at": "2026-12-13T17:53:28.000Z",
+      "text": "David Attenborough meets Worms Armageddon (Kling 4.5 Preview by @Kling_ai ) https://t.co/LEDNz2gXfi",
+      "original_en": "David Attenborough meets Worms Armageddon (Kling 4.5 Preview by @Kling_ai ) https://t.co/LEDNz2gXfi",
+      "lang": "en",
+      "hook": "Mashup premise 'David Attenborough meets Worms Armageddon' with a Kling 4.5 Preview tag - 28,344 views, 1,764 likes, 423 bookmarks. A two-reference collision anyone gets instantly.",
+      "video_tip": "45s nature-documentary parody: hushed narrator voice following a wild Ork mob 'in its natural habitat'. Caption: 'Nature documentary meets the 41st millennium'.",
+      "media": "video 0:45",
+      "followers_count": 654,
+      "likes": 1764,
+      "reposts": 135,
+      "bookmarks": 423,
+      "replies": 11,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "What if David Attenborough narrated a round of Worms Armageddon?\n\nThat's the whole premise of this clip, made in Kling 4.5 Preview by @Kling_ai.",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.136,
+        "word_overlap": 0.583,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132359864274026502",
+      "name": "Anna Ai",
+      "display_name": "Anna Ai",
+      "handle": "@AnnaAitech01",
+      "views": 24112,
+      "views_label": "24,112",
+      "url": "https://x.com/AnnaAitech01/status/2132359864274026502",
+      "created_at": "2026-12-14T06:19:43.000Z",
+      "posted_at": "2026-12-14T06:19:43.000Z",
+      "text": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild.\n\nHappyWan slaps a generic orchestral track over the whole thing and kills the zero-gravity tension, with flat lighting and a stiff float toward the lens.\n\nSeedance 2.5 actually understands https://t.co/jtIsrObAwh",
+      "original_en": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild.\n\nHappyWan slaps a generic orchestral track over the whole thing and kills the zero-gravity tension, with flat lighting and a stiff float toward the lens.\n\nSeedance 2.5 actually understands https://t.co/jtIsrObAwh",
+      "lang": "en",
+      "hook": "'Unmute this' A/B audio comparison, HappyWan vs Seedance 2.5 in a zero-gravity space clip - 24,112 views, 152 likes. A sound-first comparison invites viewers to judge.",
+      "video_tip": "Split-screen 30s: same Space Marine boarding shot rendered in two models, audio on, caption asks which one sells the tension.",
+      "media": "video 0:30",
+      "followers_count": 51354,
+      "likes": 152,
+      "reposts": 47,
+      "bookmarks": 3,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Sound on for this one.\n\nSame space clip, two models. HappyWan lays a generic orchestral score over everything and the zero-gravity tension disappears - flat lighting, a stiff drift toward the camera.\n\nSeedance 2.5 is the one that actually gets it...",
+      "draft_keywords": [
+        "models",
+        "HappyWan",
+        "Seedance 2.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.636,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132555695954301335",
+      "name": "Wivy",
+      "display_name": "Wivy",
+      "handle": "@Wivyai",
+      "views": 21255,
+      "views_label": "21,255",
+      "url": "https://x.com/Wivyai/status/2132555695954301335",
+      "created_at": "2026-12-14T19:17:53.000Z",
+      "posted_at": "2026-12-14T19:17:53.000Z",
+      "text": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "original_en": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "lang": "en",
+      "hook": "Price comparison card 'Seedance 2.5 vs HappyWan | Side by side' with per-second costs - 21,255 views, 45 bookmarks.",
+      "video_tip": "Post your own side-by-side of one 15s 40K shot in Seedance 2.5 and HappyWan; label only what you actually paid.",
+      "media": "video 0:15",
+      "followers_count": 1312,
+      "likes": 70,
+      "reposts": 11,
+      "bookmarks": 45,
+      "replies": 29,
+      "quotes": 5,
+      "self_quote": false,
+      "board_rank": 7,
+      "draft_en": "Price check on two top-tier models.\n\nOn Wivy, a 15s HappyWan clip comes to $0.45 ($0.03/s). The same length in Seedance 2.5 lands at $0.60 ($0.04/s).\n\nCloser than most people assume - Seedance is affordable there as well, and both render faster. Your call. Link in bio.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan",
+        "models"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.615,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan",
+          "models"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132581645941432532",
+      "name": "小洛~(努力赚钱)",
+      "display_name": "小洛~(努力赚钱)",
+      "handle": "@lwssfxhj",
+      "views": 18823,
+      "views_label": "18,823",
+      "url": "https://x.com/lwssfxhj/status/2132581645941432532",
+      "created_at": "2026-12-14T21:01:00.000Z",
+      "posted_at": "2026-12-14T21:01:00.000Z",
+      "text": "🚨 Muse 究极进化！这次直接把它改造成一座 AI 内容生产工厂！🤯🔥🔥\n\nOpenAI 官方技能库＋192GB 免费 GPU 显存＋一整套开源工具！\n\n从找选题、写剧本、制作视频到网站部署，让 Muse 不再只会陪你聊天，而是尝试独立完成一整套创作工作流！👇\n\n🔥 第一部分：给 Muse 配齐20项专业技能\n\nOpenAI 公开过的",
+      "original_en": "🚨 Muse's ultimate evolution! This time it's been turned straight into an AI content production factory! 🤯🔥🔥\n\nOpenAI's official skills library + 192GB of free GPU memory + a whole set of open-source tools!\n\nFrom finding topics and writing scripts to making videos and deploying websites, Muse no longer just chats with you - it tries to complete an entire creative workflow on its own! 👇\n\n🔥 Part 1: Equip Muse with 20 professional skills\n\nOpenAI has publicly released... [the API returned only this opening of the post]",
+      "lang": "en",
+      "original_lang": "zh",
+      "translated": true,
+      "hook": "Chinese long-form 'Muse ultimate evolution' workflow thread (skills library + free GPU + open-source tools) - 18,823 views, 212 bookmarks. Workflow lists get saved.",
+      "video_tip": "Screen-record your full AI short pipeline (script, stills, Seedance, edit) in 30s as a time-lapse with labels; bookmark bait for creators.",
+      "media": "text",
+      "followers_count": 13439,
+      "likes": 120,
+      "reposts": 12,
+      "bookmarks": 212,
+      "replies": 18,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 8,
+      "draft_en": "Muse just got rebuilt into a full AI content factory 🤯\n\nWhat's under the hood: a skills library published by OpenAI, 192GB of GPU memory at no cost, plus a stack of open-source tools. The point is to move past chatting and have it attempt an end-to-end creative workflow alone - topic hunting, scriptwriting, making AI video, even putting a website live.\n\nPart 1: loading Muse with 20 pro skills 👇",
+      "draft_keywords": [
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.385,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 22,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "API"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132192164897796275",
+      "name": "Ozan Sihay",
+      "display_name": "Ozan Sihay",
+      "handle": "@ozansihay",
+      "views": 15269,
+      "views_label": "15,269",
+      "url": "https://x.com/ozansihay/status/2132192164897796275",
+      "created_at": "2026-12-13T19:13:20.000Z",
+      "posted_at": "2026-12-13T19:13:20.000Z",
+      "text": "Üçüncü boyutuna kavuşmak isteyen 2 boyutlu bir kağıt karakterin hikayesi…\n\nKling 4.5 Preview ile 1080p testlerime devam ediyorum. Yeni model, tek bir prompt ile 45 saniyeye kadar çoklu sahne, farklı kamera açıları, senkron diyalog ve sinematik geçişler üretebiliyor.\n\nKling 4.5 https://t.co/egezo8v8Nn",
+      "original_en": "The story of a 2D paper character who wants to gain its third dimension...\n\nI'm continuing my 1080p tests with Kling 4.5 Preview. The new model can generate up to 45 seconds of multi-scene footage, different camera angles, synced dialogue and cinematic transitions from a single prompt.\n\nThe Kling 4.5 flagship model is coming very soon!\n\n@Kling_AI\n\n#KlingAI45Preview #KlingAICPP promotion",
+      "lang": "tr",
+      "original_lang": "tr",
+      "translated": true,
+      "hook": "Turkish story premise: a 2D paper character that wants a third dimension, Kling 4.5 Preview 1080p test - 15,269 views, 139 likes, 69 bookmarks.",
+      "video_tip": "45s 'flat to 3D' gag: a 2D illuminated-manuscript Space Marine climbs off the page into a 3D scriptorium.",
+      "media": "video 0:45",
+      "followers_count": 80653,
+      "likes": 139,
+      "reposts": 5,
+      "bookmarks": 69,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 9,
+      "draft_en": "A flat paper figure dreaming of a third dimension - that's the little story here.\n\nStill pushing 1080p tests in Kling 4.5 Preview. One prompt, up to 45 seconds out: several scenes, shifting angles, lip-synced lines and film-style transitions between shots.\n\nThe full flagship Kling 4.5 lands very soon. @Kling_AI",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.517,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132224524632658042",
+      "name": "MayorkingAI",
+      "display_name": "MayorkingAI",
+      "handle": "@MayorKingAI",
+      "views": 14418,
+      "views_label": "14,418",
+      "url": "https://x.com/MayorKingAI/status/2132224524632658042",
+      "created_at": "2026-12-13T21:21:56.000Z",
+      "posted_at": "2026-12-13T21:21:56.000Z",
+      "text": "My first video with Kling 4.5 Preview. I got early access, and so far I’m impressed by the image quality, how closely it follows the prompt, and how naturally the characters convey emotion.\n\nThe flagship Kling 4.5 model is coming soon.\n\n@Kling_AI #KlingAI45Preview #KlingAICPP https://t.co/eUPifvfBXa",
+      "original_en": "My first video with Kling 4.5 Preview. I got early access, and so far I’m impressed by the image quality, how closely it follows the prompt, and how naturally the characters convey emotion.\n\nThe flagship Kling 4.5 model is coming soon.\n\n@Kling_AI #KlingAI45Preview #KlingAICPP https://t.co/eUPifvfBXa",
+      "lang": "en",
+      "hook": "Early-access first impressions of Kling 4.5 Preview (image quality, prompt following, emotion) - 14,418 views, 41 bookmarks.",
+      "video_tip": "First-impression clip focused on one emotional close-up (a dying Guardsman's last line) to test acting, not spectacle.",
+      "media": "video 0:45",
+      "followers_count": 37087,
+      "likes": 118,
+      "reposts": 7,
+      "bookmarks": 41,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Early-access videos from Kling 4.5 Preview are starting to land, and this one stands out: sharp image quality, tight prompt following and characters whose emotion reads naturally.\n\nThe flagship Kling 4.5 model is still on the way. @Kling_AI",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.083,
+        "word_overlap": 0.524,
+        "max_copied_run": 6
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132139282727100849",
+      "name": "Akx",
+      "display_name": "Akx",
+      "handle": "@akxstcyy",
+      "views": 14271,
+      "views_label": "14,271",
+      "url": "https://x.com/akxstcyy/status/2132139282727100849",
+      "created_at": "2026-12-13T15:43:12.000Z",
+      "posted_at": "2026-12-13T15:43:12.000Z",
+      "text": "ran a side by side test across higgsfield, kie, and revana for AI image + video gen APIs\n\n​thought I'd drop the real numbers since a lot of people are quietly overpaying on AI videos right now (ran a mix of styles: AI drama clips, pixar-style song ads, and 3d animation shots) https://t.co/40HIQsZGro",
+      "original_en": "ran a side by side test across higgsfield, kie, and revana for AI image + video gen APIs\n\n​thought I'd drop the real numbers since a lot of people are quietly overpaying on AI videos right now (ran a mix of styles: AI drama clips, pixar-style song ads, and 3d animation shots) https://t.co/40HIQsZGro",
+      "lang": "en",
+      "hook": "Long cost breakdown of Seedance 2.5 across three API resellers - 14,271 views, 11 bookmarks. Real numbers, but a reseller pitch.",
+      "video_tip": "Not a video idea for you; use it as a reminder to track your own per-clip cost and share it once with a 40K clip.",
+      "media": "video 0:42",
+      "followers_count": 658,
+      "likes": 5,
+      "reposts": 2,
+      "bookmarks": 11,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "animation",
+          "Higgsfield",
+          "API"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132160583084487104",
+      "name": "Kwirk AI",
+      "display_name": "Kwirk AI",
+      "handle": "@kwirk_ai",
+      "views": 10172,
+      "views_label": "10,172",
+      "url": "https://x.com/kwirk_ai/status/2132160583084487104",
+      "created_at": "2026-12-13T17:07:51.000Z",
+      "posted_at": "2026-12-13T17:07:51.000Z",
+      "text": "Seedance 2.6 is coming to Kwirk next week.\n\n-&gt; 90 seconds output\n-&gt; 1.8 cents/sec exclusive on Kwirk\n-&gt; up to 70 references input\n\nSeedance 2.5 is 1.8 cents/sec on Kwirk rn too. \n\nHappyWan is still cheaper at 1.5 cents/sec only on Kwirk right now. \n\nWho will win the battle?\n\nTry https://t.co/ZNQGZBRlsk",
+      "original_en": "Seedance 2.6 is coming to Kwirk next week.\n\n-&gt; 90 seconds output\n-&gt; 1.8 cents/sec exclusive on Kwirk\n-&gt; up to 70 references input\n\nSeedance 2.5 is 1.8 cents/sec on Kwirk rn too. \n\nHappyWan is still cheaper at 1.5 cents/sec only on Kwirk right now. \n\nWho will win the battle?\n\nTry https://t.co/ZNQGZBRlsk",
+      "lang": "en",
+      "hook": "Teaser 'Seedance 2.6 is coming to Kwirk next week' (90s output, up to 70 references) - 10,172 views, 46 bookmarks.",
+      "video_tip": "When Seedance 2.6 lands, be early with a 60-90s single-generation 40K scene; prep the references now.",
+      "media": "video 0:32",
+      "followers_count": 338,
+      "likes": 119,
+      "reposts": 7,
+      "bookmarks": 46,
+      "replies": 37,
+      "quotes": 3,
+      "self_quote": false,
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132150511684182388",
+      "name": "Amira Zairi",
+      "display_name": "Amira Zairi",
+      "handle": "@azed_ai",
+      "views": 9028,
+      "views_label": "9,028",
+      "url": "https://x.com/azed_ai/status/2132150511684182388",
+      "created_at": "2026-12-13T16:27:50.000Z",
+      "posted_at": "2026-12-13T16:27:50.000Z",
+      "text": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
+      "original_en": "Let's make some pasta with Kling 4.5 preview https://t.co/xH3O2HxGMd",
+      "lang": "en",
+      "hook": "Playful everyday prompt 'Let's make some pasta with Kling 4.5 preview' - 9,028 views, 141 likes.",
+      "video_tip": "Absurd domestic scene: a Space Marine cooking in a tiny kitchen, 45s, deadpan; caption 'Let's make some rations with Kling 4.5'.",
+      "media": "video 0:45",
+      "followers_count": 62843,
+      "likes": 141,
+      "reposts": 13,
+      "bookmarks": 20,
+      "replies": 31,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Preview launch tests"
+      }
+    },
+    {
+      "id": "2132605699767320751",
+      "name": "Fenix",
+      "display_name": "Fenix",
+      "handle": "@FenixTechX",
+      "views": 7865,
+      "views_label": "7,865",
+      "url": "https://x.com/FenixTechX/status/2132605699767320751",
+      "created_at": "2026-12-14T22:36:35.000Z",
+      "posted_at": "2026-12-14T22:36:35.000Z",
+      "text": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "original_en": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "lang": "en",
+      "hook": "'AI video platforms are NOT going to like this' price-drop hook with Seedance 2.5 per-second price list - 7,865 views, 0 bookmarks.",
+      "video_tip": "Skip; price posts get reach but no saves for a creator account.",
+      "media": "video 0:11",
+      "followers_count": 125146,
+      "likes": 55,
+      "reposts": 7,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 83,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video",
+          "models",
+          "Higgsfield",
+          "API"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132437972263784700",
+      "name": "Cuddler",
+      "display_name": "Cuddler",
+      "handle": "@CuddlerAI",
+      "views": 7461,
+      "views_label": "7,461",
+      "url": "https://x.com/CuddlerAI/status/2132437972263784700",
+      "created_at": "2026-12-14T11:30:06.000Z",
+      "posted_at": "2026-12-14T11:30:06.000Z",
+      "text": "🎬 The Cuddler AI Short Film Awards are now open!\n\nCreate an original AI short film with Cuddler for a chance to win US$1,500.\n\n🥇 1st Place — US$1,500\n🥈 2nd Place — US$500\n🏅 Honorable Mentions — US$200 each\n\nAny genre. Solo or team. Your story, your way.\n\nSubmit by Jan 13 https://t.co/s1aiVkSKKF",
+      "original_en": "🎬 The Cuddler AI Short Film Awards are now open!\n\nCreate an original AI short film with Cuddler for a chance to win US$1,500.\n\n🥇 1st Place — US$1,500\n🥈 2nd Place — US$500\n🏅 Honorable Mentions — US$200 each\n\nAny genre. Solo or team. Your story, your way.\n\nSubmit by Jan 13 https://t.co/s1aiVkSKKF",
+      "lang": "en",
+      "hook": "Contest announcement: Cuddler AI Short Film Awards, $1,500 first prize, deadline Jan 13 (PT) - 7,461 views, 300 bookmarks. Contests get bookmarked.",
+      "video_tip": "Consider entering a 40K-inspired original short; post the entry with a 'made for the Cuddler awards' line.",
+      "media": "video 0:36",
+      "followers_count": 863,
+      "likes": 232,
+      "reposts": 30,
+      "bookmarks": 300,
+      "replies": 25,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Original AI"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Absurd premise titles"
+      }
+    },
+    {
+      "id": "2132227266578903348",
+      "name": "Julie W. Design",
+      "display_name": "Julie W. Design",
+      "handle": "@juliewdesign_",
+      "views": 6794,
+      "views_label": "6,794",
+      "url": "https://x.com/juliewdesign_/status/2132227266578903348",
+      "created_at": "2026-12-13T21:32:49.000Z",
+      "posted_at": "2026-12-13T21:32:49.000Z",
+      "text": "ONCE BITTEN...\n\nthe latest version of midjourney paired with seedance is so cinematic 😮‍💨\n\n→ img: midjourney v9\n→ music: suno v6\n→ vid: seedance 2.5\n→ edit: splice + lightroom https://t.co/eGDU3yDnGq",
+      "original_en": "ONCE BITTEN...\n\nthe latest version of midjourney paired with seedance is so cinematic 😮‍💨\n\n→ img: midjourney v9\n→ music: suno v6\n→ vid: seedance 2.5\n→ edit: splice + lightroom https://t.co/eGDU3yDnGq",
+      "lang": "en",
+      "hook": "Stack credit post 'ONCE BITTEN...' Midjourney v9 + Suno v6 + Seedance 2.5 - 6,794 views, 133 likes, 76 bookmarks. Title + tool stack list.",
+      "video_tip": "Post a 40-60s moody short with a short title in caps and a 4-line tool stack (img / music / vid / edit).",
+      "media": "video 0:57",
+      "followers_count": 40698,
+      "likes": 133,
+      "reposts": 9,
+      "bookmarks": 76,
+      "replies": 17,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132165329954476421",
+      "name": "Ori Silver",
+      "display_name": "Ori Silver",
+      "handle": "@OriSilver",
+      "views": 6192,
+      "views_label": "6,192",
+      "url": "https://x.com/OriSilver/status/2132165329954476421",
+      "created_at": "2026-12-13T17:26:43.000Z",
+      "posted_at": "2026-12-13T17:26:43.000Z",
+      "text": "HappyWAN is 100% a Seedance killer and I put it to the test on real ad scripts and real ads \n\nGuys I would not be surprised if ByteDance releases some \"early\" version of the next Seedance quick... \n\nAlso how to fix the music issue, framerate issue and the morphing of characters https://t.co/V32u8DLqKv",
+      "original_en": "HappyWAN is 100% a Seedance killer and I put it to the test on real ad scripts and real ads \n\nGuys I would not be surprised if ByteDance releases some \"early\" version of the next Seedance quick... \n\nAlso how to fix the music issue, framerate issue and the morphing of characters https://t.co/V32u8DLqKv",
+      "lang": "en",
+      "hook": "Opinion hook 'HappyWAN is 100% a Seedance killer' tested on real ad scripts - 6,192 views, 29 bookmarks.",
+      "video_tip": "Run one real client-style ad script through two models and post the honest result; useful for BigBot Studios positioning.",
+      "media": "video 0:30",
+      "followers_count": 9264,
+      "likes": 28,
+      "reposts": 2,
+      "bookmarks": 29,
+      "replies": 7,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132579642854805698",
+      "name": "jambenok",
+      "display_name": "jambenok",
+      "handle": "@jambenok",
+      "views": 4634,
+      "views_label": "4,634",
+      "url": "https://x.com/jambenok/status/2132579642854805698",
+      "created_at": "2026-12-14T20:53:02.000Z",
+      "posted_at": "2026-12-14T20:53:02.000Z",
+      "text": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "original_en": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "lang": "en",
+      "hook": "'HAPPYWAN VS SEEDANCE 2.5' cost and time comparison for the same scene - 4,634 views, 16 bookmarks.",
+      "video_tip": "Same-scene A/B with time and cost on screen, 20s.",
+      "media": "video 0:22",
+      "followers_count": 31,
+      "likes": 21,
+      "reposts": 5,
+      "bookmarks": 16,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132582665803255990",
+      "name": "Kevin Ngo",
+      "display_name": "Kevin Ngo",
+      "handle": "@kevin_t_ngo",
+      "views": 4320,
+      "views_label": "4,320",
+      "url": "https://x.com/kevin_t_ngo/status/2132582665803255990",
+      "created_at": "2026-12-14T21:05:03.000Z",
+      "posted_at": "2026-12-14T21:05:03.000Z",
+      "text": "@gokayfem made AI animation with just shader code https://t.co/NApvIxsMb9",
+      "original_en": "@gokayfem made AI animation with just shader code https://t.co/NApvIxsMb9",
+      "lang": "en",
+      "hook": "Quote of an AI animation made only with shader code - 4,320 views.",
+      "video_tip": "Not directly useful; note shader-style looks as a possible stylized texture for a test.",
+      "media": "text",
+      "followers_count": 36539,
+      "likes": 26,
+      "reposts": 0,
+      "bookmarks": 7,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132587936453415382",
+      "name": "God's Way Foundation",
+      "display_name": "God's Way Foundation",
+      "handle": "@godswayfoundinc",
+      "views": 3395,
+      "views_label": "3,395",
+      "url": "https://x.com/godswayfoundinc/status/2132587936453415382",
+      "created_at": "2026-12-14T21:26:00.000Z",
+      "posted_at": "2026-12-14T21:26:00.000Z",
+      "text": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what we noticed:\n\n🎨 Midjourney V9 is unmatched when it comes to realism. It has a lovely balance of randomness that makes the whole image feel the most organic. https://t.co/ETJT96j1lS",
+      "original_en": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what we noticed:\n\n🎨 Midjourney V9 is unmatched when it comes to realism. It has a lovely balance of randomness that makes the whole image feel the most organic. https://t.co/ETJT96j1lS",
+      "lang": "en",
+      "hook": "Same-prompt image comparison: Midjourney V9 vs GPT Image 2.6 vs Seedream 5.5, with a verdict per use case - 3,395 views, 47 bookmarks.",
+      "video_tip": "Carousel: one 40K character prompt in Midjourney V9 vs two other models, with your verdict per image.",
+      "media": "6 photos",
+      "followers_count": 3247,
+      "likes": 57,
+      "reposts": 5,
+      "bookmarks": 47,
+      "replies": 4,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": "Same-prompt image comparisons"
+      }
+    },
+    {
+      "id": "2132148677846471152",
+      "name": "siuser小伟",
+      "display_name": "siuser小伟",
+      "handle": "@xiaoweiAgents",
+      "views": 3117,
+      "views_label": "3,117",
+      "url": "https://x.com/xiaoweiAgents/status/2132148677846471152",
+      "created_at": "2026-12-13T16:20:32.000Z",
+      "posted_at": "2026-12-13T16:20:32.000Z",
+      "text": "下午在参会，然后ocar再帮我跑脚本顺便接了一个Seedance 2.5 × HappyWan 横评\n\n要宣传Seedance 2.5\n\n但是HappyWan效果就是比Seedance 2.5效果好啊\n\n是我剧本有问题吗？",
+      "original_en": "Was at a conference this afternoon, then had ocar run the scripts for me and picked up a Seedance 2.5 × HappyWan comparison review on the side\n\nI'm supposed to be promoting Seedance 2.5\n\nBut HappyWan's results are just better than Seedance 2.5's\n\nIs something wrong with my script?",
+      "lang": "en",
+      "original_lang": "zh",
+      "translated": true,
+      "hook": "Chinese post: hired to promote Seedance 2.5 but finds HappyWan looks better in a side-by-side - 3,117 views.",
+      "video_tip": "Honest 'I expected X, got Y' comparisons build trust; do one with your own 40K scene.",
+      "media": "text",
+      "followers_count": 4810,
+      "likes": 12,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "note": "",
+        "topic": "HappyWan vs Seedance price war"
+      }
+    },
+    {
+      "id": "2132419602110095771",
+      "name": "Meenakshi Yadav",
+      "display_name": "Meenakshi Yadav",
+      "handle": "@MeenakshiYACS",
+      "views": 2591,
+      "views_label": "2,591",
+      "url": "https://x.com/MeenakshiYACS/status/2132419602110095771",
+      "created_at": "2026-12-14T10:17:06.000Z",
+      "posted_at": "2026-12-14T10:17:06.000Z",
+      "text": "Two photos. Two identity swaps. One cinematic AI video!\n\nWant to recreate an existing video with completely different characters while keeping the original choreography and storyline?\n\nAI video creation keeps pushing creative boundaries. \n\nMade with Wizstar AI - Your creative https://t.co/kmnS8AKNY1",
+      "original_en": "Two photos. Two identity swaps. One cinematic AI video!\n\nWant to recreate an existing video with completely different characters while keeping the original choreography and storyline?\n\nAI video creation keeps pushing creative boundaries. \n\nMade with Wizstar AI - Your creative https://t.co/kmnS8AKNY1",
+      "lang": "en",
+      "hook": "Identity-swap demo: two photos, two swaps, one cinematic video keeping the original choreography - 2,591 views.",
+      "video_tip": "Character-swap test: recast a short dialogue scene from Short film 53 with your turnaround sheets to check consistency.",
+      "media": "video 0:13",
+      "followers_count": 7843,
+      "likes": 63,
+      "reposts": 17,
+      "bookmarks": 7,
+      "replies": 13,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Outsider lane (13.12-15.12): Kling 4.5 Preview tests still lead on reach; the HappyWan vs Seedance 2.5 price war fills the middle with few saves. Led by @8co28 248,323, @fotor_com 63,695, @felixsanzm 28,344, @AnnaAitech01 24,112, @Wivyai 21,255",
+  "patterns": [
+    "Watchlist on 14.12 (Monday): 4 hits, 3 stars - Gossip_Goblin ('Weasel Smashers', 2:49 video, 83,822 ★, 362 bookmarks; 'Have you seen the double moon rise?', 45s, 11,175 ★), ojiji2025 ('Not quite the first people on Mars 🚀', Kling 4.5 Preview 45s, 23,500 ★), andresvandal (Higgsfield Kling 4.5 arrow-shot fight, 45s, 5,640)",
+    "No hits: ChrisGwinnLA best 2,304 (Midjourney 9 1980s scientist portraits), Julianc_AI 2,012 ('Wait for it 🔊' 15s), LudovicCreator 1,983 ('Real fights don't wait for you', 19-cut alley fight), MarkLalonde68 620 (7-min 'Obsidian Sands' scene), pixelbouncer 563, billywoodward 464",
+    "Bogdan: 4 originals, best 579 ('Space Marines planning their assault on the system...' 4-photo set), 1,366 total - all photo sets, no video",
+    "Premise in the caption wins: 'Weasel Smashers', 'Not quite the first people on Mars', outsider 'David Attenborough meets Worms Armageddon' (28,344 / 423 bookmarks) - a specific, slightly absurd setup the clip pays off",
+    "Video beats photo sets again: ojiji2025's Mars video 23,500 vs his 7-photo 'Exploring new worlds' 3,647; Gossip_Goblin posted two videos and both starred",
+    "Kling 4.5 Preview is still the story: 2 of 4 watchlist hits plus 8co28's 'Original AI Animation test' (248,323, 596 bookmarks) leading the outsider lane for a second day",
+    "Sponsored sameness stalls: andresvandal posted 8 Higgsfield Kling 4.5 promos; the one that led with the shot ('arrow shots... Turn the sound on') hit 5,640, the price-line-first ones stayed at 800-1,483",
+    "Price war lane: HappyWan vs Seedance 2.5 cost face-offs (Wivy, Kwirk, jambenok, FenixTechX, akxstcyy) get reach with few saves; Kwirk says Seedance 2.6 arrives next week with 90s output and up to 70 references"
+  ],
+  "no_hits": [
+    {
+      "handle": "@pixelbouncer",
+      "reason": "15 original posts on 2026-12-14; none reached 5,000 views (best 563).",
+      "max_views": 563
+    },
+    {
+      "handle": "@LudovicCreator",
+      "reason": "5 original posts on 2026-12-14; none reached 5,000 views (best 1,983).",
+      "max_views": 1983
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "reason": "1 original posts on 2026-12-14; none reached 5,000 views (best 2,304).",
+      "max_views": 2304
+    },
+    {
+      "handle": "@billywoodward",
+      "reason": "1 original posts on 2026-12-14; none reached 5,000 views (best 464).",
+      "max_views": 464
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "reason": "2 original posts on 2026-12-14; none reached 5,000 views (best 620).",
+      "max_views": 620
+    },
+    {
+      "handle": "@Julianc_AI",
+      "reason": "4 original posts on 2026-12-14; none reached 5,000 views (best 2,012).",
+      "max_views": 2012
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "views": 83822,
+      "total_views": 94997,
+      "hit": true,
+      "posts": 2,
+      "best_url": "https://x.com/Gossip_Goblin/status/2132518443437953511"
+    },
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "views": 23500,
+      "total_views": 30796,
+      "hit": true,
+      "posts": 4,
+      "best_url": "https://x.com/ojiji2025/status/2132458613843345474"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "views": 5640,
+      "total_views": 11851,
+      "hit": true,
+      "posts": 8,
+      "best_url": "https://x.com/andresvandal/status/2132630804651987076"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "views": 2304,
+      "total_views": 2304,
+      "hit": false,
+      "posts": 1,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2132569982181761039"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "views": 2012,
+      "total_views": 7125,
+      "hit": false,
+      "posts": 4,
+      "best_url": "https://x.com/Julianc_AI/status/2132479225785360765"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "views": 1983,
+      "total_views": 6799,
+      "hit": false,
+      "posts": 5,
+      "best_url": "https://x.com/LudovicCreator/status/2132407828711198944"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "views": 620,
+      "total_views": 697,
+      "hit": false,
+      "posts": 2,
+      "best_url": "https://x.com/MarkLalonde68/status/2132691548148289559"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "views": 563,
+      "total_views": 3616,
+      "hit": false,
+      "posts": 15,
+      "best_url": "https://x.com/pixelbouncer/status/2132491522742599831"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "views": 464,
+      "total_views": 464,
+      "hit": false,
+      "posts": 1,
+      "best_url": "https://x.com/billywoodward/status/2132696854773055945"
+    }
+  ],
+  "you_rank": {
+    "best_views": 579,
+    "total_views": 1366,
+    "best_url": "https://x.com/SMKP_Films/status/2132587024712597608",
+    "posts": 4,
+    "vs_5k": "pending",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 8,
+    "total_accounts": 10
+  },
+  "narrative_synthesis": "Outsider lane, last ~48h: Kling 4.5 Preview tests keep the reach - 8co28's original-look animation test (248,323 views, 596 bookmarks) and felixsanzm's 'David Attenborough meets Worms Armageddon' (28,344, 423 bookmarks) show that a distinctive look or a two-reference mashup earns saves, while Fotor's launch reel (63,695) got 1 bookmark. The second story is the HappyWan vs Seedance 2.5 price war: side-by-side cost cards from Wivy, Kwirk, jambenok, FenixTechX and akxstcyy pull steady reach but few saves, and even a promoter (xiaoweiAgents, in Chinese) admits HappyWan looked better. Kwirk teases Seedance 2.6 next week (90s output, up to 70 references). Bookmark magnets: contests (Cuddler AI Short Film Awards, 300 bookmarks), workflow threads (lwssfxhj's Muse pipeline, 212) and tool-stack credit posts (juliewdesign_ 'ONCE BITTEN...', Midjourney v9 + Seedance 2.5).",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-14",
+    "tracking_start": "2026-11-04",
+    "days_included": [
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 8–Dec 14",
+      "range": [
+        "2026-12-08",
+        "2026-12-14"
+      ],
+      "entries": [
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 5,
+          "days": 4,
+          "views": 807187,
+          "best": 637334,
+          "best_url": "https://x.com/andresvandal/status/2130907593342116027"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 16,
+          "days": 7,
+          "views": 535561,
+          "best": 129526,
+          "best_url": "https://x.com/Gossip_Goblin/status/2130407388004151529"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 5,
+          "days": 5,
+          "views": 66751,
+          "best": 23500,
+          "best_url": "https://x.com/ojiji2025/status/2132458613843345474"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 4,
+          "days": 3,
+          "views": 48901,
+          "best": 17642,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2131443253388185873"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 5504,
+          "best": 5504,
+          "best_url": "https://x.com/Julianc_AI/status/2132276707226788003"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-14"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 33,
+          "days": 14,
+          "views": 1352584,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 5,
+          "days": 4,
+          "views": 807187,
+          "best": 637334,
+          "best_url": "https://x.com/andresvandal/status/2130907593342116027"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 3,
+          "days": 3,
+          "views": 124432,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 6,
+          "days": 6,
+          "views": 80027,
+          "best": 23500,
+          "best_url": "https://x.com/ojiji2025/status/2132458613843345474"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 5,
+          "days": 4,
+          "views": 62880,
+          "best": 17642,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2131443253388185873"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 5504,
+          "best": 5504,
+          "best_url": "https://x.com/Julianc_AI/status/2132276707226788003"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2132142162989174816",
+      "handle": "@8co28",
+      "views": 248323,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2132518443437953511",
+      "handle": "@Gossip_Goblin",
+      "views": 83822,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 3,
+      "id": "2132675027111960759",
+      "handle": "@fotor_com",
+      "views": 63695,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2132172065528828033",
+      "handle": "@felixsanzm",
+      "views": 28344,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2132359864274026502",
+      "handle": "@AnnaAitech01",
+      "views": 24112,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2132458613843345474",
+      "handle": "@ojiji2025",
+      "views": 23500,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 7,
+      "id": "2132555695954301335",
+      "handle": "@Wivyai",
+      "views": 21255,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2132581645941432532",
+      "handle": "@lwssfxhj",
+      "views": 18823,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2132192164897796275",
+      "handle": "@ozansihay",
+      "views": 15269,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2132224524632658042",
+      "handle": "@MayorKingAI",
+      "views": 14418,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-14",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 1,
+        "score": 252.4,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 2,
+        "score": 180.8,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "HappyWan",
+        "rank": 3,
+        "score": 105.8,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "AI video",
+        "rank": 4,
+        "score": 77.7,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "Kling ai",
+        "rank": 5,
+        "score": 57.2,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "models",
+        "rank": 6,
+        "score": 48.6,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "animation",
+        "rank": 7,
+        "score": 45.1,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Original AI",
+        "rank": 8,
+        "score": 26.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI Animation",
+        "rank": 9,
+        "score": 25.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "soon Kling AI",
+        "rank": 10,
+        "score": 22.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling AI KlingAI45Preview",
+        "rank": 11,
+        "score": 22.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI KlingAI45Preview KlingAICPP",
+        "rank": 12,
+        "score": 22.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video creation",
+        "rank": 13,
+        "score": 22.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Higgsfield",
+        "rank": 14,
+        "score": 16.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "midjourney v9",
+        "rank": 15,
+        "score": 16.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Original AI Animation",
+        "rank": 16,
+        "score": 14.0,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "AI Animation test",
+        "rank": 17,
+        "score": 14.0,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "API",
+        "rank": 18,
+        "score": 13.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "David Attenborough meets",
+        "rank": 19,
+        "score": 11.6,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Weasel Smashers",
+        "rank": 20,
+        "score": 10.4,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Higgsfield Kling 4.5",
+        "rank": 21,
+        "score": 9.8,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Seedance 2.6",
+        "rank": 22,
+        "score": 8.5,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-14",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-15T10:40:46-05:00",
+      "label24": "14.12 10:40 - 15.12 10:40 UTC",
+      "label48": "13.12 10:40 - 15.12 10:40 UTC"
+    },
+    "corpus": {
+      "posts": 19,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 4,
+        "outsider": 15,
+        "24h": 0,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 4/10 (40%) matched trends · visual 5, trend 4, coincidence/other 1",
+      "headline": "7 of 24 board hits (29%) matched 24-48 h trends. Median views: trend 21.3K vs non-trend 7.5K (mean 55.7K vs 14.6K). Watchlist: 0/4 on trend. 20 hits with video, median 12.7K vs 3.9K without.",
+      "takeaway": "Video beat no-video (12.7K vs 3.9K median): take the top radar topic and package it as a video or screencast (Kling 4.5 Preview launch tests).",
+      "stats": {
+        "all": {
+          "n": 24,
+          "trend_n": 7,
+          "trend_pct": 29,
+          "avg_trend": 55670,
+          "avg_other": 14619,
+          "median_trend": 21255,
+          "median_other": 7461,
+          "verdicts": {
+            "trend": 7,
+            "visual": 14,
+            "author/audience": 0,
+            "coincidence/other": 3
+          }
+        },
+        "watchlist": {
+          "n": 4,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 31034,
+          "median_trend": null,
+          "median_other": 17338,
+          "verdicts": {
+            "trend": 0,
+            "visual": 4,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 7,
+          "trend_pct": 35,
+          "avg_trend": 55670,
+          "avg_other": 9568,
+          "median_trend": 21255,
+          "median_other": 6794,
+          "verdicts": {
+            "trend": 7,
+            "visual": 10,
+            "author/audience": 0,
+            "coincidence/other": 3
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 4,
+          "trend_pct": 40,
+          "avg_trend": 89346,
+          "avg_other": 30696,
+          "median_trend": 43904,
+          "median_other": 21162,
+          "verdicts": {
+            "trend": 4,
+            "visual": 5,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "media": {
+          "video_n": 20,
+          "median_video": 12723,
+          "other_n": 4,
+          "median_other": 3858
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Kling 4.5 Preview launch tests",
+        "keywords": [
+          "Kling"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 8,
+        "views_24h": 69335,
+        "views_prev24h": 338882,
+        "views_48h": 408217,
+        "momentum": "cooling x0.32",
+        "heat_raw": 21.81,
+        "evidence": [
+          {
+            "handle": "@8co28",
+            "views": 248323,
+            "url": "https://x.com/8co28/status/2132142162989174816",
+            "hook": "Two-line caption 'Kling 4.5 Preview / Original AI Animation test' on a 45s anime clip - 248,323 views, 2,873 likes, 596 bookmarks. Still the reach leader two da",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@fotor_com",
+            "views": 63695,
+            "url": "https://x.com/fotor_com/status/2132675027111960759",
+            "hook": "Brand launch post 'KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!' on a 43s reel - 63,695 views but 1 bookmark and 9 likes. Paid-style reach, almost no saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@felixsanzm",
+            "views": 28344,
+            "url": "https://x.com/felixsanzm/status/2132172065528828033",
+            "hook": "Mashup premise 'David Attenborough meets Worms Armageddon' with a Kling 4.5 Preview tag - 28,344 views, 1,764 likes, 423 bookmarks. A two-reference collision an",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Mashup parodies",
+        "keywords": [
+          "Kling"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 8,
+        "views_24h": 69335,
+        "views_prev24h": 338882,
+        "views_48h": 408217,
+        "momentum": "cooling x0.32",
+        "heat_raw": 21.81,
+        "evidence": [
+          {
+            "handle": "@8co28",
+            "views": 248323,
+            "url": "https://x.com/8co28/status/2132142162989174816",
+            "hook": "Two-line caption 'Kling 4.5 Preview / Original AI Animation test' on a 45s anime clip - 248,323 views, 2,873 likes, 596 bookmarks. Still the reach leader two da",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@fotor_com",
+            "views": 63695,
+            "url": "https://x.com/fotor_com/status/2132675027111960759",
+            "hook": "Brand launch post 'KLING 4.5 PREVIEW IS NOW LIVE ON FOTOR!' on a 43s reel - 63,695 views but 1 bookmark and 9 likes. Paid-style reach, almost no saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@felixsanzm",
+            "views": 28344,
+            "url": "https://x.com/felixsanzm/status/2132172065528828033",
+            "hook": "Mashup premise 'David Attenborough meets Worms Armageddon' with a Kling 4.5 Preview tag - 28,344 views, 1,764 likes, 423 bookmarks. A two-reference collision an",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "HappyWan vs Seedance price war",
+        "keywords": [
+          "Seedance"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 6,
+        "views_24h": 29120,
+        "views_prev24h": 47270,
+        "views_48h": 76390,
+        "momentum": "cooling x0.51",
+        "heat_raw": 16.23,
+        "evidence": [
+          {
+            "handle": "@AnnaAitech01",
+            "views": 24112,
+            "url": "https://x.com/AnnaAitech01/status/2132359864274026502",
+            "hook": "'Unmute this' A/B audio comparison, HappyWan vs Seedance 2.5 in a zero-gravity space clip - 24,112 views, 152 likes. A sound-first comparison invites viewers to",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Wivyai",
+            "views": 21255,
+            "url": "https://x.com/Wivyai/status/2132555695954301335",
+            "hook": "Price comparison card 'Seedance 2.5 vs HappyWan | Side by side' with per-second costs - 21,255 views, 45 bookmarks.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@kwirk_ai",
+            "views": 10172,
+            "url": "https://x.com/kwirk_ai/status/2132160583084487104",
+            "hook": "Teaser 'Seedance 2.6 is coming to Kwirk next week' (90s output, up to 70 references) - 10,172 views, 46 bookmarks.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 74
+      },
+      {
+        "name": "Absurd premise titles",
+        "keywords": [
+          "short film"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 1,
+        "views_24h": 0,
+        "views_prev24h": 7461,
+        "views_48h": 7461,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 1.94,
+        "evidence": [
+          {
+            "handle": "@CuddlerAI",
+            "views": 7461,
+            "url": "https://x.com/CuddlerAI/status/2132437972263784700",
+            "hook": "Contest announcement: Cuddler AI Short Film Awards, $1,500 first prize, deadline Jan 13 (PT) - 7,461 views, 300 bookmarks. Contests get bookmarked.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 9
+      },
+      {
+        "name": "Same-prompt image comparisons",
+        "keywords": [
+          "Midjourney"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 1,
+        "views_24h": 0,
+        "views_prev24h": 6794,
+        "views_48h": 6794,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 1.92,
+        "evidence": [
+          {
+            "handle": "@juliewdesign_",
+            "views": 6794,
+            "url": "https://x.com/juliewdesign_/status/2132227266578903348",
+            "hook": "Stack credit post 'ONCE BITTEN...' Midjourney v9 + Suno v6 + Seedance 2.5 - 6,794 views, 133 likes, 76 bookmarks. Title + tool stack list.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 9
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Not the first ones here",
+        "topic": "Kling 4.5 Preview launch tests",
+        "keywords": [
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "45s Kling clip: Imperial explorators plant a banner on a 'virgin' world, then the camera finds Ork graffiti on the rocks.",
+        "angle": "ojiji2025's 'Not quite the first people on Mars' Kling 4.5 Preview clip got 23,500 views. Kling is #1 in the X keyword sample at 381,654, up x1.31.",
+        "hook_en": "Not quite the first ones to reach this world 🚀 Made with Kling.",
+        "why": "Twist premise plus launch-week model tag.",
+        "x_keywords": [
+          "Kling"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Ork nature documentary",
+        "topic": "Mashup parodies",
+        "keywords": [
+          "Kling",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "45s hushed nature-documentary parody following a wild Ork mob 'in its natural habitat', slow telephoto shots, whispered narration.",
+        "angle": "felixsanzm's 'David Attenborough meets Worms Armageddon' Kling clip got 28,344 views and 423 bookmarks; mashup parodies are a cheap AI filmmaking format.",
+        "hook_en": "A nature documentary from the 41st millennium. Today: the wild Ork, in its natural habitat. Made with Kling.",
+        "why": "Two-reference mashups are instantly readable and get saved.",
+        "x_keywords": [
+          "Kling",
+          "AI filmmaking"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Battle Sister duel, anime look",
+        "topic": "Kling 4.5 Preview launch tests",
+        "keywords": [
+          "anime",
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30-45s original hand-drawn anime-style duel: smears, impact frames, a Battle Sister vs a Daemonette in the snow.",
+        "angle": "8co28's 'Original AI Animation test' got 248,323 views and 596 bookmarks; anime is up x2.03 in the X keyword sample (17,080 vs 8,428).",
+        "hook_en": "A Battle Sister duel, animated like a lost 90s anime. Original test in Kling.",
+        "why": "Original-looking animation tests earn both reach and saves.",
+        "x_keywords": [
+          "anime",
+          "Kling"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Shot first, tool last",
+        "topic": "Kling 4.5 Preview launch tests",
+        "keywords": [
+          "Higgsfield",
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "45s Vindicare sniper sequence, 3-4 hero shots with heavy impact sound design; model credit only in the last caption line.",
+        "angle": "andresvandal's story-first Higgsfield Kling 4.5 post hit 5,640 while his price-line-first promos stayed at 800-1,483.",
+        "hook_en": "The sniper shots in this one land hard. Turn the sound on.",
+        "why": "Leading with the shot beats leading with the tool.",
+        "x_keywords": [
+          "Higgsfield",
+          "Kling"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Grot Smashers",
+        "topic": "Absurd premise titles",
+        "keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "2-3 min 40K comedy-action short: one escalating gag in three beats, punchline shot at the end; caption is only the two-word title.",
+        "angle": "Gossip_Goblin's 'Weasel Smashers' short film-style video got 83,822 views and 362 bookmarks on 14.12. AI filmmaking holds at 50,535 views in the X keyword sample.",
+        "hook_en": "Grot Smashers. Sound on.",
+        "why": "A silly, specific two-word premise carried the day's top watchlist post.",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Sound-on boarding A/B",
+        "topic": "HappyWan vs Seedance price war",
+        "keywords": [
+          "Seedance"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Split-screen 30s: the same Space Marine boarding shot in Seedance and HappyWan, audio on, labels only.",
+        "angle": "AnnaAitech01's 'Unmute this' HappyWan vs Seedance 2.5 clip got 24,112 views; Seedance is #5 in the X keyword sample at 32,503.",
+        "hook_en": "Same boarding action, two models. Sound on - which one sells the tension?",
+        "why": "Comparison posts invite replies, and sound-first framing stands out.",
+        "x_keywords": [
+          "Seedance"
+        ],
+        "x_rank": 5,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Midjourney V9 character face-off",
+        "topic": "Same-prompt image comparisons",
+        "keywords": [
+          "Midjourney"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "visual": "Carousel: one 40K character prompt (an Inquisitor portrait) in Midjourney V9 and two other image models, one verdict line per image.",
+        "angle": "godswayfoundinc's same-prompt Midjourney V9 vs GPT Image 2.6 vs Seedream 5.5 test got 3,395 views and 47 bookmarks.",
+        "hook_en": "Same Inquisitor prompt, word for word, three image models. Here's which one I'd use for a film.",
+        "why": "Same-prompt comparisons get bookmarked by other creators.",
+        "x_keywords": [
+          "Midjourney"
+        ],
+        "x_rank": 13,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Premise beats price line: what Kling 4.5 launch week showed",
+        "thesis": "Posts that led with a premise or a look (Weasel Smashers, Attenborough x Worms, an original animation test) got reach and saves; launch reels and price-first promos got reach or nothing.",
+        "outline": [
+          "The launch reel with 1 bookmark",
+          "Premise-first captions that won",
+          "andresvandal's 8-post natural experiment",
+          "A caption formula for the next model launch"
+        ],
+        "keywords": [
+          "Kling",
+          "Higgsfield"
+        ],
+        "visual": "Bar chart image: views vs bookmarks for the board's Kling posts",
+        "why": "Fotor 63,695 views / 1 bookmark vs 8co28 248,323 / 596 and felixsanzm 28,344 / 423.",
+        "x_keywords": [
+          "Kling",
+          "Higgsfield"
+        ]
+      },
+      {
+        "title": "HappyWan vs Seedance 2.5: what a small studio should actually compare",
+        "thesis": "The price war posts compare per-second cost; for client work, sound, consistency and retries matter as much as the sticker price.",
+        "outline": [
+          "The per-second numbers being posted",
+          "What the A/B clips show about audio",
+          "Hidden costs: retries, morphing, music fixes",
+          "How I'd choose for a client spot"
+        ],
+        "keywords": [
+          "Seedance",
+          "AI filmmaking"
+        ],
+        "visual": "Screenshot table of posted per-second prices plus one split-screen still",
+        "why": "Wivy 21,255, AnnaAitech01 24,112, jambenok 4,634 - steady reach on the comparison format.",
+        "x_keywords": [
+          "Seedance",
+          "AI filmmaking"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2132518443437953511",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 83822,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 129926,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132458613843345474",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 23500,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 7883,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132552406919471522",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 11175,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 129926,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132630804651987076",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 5640,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation",
+          "Higgsfield"
+        ],
+        "media": "video",
+        "followers": 29530,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132142162989174816",
+        "handle": "@8co28",
+        "lane": "outsider",
+        "views": 248323,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "animation",
+          "Original AI"
+        ],
+        "media": "video",
+        "followers": 433568,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132675027111960759",
+        "handle": "@fotor_com",
+        "lane": "outsider",
+        "views": 63695,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "AI video"
+        ],
+        "media": "video",
+        "followers": 11293,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132172065528828033",
+        "handle": "@felixsanzm",
+        "lane": "outsider",
+        "views": 28344,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 654,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132359864274026502",
+        "handle": "@AnnaAitech01",
+        "lane": "outsider",
+        "views": 24112,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 51354,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132555695954301335",
+        "handle": "@Wivyai",
+        "lane": "outsider",
+        "views": 21255,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan",
+          "models"
+        ],
+        "media": "video",
+        "followers": 1312,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132581645941432532",
+        "handle": "@lwssfxhj",
+        "lane": "outsider",
+        "views": 18823,
+        "trend_match": 22,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "API"
+        ],
+        "media": "text",
+        "followers": 13439,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132192164897796275",
+        "handle": "@ozansihay",
+        "lane": "outsider",
+        "views": 15269,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 80653,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132224524632658042",
+        "handle": "@MayorKingAI",
+        "lane": "outsider",
+        "views": 14418,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 37087,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132139282727100849",
+        "handle": "@akxstcyy",
+        "lane": "outsider",
+        "views": 14271,
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI video",
+          "animation",
+          "Higgsfield",
+          "API"
+        ],
+        "media": "video",
+        "followers": 658,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132160583084487104",
+        "handle": "@kwirk_ai",
+        "lane": "outsider",
+        "views": 10172,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 338,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132150511684182388",
+        "handle": "@azed_ai",
+        "lane": "outsider",
+        "views": 9028,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 62843,
+        "topic": "Kling 4.5 Preview launch tests",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132605699767320751",
+        "handle": "@FenixTechX",
+        "lane": "outsider",
+        "views": 7865,
+        "trend_match": 83,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video",
+          "models",
+          "Higgsfield",
+          "API"
+        ],
+        "media": "video",
+        "followers": 125146,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132437972263784700",
+        "handle": "@CuddlerAI",
+        "lane": "outsider",
+        "views": 7461,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Original AI"
+        ],
+        "media": "video",
+        "followers": 863,
+        "topic": "Absurd premise titles",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132227266578903348",
+        "handle": "@juliewdesign_",
+        "lane": "outsider",
+        "views": 6794,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "followers": 40698,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132165329954476421",
+        "handle": "@OriSilver",
+        "lane": "outsider",
+        "views": 6192,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 9264,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132579642854805698",
+        "handle": "@jambenok",
+        "lane": "outsider",
+        "views": 4634,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 31,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132582665803255990",
+        "handle": "@kevin_t_ngo",
+        "lane": "outsider",
+        "views": 4320,
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 36539,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132587936453415382",
+        "handle": "@godswayfoundinc",
+        "lane": "outsider",
+        "views": 3395,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 3247,
+        "topic": "Same-prompt image comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132148677846471152",
+        "handle": "@xiaoweiAgents",
+        "lane": "outsider",
+        "views": 3117,
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "text",
+        "followers": 4810,
+        "topic": "HappyWan vs Seedance price war",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132419602110095771",
+        "handle": "@MeenakshiYACS",
+        "lane": "outsider",
+        "views": 2591,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 7843,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-15T15:40:00+00:00",
+      "window_start": "2026-12-13T15:40:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 381654,
+            "median": 857,
+            "top": {
+              "views": 140367,
+              "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+              "handle": "@TapNow_AI",
+              "text": "TapNow is the global first launch for Kling 4.5 Preview! Kling 4.5 Preview X TapNow global co-launch is live 🚀 Up to 45 "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 291188,
+            "median": 242,
+            "top": {
+              "views": 248350,
+              "url": "https://x.com/8co28/status/2132142162989174816",
+              "handle": "@8co28",
+              "text": "Kling 4.5 Preview Original AI Animation test https://t.co/nXLtb4D2Yh"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 672842,
+            "top": {
+              "views": 248350,
+              "url": "https://x.com/8co28/status/2132142162989174816",
+              "handle": "@8co28",
+              "text": "Kling 4.5 Preview Original AI Animation test https://t.co/nXLtb4D2Yh"
+            }
+          },
+          "change": 1.31,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 1
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 272696,
+            "median": 69,
+            "top": {
+              "views": 257691,
+              "url": "https://x.com/daddynohara/status/2132509280679108818",
+              "handle": "@daddynohara",
+              "text": "Been hearing that 13% of MSFT employees have opted for the VEO. A lot of principal+ folks are leaving leading to lots of"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 350131,
+            "median": 42,
+            "top": {
+              "views": 341361,
+              "url": "https://x.com/jpcaudill/status/2132247774628380921",
+              "handle": "@jpcaudill",
+              "text": "I have accepted the Microsoft VEO. My last day is December 31, 2026. It was a wild ride for 31.5 years!"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 622827,
+            "top": {
+              "views": 341361,
+              "url": "https://x.com/jpcaudill/status/2132247774628380921",
+              "handle": "@jpcaudill",
+              "text": "I have accepted the Microsoft VEO. My last day is December 31, 2026. It was a wild ride for 31.5 years!"
+            }
+          },
+          "change": 0.78,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.94,
+          "rank": 2
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 53457,
+            "median": 200,
+            "top": {
+              "views": 26569,
+              "url": "https://x.com/visiess/status/2132518646173868151",
+              "handle": "@visiess",
+              "text": "sora sora ☆ night fever !! https://t.co/emdg4zPmdb https://t.co/LVjGEtwgq1"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15293,
+            "median": 160,
+            "top": {
+              "views": 3836,
+              "url": "https://x.com/a2oanalysis/status/2132389306841055351",
+              "handle": "@a2oanalysis",
+              "text": "Wow #AYDEN clearly has tremendous respect for #SORA as a dancer. In yesterday’s fansign he said he would like to learn f"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 68750,
+            "top": {
+              "views": 26569,
+              "url": "https://x.com/visiess/status/2132518646173868151",
+              "handle": "@visiess",
+              "text": "sora sora ☆ night fever !! https://t.co/emdg4zPmdb https://t.co/LVjGEtwgq1"
+            }
+          },
+          "change": 3.5,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.5,
+          "rank": 3
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 50535,
+            "median": 48,
+            "top": {
+              "views": 32114,
+              "url": "https://x.com/Diana_Osire/status/2132551100159103081",
+              "handle": "@Diana_Osire",
+              "text": "Time to put my AI filmmaking to the test. Cars24 x Chroma entry coming soon https://t.co/UzfrgtDrrw"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 53996,
+            "median": 61,
+            "top": {
+              "views": 20145,
+              "url": "https://x.com/Diesel_lord/status/2132297151891845233",
+              "handle": "@Diesel_lord",
+              "text": "Never demand a free makeover for your mistress from your plastic surgeon wife. She gave them a couple's package they'll "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 104531,
+            "top": {
+              "views": 32114,
+              "url": "https://x.com/Diana_Osire/status/2132551100159103081",
+              "handle": "@Diana_Osire",
+              "text": "Time to put my AI filmmaking to the test. Cars24 x Chroma entry coming soon https://t.co/UzfrgtDrrw"
+            }
+          },
+          "change": 0.94,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.64,
+          "rank": 4
+        },
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 32503,
+            "median": 238,
+            "top": {
+              "views": 21372,
+              "url": "https://x.com/Wivyai/status/2132555695954301335",
+              "handle": "@Wivyai",
+              "text": "Seedance 2.5 vs HappyWan | Side by side Both top-tier models are cheaper and faster on Wivy Seedance 2.5 → $0.04/s → $0."
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 44464,
+            "median": 92,
+            "top": {
+              "views": 24112,
+              "url": "https://x.com/AnnaAitech01/status/2132359864274026502",
+              "handle": "@AnnaAitech01",
+              "text": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild. HappyWan slaps a generic orchestr"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 76967,
+            "top": {
+              "views": 24112,
+              "url": "https://x.com/AnnaAitech01/status/2132359864274026502",
+              "handle": "@AnnaAitech01",
+              "text": "Unmute this space clip—the audio difference between HappyWan and Seedance 2.5 is wild. HappyWan slaps a generic orchestr"
+            }
+          },
+          "change": 0.73,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.66,
+          "rank": 5
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 24678,
+            "median": 297,
+            "top": {
+              "views": 9223,
+              "url": "https://x.com/Arminn_Ai/status/2132546549733306523",
+              "handle": "@Arminn_Ai",
+              "text": "Higgsfield Kling 4.5 vs. HappyWan GPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsf"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 33626,
+            "median": 24,
+            "top": {
+              "views": 18406,
+              "url": "https://x.com/shishirdotai/status/2132182013180534928",
+              "handle": "@shishirdotai",
+              "text": "Malfoid &amp; Pottah 💚 | I TRUSTED YOU Made with Higgsfield @higgsfield #malfoy #harrypotter #malfoid #animation https:/"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 58304,
+            "top": {
+              "views": 18406,
+              "url": "https://x.com/shishirdotai/status/2132182013180534928",
+              "handle": "@shishirdotai",
+              "text": "Malfoid &amp; Pottah 💚 | I TRUSTED YOU Made with Higgsfield @higgsfield #malfoy #harrypotter #malfoid #animation https:/"
+            }
+          },
+          "change": 0.73,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 6
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 18918,
+            "median": 55,
+            "top": {
+              "views": 9090,
+              "url": "https://x.com/ou_zhen599/status/2132511888911327505",
+              "handle": "@ou_zhen599",
+              "text": "Made with Krea 2 +MiniMax-H3 ComfyUI 🏷️“Undone” 📷Leave that last bit of restraint behind. Full prompt in the reply. #Min"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 26643,
+            "median": 29,
+            "top": {
+              "views": 13644,
+              "url": "https://x.com/sunbaolong_2001/status/2132311235647730068",
+              "handle": "@sunbaolong_2001",
+              "text": "The ULTIMATE AI Video Face Restoration Workflow is officially here! 🎬🤯 No more expression desyncs or dropped masks when "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 45561,
+            "top": {
+              "views": 13644,
+              "url": "https://x.com/sunbaolong_2001/status/2132311235647730068",
+              "handle": "@sunbaolong_2001",
+              "text": "The ULTIMATE AI Video Face Restoration Workflow is officially here! 🎬🤯 No more expression desyncs or dropped masks when "
+            }
+          },
+          "change": 0.71,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.48,
+          "rank": 7
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 17080,
+            "median": 164,
+            "top": {
+              "views": 8459,
+              "url": "https://x.com/The_Weeb_Crew/status/2132590455334334675",
+              "handle": "@The_Weeb_Crew",
+              "text": "People will really claim to be anime fans, complain that the majority of modern anime is \"slop\", then turn around and so"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 8428,
+            "median": 59,
+            "top": {
+              "views": 2058,
+              "url": "https://x.com/threenotes_jp/status/2132358675629314331",
+              "handle": "@threenotes_jp",
+              "text": "A question for anime fans around the world. What’s the first Japanese anime you ever watched? And which anime made you f"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 25508,
+            "top": {
+              "views": 8459,
+              "url": "https://x.com/The_Weeb_Crew/status/2132590455334334675",
+              "handle": "@The_Weeb_Crew",
+              "text": "People will really claim to be anime fans, complain that the majority of modern anime is \"slop\", then turn around and so"
+            }
+          },
+          "change": 2.03,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.5,
+          "rank": 8
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 14975,
+            "median": 38,
+            "top": {
+              "views": 9194,
+              "url": "https://x.com/rajeshamlw/status/2132664777403236528",
+              "handle": "@rajeshamlw",
+              "text": "Chennai Airport plans to raise capacity from 36 to 45 aircraft movements per hour 🔹AAI has approved 11 rapid exit taxiwa"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 131788,
+            "median": 22,
+            "top": {
+              "views": 63897,
+              "url": "https://x.com/timesofindia/status/2132489789811335494",
+              "handle": "@timesofindia",
+              "text": "An Air India Express flight from Delhi to Srinagar was forced to abort its landing approach shortly before reaching the "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 146763,
+            "top": {
+              "views": 63897,
+              "url": "https://x.com/timesofindia/status/2132489789811335494",
+              "handle": "@timesofindia",
+              "text": "An Air India Express flight from Delhi to Srinagar was forced to abort its landing approach shortly before reaching the "
+            }
+          },
+          "change": 0.11,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.61,
+          "rank": 9
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 12131,
+            "median": 32,
+            "top": {
+              "views": 9014,
+              "url": "https://x.com/MrKing_Slayy/status/2132751995333398574",
+              "handle": "@MrKing_Slayy",
+              "text": "From last Months all actress ai Video are circulating on x Mrunal thakur AI video🥵🥵🥵 #Mamithabeju #PoojaHegde #aivideo #"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15162,
+            "median": 53,
+            "top": {
+              "views": 7936,
+              "url": "https://x.com/TawohAwa/status/2132470779854069766",
+              "handle": "@TawohAwa",
+              "text": "🚨I’m begging you: Don’t pay for any AI video course just yet. You can create viral AI video series and make money from t"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 27293,
+            "top": {
+              "views": 9014,
+              "url": "https://x.com/MrKing_Slayy/status/2132751995333398574",
+              "handle": "@MrKing_Slayy",
+              "text": "From last Months all actress ai Video are circulating on x Mrunal thakur AI video🥵🥵🥵 #Mamithabeju #PoojaHegde #aivideo #"
+            }
+          },
+          "change": 0.8,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.74,
+          "rank": 10
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 11952,
+            "median": 162,
+            "top": {
+              "views": 4322,
+              "url": "https://x.com/kevin_t_ngo/status/2132582665803255990",
+              "handle": "@kevin_t_ngo",
+              "text": "@gokayfem made AI animation with just shader code https://t.co/NApvIxsMb9"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 260522,
+            "median": 65,
+            "top": {
+              "views": 248350,
+              "url": "https://x.com/8co28/status/2132142162989174816",
+              "handle": "@8co28",
+              "text": "Kling 4.5 Preview Original AI Animation test https://t.co/nXLtb4D2Yh"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 272474,
+            "top": {
+              "views": 248350,
+              "url": "https://x.com/8co28/status/2132142162989174816",
+              "handle": "@8co28",
+              "text": "Kling 4.5 Preview Original AI Animation test https://t.co/nXLtb4D2Yh"
+            }
+          },
+          "change": 0.05,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.36,
+          "rank": 11
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 8724,
+            "median": 49,
+            "top": {
+              "views": 3666,
+              "url": "https://x.com/sundancefest/status/2132539480901099683",
+              "handle": "@sundancefest",
+              "text": "📣 Announcing the 2027 #SundanceFilmFestival Short Film Program. The Short Film Program showcases shorts across fiction, "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 40204,
+            "median": 35,
+            "top": {
+              "views": 27001,
+              "url": "https://x.com/KiDCuDi/status/2132184848605552799",
+              "handle": "@KiDCuDi",
+              "text": "RAGERVILLE SHORT FILM COMING SOON...😈"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 48928,
+            "top": {
+              "views": 27001,
+              "url": "https://x.com/KiDCuDi/status/2132184848605552799",
+              "handle": "@KiDCuDi",
+              "text": "RAGERVILLE SHORT FILM COMING SOON...😈"
+            }
+          },
+          "change": 0.22,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.42,
+          "rank": 12
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 8494,
+            "median": 10,
+            "top": {
+              "views": 3409,
+              "url": "https://x.com/godswayfoundinc/status/2132587936453415382",
+              "handle": "@godswayfoundinc",
+              "text": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what w"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 13241,
+            "median": 58,
+            "top": {
+              "views": 6794,
+              "url": "https://x.com/juliewdesign_/status/2132227266578903348",
+              "handle": "@juliewdesign_",
+              "text": "ONCE BITTEN... the latest version of midjourney paired with seedance is so cinematic 😮‍💨 → img: midjourney v9 → music: s"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 21735,
+            "top": {
+              "views": 6794,
+              "url": "https://x.com/juliewdesign_/status/2132227266578903348",
+              "handle": "@juliewdesign_",
+              "text": "ONCE BITTEN... the latest version of midjourney paired with seedance is so cinematic 😮‍💨 → img: midjourney v9 → music: s"
+            }
+          },
+          "change": 0.64,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.4,
+          "rank": 13
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6508,
+            "median": 50,
+            "top": {
+              "views": 1904,
+              "url": "https://x.com/Artedeingenio/status/2132758545770680358",
+              "handle": "@Artedeingenio",
+              "text": "Anime fight scenes with Kling 4.5 Preview are absolutely insane! And the fact that you can achieve this with Text-to-Vid"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 35022,
+            "median": 47,
+            "top": {
+              "views": 14407,
+              "url": "https://x.com/PixVerse/status/2132476077796962776",
+              "handle": "@PixVerse",
+              "text": "Who’s behind Kung Fu Santa Preview? It hit #1 for text-to-video and tied for the highest image-to-video Elo on Artificia"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 41530,
+            "top": {
+              "views": 14407,
+              "url": "https://x.com/PixVerse/status/2132476077796962776",
+              "handle": "@PixVerse",
+              "text": "Who’s behind Kung Fu Santa Preview? It hit #1 for text-to-video and tied for the highest image-to-video Elo on Artificia"
+            }
+          },
+          "change": 0.19,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.29,
+          "rank": 14
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 2466,
+            "median": 9,
+            "top": {
+              "views": 1155,
+              "url": "https://x.com/AmX_ZaxTr/status/2132636887684645301",
+              "handle": "@AmX_ZaxTr",
+              "text": "Grok imagine 🎬 https://t.co/Ms5UC2TKK2"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5095,
+            "median": 106,
+            "top": {
+              "views": 1439,
+              "url": "https://x.com/Mayosapien420/status/2132363509543661929",
+              "handle": "@Mayosapien420",
+              "text": "i ate a lil microdose of some boomers and damn, i cant help but notice how shit grok videos look. i cant get around how "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 7561,
+            "top": {
+              "views": 1439,
+              "url": "https://x.com/Mayosapien420/status/2132363509543661929",
+              "handle": "@Mayosapien420",
+              "text": "i ate a lil microdose of some boomers and damn, i cant help but notice how shit grok videos look. i cant get around how "
+            }
+          },
+          "change": 0.48,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.47,
+          "rank": 15
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 22,
+            "total": 1317,
+            "median": 36,
+            "top": {
+              "views": 200,
+              "url": "https://x.com/lxuao/status/2132705522877129085",
+              "handle": "@lxuao",
+              "text": "Alibaba's HappyWan now ranks #1 on all six Artificial Analysis video leaderboards ： text-to-video, image-to-video and ed"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 22531,
+            "median": 25,
+            "top": {
+              "views": 15647,
+              "url": "https://x.com/TokenGremlin/status/2132400922114261186",
+              "handle": "@TokenGremlin",
+              "text": "IS SANTA COOKING A NEW FRONTIER VIDEO MODEL?! An anonymous AI video model codenamed \"Kung Fu Santa Preview\" has climbed "
+            }
+          },
+          "w48": {
+            "n": 45,
+            "total": 23848,
+            "top": {
+              "views": 15647,
+              "url": "https://x.com/TokenGremlin/status/2132400922114261186",
+              "handle": "@TokenGremlin",
+              "text": "IS SANTA COOKING A NEW FRONTIER VIDEO MODEL?! An anonymous AI video model codenamed \"Kung Fu Santa Preview\" has climbed "
+            }
+          },
+          "change": 0.06,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.15,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
