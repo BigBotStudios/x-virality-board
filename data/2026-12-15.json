@@ -1,0 +1,3975 @@
+{
+  "title": "X Virality Score · 2026-12-15",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-15",
+  "updated": "2026-12-16T10:39:05-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-14",
+    "hits_count": 4,
+    "total_views": 124137,
+    "stars": 3,
+    "x_score": 70,
+    "top_hit": null
+  },
+  "hits": [
+    {
+      "id": "2132978876263362669",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 43943,
+      "views_label": "43,943",
+      "url": "https://x.com/andresvandal/status/2132978876263362669",
+      "created_at": "2026-12-15T23:19:27.000Z",
+      "posted_at": "2026-12-15T23:19:27.000Z",
+      "highlight": true,
+      "text": "Bueno probemos el kling 4.5 con algo de fantasia, el resultado me ha parecido bastante agradable, es distinto, voy viendo como el modelo da sus mejores capacidades.\n\nTodo con Higgsfield Kling 4.5. Higgsfield tiene los precios más bajos del mercado. https://t.co/7Qk8DoKEYO",
+      "original_en": "Okay, let's try Kling 4.5 with a bit of fantasy. I found the result pretty pleasing - it's different, and I'm watching the model show what it does best.\n\nAll made with Higgsfield Kling 4.5. Higgsfield has the lowest prices on the market. https://t.co/7Qk8DoKEYO",
+      "lang": "es",
+      "media": "video 0:45",
+      "likes": 372,
+      "reposts": 18,
+      "bookmarks": 165,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 31643,
+      "self_quote": false,
+      "original_lang": "es",
+      "translated": true,
+      "hook": "Casual first-test caption (Spanish) 'let's try Kling 4.5 with a bit of fantasy' on a 45s fantasy clip - 43,943 views, 372 likes, 165 bookmarks. Honest 'it's different' test framing plus the model name.",
+      "video_tip": "45s Kling 4.5 fantasy test in the 40K setting: a Battle Sister entering a cathedral of light, three shots, one reveal. Caption it as an honest first test - what felt different.",
+      "draft": "Testing Kling 4.5 on something fantasy-flavoured: a Battle Sister walking into a cathedral of light.\n\nIt feels different from what I've been using. Still finding out where this model is strongest.",
+      "board_rank": 7,
+      "draft_en": "Kling 4.5 with a fantasy brief. The result is different and genuinely pleasant - you can watch the model start to show what it's best at.\n\nMade entirely in Higgsfield Kling 4.5 (Higgsfield claims the lowest prices on the market).",
+      "draft_keywords": [
+        "Higgsfield Kling 4.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.139,
+        "word_overlap": 0.611,
+        "max_copied_run": 6
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132882889998283009",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 40080,
+      "views_label": "40,080",
+      "url": "https://x.com/andresvandal/status/2132882889998283009",
+      "created_at": "2026-12-15T16:58:02.000Z",
+      "posted_at": "2026-12-15T16:58:02.000Z",
+      "highlight": true,
+      "text": "Not gonna lie, I didn't expect her to look the same in every single shot. Same face from the first scream to the last frame.\n\nHiggsfield Kling 4.5, and it's the lowest price on the market on Higgsfield.\n\n#kling #higgsfield #mecha #ANIME #animation https://t.co/5EnaodCYdR",
+      "original_en": "Not gonna lie, I didn't expect her to look the same in every single shot. Same face from the first scream to the last frame.\n\nHiggsfield Kling 4.5, and it's the lowest price on the market on Higgsfield.\n\n#kling #higgsfield #mecha #ANIME #animation https://t.co/5EnaodCYdR",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 925,
+      "reposts": 102,
+      "bookmarks": 382,
+      "replies": 18,
+      "quotes": 2,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "Consistency claim 'Same face from the first scream to the last frame' on a 45s mecha-anime clip - 40,080 views, 925 likes, 382 bookmarks, 102 reposts. Character consistency is the pain point everyone wants solved.",
+      "video_tip": "45s Kling clip of one recurring character (a Battle Sister or your nurse character) across 6-8 very different shots - close-up, wide, action, scream - then flash the turnaround sheet at the end. Caption the consistency claim.",
+      "draft": "Didn't expect this: same Battle Sister, same face, every single shot. From the first war cry to the final frame.\n\nTurnaround sheet in, Kling 4.5 out. #warhammer40k #AIvideo",
+      "board_rank": 8,
+      "draft_en": "Character consistency is the real test, and this one passes: her face holds from the opening scream through the final frame, shot after shot.\n\nMecha anime animation made in Higgsfield Kling 4.5, priced lowest on Higgsfield.",
+      "draft_keywords": [
+        "Higgsfield Kling 4.5",
+        "anime",
+        "animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.55,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132971100179247181",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 36258,
+      "views_label": "36,258",
+      "url": "https://x.com/andresvandal/status/2132971100179247181",
+      "created_at": "2026-12-15T22:48:33.000Z",
+      "posted_at": "2026-12-15T22:48:33.000Z",
+      "highlight": true,
+      "text": "Those armors were everything. 💛\nI grew up on 90s hero shows, and this hits a little harder: more impact, same feeling. This is what AI is for: bringing back what we always wanted to see.\nMade with Higgsfield Kling 4.5, and Higgsfield has the lowest prices on the market.\n\n#sentai #japan #anime #kling #liveaction",
+      "original_en": "Those armors were everything. 💛\nI grew up on 90s hero shows, and this hits a little harder: more impact, same feeling. This is what AI is for: bringing back what we always wanted to see.\nMade with Higgsfield Kling 4.5, and Higgsfield has the lowest prices on the market.\n\n#sentai #japan #anime #kling #liveaction",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 316,
+      "reposts": 11,
+      "bookmarks": 163,
+      "replies": 11,
+      "quotes": 0,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "Nostalgia hook 'I grew up on 90s hero shows' with a 45s sentai live-action clip - 36,258 views, 316 likes, 163 bookmarks. 'This is what AI is for: bringing back what we always wanted to see.'",
+      "video_tip": "45s 90s live-action-style 40K: rubber-suit-era practical look, saturated colours, a Space Marine squad doing a transformation pose. Caption with the childhood-memory angle.",
+      "draft": "I grew up on 90s live-action hero shows. So I made the 40K version I always wanted to see.\n\nMore impact, same feeling.",
+      "board_rank": 9,
+      "draft_en": "Bringing back the stuff we always wished we could see - that's what AI is for.\n\nThose 90s hero-show armors meant everything 💛 This live-action sentai take keeps the feeling and adds more impact.\n\nBuilt with Higgsfield Kling 4.5.",
+      "draft_keywords": [
+        "90s",
+        "Higgsfield Kling 4.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.059,
+        "word_overlap": 0.55,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2133030885301600431",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 25677,
+      "views_label": "25,677",
+      "url": "https://x.com/andresvandal/status/2133030885301600431",
+      "created_at": "2026-12-16T02:46:07.000Z",
+      "posted_at": "2026-12-16T02:46:07.000Z",
+      "highlight": true,
+      "text": "Run, George, run! 🦖❤️\nA retro pin-up girl and her tiny dinosaur George on a wild escape through the Jurassic.\n\nHiggsfield Kling 4.5 animated the whole thing, and Higgsfield has the lowest prices on the market.\n\n#jurassic #dinosaurio #pinup #higgsfield #kling https://t.co/5XkokFMTzB",
+      "original_en": "Run, George, run! 🦖❤️\nA retro pin-up girl and her tiny dinosaur George on a wild escape through the Jurassic.\n\nHiggsfield Kling 4.5 animated the whole thing, and Higgsfield has the lowest prices on the market.\n\n#jurassic #dinosaurio #pinup #higgsfield #kling https://t.co/5XkokFMTzB",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 66,
+      "reposts": 2,
+      "bookmarks": 20,
+      "replies": 2,
+      "quotes": 1,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "Named-sidekick chase premise 'Run, George, run!' - pin-up girl and tiny dinosaur escaping through the Jurassic, 45s - 25,677 views but only 20 bookmarks.",
+      "video_tip": "45s chase short with a named sidekick: a Battle Sister and her tiny servo-skull fleeing an Ork mob; name the sidekick in the caption.",
+      "draft": "Run, Gerald, run!\n\nA Battle Sister and her tiny servo-skull on a desperate sprint through an Ork-infested hive. Sound on.",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132905468653629880",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 25530,
+      "views_label": "25,530",
+      "url": "https://x.com/andresvandal/status/2132905468653629880",
+      "created_at": "2026-12-15T18:27:45.000Z",
+      "posted_at": "2026-12-15T18:27:45.000Z",
+      "highlight": true,
+      "text": "The bottle that doesn't break. 🍺\n\nYou know I'm a dark fantasy girl, but this style takes me straight back to the 90s series. I love it.\n\nMade with Higgsfield Kling 4.5, and Higgsfield has the lowest prices on the market for it. https://t.co/LtJYRYkwFi",
+      "original_en": "The bottle that doesn't break. 🍺\n\nYou know I'm a dark fantasy girl, but this style takes me straight back to the 90s series. I love it.\n\nMade with Higgsfield Kling 4.5, and Higgsfield has the lowest prices on the market for it. https://t.co/LtJYRYkwFi",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 357,
+      "reposts": 30,
+      "bookmarks": 170,
+      "replies": 5,
+      "quotes": 1,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "Mystery-object title 'The bottle that doesn't break' plus 90s-series nostalgia, 45s - 25,530 views, 357 likes, 170 bookmarks.",
+      "video_tip": "45s gag built around one indestructible object (a mug of recaff that survives a whole firefight), 90s-series look; caption is just the object's name.",
+      "draft": "The recaff mug that refuses to break.\n\nA whole firefight, one stubborn cup. 90s-series look, made in Kling.",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132958366947250647",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 25306,
+      "views_label": "25,306",
+      "url": "https://x.com/andresvandal/status/2132958366947250647",
+      "created_at": "2026-12-15T21:57:57.000Z",
+      "posted_at": "2026-12-15T21:57:57.000Z",
+      "highlight": true,
+      "text": "Break it. Then rebuild it. 🖤\nTested Higgsfield Kling 4.5 on a gothic rock song, and Higgsfield has the lowest prices on the market.\n\n#rock #numetal #klingai #higgsfield #gothgirl https://t.co/WUv4UfhU7N",
+      "original_en": "Break it. Then rebuild it. 🖤\nTested Higgsfield Kling 4.5 on a gothic rock song, and Higgsfield has the lowest prices on the market.\n\n#rock #numetal #klingai #higgsfield #gothgirl https://t.co/WUv4UfhU7N",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 40,
+      "reposts": 3,
+      "bookmarks": 29,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "Music-video test 'Break it. Then rebuild it.' on a gothic rock song, 45s - 25,306 views, but only 40 likes and 29 bookmarks: reach high, engagement thin.",
+      "video_tip": "45s music-video cut to a heavy track: a Repentia breaking and re-forging her armour on the beat; caption with a two-sentence imperative.",
+      "draft": "Break it. Then forge it again.\n\nA Repentia's armour, cut to a heavy gothic track. Volume up.",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132944277823164837",
+      "name": "Andres Vandal",
+      "display_name": "Andres Vandal",
+      "handle": "@andresvandal",
+      "views": 21164,
+      "views_label": "21,164",
+      "url": "https://x.com/andresvandal/status/2132944277823164837",
+      "created_at": "2026-12-15T21:01:58.000Z",
+      "posted_at": "2026-12-15T21:01:58.000Z",
+      "highlight": true,
+      "text": "Dead guy leaves her hanging, so she high-fives herself. 😂\nHiggsfield Kling 4.5 animated the whole thing, and Higgsfield has the lowest prices on the market.\n#zombie #klingAi #higgsfield #deads #anime https://t.co/T1niVP2Y80",
+      "original_en": "Dead guy leaves her hanging, so she high-fives herself. 😂\nHiggsfield Kling 4.5 animated the whole thing, and Higgsfield has the lowest prices on the market.\n#zombie #klingAi #higgsfield #deads #anime https://t.co/T1niVP2Y80",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 42,
+      "reposts": 2,
+      "bookmarks": 33,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 31643,
+      "self_quote": false,
+      "hook": "One-line gag premise 'Dead guy leaves her hanging, so she high-fives herself 😂' on a 45s clip - 21,164 views, 42 likes.",
+      "video_tip": "Short gag: a Guardsman waits for a high-five from a servitor that never moves, then high-fives himself. One beat, one punchline.",
+      "draft": "The servitor left him hanging. So he high-fived himself. 😂",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132810449527722127",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 11417,
+      "views_label": "11,417",
+      "url": "https://x.com/ojiji2025/status/2132810449527722127",
+      "created_at": "2026-12-15T12:10:11.000Z",
+      "posted_at": "2026-12-15T12:10:11.000Z",
+      "highlight": true,
+      "text": "The Osaka alien invasion 🛸\nWhile reading the release notes for Kling 4.5 Preview today, I noticed that it's also able to make videos with Japanese in an Osaka dialect! \n@Kling_ai https://t.co/eG4RqoIcod",
+      "original_en": "The Osaka alien invasion 🛸\nWhile reading the release notes for Kling 4.5 Preview today, I noticed that it's also able to make videos with Japanese in an Osaka dialect! \n@Kling_ai https://t.co/eG4RqoIcod",
+      "lang": "en",
+      "media": "video 0:30",
+      "likes": 286,
+      "reposts": 47,
+      "bookmarks": 72,
+      "replies": 20,
+      "quotes": 5,
+      "followers_count": 7936,
+      "self_quote": false,
+      "hook": "Discovery hook: reading the Kling 4.5 Preview release notes and finding it can speak Japanese in an Osaka dialect - 30s alien-invasion clip, 11,417 views, 286 likes, 72 bookmarks. A new-feature find shared on release day.",
+      "video_tip": "30s dialogue test with a specific accent or dialect: a Cadian sergeant in thick regional English or an Ork boss in Cockney; caption says what you discovered the model can do.",
+      "draft": "Testing whether Kling 4.5 Preview can handle a regional accent, so I gave an Ork boss a proper Cockney voice.\n\nThe Ork invasion of Hive Tertius, 30 seconds. Sound on.",
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132770194602778730",
+      "name": "LudovicCreator",
+      "display_name": "LudovicCreator",
+      "handle": "@LudovicCreator",
+      "views": 5499,
+      "views_label": "5,499",
+      "url": "https://x.com/LudovicCreator/status/2132770194602778730",
+      "created_at": "2026-12-15T09:30:14.000Z",
+      "posted_at": "2026-12-15T09:30:14.000Z",
+      "highlight": false,
+      "text": "Everyone shows AI explosions.\nAlmost nobody shows AI doing a 4-person dialogue scene.\n\nSo I tried. 45 seconds, 8 lines, 13 shots, one generation. It's not perfect but was a very complex shot in one single generation.\n\nFour robbers in a diner booth. Forty grand is missing.\n\nWhat https://t.co/FWwlrW3EPj",
+      "original_en": "Everyone shows AI explosions.\nAlmost nobody shows AI doing a 4-person dialogue scene.\n\nSo I tried. 45 seconds, 8 lines, 13 shots, one generation. It's not perfect but was a very complex shot in one single generation.\n\nFour robbers in a diner booth. Forty grand is missing.\n\nWhat https://t.co/FWwlrW3EPj",
+      "lang": "en",
+      "media": "video 0:45",
+      "likes": 152,
+      "reposts": 19,
+      "bookmarks": 50,
+      "replies": 27,
+      "quotes": 3,
+      "followers_count": 38303,
+      "self_quote": false,
+      "hook": "Contrarian hook 'Everyone shows AI explosions. Almost nobody shows AI doing a 4-person dialogue scene.' plus specs (45s, 8 lines, 13 shots, one generation) - 5,499 views, 152 likes, 50 bookmarks.",
+      "video_tip": "45s multi-character dialogue scene in one generation: four Guardsmen in a mess hall arguing over a missing ration crate; list the specs (lines, shots, generations) in the caption and direct natural, overlapping delivery.",
+      "draft": "Everyone posts AI battle scenes. Hardly anyone posts four characters actually talking.\n\nFour Guardsmen in a mess hall, one ration crate missing. Not perfect, but the scene holds together.",
+      "board_rank": 29,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "hits_count": 9,
+  "outsiders": [
+    {
+      "id": "2132771825956569435",
+      "name": "VraserX e/acc",
+      "display_name": "VraserX e/acc",
+      "handle": "@VraserX",
+      "views": 517449,
+      "views_label": "517,449",
+      "url": "https://x.com/VraserX/status/2132771825956569435",
+      "created_at": "2026-12-15T09:36:42.000Z",
+      "posted_at": "2026-12-15T09:36:42.000Z",
+      "text": "This AI short film is so weird, disturbing and oddly beautiful at the same time. I absolutely love it. 🫣\n\nThe gatekeepers of the art world are gonna hate this one lmao. https://t.co/OhGIR717gK",
+      "original_en": "This AI short film is so weird, disturbing and oddly beautiful at the same time. I absolutely love it. 🫣\n\nThe gatekeepers of the art world are gonna hate this one lmao. https://t.co/OhGIR717gK",
+      "lang": "en",
+      "hook": "Reaction framing 'weird, disturbing and oddly beautiful' plus 'the gatekeepers of the art world are gonna hate this' on a 2:43 AI short film - 517,449 views, 3,862 likes, 2,050 bookmarks. The day's biggest AI post: taste and controversy, no model tag.",
+      "video_tip": "Cut a 2-3 min unsettling, art-film 40K short (body-horror servitor creation or a silent Repentia ritual), slow and beautiful; caption with an honest emotional reaction, not tool specs.",
+      "media": "video 2:43",
+      "followers_count": 24571,
+      "likes": 3862,
+      "reposts": 367,
+      "bookmarks": 2050,
+      "replies": 207,
+      "quotes": 92,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Weird, unsettling and somehow beautiful all at once. That's this AI short film, and I love it 🫣\n\nThe art world's gatekeepers are going to hate it.",
+      "draft_keywords": [
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.727,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2132502138848780772",
+      "name": "TapNow",
+      "display_name": "TapNow",
+      "handle": "@TapNow_AI",
+      "views": 221128,
+      "views_label": "221,128",
+      "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+      "created_at": "2026-12-14T15:45:04.000Z",
+      "posted_at": "2026-12-14T15:45:04.000Z",
+      "text": "TapNow is the global first launch for Kling 4.5 Preview!\nKling 4.5 Preview X TapNow global co-launch is live 🚀\n\nUp to 45 seconds of storytelling in one take, top-tier camera understanding, finer performance, and control across more styles.\nKling 4.5 Preview raises the ceiling of AI filmmaking again.\n\nThis time, with Kling, we bring that breakthrough into real creative work.\nTapNow CreativeOS 2.0 also launches Animation Studio.\nStart from one sentence. The Agent plans the shot list and script. Kling performs the characters and scenes, until every frame gets closer to what you imagined.\n\nAnd this is only the starting point.\nWe believe every step forward in tech gives creators one more step in expression.\nTapNow brings an exclusive Kling 4.5 Preview launch price, from about $0.009 per second, so every idea has more room to explore.\n\nTapNow Animation Studio X Kling 4.5 Preview. Step into one-click 45-second animation with us.",
+      "original_en": "TapNow is the global first launch for Kling 4.5 Preview!\nKling 4.5 Preview X TapNow global co-launch is live 🚀\n\nUp to 45 seconds of storytelling in one take, top-tier camera understanding, finer performance, and control across more styles.\nKling 4.5 Preview raises the ceiling of AI filmmaking again.\n\nThis time, with Kling, we bring that breakthrough into real creative work.\nTapNow CreativeOS 2.0 also launches Animation Studio.\nStart from one sentence. The Agent plans the shot list and script. Kling performs the characters and scenes, until every frame gets closer to what you imagined.\n\nAnd this is only the starting point.\nWe believe every step forward in tech gives creators one more step in expression.\nTapNow brings an exclusive Kling 4.5 Preview launch price, from about $0.009 per second, so every idea has more room to explore.\n\nTapNow Animation Studio X Kling 4.5 Preview. Step into one-click 45-second animation with us.",
+      "lang": "en",
+      "hook": "Platform co-launch announcement for Kling 4.5 Preview (up to 45s one-take storytelling) - 221,128 views but 119 bookmarks: launch reach, little saving.",
+      "video_tip": "Skip the launch format; post a 45s single-take 40K scene and say 'one take, 45 seconds' in the caption.",
+      "media": "video 1:00",
+      "followers_count": 22062,
+      "likes": 1023,
+      "reposts": 65,
+      "bookmarks": 119,
+      "replies": 21,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Kling 4.5 Preview just went live globally, with TapNow as a co-launch partner 🚀\n\nWhat's new: single takes of up to 45 seconds, sharper camera understanding, finer performances and more styles under control. The pitch is that it raises the ceiling for AI filmmaking.\n\nTapNow CreativeOS 2.0 also ships TapNow Animation Studio. You write one sentence, an Agent plans the script and shot list, and Kling plays out the characters and scenes.\n\nLaunch pricing starts around $0.009 per second.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI filmmaking",
+        "TapNow CreativeOS 2.0",
+        "TapNow Animation Studio",
+        "Agent"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.04,
+        "word_overlap": 0.667,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2132538020817711615",
+      "name": "Axultan",
+      "display_name": "Axultan",
+      "handle": "@axultan",
+      "views": 102057,
+      "views_label": "102,057",
+      "url": "https://x.com/axultan/status/2132538020817711615",
+      "created_at": "2026-12-14T18:07:39.000Z",
+      "posted_at": "2026-12-14T18:07:39.000Z",
+      "text": "GPT-6.3 Astra + Higgsfield Kling 4.5 is definitely my favorite workflow for anime production\n\none simple prompt:\n\n“Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling”\n\nthe cheapest place to run Kling 4.5? @higgsfield https://t.co/yl5o3Ai1ej https://t.co/MJwp3IRksp",
+      "original_en": "GPT-6.3 Astra + Higgsfield Kling 4.5 is definitely my favorite workflow for anime production\n\none simple prompt:\n\n“Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling”\n\nthe cheapest place to run Kling 4.5? @higgsfield https://t.co/yl5o3Ai1ej https://t.co/MJwp3IRksp",
+      "lang": "en",
+      "hook": "Workflow-recipe hook 'GPT-6.3 Astra + Higgsfield Kling 4.5' with the one-line prompt quoted - 102,057 views, 2,105 likes, 1,181 bookmarks. Prompt shown = saves.",
+      "video_tip": "30s manga-to-animation: draw a 40K manga page of a duel, then animate it; put the exact one-line prompt in the caption.",
+      "media": "video 0:30",
+      "followers_count": 4750,
+      "likes": 2105,
+      "reposts": 341,
+      "bookmarks": 1181,
+      "replies": 58,
+      "quotes": 14,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "One prompt, a whole anime fight.\n\nThe combo: GPT-6.3 Astra sketches the manga pages through the Higgsfield plugin, then Higgsfield Kling 4.5 turns them into animation. The example ask - a water mage battling a light mage, drawn first, animated after.\n\nCheapest spot to run Kling 4.5, per the creator: @higgsfield",
+      "draft_keywords": [
+        "anime",
+        "Higgsfield Kling 4.5",
+        "animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.021,
+        "word_overlap": 0.536,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2132826919599247854",
+      "name": "Clinton Roach",
+      "display_name": "Clinton Roach",
+      "handle": "@Clinton22Roach",
+      "views": 83042,
+      "views_label": "83,042",
+      "url": "https://x.com/Clinton22Roach/status/2132826919599247854",
+      "created_at": "2026-12-15T13:15:38.000Z",
+      "posted_at": "2026-12-15T13:15:38.000Z",
+      "text": "LEO DAS is Back !!! 💥\n\nAi cinematic video Tomorrow 6PM !! https://t.co/j4Ji5n7j1t",
+      "original_en": "LEO DAS is Back !!! 💥\n\nAi cinematic video Tomorrow 6PM !! https://t.co/j4Ji5n7j1t",
+      "lang": "en",
+      "hook": "Teaser countdown 'LEO DAS is Back!!! Ai cinematic video Tomorrow 6PM' - 83,042 views, 2,930 likes. Fandom + release time builds anticipation.",
+      "video_tip": "Post a 20-30s teaser of your next 40K short with a fixed premiere time ('Tomorrow 6PM ET') and pin it.",
+      "media": "video 0:28",
+      "followers_count": 50102,
+      "likes": 2930,
+      "reposts": 488,
+      "bookmarks": 683,
+      "replies": 19,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "Tomorrow at 6PM: LEO DAS returns in a new cinematic AI video 💥",
+      "draft_keywords": [
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.857,
+        "max_copied_run": 2
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2132527047805386959",
+      "name": "PsyopAnime",
+      "display_name": "PsyopAnime",
+      "handle": "@PsyopAnime",
+      "views": 63581,
+      "views_label": "63,581",
+      "url": "https://x.com/PsyopAnime/status/2132527047805386959",
+      "created_at": "2026-12-14T17:24:03.000Z",
+      "posted_at": "2026-12-14T17:24:03.000Z",
+      "text": "AI anime is here https://t.co/OLxi1d2jap",
+      "original_en": "AI anime is here https://t.co/OLxi1d2jap",
+      "lang": "en",
+      "hook": "Three-word claim 'AI anime is here' from an anime studio account on a 42s clip - 63,581 views, 2,368 likes, 368 bookmarks.",
+      "video_tip": "42s anime-style 40K sequence with a bold one-line caption; anime look is the strongest style this week.",
+      "media": "video 0:42",
+      "followers_count": 228661,
+      "likes": 2368,
+      "reposts": 214,
+      "bookmarks": 368,
+      "replies": 116,
+      "quotes": 26,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Anime made with AI isn't coming. It's already here.",
+      "draft_keywords": [
+        "anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.333,
+        "max_copied_run": 1
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2132555695954301335",
+      "name": "Wivy",
+      "display_name": "Wivy",
+      "handle": "@Wivyai",
+      "views": 55750,
+      "views_label": "55,750",
+      "url": "https://x.com/Wivyai/status/2132555695954301335",
+      "created_at": "2026-12-14T19:17:53.000Z",
+      "posted_at": "2026-12-14T19:17:53.000Z",
+      "text": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "original_en": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "lang": "en",
+      "hook": "Price-per-second side-by-side Seedance 2.5 vs HappyWan - 55,750 views, 96 likes, 67 bookmarks. Still circulating from 14.12; reach without love.",
+      "video_tip": "If you compare models, compare quality on your own 40K shot, not prices.",
+      "media": "video 0:15",
+      "followers_count": 1341,
+      "likes": 96,
+      "reposts": 12,
+      "bookmarks": 67,
+      "replies": 30,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "Side by side: Seedance 2.5 and HappyWan.\n\nOn Wivy a 15s HappyWan clip costs $0.45 ($0.03/s), while Seedance 2.5 comes to $0.60 for the same 15s ($0.04/s).\n\nThe gap is smaller than you'd think, since both run cheaper and faster there. Pick yours - link in bio.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.708,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2132931287325307344",
+      "name": "Farlane",
+      "display_name": "Farlane",
+      "handle": "@base10_",
+      "views": 33242,
+      "views_label": "33,242",
+      "url": "https://x.com/base10_/status/2132931287325307344",
+      "created_at": "2026-12-15T20:10:21.000Z",
+      "posted_at": "2026-12-15T20:10:21.000Z",
+      "text": "The next frontier of AI filmmaking might be what we hear, not what we see. https://t.co/WPrwf5PD0P https://t.co/MMxZk4SkSw",
+      "original_en": "The next frontier of AI filmmaking might be what we hear, not what we see. https://t.co/WPrwf5PD0P https://t.co/MMxZk4SkSw",
+      "lang": "en",
+      "hook": "Thesis line 'The next frontier of AI filmmaking might be what we hear, not what we see' on a 12s clip - 33,242 views, 1 bookmark.",
+      "video_tip": "Make a sound-first 15s piece: black screen into a bolter round, a servo-skull hum, a Vox announcement - visuals last. Caption 'sound on'.",
+      "media": "video 0:12",
+      "followers_count": 160129,
+      "likes": 68,
+      "reposts": 48,
+      "bookmarks": 1,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Maybe the next big leap in AI filmmaking won't be something you see. It'll be something you hear.",
+      "draft_keywords": [
+        "AI filmmaking"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 2
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2132503294312419709",
+      "name": "TapNow 日本公式（タップナウ）",
+      "display_name": "TapNow 日本公式（タップナウ）",
+      "handle": "@TapNow_JP",
+      "views": 31409,
+      "views_label": "31,409",
+      "url": "https://x.com/TapNow_JP/status/2132503294312419709",
+      "created_at": "2026-12-14T15:49:40.000Z",
+      "posted_at": "2026-12-14T15:49:40.000Z",
+      "text": "TapNowが Kling 4.5 Preview をグローバル初上陸で公開！\nKling 4.5 Preview X TapNow グローバル共同初公開、いま配信中🚀\n\n1回あたり最長45秒の物語。トップクラスのカメラワーク理解、より繊細な演技、多様なスタイルへの対応。\nKling 4.5 Preview が、AI映像制作の上限をまた書き換える。\n\n今回、Klingとともに、映像技術の突破をリアルな制作現場へ。\nTapNow CreativeOS 2.0 では「Animation Studio アニメーションスタジオ」も同時登場。\n一言から始まり、Agentが分鏡と脚本を組み、Klingがキャラとシーンを演じ、1フレームずつあなたの想像へ近づける。\n\nそして、これは創作のスタートにすぎない。\n技術が1歩進めば、創作者の表現もまた1歩進めると、私たちは信じている。\nTapNowは Kling 4.5 Preview 独占初公開のサプライズ価格、約1.45円/秒から。どのひらめきにも、もっと試せる余白を。\n\nTapNow Animation Studio X Kling 4.5 Preview。一緒に「ワンクリックで45秒アニメ直出し」の新時代へ。",
+      "original_en": "TapNow is publishing Kling 4.5 Preview with a global first launch!\nKling 4.5 Preview x TapNow global co-premiere, streaming now 🚀\n\nUp to 45 seconds of story per generation. Top-class understanding of camera work, more nuanced acting, support for a wide range of styles.\nKling 4.5 Preview rewrites the ceiling of AI video production again.\n\nThis time, together with Kling, we bring breakthroughs in video technology to real production sites.\nTapNow CreativeOS 2.0 also launches 'Animation Studio' at the same time.\nIt starts from a single line: an Agent builds the storyboard and script, Kling performs the characters and scenes, bringing each frame closer to your imagination.\n\nAnd this is only the start of creation.\nWe believe that when technology takes one step forward, creators' expression takes one step forward too.\nTapNow offers a surprise price for the exclusive first release of Kling 4.5 Preview, from about 1.45 yen per second. More room to try every spark of inspiration.\n\nTapNow Animation Studio x Kling 4.5 Preview. Together into a new era of 'one click, 45 seconds of anime straight out'.",
+      "lang": "ja",
+      "original_lang": "ja",
+      "translated": true,
+      "hook": "Japanese co-launch post for Kling 4.5 Preview and TapNow Animation Studio - 31,409 views, 1,144 likes. Same campaign as TapNow_AI, localized.",
+      "video_tip": "Localize: add a short Japanese or French subtitle version of a 40K clip to reach anime audiences.",
+      "media": "video 1:00",
+      "followers_count": 7667,
+      "likes": 1144,
+      "reposts": 35,
+      "bookmarks": 31,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 11
+    },
+    {
+      "id": "2132513779174781115",
+      "name": "boz",
+      "display_name": "boz",
+      "handle": "@bozurik",
+      "views": 27642,
+      "views_label": "27,642",
+      "url": "https://x.com/bozurik/status/2132513779174781115",
+      "created_at": "2026-12-14T16:31:19.000Z",
+      "posted_at": "2026-12-14T16:31:19.000Z",
+      "text": "GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio \n\nAstra draws the manga pages, Kling 4.5 animates them. $0.197/sec at 1080p, the lowest price on Kling 4.5  \n\nNow live on @higgsfield https://t.co/I9OdF7NwuQ https://t.co/99M7qm7GGF",
+      "original_en": "GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio \n\nAstra draws the manga pages, Kling 4.5 animates them. $0.197/sec at 1080p, the lowest price on Kling 4.5  \n\nNow live on @higgsfield https://t.co/I9OdF7NwuQ https://t.co/99M7qm7GGF",
+      "lang": "en",
+      "hook": "Equation hook 'GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio' with a price per second - 27,642 views from a 40-follower account: part of a promo wave.",
+      "video_tip": "Show a manga page turning into motion as a 30s before/after; avoid price claims.",
+      "media": "video 0:30",
+      "followers_count": 40,
+      "likes": 403,
+      "reposts": 240,
+      "bookmarks": 146,
+      "replies": 22,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 12
+    },
+    {
+      "id": "2132788269293125963",
+      "name": "Mira Nexus ⚡",
+      "display_name": "Mira Nexus ⚡",
+      "handle": "@Mirhaws",
+      "views": 19054,
+      "views_label": "19,054",
+      "url": "https://x.com/Mirhaws/status/2132788269293125963",
+      "created_at": "2026-12-15T10:42:03.000Z",
+      "posted_at": "2026-12-15T10:42:03.000Z",
+      "text": "Seedance 2.5 versus PixVerse V7, same four panel input. #PixVerseV7 #PixVerse @PixVerse\nSeedance drifted on the fan ribs by the third beat. PixVerse V7 kept the rib count, the brass pin and the radial fold through every open and close.\nThat is the difference between a gesture and https://t.co/HDNnJtXUxb",
+      "original_en": "Seedance 2.5 versus PixVerse V7, same four panel input. #PixVerseV7 #PixVerse @PixVerse\nSeedance drifted on the fan ribs by the third beat. PixVerse V7 kept the rib count, the brass pin and the radial fold through every open and close.\nThat is the difference between a gesture and https://t.co/HDNnJtXUxb",
+      "lang": "en",
+      "hook": "Detail-level model comparison (Seedance 2.5 vs PixVerse V7, same four-panel input, fan-rib count) - 19,054 views.",
+      "video_tip": "Compare two models on one tricky 40K detail (a chainsword's teeth, a purity seal) and name the exact detail in the caption.",
+      "media": "video 0:15",
+      "followers_count": 32578,
+      "likes": 179,
+      "reposts": 51,
+      "bookmarks": 10,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 17
+    },
+    {
+      "id": "2132579642854805698",
+      "name": "jambenok",
+      "display_name": "jambenok",
+      "handle": "@jambenok",
+      "views": 18039,
+      "views_label": "18,039",
+      "url": "https://x.com/jambenok/status/2132579642854805698",
+      "created_at": "2026-12-14T20:53:02.000Z",
+      "posted_at": "2026-12-14T20:53:02.000Z",
+      "text": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "original_en": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "lang": "en",
+      "hook": "Cost-and-time comparison HappyWan vs Seedance 2.5 ($12.17 vs $30.65) - 18,039 views, 55 bookmarks.",
+      "video_tip": "Show your real production cost/time for a finished 40K short - creators save practical numbers.",
+      "media": "video 0:22",
+      "followers_count": 33,
+      "likes": 55,
+      "reposts": 7,
+      "bookmarks": 55,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2132621916863439065",
+      "name": "gus",
+      "display_name": "gus",
+      "handle": "@gusmoliner",
+      "views": 14819,
+      "views_label": "14,819",
+      "url": "https://x.com/gusmoliner/status/2132621916863439065",
+      "created_at": "2026-12-14T23:41:01.000Z",
+      "posted_at": "2026-12-14T23:41:01.000Z",
+      "text": "Grabé un anuncio tipo telenovela de 25 segundos con una sola foto de cámara en ~5 minutos y por unos $3 — sin plató, sin actores y sin rodaje.\n\nLo hice en Dreamina Marketing Studio, la herramienta oficial de Seedance\n\nSu modelo de marketing está entrenado con datos reales de https://t.co/weEjQKCYcy",
+      "original_en": "I shot a 25-second telenovela-style ad from a single camera photo in ~5 minutes and for about $3 - no set, no actors and no shoot.\n\nI made it in Dreamina Marketing Studio, Seedance's official tool.\n\nIts marketing model is trained on real data from https://t.co/weEjQKCYcy",
+      "lang": "en",
+      "original_lang": "es",
+      "translated": true,
+      "hook": "Speed-and-cost claim (Spanish): 25s telenovela-style ad from one photo in ~5 minutes for ~$3 - 14,819 views.",
+      "video_tip": "Turn one still into a 25s parody commercial ('Imperial Guard recruitment telenovela') and state the time it took.",
+      "media": "video 0:44",
+      "followers_count": 163202,
+      "likes": 115,
+      "reposts": 4,
+      "bookmarks": 11,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19
+    },
+    {
+      "id": "2133139312971571607",
+      "name": "Locked_Venzo",
+      "display_name": "Locked_Venzo",
+      "handle": "@Locked_Venzo",
+      "views": 14116,
+      "views_label": "14,116",
+      "url": "https://x.com/Locked_Venzo/status/2133139312971571607",
+      "created_at": "2026-12-16T09:56:58.000Z",
+      "posted_at": "2026-12-16T09:56:58.000Z",
+      "text": "POV: phone slips from the top floor and films its own fall.\n\nThis is an AI short film. Made in ReelFlow https://t.co/WxWfBt6oWn\n@Reelflow_AI https://t.co/5pPFJ6Qtw4",
+      "original_en": "POV: phone slips from the top floor and films its own fall.\n\nThis is an AI short film. Made in ReelFlow https://t.co/WxWfBt6oWn\n@Reelflow_AI https://t.co/5pPFJ6Qtw4",
+      "lang": "en",
+      "hook": "POV premise 'phone slips from the top floor and films its own fall' as an AI short film - 14,116 views in under 6 hours.",
+      "video_tip": "POV gimmick in 40K: a servo-skull's camera view as it gets shot down and tumbles into the hive - 27s, caption starts with 'POV:'.",
+      "media": "video 0:27",
+      "followers_count": 1538,
+      "likes": 106,
+      "reposts": 4,
+      "bookmarks": 0,
+      "replies": 1,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2132543836908130619",
+      "name": "Étienne",
+      "display_name": "Étienne",
+      "handle": "@aytyen",
+      "views": 12001,
+      "views_label": "12,001",
+      "url": "https://x.com/aytyen/status/2132543836908130619",
+      "created_at": "2026-12-14T18:30:46.000Z",
+      "posted_at": "2026-12-14T18:30:46.000Z",
+      "text": "wait when did kling get this good at animation? 🫢\n\nsame prompt as happywan. happywan is okay, but on kling nobody morphs for the entire clip. not even once\n\nKling 4.5 is already live on @higgsfield btw, at the lowest price you'll find https://t.co/a405BrXCtq https://t.co/dAbFNRxG1b",
+      "original_en": "wait when did kling get this good at animation? 🫢\n\nsame prompt as happywan. happywan is okay, but on kling nobody morphs for the entire clip. not even once\n\nKling 4.5 is already live on @higgsfield btw, at the lowest price you'll find https://t.co/a405BrXCtq https://t.co/dAbFNRxG1b",
+      "lang": "en",
+      "hook": "Surprise reaction 'wait when did kling get this good at animation?' with 'nobody morphs' - 12,001 views from an 87-follower account (promo wave).",
+      "video_tip": "Lead with the problem solved: 'nobody morphs, not once' over a fast fight clip.",
+      "media": "video 0:15",
+      "followers_count": 87,
+      "likes": 223,
+      "reposts": 169,
+      "bookmarks": 24,
+      "replies": 7,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2132642204007186767",
+      "name": "ComfyUI",
+      "display_name": "ComfyUI",
+      "handle": "@ComfyUI",
+      "views": 11563,
+      "views_label": "11,563",
+      "url": "https://x.com/ComfyUI/status/2132642204007186767",
+      "created_at": "2026-12-15T01:01:38.000Z",
+      "posted_at": "2026-12-15T01:01:38.000Z",
+      "text": "Kling 4.5 Preview by @Kling_ai is now in ComfyUI\n\nModel highlights:\n\n→ Up to 45 seconds in one generation, with audio\n→ Text to video, or image to video from a first and/or last frame\n→ Draft at 480p, then upgrade to a 1080p final with the same shots and motion\n→ Lock where a https://t.co/6rIOnIId8p",
+      "original_en": "Kling 4.5 Preview by @Kling_ai is now in ComfyUI\n\nModel highlights:\n\n→ Up to 45 seconds in one generation, with audio\n→ Text to video, or image to video from a first and/or last frame\n→ Draft at 480p, then upgrade to a 1080p final with the same shots and motion\n→ Lock where a https://t.co/6rIOnIId8p",
+      "lang": "en",
+      "hook": "Official integration post: Kling 4.5 Preview in ComfyUI with feature bullets (45s, audio, 480p draft to 1080p) - 11,563 views.",
+      "video_tip": "Screencast your draft-to-final workflow for one 40K shot; workflow posts get saved.",
+      "media": "video 0:41",
+      "followers_count": 71114,
+      "likes": 112,
+      "reposts": 11,
+      "bookmarks": 24,
+      "replies": 18,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2132546549733306523",
+      "name": "ΛRMIN",
+      "display_name": "ΛRMIN",
+      "handle": "@Arminn_Ai",
+      "views": 10668,
+      "views_label": "10,668",
+      "url": "https://x.com/Arminn_Ai/status/2132546549733306523",
+      "created_at": "2026-12-14T18:41:32.000Z",
+      "posted_at": "2026-12-14T18:41:32.000Z",
+      "text": "Higgsfield Kling 4.5 vs. HappyWan\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsfield than anywhere else. https://t.co/VdkvFKUbFz",
+      "original_en": "Higgsfield Kling 4.5 vs. HappyWan\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsfield than anywhere else. https://t.co/VdkvFKUbFz",
+      "lang": "en",
+      "hook": "Model A/B 'Higgsfield Kling 4.5 vs HappyWan' - 10,668 views, 48 bookmarks.",
+      "video_tip": "Side-by-side of the same shot in two models, but with your own character.",
+      "media": "video 0:30",
+      "followers_count": 17308,
+      "likes": 102,
+      "reposts": 8,
+      "bookmarks": 48,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24
+    },
+    {
+      "id": "2132590017495323097",
+      "name": "dwlsdigital | AI Filmmaker",
+      "display_name": "dwlsdigital | AI Filmmaker",
+      "handle": "@dwlsdigital",
+      "views": 9012,
+      "views_label": "9,012",
+      "url": "https://x.com/dwlsdigital/status/2132590017495323097",
+      "created_at": "2026-12-14T21:34:16.000Z",
+      "posted_at": "2026-12-14T21:34:16.000Z",
+      "text": "Made this anime race with Higgsfield Kling 4.5\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 handle animation so well, and nowhere sells Higgsfield Kling 4.5 cheaper than Higgsfield. https://t.co/xh7HccCMHy https://t.co/mtC4jsA1pP",
+      "original_en": "Made this anime race with Higgsfield Kling 4.5\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 handle animation so well, and nowhere sells Higgsfield Kling 4.5 cheaper than Higgsfield. https://t.co/xh7HccCMHy https://t.co/mtC4jsA1pP",
+      "lang": "en",
+      "hook": "Anime race made with the GPT-6.3 Astra + Higgsfield Kling 4.5 combo - 9,012 views, 216 likes, 88 bookmarks.",
+      "video_tip": "45s anime-style race: Eldar jetbikes through a craftworld canyon.",
+      "media": "video 0:45",
+      "followers_count": 723,
+      "likes": 216,
+      "reposts": 19,
+      "bookmarks": 88,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25
+    },
+    {
+      "id": "2132605699767320751",
+      "name": "Fenix",
+      "display_name": "Fenix",
+      "handle": "@FenixTechX",
+      "views": 8332,
+      "views_label": "8,332",
+      "url": "https://x.com/FenixTechX/status/2132605699767320751",
+      "created_at": "2026-12-14T22:36:35.000Z",
+      "posted_at": "2026-12-14T22:36:35.000Z",
+      "text": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "original_en": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "lang": "en",
+      "hook": "Price-list post 'AI video platforms are NOT going to like this' (Seedance 2.5 per-second prices) - 8,332 views, 1 bookmark.",
+      "video_tip": "Skip price lists - low saves.",
+      "media": "video 0:11",
+      "followers_count": 125087,
+      "likes": 50,
+      "reposts": 7,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 26
+    },
+    {
+      "id": "2132512155547361711",
+      "name": "澜森",
+      "display_name": "澜森",
+      "handle": "@lansenai",
+      "views": 7805,
+      "views_label": "7,805",
+      "url": "https://x.com/lansenai/status/2132512155547361711",
+      "created_at": "2026-12-14T16:24:52.000Z",
+      "posted_at": "2026-12-14T16:24:52.000Z",
+      "text": "Kling 4.5 seriously surprised me.\n\nMy first test feels like a combination of Seedance 2.0's raw, explosive combat intensity and Seedance 2.5's visual consistency.\n\nOne swordsman.\nOne abyssal sword demon.\nAn entire ocean split in two.\n30 seconds of pure anime madness. https://t.co/p0fz3bqZpu",
+      "original_en": "Kling 4.5 seriously surprised me.\n\nMy first test feels like a combination of Seedance 2.0's raw, explosive combat intensity and Seedance 2.5's visual consistency.\n\nOne swordsman.\nOne abyssal sword demon.\nAn entire ocean split in two.\n30 seconds of pure anime madness. https://t.co/p0fz3bqZpu",
+      "lang": "en",
+      "hook": "Comparison-by-feel hook: Kling 4.5 combines 'raw, explosive combat' and 'visual consistency' - swordsman vs abyssal sword demon, 30s anime - 7,805 views, 73 bookmarks.",
+      "video_tip": "30s one-vs-monster anime duel: a Black Templar against a daemon, one environment-splitting strike.",
+      "media": "video 0:30",
+      "followers_count": 15313,
+      "likes": 156,
+      "reposts": 21,
+      "bookmarks": 73,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 27
+    },
+    {
+      "id": "2132528148826747174",
+      "name": "Calc",
+      "display_name": "Calc",
+      "handle": "@calc_guy",
+      "views": 7345,
+      "views_label": "7,345",
+      "url": "https://x.com/calc_guy/status/2132528148826747174",
+      "created_at": "2026-12-14T17:28:25.000Z",
+      "posted_at": "2026-12-14T17:28:25.000Z",
+      "text": "this is crazy 🤯 \n\ncan’t believe this animation was made with AI.. what are these guys prompting? https://t.co/gW5GxgvAfx",
+      "original_en": "this is crazy 🤯 \n\ncan’t believe this animation was made with AI.. what are these guys prompting? https://t.co/gW5GxgvAfx",
+      "lang": "en",
+      "hook": "Disbelief hook 'can't believe this animation was made with AI.. what are these guys prompting?' - 7,345 views, 217 likes.",
+      "video_tip": "Post your best animation shot with a question caption that invites prompt guesses in replies.",
+      "media": "video 0:45",
+      "followers_count": 13046,
+      "likes": 217,
+      "reposts": 13,
+      "bookmarks": 28,
+      "replies": 97,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 28
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2132771825956569435",
+      "name": "VraserX e/acc",
+      "display_name": "VraserX e/acc",
+      "handle": "@VraserX",
+      "views": 517449,
+      "views_label": "517,449",
+      "url": "https://x.com/VraserX/status/2132771825956569435",
+      "created_at": "2026-12-15T09:36:42.000Z",
+      "posted_at": "2026-12-15T09:36:42.000Z",
+      "text": "This AI short film is so weird, disturbing and oddly beautiful at the same time. I absolutely love it. 🫣\n\nThe gatekeepers of the art world are gonna hate this one lmao. https://t.co/OhGIR717gK",
+      "original_en": "This AI short film is so weird, disturbing and oddly beautiful at the same time. I absolutely love it. 🫣\n\nThe gatekeepers of the art world are gonna hate this one lmao. https://t.co/OhGIR717gK",
+      "lang": "en",
+      "hook": "Reaction framing 'weird, disturbing and oddly beautiful' plus 'the gatekeepers of the art world are gonna hate this' on a 2:43 AI short film - 517,449 views, 3,862 likes, 2,050 bookmarks. The day's biggest AI post: taste and controversy, no model tag.",
+      "video_tip": "Cut a 2-3 min unsettling, art-film 40K short (body-horror servitor creation or a silent Repentia ritual), slow and beautiful; caption with an honest emotional reaction, not tool specs.",
+      "media": "video 2:43",
+      "followers_count": 24571,
+      "likes": 3862,
+      "reposts": 367,
+      "bookmarks": 2050,
+      "replies": 207,
+      "quotes": 92,
+      "self_quote": false,
+      "board_rank": 1,
+      "draft_en": "Weird, unsettling and somehow beautiful all at once. That's this AI short film, and I love it 🫣\n\nThe art world's gatekeepers are going to hate it.",
+      "draft_keywords": [
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.727,
+        "max_copied_run": 4
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Art-film AI shorts"
+      }
+    },
+    {
+      "id": "2132502138848780772",
+      "name": "TapNow",
+      "display_name": "TapNow",
+      "handle": "@TapNow_AI",
+      "views": 221128,
+      "views_label": "221,128",
+      "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+      "created_at": "2026-12-14T15:45:04.000Z",
+      "posted_at": "2026-12-14T15:45:04.000Z",
+      "text": "TapNow is the global first launch for Kling 4.5 Preview!\nKling 4.5 Preview X TapNow global co-launch is live 🚀\n\nUp to 45 seconds of storytelling in one take, top-tier camera understanding, finer performance, and control across more styles.\nKling 4.5 Preview raises the ceiling of AI filmmaking again.\n\nThis time, with Kling, we bring that breakthrough into real creative work.\nTapNow CreativeOS 2.0 also launches Animation Studio.\nStart from one sentence. The Agent plans the shot list and script. Kling performs the characters and scenes, until every frame gets closer to what you imagined.\n\nAnd this is only the starting point.\nWe believe every step forward in tech gives creators one more step in expression.\nTapNow brings an exclusive Kling 4.5 Preview launch price, from about $0.009 per second, so every idea has more room to explore.\n\nTapNow Animation Studio X Kling 4.5 Preview. Step into one-click 45-second animation with us.",
+      "original_en": "TapNow is the global first launch for Kling 4.5 Preview!\nKling 4.5 Preview X TapNow global co-launch is live 🚀\n\nUp to 45 seconds of storytelling in one take, top-tier camera understanding, finer performance, and control across more styles.\nKling 4.5 Preview raises the ceiling of AI filmmaking again.\n\nThis time, with Kling, we bring that breakthrough into real creative work.\nTapNow CreativeOS 2.0 also launches Animation Studio.\nStart from one sentence. The Agent plans the shot list and script. Kling performs the characters and scenes, until every frame gets closer to what you imagined.\n\nAnd this is only the starting point.\nWe believe every step forward in tech gives creators one more step in expression.\nTapNow brings an exclusive Kling 4.5 Preview launch price, from about $0.009 per second, so every idea has more room to explore.\n\nTapNow Animation Studio X Kling 4.5 Preview. Step into one-click 45-second animation with us.",
+      "lang": "en",
+      "hook": "Platform co-launch announcement for Kling 4.5 Preview (up to 45s one-take storytelling) - 221,128 views but 119 bookmarks: launch reach, little saving.",
+      "video_tip": "Skip the launch format; post a 45s single-take 40K scene and say 'one take, 45 seconds' in the caption.",
+      "media": "video 1:00",
+      "followers_count": 22062,
+      "likes": 1023,
+      "reposts": 65,
+      "bookmarks": 119,
+      "replies": 21,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 2,
+      "draft_en": "Kling 4.5 Preview just went live globally, with TapNow as a co-launch partner 🚀\n\nWhat's new: single takes of up to 45 seconds, sharper camera understanding, finer performances and more styles under control. The pitch is that it raises the ceiling for AI filmmaking.\n\nTapNow CreativeOS 2.0 also ships TapNow Animation Studio. You write one sentence, an Agent plans the script and shot list, and Kling plays out the characters and scenes.\n\nLaunch pricing starts around $0.009 per second.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI filmmaking",
+        "TapNow CreativeOS 2.0",
+        "TapNow Animation Studio",
+        "Agent"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.04,
+        "word_overlap": 0.667,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 87,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "animation",
+          "TapNow CreativeOS 2.0",
+          "TapNow Animation Studio",
+          "AI filmmaking",
+          "Agent"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132538020817711615",
+      "name": "Axultan",
+      "display_name": "Axultan",
+      "handle": "@axultan",
+      "views": 102057,
+      "views_label": "102,057",
+      "url": "https://x.com/axultan/status/2132538020817711615",
+      "created_at": "2026-12-14T18:07:39.000Z",
+      "posted_at": "2026-12-14T18:07:39.000Z",
+      "text": "GPT-6.3 Astra + Higgsfield Kling 4.5 is definitely my favorite workflow for anime production\n\none simple prompt:\n\n“Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling”\n\nthe cheapest place to run Kling 4.5? @higgsfield https://t.co/yl5o3Ai1ej https://t.co/MJwp3IRksp",
+      "original_en": "GPT-6.3 Astra + Higgsfield Kling 4.5 is definitely my favorite workflow for anime production\n\none simple prompt:\n\n“Use Higgsfield plugin to draw a manga fight between a water mage and a light mage, then animate it with Kling”\n\nthe cheapest place to run Kling 4.5? @higgsfield https://t.co/yl5o3Ai1ej https://t.co/MJwp3IRksp",
+      "lang": "en",
+      "hook": "Workflow-recipe hook 'GPT-6.3 Astra + Higgsfield Kling 4.5' with the one-line prompt quoted - 102,057 views, 2,105 likes, 1,181 bookmarks. Prompt shown = saves.",
+      "video_tip": "30s manga-to-animation: draw a 40K manga page of a duel, then animate it; put the exact one-line prompt in the caption.",
+      "media": "video 0:30",
+      "followers_count": 4750,
+      "likes": 2105,
+      "reposts": 341,
+      "bookmarks": 1181,
+      "replies": 58,
+      "quotes": 14,
+      "self_quote": false,
+      "board_rank": 3,
+      "draft_en": "One prompt, a whole anime fight.\n\nThe combo: GPT-6.3 Astra sketches the manga pages through the Higgsfield plugin, then Higgsfield Kling 4.5 turns them into animation. The example ask - a water mage battling a light mage, drawn first, animated after.\n\nCheapest spot to run Kling 4.5, per the creator: @higgsfield",
+      "draft_keywords": [
+        "anime",
+        "Higgsfield Kling 4.5",
+        "animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.021,
+        "word_overlap": 0.536,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132826919599247854",
+      "name": "Clinton Roach",
+      "display_name": "Clinton Roach",
+      "handle": "@Clinton22Roach",
+      "views": 83042,
+      "views_label": "83,042",
+      "url": "https://x.com/Clinton22Roach/status/2132826919599247854",
+      "created_at": "2026-12-15T13:15:38.000Z",
+      "posted_at": "2026-12-15T13:15:38.000Z",
+      "text": "LEO DAS is Back !!! 💥\n\nAi cinematic video Tomorrow 6PM !! https://t.co/j4Ji5n7j1t",
+      "original_en": "LEO DAS is Back !!! 💥\n\nAi cinematic video Tomorrow 6PM !! https://t.co/j4Ji5n7j1t",
+      "lang": "en",
+      "hook": "Teaser countdown 'LEO DAS is Back!!! Ai cinematic video Tomorrow 6PM' - 83,042 views, 2,930 likes. Fandom + release time builds anticipation.",
+      "video_tip": "Post a 20-30s teaser of your next 40K short with a fixed premiere time ('Tomorrow 6PM ET') and pin it.",
+      "media": "video 0:28",
+      "followers_count": 50102,
+      "likes": 2930,
+      "reposts": 488,
+      "bookmarks": 683,
+      "replies": 19,
+      "quotes": 4,
+      "self_quote": false,
+      "board_rank": 4,
+      "draft_en": "Tomorrow at 6PM: LEO DAS returns in a new cinematic AI video 💥",
+      "draft_keywords": [
+        "AI video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.857,
+        "max_copied_run": 2
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2132527047805386959",
+      "name": "PsyopAnime",
+      "display_name": "PsyopAnime",
+      "handle": "@PsyopAnime",
+      "views": 63581,
+      "views_label": "63,581",
+      "url": "https://x.com/PsyopAnime/status/2132527047805386959",
+      "created_at": "2026-12-14T17:24:03.000Z",
+      "posted_at": "2026-12-14T17:24:03.000Z",
+      "text": "AI anime is here https://t.co/OLxi1d2jap",
+      "original_en": "AI anime is here https://t.co/OLxi1d2jap",
+      "lang": "en",
+      "hook": "Three-word claim 'AI anime is here' from an anime studio account on a 42s clip - 63,581 views, 2,368 likes, 368 bookmarks.",
+      "video_tip": "42s anime-style 40K sequence with a bold one-line caption; anime look is the strongest style this week.",
+      "media": "video 0:42",
+      "followers_count": 228661,
+      "likes": 2368,
+      "reposts": 214,
+      "bookmarks": 368,
+      "replies": 116,
+      "quotes": 26,
+      "self_quote": false,
+      "board_rank": 5,
+      "draft_en": "Anime made with AI isn't coming. It's already here.",
+      "draft_keywords": [
+        "anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.333,
+        "max_copied_run": 1
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Character consistency showcases"
+      }
+    },
+    {
+      "id": "2132555695954301335",
+      "name": "Wivy",
+      "display_name": "Wivy",
+      "handle": "@Wivyai",
+      "views": 55750,
+      "views_label": "55,750",
+      "url": "https://x.com/Wivyai/status/2132555695954301335",
+      "created_at": "2026-12-14T19:17:53.000Z",
+      "posted_at": "2026-12-14T19:17:53.000Z",
+      "text": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "original_en": "Seedance 2.5 vs HappyWan | Side by side\n\nBoth top-tier models are cheaper and faster on Wivy\n\nSeedance 2.5 → $0.04/s → $0.60 for 15s\nHappyWan → $0.03/s → $0.45 for 15s\n\nBut the price gap is smaller...\n\nBecause on Wivy, Seedance is affordable too\n\nTake your pick. Link in bio https://t.co/fkqogY47xv https://t.co/PgrLssBC3e",
+      "lang": "en",
+      "hook": "Price-per-second side-by-side Seedance 2.5 vs HappyWan - 55,750 views, 96 likes, 67 bookmarks. Still circulating from 14.12; reach without love.",
+      "video_tip": "If you compare models, compare quality on your own 40K shot, not prices.",
+      "media": "video 0:15",
+      "followers_count": 1341,
+      "likes": 96,
+      "reposts": 12,
+      "bookmarks": 67,
+      "replies": 30,
+      "quotes": 6,
+      "self_quote": false,
+      "board_rank": 6,
+      "draft_en": "Side by side: Seedance 2.5 and HappyWan.\n\nOn Wivy a 15s HappyWan clip costs $0.45 ($0.03/s), while Seedance 2.5 comes to $0.60 for the same 15s ($0.04/s).\n\nThe gap is smaller than you'd think, since both run cheaper and faster there. Pick yours - link in bio.",
+      "draft_keywords": [
+        "Seedance 2.5",
+        "HappyWan"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.708,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132931287325307344",
+      "name": "Farlane",
+      "display_name": "Farlane",
+      "handle": "@base10_",
+      "views": 33242,
+      "views_label": "33,242",
+      "url": "https://x.com/base10_/status/2132931287325307344",
+      "created_at": "2026-12-15T20:10:21.000Z",
+      "posted_at": "2026-12-15T20:10:21.000Z",
+      "text": "The next frontier of AI filmmaking might be what we hear, not what we see. https://t.co/WPrwf5PD0P https://t.co/MMxZk4SkSw",
+      "original_en": "The next frontier of AI filmmaking might be what we hear, not what we see. https://t.co/WPrwf5PD0P https://t.co/MMxZk4SkSw",
+      "lang": "en",
+      "hook": "Thesis line 'The next frontier of AI filmmaking might be what we hear, not what we see' on a 12s clip - 33,242 views, 1 bookmark.",
+      "video_tip": "Make a sound-first 15s piece: black screen into a bolter round, a servo-skull hum, a Vox announcement - visuals last. Caption 'sound on'.",
+      "media": "video 0:12",
+      "followers_count": 160129,
+      "likes": 68,
+      "reposts": 48,
+      "bookmarks": 1,
+      "replies": 11,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 10,
+      "draft_en": "Maybe the next big leap in AI filmmaking won't be something you see. It'll be something you hear.",
+      "draft_keywords": [
+        "AI filmmaking"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 2
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI filmmaking"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Dialogue and sound scenes"
+      }
+    },
+    {
+      "id": "2132503294312419709",
+      "name": "TapNow 日本公式（タップナウ）",
+      "display_name": "TapNow 日本公式（タップナウ）",
+      "handle": "@TapNow_JP",
+      "views": 31409,
+      "views_label": "31,409",
+      "url": "https://x.com/TapNow_JP/status/2132503294312419709",
+      "created_at": "2026-12-14T15:49:40.000Z",
+      "posted_at": "2026-12-14T15:49:40.000Z",
+      "text": "TapNowが Kling 4.5 Preview をグローバル初上陸で公開！\nKling 4.5 Preview X TapNow グローバル共同初公開、いま配信中🚀\n\n1回あたり最長45秒の物語。トップクラスのカメラワーク理解、より繊細な演技、多様なスタイルへの対応。\nKling 4.5 Preview が、AI映像制作の上限をまた書き換える。\n\n今回、Klingとともに、映像技術の突破をリアルな制作現場へ。\nTapNow CreativeOS 2.0 では「Animation Studio アニメーションスタジオ」も同時登場。\n一言から始まり、Agentが分鏡と脚本を組み、Klingがキャラとシーンを演じ、1フレームずつあなたの想像へ近づける。\n\nそして、これは創作のスタートにすぎない。\n技術が1歩進めば、創作者の表現もまた1歩進めると、私たちは信じている。\nTapNowは Kling 4.5 Preview 独占初公開のサプライズ価格、約1.45円/秒から。どのひらめきにも、もっと試せる余白を。\n\nTapNow Animation Studio X Kling 4.5 Preview。一緒に「ワンクリックで45秒アニメ直出し」の新時代へ。",
+      "original_en": "TapNow is publishing Kling 4.5 Preview with a global first launch!\nKling 4.5 Preview x TapNow global co-premiere, streaming now 🚀\n\nUp to 45 seconds of story per generation. Top-class understanding of camera work, more nuanced acting, support for a wide range of styles.\nKling 4.5 Preview rewrites the ceiling of AI video production again.\n\nThis time, together with Kling, we bring breakthroughs in video technology to real production sites.\nTapNow CreativeOS 2.0 also launches 'Animation Studio' at the same time.\nIt starts from a single line: an Agent builds the storyboard and script, Kling performs the characters and scenes, bringing each frame closer to your imagination.\n\nAnd this is only the start of creation.\nWe believe that when technology takes one step forward, creators' expression takes one step forward too.\nTapNow offers a surprise price for the exclusive first release of Kling 4.5 Preview, from about 1.45 yen per second. More room to try every spark of inspiration.\n\nTapNow Animation Studio x Kling 4.5 Preview. Together into a new era of 'one click, 45 seconds of anime straight out'.",
+      "lang": "ja",
+      "original_lang": "ja",
+      "translated": true,
+      "hook": "Japanese co-launch post for Kling 4.5 Preview and TapNow Animation Studio - 31,409 views, 1,144 likes. Same campaign as TapNow_AI, localized.",
+      "video_tip": "Localize: add a short Japanese or French subtitle version of a 40K clip to reach anime audiences.",
+      "media": "video 1:00",
+      "followers_count": 7667,
+      "likes": 1144,
+      "reposts": 35,
+      "bookmarks": 31,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Kling 4.5 Preview",
+          "animation",
+          "AI video",
+          "TapNow CreativeOS 2.0",
+          "TapNow Animation Studio",
+          "Agent"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132513779174781115",
+      "name": "boz",
+      "display_name": "boz",
+      "handle": "@bozurik",
+      "views": 27642,
+      "views_label": "27,642",
+      "url": "https://x.com/bozurik/status/2132513779174781115",
+      "created_at": "2026-12-14T16:31:19.000Z",
+      "posted_at": "2026-12-14T16:31:19.000Z",
+      "text": "GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio \n\nAstra draws the manga pages, Kling 4.5 animates them. $0.197/sec at 1080p, the lowest price on Kling 4.5  \n\nNow live on @higgsfield https://t.co/I9OdF7NwuQ https://t.co/99M7qm7GGF",
+      "original_en": "GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio \n\nAstra draws the manga pages, Kling 4.5 animates them. $0.197/sec at 1080p, the lowest price on Kling 4.5  \n\nNow live on @higgsfield https://t.co/I9OdF7NwuQ https://t.co/99M7qm7GGF",
+      "lang": "en",
+      "hook": "Equation hook 'GPT-6.3 Astra + Higgsfield Kling 4.5 = an A-tier anime studio' with a price per second - 27,642 views from a 40-follower account: part of a promo wave.",
+      "video_tip": "Show a manga page turning into motion as a 30s before/after; avoid price claims.",
+      "media": "video 0:30",
+      "followers_count": 40,
+      "likes": 403,
+      "reposts": 240,
+      "bookmarks": 146,
+      "replies": 22,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "1080p"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132788269293125963",
+      "name": "Mira Nexus ⚡",
+      "display_name": "Mira Nexus ⚡",
+      "handle": "@Mirhaws",
+      "views": 19054,
+      "views_label": "19,054",
+      "url": "https://x.com/Mirhaws/status/2132788269293125963",
+      "created_at": "2026-12-15T10:42:03.000Z",
+      "posted_at": "2026-12-15T10:42:03.000Z",
+      "text": "Seedance 2.5 versus PixVerse V7, same four panel input. #PixVerseV7 #PixVerse @PixVerse\nSeedance drifted on the fan ribs by the third beat. PixVerse V7 kept the rib count, the brass pin and the radial fold through every open and close.\nThat is the difference between a gesture and https://t.co/HDNnJtXUxb",
+      "original_en": "Seedance 2.5 versus PixVerse V7, same four panel input. #PixVerseV7 #PixVerse @PixVerse\nSeedance drifted on the fan ribs by the third beat. PixVerse V7 kept the rib count, the brass pin and the radial fold through every open and close.\nThat is the difference between a gesture and https://t.co/HDNnJtXUxb",
+      "lang": "en",
+      "hook": "Detail-level model comparison (Seedance 2.5 vs PixVerse V7, same four-panel input, fan-rib count) - 19,054 views.",
+      "video_tip": "Compare two models on one tricky 40K detail (a chainsword's teeth, a purity seal) and name the exact detail in the caption.",
+      "media": "video 0:15",
+      "followers_count": 32578,
+      "likes": 179,
+      "reposts": 51,
+      "bookmarks": 10,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132579642854805698",
+      "name": "jambenok",
+      "display_name": "jambenok",
+      "handle": "@jambenok",
+      "views": 18039,
+      "views_label": "18,039",
+      "url": "https://x.com/jambenok/status/2132579642854805698",
+      "created_at": "2026-12-14T20:53:02.000Z",
+      "posted_at": "2026-12-14T20:53:02.000Z",
+      "text": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "original_en": "HAPPYWAN VS SEEDANCE 2.5\n\nSame scene. Two AI video models. A huge difference in cost.\n\n💰 HappyWan: $12.17 | ~25 min\n💰 Seedance 2.5: $30.65 | ~1h 20 min\n\nSeedance delivers impressive cinematic visuals, but HappyWan achieves a strong result at less than half the price.\n\nWhy pay https://t.co/dT6Hl8rYCO",
+      "lang": "en",
+      "hook": "Cost-and-time comparison HappyWan vs Seedance 2.5 ($12.17 vs $30.65) - 18,039 views, 55 bookmarks.",
+      "video_tip": "Show your real production cost/time for a finished 40K short - creators save practical numbers.",
+      "media": "video 0:22",
+      "followers_count": 33,
+      "likes": 55,
+      "reposts": 7,
+      "bookmarks": 55,
+      "replies": 3,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132621916863439065",
+      "name": "gus",
+      "display_name": "gus",
+      "handle": "@gusmoliner",
+      "views": 14819,
+      "views_label": "14,819",
+      "url": "https://x.com/gusmoliner/status/2132621916863439065",
+      "created_at": "2026-12-14T23:41:01.000Z",
+      "posted_at": "2026-12-14T23:41:01.000Z",
+      "text": "Grabé un anuncio tipo telenovela de 25 segundos con una sola foto de cámara en ~5 minutos y por unos $3 — sin plató, sin actores y sin rodaje.\n\nLo hice en Dreamina Marketing Studio, la herramienta oficial de Seedance\n\nSu modelo de marketing está entrenado con datos reales de https://t.co/weEjQKCYcy",
+      "original_en": "I shot a 25-second telenovela-style ad from a single camera photo in ~5 minutes and for about $3 - no set, no actors and no shoot.\n\nI made it in Dreamina Marketing Studio, Seedance's official tool.\n\nIts marketing model is trained on real data from https://t.co/weEjQKCYcy",
+      "lang": "en",
+      "original_lang": "es",
+      "translated": true,
+      "hook": "Speed-and-cost claim (Spanish): 25s telenovela-style ad from one photo in ~5 minutes for ~$3 - 14,819 views.",
+      "video_tip": "Turn one still into a 25s parody commercial ('Imperial Guard recruitment telenovela') and state the time it took.",
+      "media": "video 0:44",
+      "followers_count": 163202,
+      "likes": 115,
+      "reposts": 4,
+      "bookmarks": 11,
+      "replies": 1,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2133139312971571607",
+      "name": "Locked_Venzo",
+      "display_name": "Locked_Venzo",
+      "handle": "@Locked_Venzo",
+      "views": 14116,
+      "views_label": "14,116",
+      "url": "https://x.com/Locked_Venzo/status/2133139312971571607",
+      "created_at": "2026-12-16T09:56:58.000Z",
+      "posted_at": "2026-12-16T09:56:58.000Z",
+      "text": "POV: phone slips from the top floor and films its own fall.\n\nThis is an AI short film. Made in ReelFlow https://t.co/WxWfBt6oWn\n@Reelflow_AI https://t.co/5pPFJ6Qtw4",
+      "original_en": "POV: phone slips from the top floor and films its own fall.\n\nThis is an AI short film. Made in ReelFlow https://t.co/WxWfBt6oWn\n@Reelflow_AI https://t.co/5pPFJ6Qtw4",
+      "lang": "en",
+      "hook": "POV premise 'phone slips from the top floor and films its own fall' as an AI short film - 14,116 views in under 6 hours.",
+      "video_tip": "POV gimmick in 40K: a servo-skull's camera view as it gets shot down and tumbles into the hive - 27s, caption starts with 'POV:'.",
+      "media": "video 0:27",
+      "followers_count": 1538,
+      "likes": 106,
+      "reposts": 4,
+      "bookmarks": 0,
+      "replies": 1,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Art-film AI shorts"
+      }
+    },
+    {
+      "id": "2132543836908130619",
+      "name": "Étienne",
+      "display_name": "Étienne",
+      "handle": "@aytyen",
+      "views": 12001,
+      "views_label": "12,001",
+      "url": "https://x.com/aytyen/status/2132543836908130619",
+      "created_at": "2026-12-14T18:30:46.000Z",
+      "posted_at": "2026-12-14T18:30:46.000Z",
+      "text": "wait when did kling get this good at animation? 🫢\n\nsame prompt as happywan. happywan is okay, but on kling nobody morphs for the entire clip. not even once\n\nKling 4.5 is already live on @higgsfield btw, at the lowest price you'll find https://t.co/a405BrXCtq https://t.co/dAbFNRxG1b",
+      "original_en": "wait when did kling get this good at animation? 🫢\n\nsame prompt as happywan. happywan is okay, but on kling nobody morphs for the entire clip. not even once\n\nKling 4.5 is already live on @higgsfield btw, at the lowest price you'll find https://t.co/a405BrXCtq https://t.co/dAbFNRxG1b",
+      "lang": "en",
+      "hook": "Surprise reaction 'wait when did kling get this good at animation?' with 'nobody morphs' - 12,001 views from an 87-follower account (promo wave).",
+      "video_tip": "Lead with the problem solved: 'nobody morphs, not once' over a fast fight clip.",
+      "media": "video 0:15",
+      "followers_count": 87,
+      "likes": 223,
+      "reposts": 169,
+      "bookmarks": 24,
+      "replies": 7,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "animation",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132642204007186767",
+      "name": "ComfyUI",
+      "display_name": "ComfyUI",
+      "handle": "@ComfyUI",
+      "views": 11563,
+      "views_label": "11,563",
+      "url": "https://x.com/ComfyUI/status/2132642204007186767",
+      "created_at": "2026-12-15T01:01:38.000Z",
+      "posted_at": "2026-12-15T01:01:38.000Z",
+      "text": "Kling 4.5 Preview by @Kling_ai is now in ComfyUI\n\nModel highlights:\n\n→ Up to 45 seconds in one generation, with audio\n→ Text to video, or image to video from a first and/or last frame\n→ Draft at 480p, then upgrade to a 1080p final with the same shots and motion\n→ Lock where a https://t.co/6rIOnIId8p",
+      "original_en": "Kling 4.5 Preview by @Kling_ai is now in ComfyUI\n\nModel highlights:\n\n→ Up to 45 seconds in one generation, with audio\n→ Text to video, or image to video from a first and/or last frame\n→ Draft at 480p, then upgrade to a 1080p final with the same shots and motion\n→ Lock where a https://t.co/6rIOnIId8p",
+      "lang": "en",
+      "hook": "Official integration post: Kling 4.5 Preview in ComfyUI with feature bullets (45s, audio, 480p draft to 1080p) - 11,563 views.",
+      "video_tip": "Screencast your draft-to-final workflow for one 40K shot; workflow posts get saved.",
+      "media": "video 0:41",
+      "followers_count": 71114,
+      "likes": 112,
+      "reposts": 11,
+      "bookmarks": 24,
+      "replies": 18,
+      "quotes": 7,
+      "self_quote": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "1080p"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132546549733306523",
+      "name": "ΛRMIN",
+      "display_name": "ΛRMIN",
+      "handle": "@Arminn_Ai",
+      "views": 10668,
+      "views_label": "10,668",
+      "url": "https://x.com/Arminn_Ai/status/2132546549733306523",
+      "created_at": "2026-12-14T18:41:32.000Z",
+      "posted_at": "2026-12-14T18:41:32.000Z",
+      "text": "Higgsfield Kling 4.5 vs. HappyWan\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsfield than anywhere else. https://t.co/VdkvFKUbFz",
+      "original_en": "Higgsfield Kling 4.5 vs. HappyWan\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsfield than anywhere else. https://t.co/VdkvFKUbFz",
+      "lang": "en",
+      "hook": "Model A/B 'Higgsfield Kling 4.5 vs HappyWan' - 10,668 views, 48 bookmarks.",
+      "video_tip": "Side-by-side of the same shot in two models, but with your own character.",
+      "media": "video 0:30",
+      "followers_count": 17308,
+      "likes": 102,
+      "reposts": 8,
+      "bookmarks": 48,
+      "replies": 8,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 24,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132590017495323097",
+      "name": "dwlsdigital | AI Filmmaker",
+      "display_name": "dwlsdigital | AI Filmmaker",
+      "handle": "@dwlsdigital",
+      "views": 9012,
+      "views_label": "9,012",
+      "url": "https://x.com/dwlsdigital/status/2132590017495323097",
+      "created_at": "2026-12-14T21:34:16.000Z",
+      "posted_at": "2026-12-14T21:34:16.000Z",
+      "text": "Made this anime race with Higgsfield Kling 4.5\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 handle animation so well, and nowhere sells Higgsfield Kling 4.5 cheaper than Higgsfield. https://t.co/xh7HccCMHy https://t.co/mtC4jsA1pP",
+      "original_en": "Made this anime race with Higgsfield Kling 4.5\n\nGPT-6.3 Astra + Higgsfield Kling 4.5 handle animation so well, and nowhere sells Higgsfield Kling 4.5 cheaper than Higgsfield. https://t.co/xh7HccCMHy https://t.co/mtC4jsA1pP",
+      "lang": "en",
+      "hook": "Anime race made with the GPT-6.3 Astra + Higgsfield Kling 4.5 combo - 9,012 views, 216 likes, 88 bookmarks.",
+      "video_tip": "45s anime-style race: Eldar jetbikes through a craftworld canyon.",
+      "media": "video 0:45",
+      "followers_count": 723,
+      "likes": 216,
+      "reposts": 19,
+      "bookmarks": 88,
+      "replies": 12,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 25,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132605699767320751",
+      "name": "Fenix",
+      "display_name": "Fenix",
+      "handle": "@FenixTechX",
+      "views": 8332,
+      "views_label": "8,332",
+      "url": "https://x.com/FenixTechX/status/2132605699767320751",
+      "created_at": "2026-12-14T22:36:35.000Z",
+      "posted_at": "2026-12-14T22:36:35.000Z",
+      "text": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "original_en": "AI video platforms are NOT going to like this\n\nSunra just dropped API prices below what some of these models own providers charge.\n\nLook at Seedance 2.5:\n\n→ fal: $0.473/s\n→ Runway: $0.300/s\n→ Higgsfield: $0.264/s\n→ Sunra: $0.186/s\n\nSame model. Same settings.\n\nAnd that's just https://t.co/YSfLnTgXv0 https://t.co/XDpkxE5sbC",
+      "lang": "en",
+      "hook": "Price-list post 'AI video platforms are NOT going to like this' (Seedance 2.5 per-second prices) - 8,332 views, 1 bookmark.",
+      "video_tip": "Skip price lists - low saves.",
+      "media": "video 0:11",
+      "followers_count": 125087,
+      "likes": 50,
+      "reposts": 7,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "self_quote": false,
+      "board_rank": 26,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132512155547361711",
+      "name": "澜森",
+      "display_name": "澜森",
+      "handle": "@lansenai",
+      "views": 7805,
+      "views_label": "7,805",
+      "url": "https://x.com/lansenai/status/2132512155547361711",
+      "created_at": "2026-12-14T16:24:52.000Z",
+      "posted_at": "2026-12-14T16:24:52.000Z",
+      "text": "Kling 4.5 seriously surprised me.\n\nMy first test feels like a combination of Seedance 2.0's raw, explosive combat intensity and Seedance 2.5's visual consistency.\n\nOne swordsman.\nOne abyssal sword demon.\nAn entire ocean split in two.\n30 seconds of pure anime madness. https://t.co/p0fz3bqZpu",
+      "original_en": "Kling 4.5 seriously surprised me.\n\nMy first test feels like a combination of Seedance 2.0's raw, explosive combat intensity and Seedance 2.5's visual consistency.\n\nOne swordsman.\nOne abyssal sword demon.\nAn entire ocean split in two.\n30 seconds of pure anime madness. https://t.co/p0fz3bqZpu",
+      "lang": "en",
+      "hook": "Comparison-by-feel hook: Kling 4.5 combines 'raw, explosive combat' and 'visual consistency' - swordsman vs abyssal sword demon, 30s anime - 7,805 views, 73 bookmarks.",
+      "video_tip": "30s one-vs-monster anime duel: a Black Templar against a daemon, one environment-splitting strike.",
+      "media": "video 0:30",
+      "followers_count": 15313,
+      "likes": 156,
+      "reposts": 21,
+      "bookmarks": 73,
+      "replies": 13,
+      "quotes": 1,
+      "self_quote": false,
+      "board_rank": 27,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Detail-level model comparisons"
+      }
+    },
+    {
+      "id": "2132528148826747174",
+      "name": "Calc",
+      "display_name": "Calc",
+      "handle": "@calc_guy",
+      "views": 7345,
+      "views_label": "7,345",
+      "url": "https://x.com/calc_guy/status/2132528148826747174",
+      "created_at": "2026-12-14T17:28:25.000Z",
+      "posted_at": "2026-12-14T17:28:25.000Z",
+      "text": "this is crazy 🤯 \n\ncan’t believe this animation was made with AI.. what are these guys prompting? https://t.co/gW5GxgvAfx",
+      "original_en": "this is crazy 🤯 \n\ncan’t believe this animation was made with AI.. what are these guys prompting? https://t.co/gW5GxgvAfx",
+      "lang": "en",
+      "hook": "Disbelief hook 'can't believe this animation was made with AI.. what are these guys prompting?' - 7,345 views, 217 likes.",
+      "video_tip": "Post your best animation shot with a question caption that invites prompt guesses in replies.",
+      "media": "video 0:45",
+      "followers_count": 13046,
+      "likes": 217,
+      "reposts": 13,
+      "bookmarks": 28,
+      "replies": 97,
+      "quotes": 2,
+      "self_quote": false,
+      "board_rank": 28,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Outsider lane (14.12-16.12): Kling 4.5 launch posts and a Higgsfield promo wave fill the feed, but an art-film AI short leads on reach and saves. Led by @VraserX 517,449, @TapNow_AI 221,128, @axultan 102,057, @Clinton22Roach 83,042, @PsyopAnime 63,581",
+  "patterns": [
+    "Watchlist on 15.12 (Tuesday): 9 hits, 8 stars - andresvandal swept with 7 Higgsfield Kling 4.5 45s clips (43,943 Spanish fantasy test; 40,080 'same face in every shot' mecha-anime with 382 bookmarks; 36,258 90s sentai nostalgia), ojiji2025 'The Osaka alien invasion' Kling 4.5 Preview Osaka-dialect clip 11,417 ★, LudovicCreator 4-person diner dialogue scene in one generation 5,499",
+    "No hits: Julianc_AI best 3,305 ('Get it done' photo set), ChrisGwinnLA 2,084 (6-min Kling 4.5 Preview wuxia test), billywoodward 1,366, pixelbouncer 396; Gossip_Goblin and MarkLalonde68 posted no originals on 15.12",
+    "Bogdan: 14 originals, best 1,518 ('Blood Angel... that's the post!' 5-photo set, 156 likes), 4,538 total - photo sets and text only, no video",
+    "Kling 4.5 launch week owns the feed: nearly every hit and most outsiders tag Kling 4.5 / Kling 4.5 Preview in the caption",
+    "Consistency as the hook: 'Same face from the first scream to the last frame' had the day's most bookmarks among hits (382)",
+    "Sound and dialogue are the new angle: Ludovic's 4-person dialogue scene, ojiji's Osaka dialect, base10_ 'what we hear, not what we see'",
+    "Every andresvandal post repeats 'Higgsfield has the lowest prices on the market' - and a wave of small accounts post the same Astra + Higgsfield Kling 4.5 line: likely a paid campaign; reach is high but bookmarks are thin on the price posts",
+    "Taste beats tool: the top outsider (VraserX, 517,449 / 2,050 bookmarks) sells an AI short film as 'weird, disturbing and oddly beautiful' with no model name"
+  ],
+  "no_hits": [
+    {
+      "handle": "@Gossip_Goblin",
+      "reason": "No posts at all on 2026-12-15.",
+      "max_views": 0
+    },
+    {
+      "handle": "@pixelbouncer",
+      "reason": "4 original posts on 2026-12-15; none reached 5,000 views (best 396).",
+      "max_views": 396
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "reason": "1 original posts on 2026-12-15; none reached 5,000 views (best 2,084).",
+      "max_views": 2084
+    },
+    {
+      "handle": "@billywoodward",
+      "reason": "3 original posts on 2026-12-15; none reached 5,000 views (best 1,366).",
+      "max_views": 1366
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "reason": "No posts at all on 2026-12-15.",
+      "max_views": 0
+    },
+    {
+      "handle": "@Julianc_AI",
+      "reason": "7 original posts on 2026-12-15; none reached 5,000 views (best 3,305).",
+      "max_views": 3305
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "views": 43943,
+      "total_views": 217958,
+      "hit": true,
+      "posts": 7,
+      "best_url": "https://x.com/andresvandal/status/2132978876263362669"
+    },
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "views": 11417,
+      "total_views": 17026,
+      "hit": true,
+      "posts": 4,
+      "best_url": "https://x.com/ojiji2025/status/2132810449527722127"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "views": 5499,
+      "total_views": 10178,
+      "hit": true,
+      "posts": 4,
+      "best_url": "https://x.com/LudovicCreator/status/2132770194602778730"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "views": 3305,
+      "total_views": 13158,
+      "hit": false,
+      "posts": 7,
+      "best_url": "https://x.com/Julianc_AI/status/2132898378384060793"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "views": 2084,
+      "total_views": 2084,
+      "hit": false,
+      "posts": 1,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2132902772236599664"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "views": 1366,
+      "total_views": 2055,
+      "hit": false,
+      "posts": 3,
+      "best_url": "https://x.com/billywoodward/status/2132842329589297224"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "views": 396,
+      "total_views": 1037,
+      "hit": false,
+      "posts": 4,
+      "best_url": "https://x.com/pixelbouncer/status/2132940913882145070"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "views": 0,
+      "total_views": 0,
+      "hit": false,
+      "posts": 0,
+      "best_url": null
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "views": 0,
+      "total_views": 0,
+      "hit": false,
+      "posts": 0,
+      "best_url": null
+    }
+  ],
+  "you_rank": {
+    "best_views": 1518,
+    "total_views": 4538,
+    "best_url": "https://x.com/SMKP_Films/status/2132872239741628808",
+    "posts": 14,
+    "vs_5k": "pending",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 6,
+    "total_accounts": 10
+  },
+  "narrative_synthesis": "Outsider meta, last ~48h: Kling 4.5 / Kling 4.5 Preview launch week dominates - platform co-launches (TapNow 221,128; TapNow_JP 31,409; ComfyUI 11,563) and a wave of near-identical 'GPT-6.3 Astra + Higgsfield Kling 4.5, lowest price' anime posts (axultan 102,057 with 1,181 bookmarks, bozurik, aytyen, Arminn_Ai, dwlsdigital) that read like a coordinated promo. The single biggest post has no model tag at all: VraserX sells an AI short film as 'weird, disturbing and oddly beautiful' (517,449 views, 2,050 bookmarks). Second theme: a Seedance 2.5 price war (Wivy, jambenok, FenixTechX) - views, few saves. Third: sound and dialogue as the next frontier (base10_) and detail-level model comparisons (Mirhaws). Anime is still the strongest look (PsyopAnime 'AI anime is here' 63,581). Takeaway for Bogdan: a strange, art-film-framed 40K short or a consistency/dialogue showcase will stand out more than another launch test.",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-15",
+    "tracking_start": "2026-11-04",
+    "days_included": [
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 9–Dec 15",
+      "range": [
+        "2026-12-09",
+        "2026-12-15"
+      ],
+      "entries": [
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 12,
+          "days": 5,
+          "views": 1025145,
+          "best": 637334,
+          "best_url": "https://x.com/andresvandal/status/2130907593342116027"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 11,
+          "days": 6,
+          "views": 364893,
+          "best": 85810,
+          "best_url": "https://x.com/Gossip_Goblin/status/2131071330049216674"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 5,
+          "days": 5,
+          "views": 70952,
+          "best": 23500,
+          "best_url": "https://x.com/ojiji2025/status/2132458613843345474"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 4,
+          "days": 3,
+          "views": 48901,
+          "best": 17642,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2131443253388185873"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 5504,
+          "best": 5504,
+          "best_url": "https://x.com/Julianc_AI/status/2132276707226788003"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 1,
+          "days": 1,
+          "views": 5499,
+          "best": 5499,
+          "best_url": "https://x.com/LudovicCreator/status/2132770194602778730"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-15"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 33,
+          "days": 14,
+          "views": 1352584,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 12,
+          "days": 5,
+          "views": 1025145,
+          "best": 637334,
+          "best_url": "https://x.com/andresvandal/status/2130907593342116027"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 4,
+          "days": 4,
+          "views": 129931,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 7,
+          "days": 7,
+          "views": 91444,
+          "best": 23500,
+          "best_url": "https://x.com/ojiji2025/status/2132458613843345474"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 5,
+          "days": 4,
+          "views": 62880,
+          "best": 17642,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2131443253388185873"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 5504,
+          "best": 5504,
+          "best_url": "https://x.com/Julianc_AI/status/2132276707226788003"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2132771825956569435",
+      "handle": "@VraserX",
+      "views": 517449,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2132502138848780772",
+      "handle": "@TapNow_AI",
+      "views": 221128,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2132538020817711615",
+      "handle": "@axultan",
+      "views": 102057,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2132826919599247854",
+      "handle": "@Clinton22Roach",
+      "views": 83042,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2132527047805386959",
+      "handle": "@PsyopAnime",
+      "views": 63581,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2132555695954301335",
+      "handle": "@Wivyai",
+      "views": 55750,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2132978876263362669",
+      "handle": "@andresvandal",
+      "views": 43943,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 8,
+      "id": "2132882889998283009",
+      "handle": "@andresvandal",
+      "views": 40080,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 9,
+      "id": "2132971100179247181",
+      "handle": "@andresvandal",
+      "views": 36258,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 10,
+      "id": "2132931287325307344",
+      "handle": "@base10_",
+      "views": 33242,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-15",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "Higgsfield Kling 4.5",
+        "rank": 1,
+        "score": 304.4,
+        "posts": 11,
+        "authors": 5
+      },
+      {
+        "keyword": "anime",
+        "rank": 2,
+        "score": 161.5,
+        "posts": 9,
+        "authors": 7
+      },
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 3,
+        "score": 117.4,
+        "posts": 5,
+        "authors": 4
+      },
+      {
+        "keyword": "animation",
+        "rank": 4,
+        "score": 72.4,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "GPT-6.3 Astra Higgsfield",
+        "rank": 5,
+        "score": 71.5,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 6,
+        "score": 57.3,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "AI video",
+        "rank": 7,
+        "score": 35.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "AI short film",
+        "rank": 8,
+        "score": 34.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "HappyWan",
+        "rank": 9,
+        "score": 27.7,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "TapNow CreativeOS 2.0",
+        "rank": 10,
+        "score": 26.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "TapNow Animation Studio",
+        "rank": 11,
+        "score": 26.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI filmmaking",
+        "rank": 12,
+        "score": 21.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling ai",
+        "rank": 13,
+        "score": 17.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Agent",
+        "rank": 14,
+        "score": 16.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "90s",
+        "rank": 15,
+        "score": 14.6,
+        "posts": 2,
+        "authors": 1
+      },
+      {
+        "keyword": "1080p",
+        "rank": 16,
+        "score": 14.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Osaka alien invasion",
+        "rank": 17,
+        "score": 10.5,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "4-person dialogue scene",
+        "rank": 18,
+        "score": 9.7,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Osaka dialect",
+        "rank": 19,
+        "score": 8.6,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-15",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-16T10:39:05-05:00",
+      "label24": "15.12 10:39 - 16.12 10:39 UTC",
+      "label48": "14.12 10:39 - 16.12 10:39 UTC"
+    },
+    "corpus": {
+      "posts": 30,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 9,
+        "outsider": 20,
+        "24h": 1,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 5/10 (50%) matched trends · trend 5, visual 5",
+      "headline": "14 of 29 board hits (48%) matched 24-48 h trends. Median views: trend 24.4K vs non-trend 25.3K (mean 43.0K vs 60.1K). Watchlist: 3/9 on trend. 29 hits with video, median 25.3K vs - without.",
+      "takeaway": "Trend posts won on the watchlist (36.3K vs 25.4K median): put the keywords of the top radar topic in the first line (Detail-level model comparisons).",
+      "stats": {
+        "all": {
+          "n": 29,
+          "trend_n": 14,
+          "trend_pct": 48,
+          "avg_trend": 42953,
+          "avg_other": 60106,
+          "median_trend": 24403,
+          "median_other": 25306,
+          "verdicts": {
+            "trend": 14,
+            "visual": 15,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "watchlist": {
+          "n": 9,
+          "trend_n": 3,
+          "trend_pct": 33,
+          "avg_trend": 32501,
+          "avg_other": 22895,
+          "median_trend": 36258,
+          "median_other": 25418,
+          "verdicts": {
+            "trend": 3,
+            "visual": 6,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 11,
+          "trend_pct": 55,
+          "avg_trend": 45804,
+          "avg_other": 84912,
+          "median_trend": 18039,
+          "median_other": 19054,
+          "verdicts": {
+            "trend": 11,
+            "visual": 9,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 5,
+          "trend_pct": 50,
+          "avg_trend": 91055,
+          "avg_other": 148251,
+          "median_trend": 55750,
+          "median_other": 63581,
+          "verdicts": {
+            "trend": 5,
+            "visual": 5,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 29,
+          "median_video": 25306,
+          "other_n": 0,
+          "median_other": null
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Detail-level model comparisons",
+        "keywords": [
+          "Kling",
+          "Seedance"
+        ],
+        "posts_24h": 8,
+        "posts_48h": 23,
+        "views_24h": 229507,
+        "views_prev24h": 560696,
+        "views_48h": 790203,
+        "momentum": "cooling x0.55",
+        "heat_raw": 67.78,
+        "evidence": [
+          {
+            "handle": "@TapNow_AI",
+            "views": 221128,
+            "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+            "hook": "Platform co-launch announcement for Kling 4.5 Preview (up to 45s one-take storytelling) - 221,128 views but 119 bookmarks: launch reach, little saving.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@axultan",
+            "views": 102057,
+            "url": "https://x.com/axultan/status/2132538020817711615",
+            "hook": "Workflow-recipe hook 'GPT-6.3 Astra + Higgsfield Kling 4.5' with the one-line prompt quoted - 102,057 views, 2,105 likes, 1,181 bookmarks. Prompt shown = saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Wivyai",
+            "views": 55750,
+            "url": "https://x.com/Wivyai/status/2132555695954301335",
+            "hook": "Price-per-second side-by-side Seedance 2.5 vs HappyWan - 55,750 views, 96 likes, 67 bookmarks. Still circulating from 14.12; reach without love.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Character consistency showcases",
+        "keywords": [
+          "Kling",
+          "anime"
+        ],
+        "posts_24h": 8,
+        "posts_48h": 19,
+        "views_24h": 229507,
+        "views_prev24h": 508283,
+        "views_48h": 737790,
+        "momentum": "steady x0.74",
+        "heat_raw": 59.5,
+        "evidence": [
+          {
+            "handle": "@TapNow_AI",
+            "views": 221128,
+            "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+            "hook": "Platform co-launch announcement for Kling 4.5 Preview (up to 45s one-take storytelling) - 221,128 views but 119 bookmarks: launch reach, little saving.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@axultan",
+            "views": 102057,
+            "url": "https://x.com/axultan/status/2132538020817711615",
+            "hook": "Workflow-recipe hook 'GPT-6.3 Astra + Higgsfield Kling 4.5' with the one-line prompt quoted - 102,057 views, 2,105 likes, 1,181 bookmarks. Prompt shown = saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@PsyopAnime",
+            "views": 63581,
+            "url": "https://x.com/PsyopAnime/status/2132527047805386959",
+            "hook": "Three-word claim 'AI anime is here' from an anime studio account on a 42s clip - 63,581 views, 2,368 likes, 368 bookmarks.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 88
+      },
+      {
+        "name": "Manga to motion workflows",
+        "keywords": [
+          "Higgsfield",
+          "anime",
+          "image to video"
+        ],
+        "posts_24h": 7,
+        "posts_48h": 17,
+        "views_24h": 217958,
+        "views_prev24h": 284070,
+        "views_48h": 502028,
+        "momentum": "steady x0.73",
+        "heat_raw": 52.7,
+        "evidence": [
+          {
+            "handle": "@axultan",
+            "views": 102057,
+            "url": "https://x.com/axultan/status/2132538020817711615",
+            "hook": "Workflow-recipe hook 'GPT-6.3 Astra + Higgsfield Kling 4.5' with the one-line prompt quoted - 102,057 views, 2,105 likes, 1,181 bookmarks. Prompt shown = saves.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@PsyopAnime",
+            "views": 63581,
+            "url": "https://x.com/PsyopAnime/status/2132527047805386959",
+            "hook": "Three-word claim 'AI anime is here' from an anime studio account on a 42s clip - 63,581 views, 2,368 likes, 368 bookmarks.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@andresvandal",
+            "views": 43943,
+            "url": "https://x.com/andresvandal/status/2132978876263362669",
+            "hook": "Casual first-test caption (Spanish) 'let's try Kling 4.5 with a bit of fantasy' on a 45s fantasy clip - 43,943 views, 372 likes, 165 bookmarks. Honest 'it's dif",
+            "lane": "watchlist"
+          }
+        ],
+        "heat": 78
+      },
+      {
+        "name": "Dialogue and sound scenes",
+        "keywords": [
+          "Seedance",
+          "AI filmmaking"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 8,
+        "views_24h": 33242,
+        "views_prev24h": 344927,
+        "views_48h": 378169,
+        "momentum": "cooling x0.15",
+        "heat_raw": 19.83,
+        "evidence": [
+          {
+            "handle": "@TapNow_AI",
+            "views": 221128,
+            "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+            "hook": "Platform co-launch announcement for Kling 4.5 Preview (up to 45s one-take storytelling) - 221,128 views but 119 bookmarks: launch reach, little saving.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Wivyai",
+            "views": 55750,
+            "url": "https://x.com/Wivyai/status/2132555695954301335",
+            "hook": "Price-per-second side-by-side Seedance 2.5 vs HappyWan - 55,750 views, 96 likes, 67 bookmarks. Still circulating from 14.12; reach without love.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@base10_",
+            "views": 33242,
+            "url": "https://x.com/base10_/status/2132931287325307344",
+            "hook": "Thesis line 'The next frontier of AI filmmaking might be what we hear, not what we see' on a 12s clip - 33,242 views, 1 bookmark.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 29
+      },
+      {
+        "name": "Art-film AI shorts",
+        "keywords": [
+          "AI video",
+          "short film"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 5,
+        "views_24h": 14116,
+        "views_prev24h": 575229,
+        "views_48h": 589345,
+        "momentum": "cooling x0.23",
+        "heat_raw": 13.34,
+        "evidence": [
+          {
+            "handle": "@VraserX",
+            "views": 517449,
+            "url": "https://x.com/VraserX/status/2132771825956569435",
+            "hook": "Reaction framing 'weird, disturbing and oddly beautiful' plus 'the gatekeepers of the art world are gonna hate this' on a 2:43 AI short film - 517,449 views, 3,",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@TapNow_JP",
+            "views": 31409,
+            "url": "https://x.com/TapNow_JP/status/2132503294312419709",
+            "hook": "Japanese co-launch post for Kling 4.5 Preview and TapNow Animation Studio - 31,409 views, 1,144 likes. Same campaign as TapNow_AI, localized.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@jambenok",
+            "views": 18039,
+            "url": "https://x.com/jambenok/status/2132579642854805698",
+            "hook": "Cost-and-time comparison HappyWan vs Seedance 2.5 ($12.17 vs $30.65) - 18,039 views, 55 bookmarks.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 20
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Four Guardsmen talking",
+        "topic": "Dialogue and sound scenes",
+        "keywords": [
+          "AI filmmaking",
+          "Seedance"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "45s four-character dialogue scene in a mess hall, one generation, natural overlapping delivery.",
+        "angle": "LudovicCreator's 4-person diner dialogue scene got 5,499 views and 50 bookmarks - dialogue is rare in AI filmmaking. Seedance is #1 in the X keyword sample, up x3.25.",
+        "hook_en": "Everyone posts AI battles. Here are four Guardsmen arguing over a missing ration crate, made in Seedance.",
+        "why": "Dialogue is the under-served format in AI filmmaking.",
+        "x_keywords": [
+          "AI filmmaking",
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Count the chainsword teeth",
+        "topic": "Detail-level model comparisons",
+        "keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "15s split-screen: the same chainsword close-up in Seedance and Kling, labels only.",
+        "angle": "Mirhaws' detail comparison (Seedance 2.5 vs PixVerse V7, fan ribs) got 19,054 views. Seedance leads the X keyword sample; Kling is the launch-week model to test against.",
+        "hook_en": "Same chainsword, two models. Count the teeth.",
+        "why": "A concrete detail makes a comparison worth watching.",
+        "x_keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Manga page to motion",
+        "topic": "Manga to motion workflows",
+        "keywords": [
+          "anime",
+          "Higgsfield",
+          "image to video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30s: a drawn 40K manga page of a duel, then the same panels animated with image to video.",
+        "angle": "axultan's manga-to-animation workflow post (GPT-6.3 Astra + Higgsfield Kling 4.5) got 102,057 views and 1,181 bookmarks. image to video is #2 in the X keyword sample.",
+        "hook_en": "Drew a 40K anime-style manga page, then let it move. Prompt in the replies.",
+        "why": "Showing the prompt and the before/after drives saves.",
+        "x_keywords": [
+          "anime",
+          "Higgsfield",
+          "image to video"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Same Sister, every shot",
+        "topic": "Character consistency showcases",
+        "keywords": [
+          "Kling",
+          "anime"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "45s Kling clip of one Battle Sister across 8 very different shots, ending on her turnaround sheet.",
+        "angle": "andresvandal's 'same face from the first scream to the last frame' clip got 40,080 views and 382 bookmarks. anime is up x2.44 in the X keyword sample.",
+        "hook_en": "Same face in every shot, from the first war cry to the last frame. Turnaround sheet in, Kling out.",
+        "why": "Consistency is the pain point creators save.",
+        "x_keywords": [
+          "Kling",
+          "anime"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Strange and beautiful 40K short",
+        "topic": "Art-film AI shorts",
+        "keywords": [
+          "short film",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "2-3 min unsettling, slow art-film 40K short (a silent Repentia ritual or a servitor being made), no model tag on screen.",
+        "angle": "VraserX's 'weird, disturbing and oddly beautiful' AI short film got 517,449 views and 2,050 bookmarks. AI video is up x2.02 in the X keyword sample.",
+        "hook_en": "Strange, a little disturbing and, I think, beautiful. A 40K short film made with AI.",
+        "why": "Taste and an emotional reaction beat tool specs this week.",
+        "x_keywords": [
+          "short film",
+          "AI video"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Sound-first trailer",
+        "topic": "Dialogue and sound scenes",
+        "keywords": [
+          "AI filmmaking",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "15s trailer that starts on black: bolter fire, a servo-skull hum, a Vox announcement, then the reveal shot.",
+        "angle": "base10_'s 'the next frontier of AI filmmaking might be what we hear' got 33,242 views. AI video is up x2.02 in the X keyword sample.",
+        "hook_en": "Sound on. You'll hear this 40K scene before you see it.",
+        "why": "Audio is the new talking point in AI filmmaking.",
+        "x_keywords": [
+          "AI filmmaking",
+          "AI video"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Taste beats tool: the week's top AI short had no model tag",
+        "thesis": "During Kling 4.5 launch week, the biggest AI post sold a feeling, not a model, and got far more saves than launch posts with paid-style reach.",
+        "outline": [
+          "The launch posts and their bookmark counts",
+          "An AI short film sold on emotion",
+          "Why reactions travel further than specs",
+          "A caption formula for art-first posts"
+        ],
+        "keywords": [
+          "short film",
+          "Kling"
+        ],
+        "visual": "Bar chart image: views vs bookmarks, VraserX short vs launch posts",
+        "why": "VraserX 517,449 views / 2,050 bookmarks vs TapNow_AI 221,128 / 119.",
+        "x_keywords": [
+          "short film",
+          "Kling"
+        ]
+      },
+      {
+        "title": "Consistency and dialogue: what AI video viewers save now",
+        "thesis": "Viewers bookmark proof that a model solves a real production problem: same face across shots, characters who talk.",
+        "outline": [
+          "The consistency clip with the most bookmarks",
+          "Dialogue scenes in one generation",
+          "Osaka dialect and other voice finds",
+          "How to show it in a 45s post"
+        ],
+        "keywords": [
+          "AI video",
+          "Seedance"
+        ],
+        "visual": "Carousel: four stills of one character across shots plus a dialogue frame",
+        "why": "andresvandal consistency 40,080 / 382 bookmarks; LudovicCreator dialogue 5,499 / 50; ojiji2025 Osaka dialect 11,417 / 72.",
+        "x_keywords": [
+          "AI video",
+          "Seedance"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2132978876263362669",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 43943,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132882889998283009",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 40080,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "animation"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132971100179247181",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 36258,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133030885301600431",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 25677,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132905468653629880",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 25530,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132958366947250647",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 25306,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132944277823164837",
+        "handle": "@andresvandal",
+        "lane": "watchlist",
+        "views": 21164,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "followers": 31643,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132810449527722127",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 11417,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 7936,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132770194602778730",
+        "handle": "@LudovicCreator",
+        "lane": "watchlist",
+        "views": 5499,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 38303,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132771825956569435",
+        "handle": "@VraserX",
+        "lane": "outsider",
+        "views": 517449,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "followers": 24571,
+        "topic": "Art-film AI shorts",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132502138848780772",
+        "handle": "@TapNow_AI",
+        "lane": "outsider",
+        "views": 221128,
+        "trend_match": 87,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "animation",
+          "TapNow CreativeOS 2.0",
+          "TapNow Animation Studio",
+          "AI filmmaking",
+          "Agent"
+        ],
+        "media": "video",
+        "followers": 22062,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132538020817711615",
+        "handle": "@axultan",
+        "lane": "outsider",
+        "views": 102057,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime"
+        ],
+        "media": "video",
+        "followers": 4750,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132826919599247854",
+        "handle": "@Clinton22Roach",
+        "lane": "outsider",
+        "views": 83042,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 50102,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132527047805386959",
+        "handle": "@PsyopAnime",
+        "lane": "outsider",
+        "views": 63581,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "anime"
+        ],
+        "media": "video",
+        "followers": 228661,
+        "topic": "Character consistency showcases",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132555695954301335",
+        "handle": "@Wivyai",
+        "lane": "outsider",
+        "views": 55750,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 1341,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132931287325307344",
+        "handle": "@base10_",
+        "lane": "outsider",
+        "views": 33242,
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI filmmaking"
+        ],
+        "media": "video",
+        "followers": 160129,
+        "topic": "Dialogue and sound scenes",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132503294312419709",
+        "handle": "@TapNow_JP",
+        "lane": "outsider",
+        "views": 31409,
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Kling 4.5 Preview",
+          "animation",
+          "AI video",
+          "TapNow CreativeOS 2.0",
+          "TapNow Animation Studio",
+          "Agent"
+        ],
+        "media": "video",
+        "followers": 7667,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132513779174781115",
+        "handle": "@bozurik",
+        "lane": "outsider",
+        "views": 27642,
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "1080p"
+        ],
+        "media": "video",
+        "followers": 40,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132788269293125963",
+        "handle": "@Mirhaws",
+        "lane": "outsider",
+        "views": 19054,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "followers": 32578,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132579642854805698",
+        "handle": "@jambenok",
+        "lane": "outsider",
+        "views": 18039,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 33,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132621916863439065",
+        "handle": "@gusmoliner",
+        "lane": "outsider",
+        "views": 14819,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 163202,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133139312971571607",
+        "handle": "@Locked_Venzo",
+        "lane": "outsider",
+        "views": 14116,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI short film"
+        ],
+        "media": "video",
+        "followers": 1538,
+        "topic": "Art-film AI shorts",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132543836908130619",
+        "handle": "@aytyen",
+        "lane": "outsider",
+        "views": 12001,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "animation",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 87,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132642204007186767",
+        "handle": "@ComfyUI",
+        "lane": "outsider",
+        "views": 11563,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "1080p"
+        ],
+        "media": "video",
+        "followers": 71114,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132546549733306523",
+        "handle": "@Arminn_Ai",
+        "lane": "outsider",
+        "views": 10668,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "HappyWan"
+        ],
+        "media": "video",
+        "followers": 17308,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132590017495323097",
+        "handle": "@dwlsdigital",
+        "lane": "outsider",
+        "views": 9012,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Higgsfield Kling 4.5",
+          "anime",
+          "animation"
+        ],
+        "media": "video",
+        "followers": 723,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132605699767320751",
+        "handle": "@FenixTechX",
+        "lane": "outsider",
+        "views": 8332,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.5",
+          "AI video"
+        ],
+        "media": "video",
+        "followers": 125087,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132512155547361711",
+        "handle": "@lansenai",
+        "lane": "outsider",
+        "views": 7805,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Seedance 2.5"
+        ],
+        "media": "video",
+        "followers": 15313,
+        "topic": "Detail-level model comparisons",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2132528148826747174",
+        "handle": "@calc_guy",
+        "lane": "outsider",
+        "views": 7345,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation"
+        ],
+        "media": "video",
+        "followers": 13046,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-16T15:39:00+00:00",
+      "window_start": "2026-12-14T15:39:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 286514,
+            "median": 60,
+            "top": {
+              "views": 267385,
+              "url": "https://x.com/capcutapp/status/2133170054439313533",
+              "handle": "@capcutapp",
+              "text": "Coming soon: Seedance 2.6, the most powerful Seedance model yet, launching first on CapCut. Create with CapCut's profess"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 88265,
+            "median": 370,
+            "top": {
+              "views": 55832,
+              "url": "https://x.com/Wivyai/status/2132555695954301335",
+              "handle": "@Wivyai",
+              "text": "Seedance 2.5 vs HappyWan | Side by side Both top-tier models are cheaper and faster on Wivy Seedance 2.5 → $0.04/s → $0."
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 374779,
+            "top": {
+              "views": 267385,
+              "url": "https://x.com/capcutapp/status/2133170054439313533",
+              "handle": "@capcutapp",
+              "text": "Coming soon: Seedance 2.6, the most powerful Seedance model yet, launching first on CapCut. Create with CapCut's profess"
+            }
+          },
+          "change": 3.25,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.93,
+          "rank": 1
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 99806,
+            "median": 27,
+            "top": {
+              "views": 38655,
+              "url": "https://x.com/maighoni_7911/status/2133071113907515596",
+              "handle": "@maighoni_7911",
+              "text": "Incredibly realistic! The image-to-video feature is addictive, and custom mode takes the quality to another level. Watch"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 136619,
+            "median": 61,
+            "top": {
+              "views": 126453,
+              "url": "https://x.com/maighoni_7911/status/2132733532090864052",
+              "handle": "@maighoni_7911",
+              "text": "Incredibly realistic! The image-to-video feature is addictive, and custom mode takes the quality to another level. Watch"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 236425,
+            "top": {
+              "views": 126453,
+              "url": "https://x.com/maighoni_7911/status/2132733532090864052",
+              "handle": "@maighoni_7911",
+              "text": "Incredibly realistic! The image-to-video feature is addictive, and custom mode takes the quality to another level. Watch"
+            }
+          },
+          "change": 0.73,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.39,
+          "rank": 2
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 51942,
+            "median": 48,
+            "top": {
+              "views": 46155,
+              "url": "https://x.com/itsawful911/status/2132912894253949191",
+              "handle": "@itsawful911",
+              "text": "FOUND ANOTHER FREE ANIME STREAMING WEBSITE. 👀 Meet AniSakura a platform for watching anime online without a subscription"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 21301,
+            "median": 111,
+            "top": {
+              "views": 10071,
+              "url": "https://x.com/The_Weeb_Crew/status/2132590455334334675",
+              "handle": "@The_Weeb_Crew",
+              "text": "People will really claim to be anime fans, complain that the majority of modern anime is \"slop\", then turn around and so"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 73243,
+            "top": {
+              "views": 46155,
+              "url": "https://x.com/itsawful911/status/2132912894253949191",
+              "handle": "@itsawful911",
+              "text": "FOUND ANOTHER FREE ANIME STREAMING WEBSITE. 👀 Meet AniSakura a platform for watching anime online without a subscription"
+            }
+          },
+          "change": 2.44,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.89,
+          "rank": 3
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 45271,
+            "median": 120,
+            "top": {
+              "views": 38827,
+              "url": "https://x.com/lumaofficial_/status/2133077935905014147",
+              "handle": "@lumaofficial_",
+              "text": "Em say this video of Pastor Bolaji nah Ai video See the Ai video vs Original video https://t.co/bmQpR3If4O"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 22437,
+            "median": 58,
+            "top": {
+              "views": 18151,
+              "url": "https://x.com/MrKing_Slayy/status/2132751995333398574",
+              "handle": "@MrKing_Slayy",
+              "text": "From last Months all actress ai Video are circulating on x Mrunal thakur AI video🥵🥵🥵 #Mamithabeju #PoojaHegde #aivideo #"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 67708,
+            "top": {
+              "views": 38827,
+              "url": "https://x.com/lumaofficial_/status/2133077935905014147",
+              "handle": "@lumaofficial_",
+              "text": "Em say this video of Pastor Bolaji nah Ai video See the Ai video vs Original video https://t.co/bmQpR3If4O"
+            }
+          },
+          "change": 2.02,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.86,
+          "rank": 4
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 44438,
+            "median": 311,
+            "top": {
+              "views": 37636,
+              "url": "https://x.com/aripratama293/status/2133019183931936810",
+              "handle": "@aripratama293",
+              "text": "A good duels with power GPT-6.3 Astra and Higgsfield Kling 4.5 are insanely good at animation. Higgsfield has THE LOWEST"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 21762,
+            "median": 323,
+            "top": {
+              "views": 10669,
+              "url": "https://x.com/Arminn_Ai/status/2132546549733306523",
+              "handle": "@Arminn_Ai",
+              "text": "Higgsfield Kling 4.5 vs. HappyWan GPT-6.3 Astra + Higgsfield Kling 4.5 is such a good combo, and it costs less on Higgsf"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 66200,
+            "top": {
+              "views": 37636,
+              "url": "https://x.com/aripratama293/status/2133019183931936810",
+              "handle": "@aripratama293",
+              "text": "A good duels with power GPT-6.3 Astra and Higgsfield Kling 4.5 are insanely good at animation. Higgsfield has THE LOWEST"
+            }
+          },
+          "change": 2.04,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.85,
+          "rank": 5
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 40733,
+            "median": 47,
+            "top": {
+              "views": 13513,
+              "url": "https://x.com/lifeofc/status/2132939205324210240",
+              "handle": "@lifeofc",
+              "text": "Huge kudos to @mdmadeit for posting the workflow on this video. I reproduced it myself with a different character and th"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 515378,
+            "median": 911,
+            "top": {
+              "views": 221254,
+              "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+              "handle": "@TapNow_AI",
+              "text": "TapNow is the global first launch for Kling 4.5 Preview! Kling 4.5 Preview X TapNow global co-launch is live 🚀 Up to 45 "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 556111,
+            "top": {
+              "views": 221254,
+              "url": "https://x.com/TapNow_AI/status/2132502138848780772",
+              "handle": "@TapNow_AI",
+              "text": "TapNow is the global first launch for Kling 4.5 Preview! Kling 4.5 Preview X TapNow global co-launch is live 🚀 Up to 45 "
+            }
+          },
+          "change": 0.08,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.33,
+          "rank": 6
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 39035,
+            "median": 30,
+            "top": {
+              "views": 33321,
+              "url": "https://x.com/base10_/status/2132931287325307344",
+              "handle": "@base10_",
+              "text": "The next frontier of AI filmmaking might be what we hear, not what we see. https://t.co/WPrwf5PD0P https://t.co/MMxZk4Sk"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 63957,
+            "median": 95,
+            "top": {
+              "views": 40761,
+              "url": "https://x.com/Diana_Osire/status/2132551100159103081",
+              "handle": "@Diana_Osire",
+              "text": "Time to put my AI filmmaking to the test. Cars24 x Chroma entry coming soon https://t.co/UzfrgtDrrw"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 102992,
+            "top": {
+              "views": 40761,
+              "url": "https://x.com/Diana_Osire/status/2132551100159103081",
+              "handle": "@Diana_Osire",
+              "text": "Time to put my AI filmmaking to the test. Cars24 x Chroma entry coming soon https://t.co/UzfrgtDrrw"
+            }
+          },
+          "change": 0.61,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.85,
+          "rank": 7
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 19105,
+            "median": 60,
+            "top": {
+              "views": 6698,
+              "url": "https://x.com/ComfyUI/status/2132929015573041552",
+              "handle": "@ComfyUI",
+              "text": "One shot, two seasons. Made in ComfyUI. Creator longnghia ( IG ) took a summer forest shot and rebuilt the entire enviro"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 22717,
+            "median": 72,
+            "top": {
+              "views": 9708,
+              "url": "https://x.com/ou_zhen599/status/2132533578118340760",
+              "handle": "@ou_zhen599",
+              "text": "Made with Krea 2 +MiniMax-H3 ComfyUI 🏷️“Salt &amp; Shutter” 📷Behind the Scenes of a High-End Beachwear Ad Shoot. Full pr"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 41822,
+            "top": {
+              "views": 9708,
+              "url": "https://x.com/ou_zhen599/status/2132533578118340760",
+              "handle": "@ou_zhen599",
+              "text": "Made with Krea 2 +MiniMax-H3 ComfyUI 🏷️“Salt &amp; Shutter” 📷Behind the Scenes of a High-End Beachwear Ad Shoot. Full pr"
+            }
+          },
+          "change": 0.84,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 8
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 17856,
+            "median": 104,
+            "top": {
+              "views": 5869,
+              "url": "https://x.com/CinemaTropical/status/2132926375581643240",
+              "handle": "@CinemaTropical",
+              "text": "Two Latin American short films advance in the #Oscars race! FOR THE OPPONENTS by Federico Luis and 18 MONTHS by Paulo Ga"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 18038,
+            "median": 162,
+            "top": {
+              "views": 4082,
+              "url": "https://x.com/sundancefest/status/2132539480901099683",
+              "handle": "@sundancefest",
+              "text": "📣 Announcing the 2027 #SundanceFilmFestival Short Film Program. The Short Film Program showcases shorts across fiction, "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 35894,
+            "top": {
+              "views": 5869,
+              "url": "https://x.com/CinemaTropical/status/2132926375581643240",
+              "handle": "@CinemaTropical",
+              "text": "Two Latin American short films advance in the #Oscars race! FOR THE OPPONENTS by Federico Luis and 18 MONTHS by Paulo Ga"
+            }
+          },
+          "change": 0.99,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.33,
+          "rank": 9
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 8864,
+            "median": 106,
+            "top": {
+              "views": 2501,
+              "url": "https://x.com/TransformARTive/status/2133018125016736048",
+              "handle": "@TransformARTive",
+              "text": "100 Acre Woods Sora How Sora should have looked when he visited Winnie the Pooh #kingdomhearts #sora https://t.co/qzPZu3"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 73873,
+            "median": 312,
+            "top": {
+              "views": 31266,
+              "url": "https://x.com/visiess/status/2132518646173868151",
+              "handle": "@visiess",
+              "text": "sora sora ☆ night fever !! https://t.co/emdg4zPmdb https://t.co/LVjGEtwgq1"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 82737,
+            "top": {
+              "views": 31266,
+              "url": "https://x.com/visiess/status/2132518646173868151",
+              "handle": "@visiess",
+              "text": "sora sora ☆ night fever !! https://t.co/emdg4zPmdb https://t.co/LVjGEtwgq1"
+            }
+          },
+          "change": 0.12,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.28,
+          "rank": 10
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 8823,
+            "median": 114,
+            "top": {
+              "views": 3012,
+              "url": "https://x.com/ZeeNews/status/2133072532827992404",
+              "handle": "@ZeeNews",
+              "text": "The lights are ready, the runway is set, and the excitement is building✨ Get ready to witness a grand celebration of fas"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 16753,
+            "median": 63,
+            "top": {
+              "views": 11809,
+              "url": "https://x.com/rajeshamlw/status/2132664777403236528",
+              "handle": "@rajeshamlw",
+              "text": "Chennai Airport plans to raise capacity from 36 to 45 aircraft movements per hour 🔹AAI has approved 11 rapid exit taxiwa"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 25576,
+            "top": {
+              "views": 11809,
+              "url": "https://x.com/rajeshamlw/status/2132664777403236528",
+              "handle": "@rajeshamlw",
+              "text": "Chennai Airport plans to raise capacity from 36 to 45 aircraft movements per hour 🔹AAI has approved 11 rapid exit taxiwa"
+            }
+          },
+          "change": 0.53,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 11
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5557,
+            "median": 49,
+            "top": {
+              "views": 3274,
+              "url": "https://x.com/freesaucefinn/status/2132997701406982553",
+              "handle": "@freesaucefinn",
+              "text": "i have $40K in google veo credits that expire jan 15 i can't spend my whole day making AI videos hiring someone who can "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 298847,
+            "median": 50,
+            "top": {
+              "views": 266241,
+              "url": "https://x.com/daddynohara/status/2132509280679108818",
+              "handle": "@daddynohara",
+              "text": "Been hearing that 13% of MSFT employees have opted for the VEO. A lot of principal+ folks are leaving leading to lots of"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 304404,
+            "top": {
+              "views": 266241,
+              "url": "https://x.com/daddynohara/status/2132509280679108818",
+              "handle": "@daddynohara",
+              "text": "Been hearing that 13% of MSFT employees have opted for the VEO. A lot of principal+ folks are leaving leading to lots of"
+            }
+          },
+          "change": 0.02,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.59,
+          "rank": 12
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5273,
+            "median": 25,
+            "top": {
+              "views": 3502,
+              "url": "https://x.com/eattheethos/status/2133014676091142508",
+              "handle": "@eattheethos",
+              "text": "Kling 4.5 Preview is impressive Single prompt text to video - no starting frame. Prompt below https://t.co/zeWBHtWHQa"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15041,
+            "median": 82,
+            "top": {
+              "views": 6407,
+              "url": "https://x.com/dvorahfr/status/2132812120828092674",
+              "handle": "@dvorahfr",
+              "text": "Welcome in Steampunk city 45sec, one prompt, Text-to-Video, no edit Kling AI 4.5 https://t.co/yHR4iWohPS"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 20314,
+            "top": {
+              "views": 6407,
+              "url": "https://x.com/dvorahfr/status/2132812120828092674",
+              "handle": "@dvorahfr",
+              "text": "Welcome in Steampunk city 45sec, one prompt, Text-to-Video, no edit Kling AI 4.5 https://t.co/yHR4iWohPS"
+            }
+          },
+          "change": 0.35,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.66,
+          "rank": 13
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4294,
+            "median": 58,
+            "top": {
+              "views": 1115,
+              "url": "https://x.com/Wise1Philosophy/status/2132909288616071601",
+              "handle": "@Wise1Philosophy",
+              "text": "AI Animation apps will boom in 2027 https://t.co/WzxoR1csTK"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 8287,
+            "median": 182,
+            "top": {
+              "views": 2146,
+              "url": "https://x.com/Tech_Apex0/status/2132512517578698772",
+              "handle": "@Tech_Apex0",
+              "text": "A New Era of AI Animation Has Arrived! kling4.5 https://t.co/sbO35WvJCC"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 12581,
+            "top": {
+              "views": 2146,
+              "url": "https://x.com/Tech_Apex0/status/2132512517578698772",
+              "handle": "@Tech_Apex0",
+              "text": "A New Era of AI Animation Has Arrived! kling4.5 https://t.co/sbO35WvJCC"
+            }
+          },
+          "change": 0.52,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.26,
+          "rank": 14
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3754,
+            "median": 25,
+            "top": {
+              "views": 843,
+              "url": "https://x.com/MURKMURKMURKMUR/status/2132892893484306535",
+              "handle": "@MURKMURKMURKMUR",
+              "text": "Midjourney V9 The 4K details on my alien designs are getting out of hand. Midjourney is simply too powerful right now! h"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 11316,
+            "median": 19,
+            "top": {
+              "views": 4793,
+              "url": "https://x.com/godswayfoundinc/status/2132587936453415382",
+              "handle": "@godswayfoundinc",
+              "text": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what w"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 15070,
+            "top": {
+              "views": 4793,
+              "url": "https://x.com/godswayfoundinc/status/2132587936453415382",
+              "handle": "@godswayfoundinc",
+              "text": "Same prompt, word for word. Midjourney V9 on top, GPT Image 2.6 in the middle, Seedream 5.5 on the bottom. Here's what w"
+            }
+          },
+          "change": 0.33,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.22,
+          "rank": 15
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 2049,
+            "median": 31,
+            "top": {
+              "views": 607,
+              "url": "https://x.com/kusmekloten/status/2133182678216138795",
+              "handle": "@kusmekloten",
+              "text": "Phriti goes wild outside @grok @imagine https://t.co/4Kz8VasxAu"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 7293,
+            "median": 44,
+            "top": {
+              "views": 2242,
+              "url": "https://x.com/heelsmagazin/status/2132599944330793160",
+              "handle": "@heelsmagazin",
+              "text": "Grok Imagine prompt: https://t.co/BYOa7kKU7K"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 9342,
+            "top": {
+              "views": 2242,
+              "url": "https://x.com/heelsmagazin/status/2132599944330793160",
+              "handle": "@heelsmagazin",
+              "text": "Grok Imagine prompt: https://t.co/BYOa7kKU7K"
+            }
+          },
+          "change": 0.28,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.3,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
