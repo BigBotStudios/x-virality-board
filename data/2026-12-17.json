@@ -1,0 +1,3636 @@
+{
+  "title": "X Virality Score · 2026-12-16",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-17",
+  "updated": "2026-12-18T10:39:09-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-16",
+    "hits_count": 4,
+    "total_views": 172592,
+    "best_hit_views": 126761,
+    "you_best_views": 1125
+  },
+  "hits": [
+    {
+      "id": "2133544337288098210",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 31686,
+      "views_label": "31,686",
+      "url": "https://x.com/ojiji2025/status/2133544337288098210",
+      "created_at": "2026-12-17T12:46:24.000Z",
+      "posted_at": "2026-12-17T12:46:24.000Z",
+      "highlight": true,
+      "text": "They aren't giving up their planet easily 💥 \nMade with Kling 4.5 Preview from @Kling_ai https://t.co/Scq1QdtOvY",
+      "original_en": "They aren't giving up their planet easily 💥 \nMade with Kling 4.5 Preview from @Kling_ai https://t.co/Scq1QdtOvY",
+      "lang": "en",
+      "media": "video 1:14",
+      "likes": 423,
+      "reposts": 38,
+      "bookmarks": 104,
+      "replies": 14,
+      "quotes": 3,
+      "followers_count": 8114,
+      "self_quote": false,
+      "hook": "Five-word sci-fi war caption ('They aren't giving up their planet easily 💥') + explicit model tag ('Made with Kling 4.5 Preview from @Kling_ai') - 31,686 views, 423 likes, 104 bookmarks, 38 reposts. Direct sequel to yesterday's 126.7K bug-planet hit.",
+      "video_tip": "Cut a 35-45s Kling 4.5 Preview sequel clip of Imperial Guard holding a ridge against a Tyranid wave: open mid-explosion, one wide orbital drop, one close-up helmet visor flash. Keep the caption to 5-7 words plus the model tag.",
+      "draft": "The defenders of this world are not backing down 💥\n\nBuilt in Kling 4.5 Preview from @Kling_ai.",
+      "board_rank": 8,
+      "draft_en": "Nobody surrenders their homeworld without a fight 💥\n\nRendered in Kling 4.5 Preview via @Kling_ai.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "Kling 4.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.375,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133578549185454266",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 5484,
+      "views_label": "5,484",
+      "url": "https://x.com/Gossip_Goblin/status/2133578549185454266",
+      "created_at": "2026-12-17T15:02:20.000Z",
+      "posted_at": "2026-12-17T15:02:20.000Z",
+      "highlight": false,
+      "text": "Spotted in Shanghai https://t.co/6CBGVa2NGi",
+      "original_en": "Spotted in Shanghai https://t.co/6CBGVa2NGi",
+      "lang": "hi",
+      "media": "video 0:05",
+      "likes": 76,
+      "reposts": 2,
+      "bookmarks": 6,
+      "replies": 6,
+      "quotes": 1,
+      "followers_count": 129952,
+      "self_quote": false,
+      "hook": "Three-word location mystery ('Spotted in Shanghai') on a surreal street-level AI video - 5,484 views, 76 likes. Found-footage framing lets the visual weirdness do 100% of the hook work.",
+      "video_tip": "Shoot a 10-15s found-footage phone clip in downtown Toronto ('Spotted on Queen West' or 'Spotted near Union Station'): shaky vertical framing, mundane streetcars, one massive 40K servitor or cybernetic creature crossing the intersection.",
+      "draft": "Caught this walking down the street in Shanghai.",
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "hits_count": 2,
+  "outsiders": [
+    {
+      "id": "2133676631747359210",
+      "name": "Higgsfield AI 🧩",
+      "display_name": "Higgsfield AI 🧩",
+      "handle": "@higgsfield",
+      "views": 288419,
+      "views_label": "288,419",
+      "url": "https://x.com/higgsfield/status/2133676631747359210",
+      "created_at": "2026-12-17T21:32:05.000Z",
+      "posted_at": "2026-12-17T21:32:05.000Z",
+      "text": "Kling 4.5 Reference-to-Video is live, exclusively on Higgsfield.\n\n&gt; Add up to 6 references: characters, props, a location\n&gt; The lowest price on the market, from $0.0132 per second\n&gt; Perfect for AI anime\n\nTry now for free on Higgsfield. https://t.co/fh9xTTmmmk",
+      "original_en": "Kling 4.5 Reference-to-Video is live, exclusively on Higgsfield.\n\n&gt; Add up to 6 references: characters, props, a location\n&gt; The lowest price on the market, from $0.0132 per second\n&gt; Perfect for AI anime\n\nTry now for free on Higgsfield. https://t.co/fh9xTTmmmk",
+      "lang": "en",
+      "media": "video 0:38",
+      "likes": 1645,
+      "reposts": 369,
+      "bookmarks": 754,
+      "replies": 86,
+      "quotes": 65,
+      "followers_count": 173963,
+      "hook": "Official platform launch: Kling 4.5 Reference-to-Video exclusive on Higgsfield (up to 6 references, $0.0132/sec, built for AI anime) - 288,419 views, 1,645 likes.",
+      "video_tip": "Feed 4-6 references (Space Marine character sheet, bolter prop, cathedral hall location) into Kling 4.5 Reference-to-Video on Higgsfield and cut a 25s multi-angle showcase with the reference thumbnails pinned in the first 2 seconds.",
+      "board_rank": 1,
+      "draft_en": "Character consistency in AI anime just got a serious upgrade on Higgsfield. You can now feed up to 6 reference inputs - characters, props, and a location - straight into Kling 4.5 Reference-to-Video. Pricing starts at $0.0132 per second, with free access live exclusively on the platform.",
+      "draft_keywords": [
+        "Kling 4.5 Reference-to-Video",
+        "Higgsfield",
+        "AI anime",
+        "Kling 4.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.52,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2133517254855712998",
+      "name": "Mike Baller(Ø,G)🇱🇷",
+      "display_name": "Mike Baller(Ø,G)🇱🇷",
+      "handle": "@bigball_mike",
+      "views": 139883,
+      "views_label": "139,883",
+      "url": "https://x.com/bigball_mike/status/2133517254855712998",
+      "created_at": "2026-12-17T10:58:47.000Z",
+      "posted_at": "2026-12-17T10:58:47.000Z",
+      "text": "One sunset. A whole building full of lives. Then the fall.\n\nWatch the full AI short film, Falling — Made in ReelFlow.\nMore at https://t.co/HiMSFOi0M9\n@Reelflow_AI https://t.co/lnff58nTD3",
+      "original_en": "One sunset. A whole building full of lives. Then the fall.\n\nWatch the full AI short film, Falling — Made in ReelFlow.\nMore at https://t.co/HiMSFOi0M9\n@Reelflow_AI https://t.co/lnff58nTD3",
+      "lang": "en",
+      "media": "video 0:27",
+      "likes": 66,
+      "reposts": 63,
+      "bookmarks": 3,
+      "replies": 10,
+      "quotes": 0,
+      "followers_count": 25956,
+      "hook": "Three-sentence micro-logline ('One sunset. A whole building full of lives. Then the fall.') for an AI short film - 139,883 views. Classic thriller rhythm.",
+      "video_tip": "Open your next short film teaser with three punchy 3-5 word sentences establishing time, place, and rupture, over a 25s slow-burn wide shot that breaks on beat 3.",
+      "board_rank": 2,
+      "draft_en": "AI Video storytelling works best when the stakes hit in three beats: an entire building packed with ordinary lives at sunset, right before everything collapses. ReelFlow's full short film Falling leans straight into that tension - watch it via @Reelflow_AI at https://t.co/HiMSFOi0M9",
+      "draft_keywords": [
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.346,
+        "max_copied_run": 3
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2133468096828518484",
+      "name": "AntonioAI",
+      "display_name": "AntonioAI",
+      "handle": "@AI_with_Antonio",
+      "views": 64263,
+      "views_label": "64,263",
+      "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+      "created_at": "2026-12-17T07:43:26.000Z",
+      "posted_at": "2026-12-17T07:43:26.000Z",
+      "text": "Same 2 text prompts. 6 flagship AI video models. 100% raw native audio.\n\nNo reference images. No dark shadows to hide bad physics.\n\nTest 1: Bright daylight skin, wok fire, flying food & direct lip-sync\nTest 2: Theatrical anime style lock, 180° camera whip & sword parries\n\nModels tested in order:\n01. Seedance 2.5 (@BytePlusGlobal )\n02. Kling 4.5 (@Kling_ai  )\n03. PixVerse V7 (@PixVerse )\n04. MAGI-2 (@SandAI_HQ )\n05. HappyWan (@HappyWanAI )\n06. Muse 2 (@Muse )\n\nWhich model actually won Test 1 vs. Test 2? And who else is waiting for Seedance 2.6 to roll out so we can drop it into this exact same test? 👇\n\nFull prompts + breakdown in the reply.\n\n#AIVideo #AIAnimation",
+      "original_en": "Same 2 text prompts. 6 flagship AI video models. 100% raw native audio.\n\nNo reference images. No dark shadows to hide bad physics.\n\nTest 1: Bright daylight skin, wok fire, flying food & direct lip-sync\nTest 2: Theatrical anime style lock, 180° camera whip & sword parries\n\nModels tested in order:\n01. Seedance 2.5 (@BytePlusGlobal )\n02. Kling 4.5 (@Kling_ai  )\n03. PixVerse V7 (@PixVerse )\n04. MAGI-2 (@SandAI_HQ )\n05. HappyWan (@HappyWanAI )\n06. Muse 2 (@Muse )\n\nWhich model actually won Test 1 vs. Test 2? And who else is waiting for Seedance 2.6 to roll out so we can drop it into this exact same test? 👇\n\nFull prompts + breakdown in the reply.\n\n#AIVideo #AIAnimation",
+      "lang": "en",
+      "media": "video 1:17",
+      "likes": 381,
+      "reposts": 5,
+      "bookmarks": 7,
+      "replies": 50,
+      "quotes": 2,
+      "followers_count": 14268,
+      "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,263 views, 381 likes.",
+      "video_tip": "Run a 4-model daylight dialogue stress test (Muse Video 2 vs Kling 4.5 vs Seedance 2.6 vs HappyWan) on one naturalistic Short Film 53 scene with synced lip-sync audio and ask viewers which performance feels human.",
+      "board_rank": 3,
+      "draft_en": "Put 6 flagship AI video models head to head with zero reference images and no dark lighting to mask weak physics - just 2 text prompts and 100% raw native audio. One prompt pushes bright daylight skin, wok fire, airborne food, and direct lip-sync; the second tests a 180° camera whip, sword parries, and strict anime style lock. The lineup: Seedance 2.5 (@BytePlusGlobal), Kling 4.5 (@Kling_ai), PixVerse V7 (@PixVerse), MAGI-2 (@SandAI_HQ), HappyWan (@HappyWanAI), and Muse 2 (@Muse). Which model takes each round - and how soon before Seedance 2.6 joins the shootout?",
+      "draft_keywords": [
+        "AI video models",
+        "Seedance 2.5",
+        "Kling 4.5",
+        "PixVerse V7",
+        "HappyWan",
+        "Muse 2",
+        "Seedance 2.6"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.112,
+        "word_overlap": 0.7,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2133338116295725156",
+      "name": "marcus",
+      "display_name": "marcus",
+      "handle": "@marcusyul",
+      "views": 58808,
+      "views_label": "58,808",
+      "url": "https://x.com/marcusyul/status/2133338116295725156",
+      "created_at": "2026-12-16T23:06:57.000Z",
+      "posted_at": "2026-12-16T23:06:57.000Z",
+      "text": "ONE PROMPT. 70 YEARS OF CINEMA.\n\nSame diner, same man, every era:\n\n→ 50s black and white\n→ Technicolor glow\n→ 70s film grain\n→ Modern close-ups\n\nHiggsfield Muse Video 2 knows how each decade of film was actually shot.\n\nYou can see the lighting and the lenses change. https://t.co/rWoXTPZpSp https://t.co/tMPGLa116p",
+      "original_en": "ONE PROMPT. 70 YEARS OF CINEMA.\n\nSame diner, same man, every era:\n\n→ 50s black and white\n→ Technicolor glow\n→ 70s film grain\n→ Modern close-ups\n\nHiggsfield Muse Video 2 knows how each decade of film was actually shot.\n\nYou can see the lighting and the lenses change. https://t.co/rWoXTPZpSp https://t.co/tMPGLa116p",
+      "lang": "en",
+      "media": "video 0:30",
+      "likes": 268,
+      "reposts": 11,
+      "bookmarks": 93,
+      "replies": 8,
+      "quotes": 1,
+      "followers_count": 547919,
+      "hook": "'ONE PROMPT. 70 YEARS OF CINEMA.' Same diner, same man morphing across 50s B&W, Technicolor, 70s grain, modern close-ups in Higgsfield Muse Video 2 - 58,808 views.",
+      "video_tip": "Make a 'Same Space Marine / Same Sci-Fi Diner across 5 Film Eras' 30s single-prompt clip in Muse Video 2 (1950s noir -> 1970s 35mm sci-fi -> 1990s VHS -> modern IMAX) to ride your 1970s sci-fi streak.",
+      "board_rank": 4,
+      "draft_en": "Watch one man in one diner travel across 70 years of film history from a single prompt. Lighting, color, and lens character shift smoothly from 50s monochrome to Technicolor warmth, gritty 70s grain, and crisp modern close-ups. Higgsfield Muse Video 2 actually grasps how each decade was photographed.",
+      "draft_keywords": [
+        "Higgsfield Muse Video",
+        "Muse Video 2",
+        "Higgsfield"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.067,
+        "word_overlap": 0.515,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2133541107791446368",
+      "name": "Rahul",
+      "display_name": "Rahul",
+      "handle": "@sairahul1",
+      "views": 49768,
+      "views_label": "49,768",
+      "url": "https://x.com/sairahul1/status/2133541107791446368",
+      "created_at": "2026-12-17T12:33:34.000Z",
+      "posted_at": "2026-12-17T12:33:34.000Z",
+      "text": "Meta's new video model is on Higgsfield and it might be my favorite video model right now.\n\n• understands camera settings and film eras\n• natively understands internet trends\n• trained on a completely new dataset, nails acting and dialogue\n• built-in editing: one prompt → a https://t.co/9ib9rKboIc https://t.co/MmXKo7rnVA",
+      "original_en": "Meta's new video model is on Higgsfield and it might be my favorite video model right now.\n\n• understands camera settings and film eras\n• natively understands internet trends\n• trained on a completely new dataset, nails acting and dialogue\n• built-in editing: one prompt → a https://t.co/9ib9rKboIc https://t.co/MmXKo7rnVA",
+      "lang": "en",
+      "media": "video 0:21",
+      "likes": 483,
+      "reposts": 90,
+      "bookmarks": 98,
+      "replies": 14,
+      "quotes": 0,
+      "followers_count": 149597,
+      "hook": "Personal verdict on Meta's Muse Video 2 on Higgsfield with 4 scannable bullets (camera settings, film eras, acting/dialogue, built-in editing) - 49,768 views, 483 likes.",
+      "video_tip": "Record a 20s dramatic two-line acting clip in Muse Video 2 with subtle pauses and eye shifts, then list 3-4 concrete directing traits it nailed in bullet form.",
+      "board_rank": 5,
+      "draft_en": "Meta's latest video model just landed on Higgsfield, and the directing controls stand out fast. Trained on a fresh dataset, this model reads camera setups and specific film eras, picks up internet culture natively, handles believable acting and dialogue, and even builds editing straight into a single prompt.",
+      "draft_keywords": [
+        "video model",
+        "Higgsfield",
+        "model"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.469,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2133495790496526668",
+      "name": "Parul Gautam",
+      "display_name": "Parul Gautam",
+      "handle": "@Parul_Gautam7",
+      "views": 38465,
+      "views_label": "38,465",
+      "url": "https://x.com/Parul_Gautam7/status/2133495790496526668",
+      "created_at": "2026-12-17T09:33:29.000Z",
+      "posted_at": "2026-12-17T09:33:29.000Z",
+      "text": "Fashion meets a little bit of magic.\n\nPixVerse V7 turns a striped hat floating across the water into a stunning runway moment. The contrast between the flowing red dress and the minimalist white backdrop is gorgeous.\n\nThat final twirl deserves a replay.\n\n#PixVerseV7 https://t.co/ma064ehwef",
+      "original_en": "Fashion meets a little bit of magic.\n\nPixVerse V7 turns a striped hat floating across the water into a stunning runway moment. The contrast between the flowing red dress and the minimalist white backdrop is gorgeous.\n\nThat final twirl deserves a replay.\n\n#PixVerseV7 https://t.co/ma064ehwef",
+      "lang": "en",
+      "media": "video 0:26",
+      "likes": 115,
+      "reposts": 29,
+      "bookmarks": 23,
+      "replies": 11,
+      "quotes": 0,
+      "followers_count": 85202,
+      "hook": "High-contrast surreal visual transformation in PixVerse V7 (floating striped hat -> flowing red dress runway twirl) - 38,465 views.",
+      "video_tip": "Use a single bold colour-contrast transition (crimson cloak emerging from stark white snow on Ice Station Zebra) and hold the final beat for a replay-worthy loop.",
+      "board_rank": 6,
+      "draft_en": "A striped hat drifting over water morphs straight into a high-fashion runway beat in PixVerse V7. Pairing a bold, flowing red gown against a clean white background makes the whole Video pop - and that closing twirl begs for a second watch.",
+      "draft_keywords": [
+        "PixVerse V7",
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.346,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2133686265136513070",
+      "name": "Rafa Gonzalez",
+      "display_name": "Rafa Gonzalez",
+      "handle": "@ElCopyMaster",
+      "views": 32708,
+      "views_label": "32,708",
+      "url": "https://x.com/ElCopyMaster/status/2133686265136513070",
+      "created_at": "2026-12-17T22:10:22.000Z",
+      "posted_at": "2026-12-17T22:10:22.000Z",
+      "text": "WHAT?! I thought Seedance 2.5 was already impressive, but these early Seedance 2.6 results are making me rethink that.\n\nGot to test it through Dreamina and the jump is hard to ignore, especially on fight scenes. The footage really shows how far things have come. Seedance 2.6 https://t.co/wVQKVkXCb7",
+      "original_en": "WHAT?! I thought Seedance 2.5 was already impressive, but these early Seedance 2.6 results are making me rethink that.\n\nGot to test it through Dreamina and the jump is hard to ignore, especially on fight scenes. The footage really shows how far things have come. Seedance 2.6 https://t.co/wVQKVkXCb7",
+      "lang": "en",
+      "media": "video 0:44",
+      "likes": 56,
+      "reposts": 26,
+      "bookmarks": 27,
+      "replies": 9,
+      "quotes": 0,
+      "followers_count": 109919,
+      "hook": "Early-access reaction to Seedance 2.6 on Dreamina specifically highlighting fight-scene physics over Seedance 2.5 - 32,708 views.",
+      "video_tip": "Test Seedance 2.6 vs 2.5 on a 15s close-quarters Warhammer chainsword duel and put the impact frames side by side.",
+      "board_rank": 7,
+      "draft_en": "Early clips from Seedance 2.6 on Dreamina are making Seedance 2.5 look like a stepping stone. The leap in motion quality stands out most during fight choreography - watching this footage makes it clear how fast the gap is widening.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Seedance 2.5",
+        "Dreamina"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.364,
+        "max_copied_run": 2
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2133486627594895733",
+      "name": "Genflick | Making Movies with AI | Join Us",
+      "display_name": "Genflick | Making Movies with AI | Join Us",
+      "handle": "@Genflickmovies",
+      "views": 21755,
+      "views_label": "21,755",
+      "url": "https://x.com/Genflickmovies/status/2133486627594895733",
+      "created_at": "2026-12-17T08:57:04.000Z",
+      "posted_at": "2026-12-17T08:57:04.000Z",
+      "text": "If you're serious about AI filmmaking, watch what Meta just dropped.\n\nMuse Video 2 is live... now the highest-scoring AI video model on the planet. 30-second clips with synced dialogue, music and sound. Subtle, believable acting without extended prompting. Clear text, real https://t.co/FykhZSnTgJ",
+      "original_en": "If you're serious about AI filmmaking, watch what Meta just dropped.\n\nMuse Video 2 is live... now the highest-scoring AI video model on the planet. 30-second clips with synced dialogue, music and sound. Subtle, believable acting without extended prompting. Clear text, real https://t.co/FykhZSnTgJ",
+      "lang": "en",
+      "media": "video 1:34",
+      "likes": 124,
+      "reposts": 6,
+      "bookmarks": 99,
+      "replies": 14,
+      "quotes": 7,
+      "followers_count": 445,
+      "hook": "Filmmaker-targeted pitch on Meta's Muse Video 2: 30-second clips, synced dialogue/music/sound, subtle believable acting without huge prompts - 21,755 views.",
+      "video_tip": "Post a 30s naturalistic hospital or sci-fi interrogation dialogue clip from Muse Video 2 with zero post-dubbing and call out the raw native audio in line 1.",
+      "board_rank": 9,
+      "draft_en": "Meta's Muse Video 2 is now live, and AI filmmakers need to see what this top-ranked video model pulls off. You get 30-second clips with synchronized dialogue, score, and sound effects, plus grounded, understated performances without writing giant prompts - alongside clean text rendering.",
+      "draft_keywords": [
+        "Muse Video 2",
+        "video model",
+        "30-second clips"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.025,
+        "word_overlap": 0.345,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9
+    },
+    {
+      "id": "2133610749796987267",
+      "name": "Maria Quinn",
+      "display_name": "Maria Quinn",
+      "handle": "@Quinn_Codes",
+      "views": 20498,
+      "views_label": "20,498",
+      "url": "https://x.com/Quinn_Codes/status/2133610749796987267",
+      "created_at": "2026-12-17T17:10:17.000Z",
+      "posted_at": "2026-12-17T17:10:17.000Z",
+      "text": "More models. More control. More ways to create. Kling 4.5 Preview is now live on CapCut Web! From up to 45-second generations and fluid action to subtle expressions, multilingual dialogue and richer camera language, there's more room to direct every scene.\n\nFind Kling in Video https://t.co/3jszPoz8Gn",
+      "original_en": "More models. More control. More ways to create. Kling 4.5 Preview is now live on CapCut Web! From up to 45-second generations and fluid action to subtle expressions, multilingual dialogue and richer camera language, there's more room to direct every scene.\n\nFind Kling in Video https://t.co/3jszPoz8Gn",
+      "lang": "en",
+      "media": "photo",
+      "likes": 101,
+      "reposts": 48,
+      "bookmarks": 3,
+      "replies": 13,
+      "quotes": 0,
+      "followers_count": 78389,
+      "hook": "Distribution news: Kling 4.5 Preview live on CapCut Web with 45-second generations, subtle expressions, and multilingual dialogue - 20,498 views.",
+      "video_tip": "Test a continuous 45-second single-take sci-fi monologue in Kling 4.5 Preview and call out the unbroken shot length in the caption.",
+      "board_rank": 10,
+      "draft_en": "Directing longer AI Video scenes just opened up on CapCut Web now that Kling 4.5 Preview has rolled out there. Generations stretch up to 45 seconds with smoother action, nuanced facial acting, multilingual speech, and tighter camera control.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "CapCut Web",
+        "Kling 4.5",
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.458,
+        "max_copied_run": 3
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2133347695469461667",
+      "name": "fred",
+      "display_name": "fred",
+      "handle": "@heyfredds",
+      "views": 19823,
+      "views_label": "19,823",
+      "url": "https://x.com/heyfredds/status/2133347695469461667",
+      "created_at": "2026-12-16T23:45:00.000Z",
+      "posted_at": "2026-12-16T23:45:00.000Z",
+      "text": "AI VIDEO JUST GOT STUPIDLY CHEAP.\n\nthis fully edited 30-second clip cost $1.20 in Higgsfield Muse Video 2. one text prompt, it does the cuts by itself\n\n$0.04/sec at 720p + up to 900 free seconds a day. it's in the Higgsfield MCP too https://t.co/bNcCNf1D2N https://t.co/eukd1sUVF6",
+      "original_en": "AI VIDEO JUST GOT STUPIDLY CHEAP.\n\nthis fully edited 30-second clip cost $1.20 in Higgsfield Muse Video 2. one text prompt, it does the cuts by itself\n\n$0.04/sec at 720p + up to 900 free seconds a day. it's in the Higgsfield MCP too https://t.co/bNcCNf1D2N https://t.co/eukd1sUVF6",
+      "lang": "en",
+      "media": "video 0:30",
+      "likes": 151,
+      "reposts": 7,
+      "bookmarks": 11,
+      "replies": 5,
+      "quotes": 2,
+      "followers_count": 11870,
+      "hook": "Price-shock hook ('AI VIDEO JUST GOT STUPIDLY CHEAP'): $1.20 for a fully edited 30s clip in Higgsfield Muse Video 2 ($0.04/sec + 900 free sec/day) - 19,823 views.",
+      "video_tip": "Pair a polished 30s commercial spec spot (BigBot Studios style) with the exact render cost on screen ($1.20) to hook direct client buyers and creators.",
+      "board_rank": 11
+    },
+    {
+      "id": "2133537376274448594",
+      "name": "Yuwei Niu",
+      "display_name": "Yuwei Niu",
+      "handle": "@purshow04",
+      "views": 19556,
+      "views_label": "19,556",
+      "url": "https://x.com/purshow04/status/2133537376274448594",
+      "created_at": "2026-12-17T12:18:44.000Z",
+      "posted_at": "2026-12-17T12:18:44.000Z",
+      "text": "无比疯狂的十二月....\n\n12.01：Amazon Ergo\n12.02： Gemini 4 Live\n12.03：MiniMax M4、FLUX 3.1 Image\n12.04：Qwen4-35B-A3B\n12.07：阿里 HappyWan\n12.09：FLUX 3.1 Video\n12.10：Anthropic 内部 Model 7 风险报告\n12.11： GPT-6.3 Astra\n12.13：“I've completely solved JEPA”",
+      "original_en": "[Original language: Chinese] An insanely crazy December....\n\n12.01: Amazon Ergo\n12.02: Gemini 4 Live\n12.03: MiniMax M4, FLUX 3.1 Image\n12.04: Qwen4-35B-A3B\n12.07: Alibaba HappyWan\n12.09: FLUX 3.1 Video\n12.10: Anthropic internal Model 7 risk report\n12.11: GPT-6.3 Astra\n12.13: 'I've completely solved JEPA'",
+      "lang": "zh",
+      "media": "text",
+      "likes": 214,
+      "reposts": 8,
+      "bookmarks": 36,
+      "replies": 9,
+      "quotes": 8,
+      "followers_count": 2076,
+      "hook": "Chronological December release-calendar listicle (9 dates from Dec 1 to Dec 13) capturing AI model fatigue and velocity - 19,556 views, 214 likes.",
+      "video_tip": "Cut a fast 20s 'December AI Video Timeline' sizzle reel showing one 2-second shot from each major December video drop (HappyWan, FLUX 3.1 Video, Kling 4.5, Muse Video 2, Seedance 2.6).",
+      "board_rank": 12
+    },
+    {
+      "id": "2133304688565215543",
+      "name": "Ali",
+      "display_name": "Ali",
+      "handle": "@ali0xbt",
+      "views": 18987,
+      "views_label": "18,987",
+      "url": "https://x.com/ali0xbt/status/2133304688565215543",
+      "created_at": "2026-12-16T20:54:07.000Z",
+      "posted_at": "2026-12-16T20:54:07.000Z",
+      "text": "A GOLDEN EAGLE WAS STANDING ON A BABY GOAT'S BACK AT THE EDGE OF A CLIFF\n\ntry it: https://t.co/x2VNi6oADe\n\n323,000 views on Instagram in under 3 days\n\nthe kid is still on its feet with the eagle's talons in its back, and the ledge ends a step in front of it. somebody is filming https://t.co/ypreti1PQF https://t.co/5V1DrF4xIe",
+      "original_en": "A GOLDEN EAGLE WAS STANDING ON A BABY GOAT'S BACK AT THE EDGE OF A CLIFF\n\ntry it: https://t.co/x2VNi6oADe\n\n323,000 views on Instagram in under 3 days\n\nthe kid is still on its feet with the eagle's talons in its back, and the ledge ends a step in front of it. somebody is filming https://t.co/ypreti1PQF https://t.co/5V1DrF4xIe",
+      "lang": "en",
+      "media": "video 0:28",
+      "likes": 21,
+      "reposts": 0,
+      "bookmarks": 8,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 663,
+      "hook": "All-caps surreal wildlife image hook + cross-platform proof ('323,000 views on Instagram in under 3 days') - 18,987 views.",
+      "video_tip": "Lead with one impossible wildlife/sci-fi tableau in the first frame ('A TITAN STANDING OVER A MEDIEVAL VILLAGE') and let the first 2 seconds of motion do the work.",
+      "board_rank": 13
+    },
+    {
+      "id": "2133349932341866781",
+      "name": "Zack (Paid Ads Specialist)",
+      "display_name": "Zack (Paid Ads Specialist)",
+      "handle": "@zackpaid",
+      "views": 15017,
+      "views_label": "15,017",
+      "url": "https://x.com/zackpaid/status/2133349932341866781",
+      "created_at": "2026-12-16T23:53:54.000Z",
+      "posted_at": "2026-12-16T23:53:54.000Z",
+      "text": "do you have ANY idea what this means for meta ads?\n\nmeta just dropped its own video model, muse video 2, and it's live on higgsfield right now. it's crazy good.\n\nyou can now make full 30 second video ads with real sound without booking a shoot, hiring ugc creators or editing a https://t.co/u6KiIAFX3s",
+      "original_en": "do you have ANY idea what this means for meta ads?\n\nmeta just dropped its own video model, muse video 2, and it's live on higgsfield right now. it's crazy good.\n\nyou can now make full 30 second video ads with real sound without booking a shoot, hiring ugc creators or editing a https://t.co/u6KiIAFX3s",
+      "lang": "en",
+      "media": "text",
+      "likes": 139,
+      "reposts": 6,
+      "bookmarks": 189,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 64437,
+      "hook": "Business-angle hook ('do you have ANY idea what this means for meta ads?') connecting Muse Video 2 on Higgsfield to 30s UGC/ad production without shoots - 15,017 views.",
+      "video_tip": "Show a 30s BigBot Studios spec ad made in Muse Video 2 with native dialogue and break down why human direction still separates a real commercial from AI slop.",
+      "board_rank": 14
+    },
+    {
+      "id": "2133286034356212068",
+      "name": "TAMBV",
+      "display_name": "TAMBV",
+      "handle": "@itstambv",
+      "views": 12567,
+      "views_label": "12,567",
+      "url": "https://x.com/itstambv/status/2133286034356212068",
+      "created_at": "2026-12-16T19:39:59.000Z",
+      "posted_at": "2026-12-16T19:39:59.000Z",
+      "text": "NOPE\nMy short film for the Higgsfield RUN:TIME SAKUGA hackathon\n\nModels used: Soul Cinematic, Soul Location, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3\n@Higgsfield https://t.co/E63S9vLW9C",
+      "original_en": "NOPE\nMy short film for the Higgsfield RUN:TIME SAKUGA hackathon\n\nModels used: Soul Cinematic, Soul Location, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3\n@Higgsfield https://t.co/E63S9vLW9C",
+      "lang": "en",
+      "media": "video 1:30",
+      "likes": 184,
+      "reposts": 8,
+      "bookmarks": 150,
+      "replies": 14,
+      "quotes": 3,
+      "followers_count": 326,
+      "hook": "90-second Higgsfield RUN:TIME SAKUGA hackathon short film ('NOPE') listing its full multi-model stack (Soul Cinematic, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3) - 12,567 views, 184 likes.",
+      "video_tip": "Always list your exact 3-5 model stack under every finished short film or hackathon entry; creators bookmark stack breakdowns at high rates.",
+      "board_rank": 15
+    },
+    {
+      "id": "2133320154364682467",
+      "name": "JORDAN",
+      "display_name": "JORDAN",
+      "handle": "@iamjordan",
+      "views": 8465,
+      "views_label": "8,465",
+      "url": "https://x.com/iamjordan/status/2133320154364682467",
+      "created_at": "2026-12-16T21:55:34.000Z",
+      "posted_at": "2026-12-16T21:55:34.000Z",
+      "text": "I turned one shampoo photo into a 25-second soap-opera ad in 5 minutes for $4.\n\nMadam tells the maid to steal a strand of hair for a DNA test… and the twist completely flips the script.\n\nIt's built on Dreamina, an official Seedance tool with an MKT model trained on real https://t.co/G0U8apHR5W",
+      "original_en": "I turned one shampoo photo into a 25-second soap-opera ad in 5 minutes for $4.\n\nMadam tells the maid to steal a strand of hair for a DNA test… and the twist completely flips the script.\n\nIt's built on Dreamina, an official Seedance tool with an MKT model trained on real https://t.co/G0U8apHR5W",
+      "lang": "en",
+      "media": "video 0:23",
+      "likes": 49,
+      "reposts": 13,
+      "bookmarks": 7,
+      "replies": 16,
+      "quotes": 0,
+      "followers_count": 13321,
+      "hook": "Specific time+cost+twist formula ('one shampoo photo -> 25-second soap-opera ad in 5 minutes for $4' on Dreamina/Seedance) - 8,465 views.",
+      "video_tip": "Turn one mundane product photo into a 25s melodramatic mini-drama with a twist ending in Seedance/Dreamina, and put '1 photo -> 25s ad -> $4' in the opening line.",
+      "board_rank": 16
+    },
+    {
+      "id": "2133711805084053728",
+      "name": "Tess",
+      "display_name": "Tess",
+      "handle": "@tessmoro",
+      "views": 8177,
+      "views_label": "8,177",
+      "url": "https://x.com/tessmoro/status/2133711805084053728",
+      "created_at": "2026-12-17T23:51:51.000Z",
+      "posted_at": "2026-12-17T23:51:51.000Z",
+      "text": "$0 AI anime is about to get crazy 🔥\n\nmade with free Higgsfield Kling 4.5 https://t.co/MqN3XGuJC8 https://t.co/Xmgn7Qybqz",
+      "original_en": "$0 AI anime is about to get crazy 🔥\n\nmade with free Higgsfield Kling 4.5 https://t.co/MqN3XGuJC8 https://t.co/Xmgn7Qybqz",
+      "lang": "en",
+      "media": "video 0:31",
+      "likes": 202,
+      "reposts": 169,
+      "bookmarks": 21,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 198,
+      "hook": "'$0 AI anime' price-zero hook + free Higgsfield Kling 4.5 tag on a 31s anime action clip - 8,177 views, 202 likes.",
+      "video_tip": "Generate a 25-30s Warhammer 40K anime opening sequence in free Higgsfield Kling 4.5 and lead with the $0 production angle.",
+      "board_rank": 17
+    },
+    {
+      "id": "2133721512364687400",
+      "name": "qav",
+      "display_name": "qav",
+      "handle": "@qavhel",
+      "views": 7427,
+      "views_label": "7,427",
+      "url": "https://x.com/qavhel/status/2133721512364687400",
+      "created_at": "2026-12-18T00:30:25.000Z",
+      "posted_at": "2026-12-18T00:30:25.000Z",
+      "text": "next era of AI anime is here 💀\n\nthis is free Higgsfield Kling 4.5 btw https://t.co/ezbYeokW0x https://t.co/fzb2PGhMjV",
+      "original_en": "next era of AI anime is here 💀\n\nthis is free Higgsfield Kling 4.5 btw https://t.co/ezbYeokW0x https://t.co/fzb2PGhMjV",
+      "lang": "en",
+      "media": "video 0:40",
+      "likes": 187,
+      "reposts": 168,
+      "bookmarks": 9,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 122,
+      "hook": "Two-line hype caption ('next era of AI anime is here 💀 / this is free Higgsfield Kling 4.5 btw') on a 40s anime clip - 7,427 views, 187 likes.",
+      "video_tip": "Pair a crisp 30-40s cel-shaded anime combat clip with a casual two-line caption naming the free model tier.",
+      "board_rank": 18
+    },
+    {
+      "id": "2133711084247040156",
+      "name": "Étienne",
+      "display_name": "Étienne",
+      "handle": "@aytyen",
+      "views": 7060,
+      "views_label": "7,060",
+      "url": "https://x.com/aytyen/status/2133711084247040156",
+      "created_at": "2026-12-17T23:48:59.000Z",
+      "posted_at": "2026-12-17T23:48:59.000Z",
+      "text": "ok making an AI anime for $0 is actually INSANE 🫢  \n\nmade with free Kling 4.5 on Higgsfield https://t.co/H1n3MddfZE https://t.co/jMUFOOQVhV",
+      "original_en": "ok making an AI anime for $0 is actually INSANE 🫢  \n\nmade with free Kling 4.5 on Higgsfield https://t.co/H1n3MddfZE https://t.co/jMUFOOQVhV",
+      "lang": "en",
+      "media": "video 1:19",
+      "likes": 205,
+      "reposts": 173,
+      "bookmarks": 15,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 243,
+      "hook": "Third coordinated '$0 AI anime + free Kling 4.5 on Higgsfield' clip (79s) proving a viral meme-template wave - 7,060 views, 205 likes.",
+      "video_tip": "Stand out from the $0 AI anime wave by showing a 3-shot character-consistency turnaround -> live anime fight using Kling 4.5 Reference-to-Video.",
+      "board_rank": 19
+    },
+    {
+      "id": "2133699330934706681",
+      "name": "A.I.Warper",
+      "display_name": "A.I.Warper",
+      "handle": "@AIWarper",
+      "views": 6590,
+      "views_label": "6,590",
+      "url": "https://x.com/AIWarper/status/2133699330934706681",
+      "created_at": "2026-12-17T23:02:17.000Z",
+      "posted_at": "2026-12-17T23:02:17.000Z",
+      "text": "Kling 4.5 &gt; HappyWan &gt; Muse Video 2.0\n\nSeedance 2.6 I am still excited to test, but fear it will be still an absolute fortune to run.\n\nKling 4.5 for me is the best model right now in terms of enjoyment to use.",
+      "original_en": "Kling 4.5 &gt; HappyWan &gt; Muse Video 2.0\n\nSeedance 2.6 I am still excited to test, but fear it will be still an absolute fortune to run.\n\nKling 4.5 for me is the best model right now in terms of enjoyment to use.",
+      "lang": "en",
+      "media": "text",
+      "likes": 124,
+      "reposts": 3,
+      "bookmarks": 20,
+      "replies": 30,
+      "quotes": 0,
+      "followers_count": 38306,
+      "hook": "Crisp 1-line model ranking ('Kling 4.5 > HappyWan > Muse Video 2.0') plus honest cost fear on Seedance 2.6 - 6,590 views, 124 likes.",
+      "video_tip": "Post your own 1-line practitioner ranking for sci-fi/dramatic filmmaking (Kling 4.5 vs Muse Video 2 vs Seedance 2.6 vs Grok Imagine) paired with a 15s split-screen clip.",
+      "board_rank": 20
+    },
+    {
+      "id": "2133566417136210427",
+      "name": "Miss Malfoid",
+      "display_name": "Miss Malfoid",
+      "handle": "@p_l_a_n_l_o_s",
+      "views": 5832,
+      "views_label": "5,832",
+      "url": "https://x.com/p_l_a_n_l_o_s/status/2133566417136210427",
+      "created_at": "2026-12-17T14:14:08.000Z",
+      "posted_at": "2026-12-17T14:14:08.000Z",
+      "text": "This is the same promt, but created with kling 4.5 I like the seedance video better, but with kling 4.5 you can use up to 45 seconds, which gives the scene a little more time to breath. \n#MalfoidArt #Kling45 https://t.co/Z8kdzmtT5m",
+      "original_en": "This is the same promt, but created with kling 4.5 I like the seedance video better, but with kling 4.5 you can use up to 45 seconds, which gives the scene a little more time to breath. \n#MalfoidArt #Kling45 https://t.co/Z8kdzmtT5m",
+      "lang": "en",
+      "media": "video 0:41",
+      "likes": 84,
+      "reposts": 3,
+      "bookmarks": 19,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 3817,
+      "hook": "Honest A/B trade-off: prefers Seedance look, but Kling 4.5's 45-second duration gives scenes room to breathe - 5,832 views, 84 likes.",
+      "video_tip": "Show a 40s unbroken dramatic shot in Kling 4.5 vs a shorter Seedance clip and explain why pacing/breathing room matters more than raw gloss.",
+      "board_rank": 21
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2133676631747359210",
+      "name": "Higgsfield AI 🧩",
+      "display_name": "Higgsfield AI 🧩",
+      "handle": "@higgsfield",
+      "views": 288419,
+      "views_label": "288,419",
+      "url": "https://x.com/higgsfield/status/2133676631747359210",
+      "created_at": "2026-12-17T21:32:05.000Z",
+      "posted_at": "2026-12-17T21:32:05.000Z",
+      "text": "Kling 4.5 Reference-to-Video is live, exclusively on Higgsfield.\n\n&gt; Add up to 6 references: characters, props, a location\n&gt; The lowest price on the market, from $0.0132 per second\n&gt; Perfect for AI anime\n\nTry now for free on Higgsfield. https://t.co/fh9xTTmmmk",
+      "original_en": "Kling 4.5 Reference-to-Video is live, exclusively on Higgsfield.\n\n&gt; Add up to 6 references: characters, props, a location\n&gt; The lowest price on the market, from $0.0132 per second\n&gt; Perfect for AI anime\n\nTry now for free on Higgsfield. https://t.co/fh9xTTmmmk",
+      "lang": "en",
+      "media": "video 0:38",
+      "likes": 1645,
+      "reposts": 369,
+      "bookmarks": 754,
+      "replies": 86,
+      "quotes": 65,
+      "followers_count": 173963,
+      "hook": "Official platform launch: Kling 4.5 Reference-to-Video exclusive on Higgsfield (up to 6 references, $0.0132/sec, built for AI anime) - 288,419 views, 1,645 likes.",
+      "video_tip": "Feed 4-6 references (Space Marine character sheet, bolter prop, cathedral hall location) into Kling 4.5 Reference-to-Video on Higgsfield and cut a 25s multi-angle showcase with the reference thumbnails pinned in the first 2 seconds.",
+      "board_rank": 1,
+      "draft_en": "Character consistency in AI anime just got a serious upgrade on Higgsfield. You can now feed up to 6 reference inputs - characters, props, and a location - straight into Kling 4.5 Reference-to-Video. Pricing starts at $0.0132 per second, with free access live exclusively on the platform.",
+      "draft_keywords": [
+        "Kling 4.5 Reference-to-Video",
+        "Higgsfield",
+        "AI anime",
+        "Kling 4.5"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.52,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133517254855712998",
+      "name": "Mike Baller(Ø,G)🇱🇷",
+      "display_name": "Mike Baller(Ø,G)🇱🇷",
+      "handle": "@bigball_mike",
+      "views": 139883,
+      "views_label": "139,883",
+      "url": "https://x.com/bigball_mike/status/2133517254855712998",
+      "created_at": "2026-12-17T10:58:47.000Z",
+      "posted_at": "2026-12-17T10:58:47.000Z",
+      "text": "One sunset. A whole building full of lives. Then the fall.\n\nWatch the full AI short film, Falling — Made in ReelFlow.\nMore at https://t.co/HiMSFOi0M9\n@Reelflow_AI https://t.co/lnff58nTD3",
+      "original_en": "One sunset. A whole building full of lives. Then the fall.\n\nWatch the full AI short film, Falling — Made in ReelFlow.\nMore at https://t.co/HiMSFOi0M9\n@Reelflow_AI https://t.co/lnff58nTD3",
+      "lang": "en",
+      "media": "video 0:27",
+      "likes": 66,
+      "reposts": 63,
+      "bookmarks": 3,
+      "replies": 10,
+      "quotes": 0,
+      "followers_count": 25956,
+      "hook": "Three-sentence micro-logline ('One sunset. A whole building full of lives. Then the fall.') for an AI short film - 139,883 views. Classic thriller rhythm.",
+      "video_tip": "Open your next short film teaser with three punchy 3-5 word sentences establishing time, place, and rupture, over a 25s slow-burn wide shot that breaks on beat 3.",
+      "board_rank": 2,
+      "draft_en": "AI Video storytelling works best when the stakes hit in three beats: an entire building packed with ordinary lives at sunset, right before everything collapses. ReelFlow's full short film Falling leans straight into that tension - watch it via @Reelflow_AI at https://t.co/HiMSFOi0M9",
+      "draft_keywords": [
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.346,
+        "max_copied_run": 3
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Multi-model benchmarks & short films"
+      }
+    },
+    {
+      "id": "2133468096828518484",
+      "name": "AntonioAI",
+      "display_name": "AntonioAI",
+      "handle": "@AI_with_Antonio",
+      "views": 64263,
+      "views_label": "64,263",
+      "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+      "created_at": "2026-12-17T07:43:26.000Z",
+      "posted_at": "2026-12-17T07:43:26.000Z",
+      "text": "Same 2 text prompts. 6 flagship AI video models. 100% raw native audio.\n\nNo reference images. No dark shadows to hide bad physics.\n\nTest 1: Bright daylight skin, wok fire, flying food & direct lip-sync\nTest 2: Theatrical anime style lock, 180° camera whip & sword parries\n\nModels tested in order:\n01. Seedance 2.5 (@BytePlusGlobal )\n02. Kling 4.5 (@Kling_ai  )\n03. PixVerse V7 (@PixVerse )\n04. MAGI-2 (@SandAI_HQ )\n05. HappyWan (@HappyWanAI )\n06. Muse 2 (@Muse )\n\nWhich model actually won Test 1 vs. Test 2? And who else is waiting for Seedance 2.6 to roll out so we can drop it into this exact same test? 👇\n\nFull prompts + breakdown in the reply.\n\n#AIVideo #AIAnimation",
+      "original_en": "Same 2 text prompts. 6 flagship AI video models. 100% raw native audio.\n\nNo reference images. No dark shadows to hide bad physics.\n\nTest 1: Bright daylight skin, wok fire, flying food & direct lip-sync\nTest 2: Theatrical anime style lock, 180° camera whip & sword parries\n\nModels tested in order:\n01. Seedance 2.5 (@BytePlusGlobal )\n02. Kling 4.5 (@Kling_ai  )\n03. PixVerse V7 (@PixVerse )\n04. MAGI-2 (@SandAI_HQ )\n05. HappyWan (@HappyWanAI )\n06. Muse 2 (@Muse )\n\nWhich model actually won Test 1 vs. Test 2? And who else is waiting for Seedance 2.6 to roll out so we can drop it into this exact same test? 👇\n\nFull prompts + breakdown in the reply.\n\n#AIVideo #AIAnimation",
+      "lang": "en",
+      "media": "video 1:17",
+      "likes": 381,
+      "reposts": 5,
+      "bookmarks": 7,
+      "replies": 50,
+      "quotes": 2,
+      "followers_count": 14268,
+      "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,263 views, 381 likes.",
+      "video_tip": "Run a 4-model daylight dialogue stress test (Muse Video 2 vs Kling 4.5 vs Seedance 2.6 vs HappyWan) on one naturalistic Short Film 53 scene with synced lip-sync audio and ask viewers which performance feels human.",
+      "board_rank": 3,
+      "draft_en": "Put 6 flagship AI video models head to head with zero reference images and no dark lighting to mask weak physics - just 2 text prompts and 100% raw native audio. One prompt pushes bright daylight skin, wok fire, airborne food, and direct lip-sync; the second tests a 180° camera whip, sword parries, and strict anime style lock. The lineup: Seedance 2.5 (@BytePlusGlobal), Kling 4.5 (@Kling_ai), PixVerse V7 (@PixVerse), MAGI-2 (@SandAI_HQ), HappyWan (@HappyWanAI), and Muse 2 (@Muse). Which model takes each round - and how soon before Seedance 2.6 joins the shootout?",
+      "draft_keywords": [
+        "AI video models",
+        "Seedance 2.5",
+        "Kling 4.5",
+        "PixVerse V7",
+        "HappyWan",
+        "Muse 2",
+        "Seedance 2.6"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.112,
+        "word_overlap": 0.7,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 97,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "video model",
+          "Seedance 2.6",
+          "Seedance 2.5",
+          "HappyWan",
+          "PixVerse V7",
+          "Image"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133338116295725156",
+      "name": "marcus",
+      "display_name": "marcus",
+      "handle": "@marcusyul",
+      "views": 58808,
+      "views_label": "58,808",
+      "url": "https://x.com/marcusyul/status/2133338116295725156",
+      "created_at": "2026-12-16T23:06:57.000Z",
+      "posted_at": "2026-12-16T23:06:57.000Z",
+      "text": "ONE PROMPT. 70 YEARS OF CINEMA.\n\nSame diner, same man, every era:\n\n→ 50s black and white\n→ Technicolor glow\n→ 70s film grain\n→ Modern close-ups\n\nHiggsfield Muse Video 2 knows how each decade of film was actually shot.\n\nYou can see the lighting and the lenses change. https://t.co/rWoXTPZpSp https://t.co/tMPGLa116p",
+      "original_en": "ONE PROMPT. 70 YEARS OF CINEMA.\n\nSame diner, same man, every era:\n\n→ 50s black and white\n→ Technicolor glow\n→ 70s film grain\n→ Modern close-ups\n\nHiggsfield Muse Video 2 knows how each decade of film was actually shot.\n\nYou can see the lighting and the lenses change. https://t.co/rWoXTPZpSp https://t.co/tMPGLa116p",
+      "lang": "en",
+      "media": "video 0:30",
+      "likes": 268,
+      "reposts": 11,
+      "bookmarks": 93,
+      "replies": 8,
+      "quotes": 1,
+      "followers_count": 547919,
+      "hook": "'ONE PROMPT. 70 YEARS OF CINEMA.' Same diner, same man morphing across 50s B&W, Technicolor, 70s grain, modern close-ups in Higgsfield Muse Video 2 - 58,808 views.",
+      "video_tip": "Make a 'Same Space Marine / Same Sci-Fi Diner across 5 Film Eras' 30s single-prompt clip in Muse Video 2 (1950s noir -> 1970s 35mm sci-fi -> 1990s VHS -> modern IMAX) to ride your 1970s sci-fi streak.",
+      "board_rank": 4,
+      "draft_en": "Watch one man in one diner travel across 70 years of film history from a single prompt. Lighting, color, and lens character shift smoothly from 50s monochrome to Technicolor warmth, gritty 70s grain, and crisp modern close-ups. Higgsfield Muse Video 2 actually grasps how each decade was photographed.",
+      "draft_keywords": [
+        "Higgsfield Muse Video",
+        "Muse Video 2",
+        "Higgsfield"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.067,
+        "word_overlap": 0.515,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "Muse Video 2",
+          "Higgsfield Muse Video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133541107791446368",
+      "name": "Rahul",
+      "display_name": "Rahul",
+      "handle": "@sairahul1",
+      "views": 49768,
+      "views_label": "49,768",
+      "url": "https://x.com/sairahul1/status/2133541107791446368",
+      "created_at": "2026-12-17T12:33:34.000Z",
+      "posted_at": "2026-12-17T12:33:34.000Z",
+      "text": "Meta's new video model is on Higgsfield and it might be my favorite video model right now.\n\n• understands camera settings and film eras\n• natively understands internet trends\n• trained on a completely new dataset, nails acting and dialogue\n• built-in editing: one prompt → a https://t.co/9ib9rKboIc https://t.co/MmXKo7rnVA",
+      "original_en": "Meta's new video model is on Higgsfield and it might be my favorite video model right now.\n\n• understands camera settings and film eras\n• natively understands internet trends\n• trained on a completely new dataset, nails acting and dialogue\n• built-in editing: one prompt → a https://t.co/9ib9rKboIc https://t.co/MmXKo7rnVA",
+      "lang": "en",
+      "media": "video 0:21",
+      "likes": 483,
+      "reposts": 90,
+      "bookmarks": 98,
+      "replies": 14,
+      "quotes": 0,
+      "followers_count": 149597,
+      "hook": "Personal verdict on Meta's Muse Video 2 on Higgsfield with 4 scannable bullets (camera settings, film eras, acting/dialogue, built-in editing) - 49,768 views, 483 likes.",
+      "video_tip": "Record a 20s dramatic two-line acting clip in Muse Video 2 with subtle pauses and eye shifts, then list 3-4 concrete directing traits it nailed in bullet form.",
+      "board_rank": 5,
+      "draft_en": "Meta's latest video model just landed on Higgsfield, and the directing controls stand out fast. Trained on a fresh dataset, this model reads camera setups and specific film eras, picks up internet culture natively, handles believable acting and dialogue, and even builds editing straight into a single prompt.",
+      "draft_keywords": [
+        "video model",
+        "Higgsfield",
+        "model"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.469,
+        "max_copied_run": 3
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "model",
+          "video model"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133495790496526668",
+      "name": "Parul Gautam",
+      "display_name": "Parul Gautam",
+      "handle": "@Parul_Gautam7",
+      "views": 38465,
+      "views_label": "38,465",
+      "url": "https://x.com/Parul_Gautam7/status/2133495790496526668",
+      "created_at": "2026-12-17T09:33:29.000Z",
+      "posted_at": "2026-12-17T09:33:29.000Z",
+      "text": "Fashion meets a little bit of magic.\n\nPixVerse V7 turns a striped hat floating across the water into a stunning runway moment. The contrast between the flowing red dress and the minimalist white backdrop is gorgeous.\n\nThat final twirl deserves a replay.\n\n#PixVerseV7 https://t.co/ma064ehwef",
+      "original_en": "Fashion meets a little bit of magic.\n\nPixVerse V7 turns a striped hat floating across the water into a stunning runway moment. The contrast between the flowing red dress and the minimalist white backdrop is gorgeous.\n\nThat final twirl deserves a replay.\n\n#PixVerseV7 https://t.co/ma064ehwef",
+      "lang": "en",
+      "media": "video 0:26",
+      "likes": 115,
+      "reposts": 29,
+      "bookmarks": 23,
+      "replies": 11,
+      "quotes": 0,
+      "followers_count": 85202,
+      "hook": "High-contrast surreal visual transformation in PixVerse V7 (floating striped hat -> flowing red dress runway twirl) - 38,465 views.",
+      "video_tip": "Use a single bold colour-contrast transition (crimson cloak emerging from stark white snow on Ice Station Zebra) and hold the final beat for a replay-worthy loop.",
+      "board_rank": 6,
+      "draft_en": "A striped hat drifting over water morphs straight into a high-fashion runway beat in PixVerse V7. Pairing a bold, flowing red gown against a clean white background makes the whole Video pop - and that closing twirl begs for a second watch.",
+      "draft_keywords": [
+        "PixVerse V7",
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.346,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "PixVerse V7"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Multi-model benchmarks & short films"
+      }
+    },
+    {
+      "id": "2133686265136513070",
+      "name": "Rafa Gonzalez",
+      "display_name": "Rafa Gonzalez",
+      "handle": "@ElCopyMaster",
+      "views": 32708,
+      "views_label": "32,708",
+      "url": "https://x.com/ElCopyMaster/status/2133686265136513070",
+      "created_at": "2026-12-17T22:10:22.000Z",
+      "posted_at": "2026-12-17T22:10:22.000Z",
+      "text": "WHAT?! I thought Seedance 2.5 was already impressive, but these early Seedance 2.6 results are making me rethink that.\n\nGot to test it through Dreamina and the jump is hard to ignore, especially on fight scenes. The footage really shows how far things have come. Seedance 2.6 https://t.co/wVQKVkXCb7",
+      "original_en": "WHAT?! I thought Seedance 2.5 was already impressive, but these early Seedance 2.6 results are making me rethink that.\n\nGot to test it through Dreamina and the jump is hard to ignore, especially on fight scenes. The footage really shows how far things have come. Seedance 2.6 https://t.co/wVQKVkXCb7",
+      "lang": "en",
+      "media": "video 0:44",
+      "likes": 56,
+      "reposts": 26,
+      "bookmarks": 27,
+      "replies": 9,
+      "quotes": 0,
+      "followers_count": 109919,
+      "hook": "Early-access reaction to Seedance 2.6 on Dreamina specifically highlighting fight-scene physics over Seedance 2.5 - 32,708 views.",
+      "video_tip": "Test Seedance 2.6 vs 2.5 on a 15s close-quarters Warhammer chainsword duel and put the impact frames side by side.",
+      "board_rank": 7,
+      "draft_en": "Early clips from Seedance 2.6 on Dreamina are making Seedance 2.5 look like a stepping stone. The leap in motion quality stands out most during fight choreography - watching this footage makes it clear how fast the gap is widening.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Seedance 2.5",
+        "Dreamina"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.364,
+        "max_copied_run": 2
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.6",
+          "Seedance 2.5",
+          "Dreamina"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance 2.6 action rollout"
+      }
+    },
+    {
+      "id": "2133486627594895733",
+      "name": "Genflick | Making Movies with AI | Join Us",
+      "display_name": "Genflick | Making Movies with AI | Join Us",
+      "handle": "@Genflickmovies",
+      "views": 21755,
+      "views_label": "21,755",
+      "url": "https://x.com/Genflickmovies/status/2133486627594895733",
+      "created_at": "2026-12-17T08:57:04.000Z",
+      "posted_at": "2026-12-17T08:57:04.000Z",
+      "text": "If you're serious about AI filmmaking, watch what Meta just dropped.\n\nMuse Video 2 is live... now the highest-scoring AI video model on the planet. 30-second clips with synced dialogue, music and sound. Subtle, believable acting without extended prompting. Clear text, real https://t.co/FykhZSnTgJ",
+      "original_en": "If you're serious about AI filmmaking, watch what Meta just dropped.\n\nMuse Video 2 is live... now the highest-scoring AI video model on the planet. 30-second clips with synced dialogue, music and sound. Subtle, believable acting without extended prompting. Clear text, real https://t.co/FykhZSnTgJ",
+      "lang": "en",
+      "media": "video 1:34",
+      "likes": 124,
+      "reposts": 6,
+      "bookmarks": 99,
+      "replies": 14,
+      "quotes": 7,
+      "followers_count": 445,
+      "hook": "Filmmaker-targeted pitch on Meta's Muse Video 2: 30-second clips, synced dialogue/music/sound, subtle believable acting without huge prompts - 21,755 views.",
+      "video_tip": "Post a 30s naturalistic hospital or sci-fi interrogation dialogue clip from Muse Video 2 with zero post-dubbing and call out the raw native audio in line 1.",
+      "board_rank": 9,
+      "draft_en": "Meta's Muse Video 2 is now live, and AI filmmakers need to see what this top-ranked video model pulls off. You get 30-second clips with synchronized dialogue, score, and sound effects, plus grounded, understated performances without writing giant prompts - alongside clean text rendering.",
+      "draft_keywords": [
+        "Muse Video 2",
+        "video model",
+        "30-second clips"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.025,
+        "word_overlap": 0.345,
+        "max_copied_run": 4
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "model",
+          "Muse Video 2",
+          "video model"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Multi-model benchmarks & short films"
+      }
+    },
+    {
+      "id": "2133610749796987267",
+      "name": "Maria Quinn",
+      "display_name": "Maria Quinn",
+      "handle": "@Quinn_Codes",
+      "views": 20498,
+      "views_label": "20,498",
+      "url": "https://x.com/Quinn_Codes/status/2133610749796987267",
+      "created_at": "2026-12-17T17:10:17.000Z",
+      "posted_at": "2026-12-17T17:10:17.000Z",
+      "text": "More models. More control. More ways to create. Kling 4.5 Preview is now live on CapCut Web! From up to 45-second generations and fluid action to subtle expressions, multilingual dialogue and richer camera language, there's more room to direct every scene.\n\nFind Kling in Video https://t.co/3jszPoz8Gn",
+      "original_en": "More models. More control. More ways to create. Kling 4.5 Preview is now live on CapCut Web! From up to 45-second generations and fluid action to subtle expressions, multilingual dialogue and richer camera language, there's more room to direct every scene.\n\nFind Kling in Video https://t.co/3jszPoz8Gn",
+      "lang": "en",
+      "media": "photo",
+      "likes": 101,
+      "reposts": 48,
+      "bookmarks": 3,
+      "replies": 13,
+      "quotes": 0,
+      "followers_count": 78389,
+      "hook": "Distribution news: Kling 4.5 Preview live on CapCut Web with 45-second generations, subtle expressions, and multilingual dialogue - 20,498 views.",
+      "video_tip": "Test a continuous 45-second single-take sci-fi monologue in Kling 4.5 Preview and call out the unbroken shot length in the caption.",
+      "board_rank": 10,
+      "draft_en": "Directing longer AI Video scenes just opened up on CapCut Web now that Kling 4.5 Preview has rolled out there. Generations stretch up to 45 seconds with smoother action, nuanced facial acting, multilingual speech, and tighter camera control.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "CapCut Web",
+        "Kling 4.5",
+        "Video"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.458,
+        "max_copied_run": 3
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "Kling 4.5 Preview"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133347695469461667",
+      "name": "fred",
+      "display_name": "fred",
+      "handle": "@heyfredds",
+      "views": 19823,
+      "views_label": "19,823",
+      "url": "https://x.com/heyfredds/status/2133347695469461667",
+      "created_at": "2026-12-16T23:45:00.000Z",
+      "posted_at": "2026-12-16T23:45:00.000Z",
+      "text": "AI VIDEO JUST GOT STUPIDLY CHEAP.\n\nthis fully edited 30-second clip cost $1.20 in Higgsfield Muse Video 2. one text prompt, it does the cuts by itself\n\n$0.04/sec at 720p + up to 900 free seconds a day. it's in the Higgsfield MCP too https://t.co/bNcCNf1D2N https://t.co/eukd1sUVF6",
+      "original_en": "AI VIDEO JUST GOT STUPIDLY CHEAP.\n\nthis fully edited 30-second clip cost $1.20 in Higgsfield Muse Video 2. one text prompt, it does the cuts by itself\n\n$0.04/sec at 720p + up to 900 free seconds a day. it's in the Higgsfield MCP too https://t.co/bNcCNf1D2N https://t.co/eukd1sUVF6",
+      "lang": "en",
+      "media": "video 0:30",
+      "likes": 151,
+      "reposts": 7,
+      "bookmarks": 11,
+      "replies": 5,
+      "quotes": 2,
+      "followers_count": 11870,
+      "hook": "Price-shock hook ('AI VIDEO JUST GOT STUPIDLY CHEAP'): $1.20 for a fully edited 30s clip in Higgsfield Muse Video 2 ($0.04/sec + 900 free sec/day) - 19,823 views.",
+      "video_tip": "Pair a polished 30s commercial spec spot (BigBot Studios style) with the exact render cost on screen ($1.20) to hook direct client buyers and creators.",
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "Muse Video 2",
+          "Higgsfield Muse Video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133537376274448594",
+      "name": "Yuwei Niu",
+      "display_name": "Yuwei Niu",
+      "handle": "@purshow04",
+      "views": 19556,
+      "views_label": "19,556",
+      "url": "https://x.com/purshow04/status/2133537376274448594",
+      "created_at": "2026-12-17T12:18:44.000Z",
+      "posted_at": "2026-12-17T12:18:44.000Z",
+      "text": "无比疯狂的十二月....\n\n12.01：Amazon Ergo\n12.02： Gemini 4 Live\n12.03：MiniMax M4、FLUX 3.1 Image\n12.04：Qwen4-35B-A3B\n12.07：阿里 HappyWan\n12.09：FLUX 3.1 Video\n12.10：Anthropic 内部 Model 7 风险报告\n12.11： GPT-6.3 Astra\n12.13：“I've completely solved JEPA”",
+      "original_en": "[Original language: Chinese] An insanely crazy December....\n\n12.01: Amazon Ergo\n12.02: Gemini 4 Live\n12.03: MiniMax M4, FLUX 3.1 Image\n12.04: Qwen4-35B-A3B\n12.07: Alibaba HappyWan\n12.09: FLUX 3.1 Video\n12.10: Anthropic internal Model 7 risk report\n12.11: GPT-6.3 Astra\n12.13: 'I've completely solved JEPA'",
+      "lang": "zh",
+      "media": "text",
+      "likes": 214,
+      "reposts": 8,
+      "bookmarks": 36,
+      "replies": 9,
+      "quotes": 8,
+      "followers_count": 2076,
+      "hook": "Chronological December release-calendar listicle (9 dates from Dec 1 to Dec 13) capturing AI model fatigue and velocity - 19,556 views, 214 likes.",
+      "video_tip": "Cut a fast 20s 'December AI Video Timeline' sizzle reel showing one 2-second shot from each major December video drop (HappyWan, FLUX 3.1 Video, Kling 4.5, Muse Video 2, Seedance 2.6).",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "model",
+          "HappyWan",
+          "Image"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2133304688565215543",
+      "name": "Ali",
+      "display_name": "Ali",
+      "handle": "@ali0xbt",
+      "views": 18987,
+      "views_label": "18,987",
+      "url": "https://x.com/ali0xbt/status/2133304688565215543",
+      "created_at": "2026-12-16T20:54:07.000Z",
+      "posted_at": "2026-12-16T20:54:07.000Z",
+      "text": "A GOLDEN EAGLE WAS STANDING ON A BABY GOAT'S BACK AT THE EDGE OF A CLIFF\n\ntry it: https://t.co/x2VNi6oADe\n\n323,000 views on Instagram in under 3 days\n\nthe kid is still on its feet with the eagle's talons in its back, and the ledge ends a step in front of it. somebody is filming https://t.co/ypreti1PQF https://t.co/5V1DrF4xIe",
+      "original_en": "A GOLDEN EAGLE WAS STANDING ON A BABY GOAT'S BACK AT THE EDGE OF A CLIFF\n\ntry it: https://t.co/x2VNi6oADe\n\n323,000 views on Instagram in under 3 days\n\nthe kid is still on its feet with the eagle's talons in its back, and the ledge ends a step in front of it. somebody is filming https://t.co/ypreti1PQF https://t.co/5V1DrF4xIe",
+      "lang": "en",
+      "media": "video 0:28",
+      "likes": 21,
+      "reposts": 0,
+      "bookmarks": 8,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 663,
+      "hook": "All-caps surreal wildlife image hook + cross-platform proof ('323,000 views on Instagram in under 3 days') - 18,987 views.",
+      "video_tip": "Lead with one impossible wildlife/sci-fi tableau in the first frame ('A TITAN STANDING OVER A MEDIEVAL VILLAGE') and let the first 2 seconds of motion do the work.",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2133349932341866781",
+      "name": "Zack (Paid Ads Specialist)",
+      "display_name": "Zack (Paid Ads Specialist)",
+      "handle": "@zackpaid",
+      "views": 15017,
+      "views_label": "15,017",
+      "url": "https://x.com/zackpaid/status/2133349932341866781",
+      "created_at": "2026-12-16T23:53:54.000Z",
+      "posted_at": "2026-12-16T23:53:54.000Z",
+      "text": "do you have ANY idea what this means for meta ads?\n\nmeta just dropped its own video model, muse video 2, and it's live on higgsfield right now. it's crazy good.\n\nyou can now make full 30 second video ads with real sound without booking a shoot, hiring ugc creators or editing a https://t.co/u6KiIAFX3s",
+      "original_en": "do you have ANY idea what this means for meta ads?\n\nmeta just dropped its own video model, muse video 2, and it's live on higgsfield right now. it's crazy good.\n\nyou can now make full 30 second video ads with real sound without booking a shoot, hiring ugc creators or editing a https://t.co/u6KiIAFX3s",
+      "lang": "en",
+      "media": "text",
+      "likes": 139,
+      "reposts": 6,
+      "bookmarks": 189,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 64437,
+      "hook": "Business-angle hook ('do you have ANY idea what this means for meta ads?') connecting Muse Video 2 on Higgsfield to 30s UGC/ad production without shoots - 15,017 views.",
+      "video_tip": "Show a 30s BigBot Studios spec ad made in Muse Video 2 with native dialogue and break down why human direction still separates a real commercial from AI slop.",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 88,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "model",
+          "Muse Video 2",
+          "video model"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133286034356212068",
+      "name": "TAMBV",
+      "display_name": "TAMBV",
+      "handle": "@itstambv",
+      "views": 12567,
+      "views_label": "12,567",
+      "url": "https://x.com/itstambv/status/2133286034356212068",
+      "created_at": "2026-12-16T19:39:59.000Z",
+      "posted_at": "2026-12-16T19:39:59.000Z",
+      "text": "NOPE\nMy short film for the Higgsfield RUN:TIME SAKUGA hackathon\n\nModels used: Soul Cinematic, Soul Location, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3\n@Higgsfield https://t.co/E63S9vLW9C",
+      "original_en": "NOPE\nMy short film for the Higgsfield RUN:TIME SAKUGA hackathon\n\nModels used: Soul Cinematic, Soul Location, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3\n@Higgsfield https://t.co/E63S9vLW9C",
+      "lang": "en",
+      "media": "video 1:30",
+      "likes": 184,
+      "reposts": 8,
+      "bookmarks": 150,
+      "replies": 14,
+      "quotes": 3,
+      "followers_count": 326,
+      "hook": "90-second Higgsfield RUN:TIME SAKUGA hackathon short film ('NOPE') listing its full multi-model stack (Soul Cinematic, Seedance 2.5, Happy Wan Prime, Kling 4.5, GPT Image 2.5, Nano Banana 3) - 12,567 views, 184 likes.",
+      "video_tip": "Always list your exact 3-5 model stack under every finished short film or hackathon entry; creators bookmark stack breakdowns at high rates.",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "model",
+          "Seedance 2.5",
+          "Image"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133320154364682467",
+      "name": "JORDAN",
+      "display_name": "JORDAN",
+      "handle": "@iamjordan",
+      "views": 8465,
+      "views_label": "8,465",
+      "url": "https://x.com/iamjordan/status/2133320154364682467",
+      "created_at": "2026-12-16T21:55:34.000Z",
+      "posted_at": "2026-12-16T21:55:34.000Z",
+      "text": "I turned one shampoo photo into a 25-second soap-opera ad in 5 minutes for $4.\n\nMadam tells the maid to steal a strand of hair for a DNA test… and the twist completely flips the script.\n\nIt's built on Dreamina, an official Seedance tool with an MKT model trained on real https://t.co/G0U8apHR5W",
+      "original_en": "I turned one shampoo photo into a 25-second soap-opera ad in 5 minutes for $4.\n\nMadam tells the maid to steal a strand of hair for a DNA test… and the twist completely flips the script.\n\nIt's built on Dreamina, an official Seedance tool with an MKT model trained on real https://t.co/G0U8apHR5W",
+      "lang": "en",
+      "media": "video 0:23",
+      "likes": 49,
+      "reposts": 13,
+      "bookmarks": 7,
+      "replies": 16,
+      "quotes": 0,
+      "followers_count": 13321,
+      "hook": "Specific time+cost+twist formula ('one shampoo photo -> 25-second soap-opera ad in 5 minutes for $4' on Dreamina/Seedance) - 8,465 views.",
+      "video_tip": "Turn one mundane product photo into a 25s melodramatic mini-drama with a twist ending in Seedance/Dreamina, and put '1 photo -> 25s ad -> $4' in the opening line.",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "model",
+          "Dreamina"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance 2.6 action rollout"
+      }
+    },
+    {
+      "id": "2133711805084053728",
+      "name": "Tess",
+      "display_name": "Tess",
+      "handle": "@tessmoro",
+      "views": 8177,
+      "views_label": "8,177",
+      "url": "https://x.com/tessmoro/status/2133711805084053728",
+      "created_at": "2026-12-17T23:51:51.000Z",
+      "posted_at": "2026-12-17T23:51:51.000Z",
+      "text": "$0 AI anime is about to get crazy 🔥\n\nmade with free Higgsfield Kling 4.5 https://t.co/MqN3XGuJC8 https://t.co/Xmgn7Qybqz",
+      "original_en": "$0 AI anime is about to get crazy 🔥\n\nmade with free Higgsfield Kling 4.5 https://t.co/MqN3XGuJC8 https://t.co/Xmgn7Qybqz",
+      "lang": "en",
+      "media": "video 0:31",
+      "likes": 202,
+      "reposts": 169,
+      "bookmarks": 21,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 198,
+      "hook": "'$0 AI anime' price-zero hook + free Higgsfield Kling 4.5 tag on a 31s anime action clip - 8,177 views, 202 likes.",
+      "video_tip": "Generate a 25-30s Warhammer 40K anime opening sequence in free Higgsfield Kling 4.5 and lead with the $0 production angle.",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime",
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133721512364687400",
+      "name": "qav",
+      "display_name": "qav",
+      "handle": "@qavhel",
+      "views": 7427,
+      "views_label": "7,427",
+      "url": "https://x.com/qavhel/status/2133721512364687400",
+      "created_at": "2026-12-18T00:30:25.000Z",
+      "posted_at": "2026-12-18T00:30:25.000Z",
+      "text": "next era of AI anime is here 💀\n\nthis is free Higgsfield Kling 4.5 btw https://t.co/ezbYeokW0x https://t.co/fzb2PGhMjV",
+      "original_en": "next era of AI anime is here 💀\n\nthis is free Higgsfield Kling 4.5 btw https://t.co/ezbYeokW0x https://t.co/fzb2PGhMjV",
+      "lang": "en",
+      "media": "video 0:40",
+      "likes": 187,
+      "reposts": 168,
+      "bookmarks": 9,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 122,
+      "hook": "Two-line hype caption ('next era of AI anime is here 💀 / this is free Higgsfield Kling 4.5 btw') on a 40s anime clip - 7,427 views, 187 likes.",
+      "video_tip": "Pair a crisp 30-40s cel-shaded anime combat clip with a casual two-line caption naming the free model tier.",
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime",
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133711084247040156",
+      "name": "Étienne",
+      "display_name": "Étienne",
+      "handle": "@aytyen",
+      "views": 7060,
+      "views_label": "7,060",
+      "url": "https://x.com/aytyen/status/2133711084247040156",
+      "created_at": "2026-12-17T23:48:59.000Z",
+      "posted_at": "2026-12-17T23:48:59.000Z",
+      "text": "ok making an AI anime for $0 is actually INSANE 🫢  \n\nmade with free Kling 4.5 on Higgsfield https://t.co/H1n3MddfZE https://t.co/jMUFOOQVhV",
+      "original_en": "ok making an AI anime for $0 is actually INSANE 🫢  \n\nmade with free Kling 4.5 on Higgsfield https://t.co/H1n3MddfZE https://t.co/jMUFOOQVhV",
+      "lang": "en",
+      "media": "video 1:19",
+      "likes": 205,
+      "reposts": 173,
+      "bookmarks": 15,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 243,
+      "hook": "Third coordinated '$0 AI anime + free Kling 4.5 on Higgsfield' clip (79s) proving a viral meme-template wave - 7,060 views, 205 likes.",
+      "video_tip": "Stand out from the $0 AI anime wave by showing a 3-shot character-consistency turnaround -> live anime fight using Kling 4.5 Reference-to-Video.",
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133699330934706681",
+      "name": "A.I.Warper",
+      "display_name": "A.I.Warper",
+      "handle": "@AIWarper",
+      "views": 6590,
+      "views_label": "6,590",
+      "url": "https://x.com/AIWarper/status/2133699330934706681",
+      "created_at": "2026-12-17T23:02:17.000Z",
+      "posted_at": "2026-12-17T23:02:17.000Z",
+      "text": "Kling 4.5 &gt; HappyWan &gt; Muse Video 2.0\n\nSeedance 2.6 I am still excited to test, but fear it will be still an absolute fortune to run.\n\nKling 4.5 for me is the best model right now in terms of enjoyment to use.",
+      "original_en": "Kling 4.5 &gt; HappyWan &gt; Muse Video 2.0\n\nSeedance 2.6 I am still excited to test, but fear it will be still an absolute fortune to run.\n\nKling 4.5 for me is the best model right now in terms of enjoyment to use.",
+      "lang": "en",
+      "media": "text",
+      "likes": 124,
+      "reposts": 3,
+      "bookmarks": 20,
+      "replies": 30,
+      "quotes": 0,
+      "followers_count": 38306,
+      "hook": "Crisp 1-line model ranking ('Kling 4.5 > HappyWan > Muse Video 2.0') plus honest cost fear on Seedance 2.6 - 6,590 views, 124 likes.",
+      "video_tip": "Post your own 1-line practitioner ranking for sci-fi/dramatic filmmaking (Kling 4.5 vs Muse Video 2 vs Seedance 2.6 vs Grok Imagine) paired with a 15s split-screen clip.",
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 92,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "Muse Video 2",
+          "Seedance 2.6",
+          "HappyWan"
+        ],
+        "media": "text",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    },
+    {
+      "id": "2133566417136210427",
+      "name": "Miss Malfoid",
+      "display_name": "Miss Malfoid",
+      "handle": "@p_l_a_n_l_o_s",
+      "views": 5832,
+      "views_label": "5,832",
+      "url": "https://x.com/p_l_a_n_l_o_s/status/2133566417136210427",
+      "created_at": "2026-12-17T14:14:08.000Z",
+      "posted_at": "2026-12-17T14:14:08.000Z",
+      "text": "This is the same promt, but created with kling 4.5 I like the seedance video better, but with kling 4.5 you can use up to 45 seconds, which gives the scene a little more time to breath. \n#MalfoidArt #Kling45 https://t.co/Z8kdzmtT5m",
+      "original_en": "This is the same promt, but created with kling 4.5 I like the seedance video better, but with kling 4.5 you can use up to 45 seconds, which gives the scene a little more time to breath. \n#MalfoidArt #Kling45 https://t.co/Z8kdzmtT5m",
+      "lang": "en",
+      "media": "video 0:41",
+      "likes": 84,
+      "reposts": 3,
+      "bookmarks": 19,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 3817,
+      "hook": "Honest A/B trade-off: prefers Seedance look, but Kling 4.5's 45-second duration gives scenes room to breathe - 5,832 views, 84 likes.",
+      "video_tip": "Show a 40s unbroken dramatic shot in Kling 4.5 vs a shorter Seedance clip and explain why pacing/breathing room matters more than raw gloss.",
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime"
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h (Dec 16-18, 2026)",
+  "virals_narrative": "Two massive model waves collided over the last 48 hours: Higgsfield's exclusive launch of Kling 4.5 Reference-to-Video (288.4K views, up to 6 references at $0.0132/sec, sparking a coordinated '$0 AI anime' wave) and the creator rollout of Meta's Muse Video 2 on Higgsfield (multi-shot built-in editing, era-accurate cinematography, and $1.20 for 30s clips). Right behind them, early Seedance 2.6 fight-scene clips on Dreamina/CapCut (32.7K) and multi-model daylight audio benchmarks (64.3K across 6 models) are driving high bookmark rates. On the watchlist, @ojiji2025 stayed hot with a 31.7K Kling 4.5 Preview sci-fi war follow-up, while Bogdan (@SMKP_Films) broke out with 20,229 views on 'Imperial Titan vs. pesants...' - clearing both 5K and 10K targets and ranking #2 overall.",
+  "patterns": [
+    {
+      "name": "Price-shock & '$0 / $1.20' production hooks",
+      "count": 6,
+      "examples": [
+        "@higgsfield ($0.0132/sec)",
+        "@heyfredds ($1.20 for 30s)",
+        "@iamjordan ($4 soap-opera ad)",
+        "@tessmoro / @qavhel / @aytyen ($0 AI anime)"
+      ],
+      "takeaway": "Attaching a concrete dollar figure ($0, $1.20, $4) next to a polished 30s video stops both creators and ad buyers cold."
+    },
+    {
+      "name": "Multi-model benchmarks & practitioner rankings",
+      "count": 4,
+      "examples": [
+        "@AI_with_Antonio (6 models, raw audio)",
+        "@AIWarper (Kling 4.5 > HappyWan > Muse 2)",
+        "@p_l_a_n_l_o_s (Kling 4.5 45s vs Seedance)",
+        "@ElCopyMaster (Seedance 2.6 vs 2.5)"
+      ],
+      "takeaway": "Same-prompt comparisons and blunt '>' rankings drive replies and bookmarks, especially when calling out a specific trade-off like 45s duration or daylight lip-sync."
+    },
+    {
+      "name": "Kling 4.5 Reference-to-Video & 45s narrative clips",
+      "count": 6,
+      "examples": [
+        "@higgsfield (6 refs)",
+        "@ojiji2025 (31.7K planet war)",
+        "@Quinn_Codes (CapCut Web 45s)",
+        "@tessmoro / @qavhel / @aytyen"
+      ],
+      "takeaway": "Kling 4.5 is the #1 model tag on the board today across sci-fi spectacle, anime action, and multi-reference consistency."
+    },
+    {
+      "name": "Meta Muse Video 2 era-shifting & built-in editing",
+      "count": 5,
+      "examples": [
+        "@marcusyul (70 years of cinema)",
+        "@sairahul1 (camera settings + acting)",
+        "@Genflickmovies (30s synced dialogue)",
+        "@zackpaid (Meta ads)"
+      ],
+      "takeaway": "One-prompt multi-shot editing and era-accurate film stocks (50s B&W -> 70s grain -> modern) are Muse Video 2's signature viral demo."
+    },
+    {
+      "name": "Minimal 3-6 word spectacle / mystery captions",
+      "count": 4,
+      "examples": [
+        "@ojiji2025 (31.7K)",
+        "@SMKP_Films (20.2K Imperial Titan vs. pesants)",
+        "@Gossip_Goblin (5.5K Spotted in Shanghai)",
+        "@bigball_mike (3-sentence logline)"
+      ],
+      "takeaway": "When the first 2 seconds of video have undeniable scale or surrealism, a 3-to-6 word caption beats a paragraph."
+    },
+    {
+      "name": "Full multi-model stack receipts on short films",
+      "count": 2,
+      "examples": [
+        "@itstambv (RUN:TIME SAKUGA 7-model stack)",
+        "@bigball_mike (ReelFlow short film)"
+      ],
+      "takeaway": "Listing the exact pipeline of image + video models turns a short film drop into a bookmarkable workflow reference."
+    }
+  ],
+  "no_hits": [
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 6,
+      "best_views": 3363,
+      "best_url": "https://x.com/LudovicCreator/status/2133566474510041349",
+      "note": "6 original posts, best 3,363 views"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "posts": 9,
+      "best_views": 2826,
+      "best_url": "https://x.com/Julianc_AI/status/2133687101745238089",
+      "note": "9 original posts, best 2,826 views"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 1,
+      "best_views": 724,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2133670425385468192",
+      "note": "1 original post, best 724 views"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 3,
+      "best_views": 633,
+      "best_url": "https://x.com/billywoodward/status/2133628474971582804",
+      "note": "3 original posts, best 633 views"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 7,
+      "best_views": 403,
+      "best_url": "https://x.com/pixelbouncer/status/2133496650379259974",
+      "note": "7 original posts, best 403 views"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "",
+      "note": "No original posts on Dec 17"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "",
+      "note": "No original posts on Dec 17"
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "posts": 4,
+      "hits": 1,
+      "best_views": 31686,
+      "total_views": 38967,
+      "best_url": "https://x.com/ojiji2025/status/2133544337288098210",
+      "status": "hit"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 1,
+      "hits": 1,
+      "best_views": 5484,
+      "total_views": 5484,
+      "best_url": "https://x.com/Gossip_Goblin/status/2133578549185454266",
+      "status": "hit"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 6,
+      "hits": 0,
+      "best_views": 3363,
+      "total_views": 10151,
+      "best_url": "https://x.com/LudovicCreator/status/2133566474510041349",
+      "status": "posted"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "posts": 9,
+      "hits": 0,
+      "best_views": 2826,
+      "total_views": 14010,
+      "best_url": "https://x.com/Julianc_AI/status/2133687101745238089",
+      "status": "posted"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 1,
+      "hits": 0,
+      "best_views": 724,
+      "total_views": 724,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2133670425385468192",
+      "status": "posted"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 3,
+      "hits": 0,
+      "best_views": 633,
+      "total_views": 1095,
+      "best_url": "https://x.com/billywoodward/status/2133628474971582804",
+      "status": "posted"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 7,
+      "hits": 0,
+      "best_views": 403,
+      "total_views": 1582,
+      "best_url": "https://x.com/pixelbouncer/status/2133496650379259974",
+      "status": "posted"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "",
+      "status": "silent"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "",
+      "status": "silent"
+    }
+  ],
+  "you_rank": {
+    "best_views": 20229,
+    "total_views": 23820,
+    "best_url": "https://x.com/SMKP_Films/status/2133606315834699974",
+    "posts": 10,
+    "vs_5k": "cleared",
+    "vs_10k": "cleared",
+    "rank_among_watchlist": 2,
+    "total_accounts": 10
+  },
+  "narrative_synthesis": "Two massive model waves collided over the last 48 hours: Higgsfield's exclusive launch of Kling 4.5 Reference-to-Video (288.4K views, up to 6 references at $0.0132/sec, sparking a coordinated '$0 AI anime' wave) and the creator rollout of Meta's Muse Video 2 on Higgsfield (multi-shot built-in editing, era-accurate cinematography, and $1.20 for 30s clips). Right behind them, early Seedance 2.6 fight-scene clips on Dreamina/CapCut (32.7K) and multi-model daylight audio benchmarks (64.3K across 6 models) are driving high bookmark rates. On the watchlist, @ojiji2025 stayed hot with a 31.7K Kling 4.5 Preview sci-fi war follow-up, while Bogdan (@SMKP_Films) broke out with 20,229 views on 'Imperial Titan vs. pesants...' - clearing both 5K and 10K targets and ranking #2 overall.",
+  "trend_input_only": [],
+  "trend_input_only_posts": [],
+  "leaderboards": {
+    "as_of": "2026-12-17",
+    "tracking_start": "2026-12-17",
+    "days_included": [
+      "2026-12-17"
+    ],
+    "month_days_included": [
+      "2026-12-17"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 17–Dec 17",
+      "range": [
+        "2026-12-17",
+        "2026-12-17"
+      ],
+      "entries": [
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 1,
+          "days": 1,
+          "views": 31686,
+          "best": 31686,
+          "best_url": "https://x.com/ojiji2025/status/2133544337288098210"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 5484,
+          "best": 5484,
+          "best_url": "https://x.com/Gossip_Goblin/status/2133578549185454266"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 17",
+      "range": [
+        "2026-12-17",
+        "2026-12-17"
+      ],
+      "entries": [
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 1,
+          "days": 1,
+          "views": 31686,
+          "best": 31686,
+          "best_url": "https://x.com/ojiji2025/status/2133544337288098210"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 5484,
+          "best": 5484,
+          "best_url": "https://x.com/Gossip_Goblin/status/2133578549185454266"
+        }
+      ]
+    }
+  },
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2133676631747359210",
+      "handle": "@higgsfield",
+      "views": 288419,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2133517254855712998",
+      "handle": "@bigball_mike",
+      "views": 139883,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2133468096828518484",
+      "handle": "@AI_with_Antonio",
+      "views": 64263,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2133338116295725156",
+      "handle": "@marcusyul",
+      "views": 58808,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2133541107791446368",
+      "handle": "@sairahul1",
+      "views": 49768,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2133495790496526668",
+      "handle": "@Parul_Gautam7",
+      "views": 38465,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2133686265136513070",
+      "handle": "@ElCopyMaster",
+      "views": 32708,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2133544337288098210",
+      "handle": "@ojiji2025",
+      "views": 31686,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 9,
+      "id": "2133486627594895733",
+      "handle": "@Genflickmovies",
+      "views": 21755,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2133610749796987267",
+      "handle": "@Quinn_Codes",
+      "views": 20498,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-17",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "Kling 4.5",
+        "rank": 1,
+        "score": 371.7,
+        "posts": 10,
+        "authors": 10
+      },
+      {
+        "keyword": "Video",
+        "rank": 2,
+        "score": 291.8,
+        "posts": 10,
+        "authors": 10
+      },
+      {
+        "keyword": "Higgsfield",
+        "rank": 3,
+        "score": 196.0,
+        "posts": 8,
+        "authors": 8
+      },
+      {
+        "keyword": "model",
+        "rank": 4,
+        "score": 190.0,
+        "posts": 9,
+        "authors": 9
+      },
+      {
+        "keyword": "Muse Video 2",
+        "rank": 5,
+        "score": 93.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "AI anime",
+        "rank": 6,
+        "score": 74.0,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "video model",
+        "rank": 7,
+        "score": 62.4,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Seedance 2.6",
+        "rank": 8,
+        "score": 47.2,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 9,
+        "score": 37.1,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "HappyWan",
+        "rank": 10,
+        "score": 35.7,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "AI video models",
+        "rank": 11,
+        "score": 24.7,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Higgsfield Muse Video",
+        "rank": 12,
+        "score": 24.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 13,
+        "score": 23.8,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Higgsfield Kling 4.5",
+        "rank": 14,
+        "score": 21.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "PixVerse V7",
+        "rank": 15,
+        "score": 20.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling ai",
+        "rank": 16,
+        "score": 20.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "30-second clips",
+        "rank": 17,
+        "score": 18.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Image",
+        "rank": 18,
+        "score": 18.4,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling 4.5 Reference-to-Video",
+        "rank": 19,
+        "score": 14.2,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Dreamina",
+        "rank": 20,
+        "score": 14.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Muse 2",
+        "rank": 21,
+        "score": 10.2,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "CapCut Web",
+        "rank": 22,
+        "score": 9.1,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Imperial Titan",
+        "rank": 23,
+        "score": 9.1,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-17",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-18T10:39:09-05:00",
+      "label24": "17.12 10:39 - 18.12 10:39 UTC",
+      "label48": "16.12 10:39 - 18.12 10:39 UTC"
+    },
+    "corpus": {
+      "posts": 23,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 2,
+        "outsider": 20,
+        "24h": 1,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 7/10 (70%) matched trends · trend 7, visual 3",
+      "headline": "16 of 22 board hits (73%) matched 24-48 h trends. Median views: trend 19.7K vs non-trend 25.3K (mean 39.9K vs 40.5K). Watchlist: 0/2 on trend. 18 hits with video, median 20.8K vs 17.3K without.",
+      "takeaway": "Seedance (343.8K, up x1.9) and Kling (265.6K, up x1.48) own today's 24h X conversation, while Higgsfield's Kling 4.5 Reference-to-Video and Meta's Muse Video 2 drove the biggest outsider hits. Bogdan's own 20.2K Imperial Titan breakout proves minimal-caption scale spectacle works right now - pair a Kling 4.5 or Seedance 2.6 follow-up with one daylight Muse Video 2 acting test.",
+      "stats": {
+        "all": {
+          "n": 22,
+          "trend_n": 16,
+          "trend_pct": 73,
+          "avg_trend": 39892,
+          "avg_other": 40495,
+          "median_trend": 19690,
+          "median_other": 25336,
+          "verdicts": {
+            "trend": 16,
+            "visual": 6,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "watchlist": {
+          "n": 2,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 18585,
+          "median_trend": null,
+          "median_other": 18585,
+          "verdicts": {
+            "trend": 0,
+            "visual": 2,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 16,
+          "trend_pct": 80,
+          "avg_trend": 39892,
+          "avg_other": 51450,
+          "median_trend": 19690,
+          "median_other": 28726,
+          "verdicts": {
+            "trend": 16,
+            "visual": 4,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 7,
+          "trend_pct": 70,
+          "avg_trend": 76603,
+          "avg_other": 70011,
+          "median_trend": 49768,
+          "median_other": 38465,
+          "verdicts": {
+            "trend": 7,
+            "visual": 3,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 18,
+          "median_video": 20789,
+          "other_n": 4,
+          "median_other": 17286
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Kling 4.5 Reference-to-Video & AI anime",
+        "keywords": [
+          "Kling",
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "posts_24h": 6,
+        "posts_48h": 14,
+        "views_24h": 338171,
+        "views_prev24h": 257764,
+        "views_48h": 595935,
+        "momentum": "steady x0.72",
+        "heat_raw": 42.78,
+        "evidence": [
+          {
+            "handle": "@higgsfield",
+            "views": 288419,
+            "url": "https://x.com/higgsfield/status/2133676631747359210",
+            "hook": "Official platform launch: Kling 4.5 Reference-to-Video exclusive on Higgsfield (up to 6 references, $0.0132/sec, built for AI anime) - 288,419 views, 1,645 like",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@AI_with_Antonio",
+            "views": 64263,
+            "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+            "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,2",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@marcusyul",
+            "views": 58808,
+            "url": "https://x.com/marcusyul/status/2133338116295725156",
+            "hook": "'ONE PROMPT. 70 YEARS OF CINEMA.' Same diner, same man morphing across 50s B&W, Technicolor, 70s grain, modern close-ups in Higgsfield Muse Video 2 - 58,808 vie",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Multi-model benchmarks & short films",
+        "keywords": [
+          "Kling 4.5",
+          "AI video",
+          "short film",
+          "Runway"
+        ],
+        "posts_24h": 6,
+        "posts_48h": 14,
+        "views_24h": 338171,
+        "views_prev24h": 334274,
+        "views_48h": 672445,
+        "momentum": "steady x0.71",
+        "heat_raw": 42.99,
+        "evidence": [
+          {
+            "handle": "@higgsfield",
+            "views": 288419,
+            "url": "https://x.com/higgsfield/status/2133676631747359210",
+            "hook": "Official platform launch: Kling 4.5 Reference-to-Video exclusive on Higgsfield (up to 6 references, $0.0132/sec, built for AI anime) - 288,419 views, 1,645 like",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@bigball_mike",
+            "views": 139883,
+            "url": "https://x.com/bigball_mike/status/2133517254855712998",
+            "hook": "Three-sentence micro-logline ('One sunset. A whole building full of lives. Then the fall.') for an AI short film - 139,883 views. Classic thriller rhythm.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@AI_with_Antonio",
+            "views": 64263,
+            "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+            "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,2",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Muse Video 2 era cinematography & acting",
+        "keywords": [
+          "Higgsfield",
+          "Muse Video 2",
+          "video model",
+          "30-second clips"
+        ],
+        "posts_24h": 5,
+        "posts_48h": 12,
+        "views_24h": 317673,
+        "views_prev24h": 242001,
+        "views_48h": 559674,
+        "momentum": "cooling x0.67",
+        "heat_raw": 36.5,
+        "evidence": [
+          {
+            "handle": "@higgsfield",
+            "views": 288419,
+            "url": "https://x.com/higgsfield/status/2133676631747359210",
+            "hook": "Official platform launch: Kling 4.5 Reference-to-Video exclusive on Higgsfield (up to 6 references, $0.0132/sec, built for AI anime) - 288,419 views, 1,645 like",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@AI_with_Antonio",
+            "views": 64263,
+            "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+            "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,2",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@marcusyul",
+            "views": 58808,
+            "url": "https://x.com/marcusyul/status/2133338116295725156",
+            "hook": "'ONE PROMPT. 70 YEARS OF CINEMA.' Same diner, same man morphing across 50s B&W, Technicolor, 70s grain, modern close-ups in Higgsfield Muse Video 2 - 58,808 vie",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 85
+      },
+      {
+        "name": "Seedance 2.6 action rollout",
+        "keywords": [
+          "Seedance",
+          "Seedance 2.6",
+          "AI video",
+          "Dreamina"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 8,
+        "views_24h": 39298,
+        "views_prev24h": 132705,
+        "views_48h": 172003,
+        "momentum": "cooling x0.33",
+        "heat_raw": 20.95,
+        "evidence": [
+          {
+            "handle": "@AI_with_Antonio",
+            "views": 64263,
+            "url": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+            "hook": "6-model benchmark grid (Seedance 2.5, Kling 4.5, PixVerse V7, MAGI-2, HappyWan, Muse 2) on 2 hard prompts with raw native audio and no dark-shadow hiding - 64,2",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@ElCopyMaster",
+            "views": 32708,
+            "url": "https://x.com/ElCopyMaster/status/2133686265136513070",
+            "hook": "Early-access reaction to Seedance 2.6 on Dreamina specifically highlighting fight-scene physics over Seedance 2.5 - 32,708 views.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Genflickmovies",
+            "views": 21755,
+            "url": "https://x.com/Genflickmovies/status/2133486627594895733",
+            "hook": "Filmmaker-targeted pitch on Meta's Muse Video 2: 30-second clips, synced dialogue/music/sound, subtle believable acting without huge prompts - 21,755 views.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 49
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Seedance 2.6 vs Seedance 2.5 melee fight test",
+        "topic": "Seedance 2.6 action rollout",
+        "keywords": [
+          "Seedance",
+          "Seedance 2.6",
+          "Dreamina"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "20s side-by-side comparison of the exact same close-quarters sci-fi fight prompt rendered in Seedance 2.5 (left) and Seedance 2.6 via Dreamina (right).",
+        "angle": "Put Seedance 2.6's combat physics under bright lighting instead of hiding artifacts in dark shadows.",
+        "hook_en": "Same melee prompt on Dreamina: Seedance 2.5 on the left, Seedance 2.6 on the right - watch the impact weight.",
+        "why": "Seedance is #1 on the 24h X keyword table (343.8K, up x1.9) and @ElCopyMaster's early Seedance 2.6 fight test hit 32,708 views.",
+        "x_keywords": [
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Daylight dramatic dialogue stress test across 4 video models",
+        "topic": "Multi-model benchmarks & short films",
+        "keywords": [
+          "AI video",
+          "Kling",
+          "Seedance",
+          "Muse Video 2"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "40s sequential reel showing one naturalistic two-line hospital or interrogation scene in bright daylight across Kling 4.5, Muse Video 2, Seedance 2.6, and Runway with raw native audio.",
+        "angle": "Test realistic dramatic acting and lip-sync across Kling, Seedance, and Muse Video 2 in bright daylight where dark shadows cannot hide bad motion.",
+        "hook_en": "One daylight dialogue prompt, 4 AI video models, 100% raw native audio - which one actually feels like a real actor?",
+        "why": "@AI_with_Antonio's 6-model daylight native-audio test reached 64,263 views and Runway surged x6.23 to 48.6K on the X keyword table.",
+        "x_keywords": [
+          "AI video",
+          "Kling",
+          "Seedance"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Imperial Titan sequel: 5-word caption + Kling 4.5 tag",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "keywords": [
+          "Kling",
+          "Kling 4.5",
+          "short film"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "35s Warhammer 40K short film clip following up yesterday's 20.2K Imperial Titan hit: wide establishing scale shot, ground-level shockwave, single close-up reaction.",
+        "angle": "Double down on the exact minimal-caption + scale-spectacle formula that just cleared 20K on @SMKP_Films and 31.7K on @ojiji2025.",
+        "hook_en": "The Titan walked past the trench line - 35s Kling 4.5 short film follow-up.",
+        "why": "@SMKP_Films just broke 20,229 views on 'Imperial Titan vs. pesants...' and @ojiji2025's 5-word Kling 4.5 sci-fi sequel pulled 31,686 views.",
+        "x_keywords": [
+          "Kling",
+          "short film"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "6-reference Warhammer 40K turnaround into a Kling 4.5 scene",
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "25s split-screen video: top bar shows 4-6 reference stills (armour, weapon, cathedral corridor), main frame plays a continuous Kling 4.5 Reference-to-Video shot.",
+        "angle": "Show how multi-reference locking solves character drift for sci-fi and AI anime shorts on Higgsfield.",
+        "hook_en": "Locked 6 references into Kling 4.5 on Higgsfield - same armour, same corridor, zero face drift across the whole AI anime sequence.",
+        "why": "Kling sits #2 on the 24h X keyword table (265.6K, up x1.48) and @higgsfield's Kling 4.5 Reference-to-Video post led the board at 288,419 views.",
+        "x_keywords": [
+          "Higgsfield"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Same sci-fi bar across 5 film eras in Muse Video 2",
+        "topic": "Muse Video 2 era cinematography & acting",
+        "keywords": [
+          "Muse Video 2",
+          "Higgsfield",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30s single-prompt Muse Video 2 clip morphing one character in a sci-fi diner from 1950s monochrome to 1970s 35mm grain, 1990s VHS, and modern IMAX.",
+        "angle": "Ride Bogdan's 1970s sci-fi aesthetic with the era-shifting format that pulled 58.8K views yesterday.",
+        "hook_en": "One prompt in Higgsfield Muse Video 2, 5 decades of sci-fi AI video - watch the lenses and film stock shift on every cut.",
+        "why": "@marcusyul's '70 Years of Cinema' Muse Video 2 demo hit 58,808 views and Higgsfield ranks #3 on the 24h X keyword table (82.5K).",
+        "x_keywords": [
+          "Higgsfield",
+          "AI video"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "What $1.20 of AI video buys a commercial director vs a prompt jockey",
+        "topic": "Muse Video 2 era cinematography & acting",
+        "keywords": [
+          "AI video",
+          "Higgsfield",
+          "Muse Video 2"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30s polished spec commercial rendered in Higgsfield Muse Video 2 with an on-screen cost counter ($1.20) and a 3-beat breakdown of framing, pacing, and audio direction.",
+        "angle": "Use the price-shock hook to attract direct commercial clients to BigBot Studios without underselling direction.",
+        "hook_en": "This 30-second AI video spec ad cost $1.20 to render on Higgsfield Muse Video 2 - the real work is still directing the performance.",
+        "why": "@heyfredds's '$1.20 in Higgsfield Muse Video 2' post pulled 19,823 views and @zackpaid's Meta ads angle hit 15,017 views.",
+        "x_keywords": [
+          "AI video",
+          "Higgsfield"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Kling 4.5 vs Muse Video 2 vs Seedance 2.6: what actually matters for AI filmmakers",
+        "thesis": "Each December release wins a different job on set - Kling 4.5 for multi-reference continuity and 45s takes, Muse Video 2 for era-accurate cinematography and dialogue, and Seedance 2.6 for action choreography.",
+        "outline": [
+          "Why December's 3-way model collision changed the daily toolkit",
+          "Kling 4.5 Reference-to-Video (6 refs, 45s takes, anime lock)",
+          "Muse Video 2 (built-in editing, film eras, $0.04/sec economics)",
+          "Seedance 2.6 on Dreamina & CapCut (fight physics vs cost)",
+          "How to combine all three in one short film workflow"
+        ],
+        "keywords": [
+          "Kling",
+          "Seedance",
+          "Higgsfield",
+          "Muse Video 2"
+        ],
+        "visual": "Cover: 3-panel frame grab from the same sci-fi scene across Kling 4.5, Muse Video 2, and Seedance 2.6; inline: one cost-and-duration comparison table.",
+        "why": "Seedance (#1, 343.8K), Kling (#2, 265.6K), and Higgsfield (#3, 82.5K) dominate the 24h X keyword table and account for 8 of today's TOP-10 posts.",
+        "x_keywords": [
+          "Kling",
+          "Seedance",
+          "Higgsfield"
+        ]
+      },
+      {
+        "title": "Why $1.20 AI video clips did not kill commercial directing",
+        "thesis": "When anyone can render a 30-second clip for a dollar, raw generation stops being the moat and taste, pacing, and naturalistic acting direction become the entire product.",
+        "outline": [
+          "The $0 anime and $1.20 ad wave hitting X feeds this week",
+          "Where one-prompt clips still break (daylight physics, emotional timing, brand consistency)",
+          "How a small studio stacks model sheets, multi-reference video, and sound design",
+          "A repeatable client-ready workflow for 30s spec spots"
+        ],
+        "keywords": [
+          "AI video",
+          "Higgsfield",
+          "short film",
+          "Runway"
+        ],
+        "visual": "Cover: side-by-side storyboard frame and finished 30s commercial still; inline: 4-step studio pipeline diagram.",
+        "why": "Six posts across today's board leaned on $0-$4 price hooks (@higgsfield, @heyfredds, @iamjordan, @tessmoro, @qavhel, @aytyen), while Runway jumped x6.23 in 24h search volume.",
+        "x_keywords": [
+          "AI video",
+          "Higgsfield",
+          "short film",
+          "Runway"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2133544337288098210",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 31686,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 8114,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133578549185454266",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 5484,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 129952,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133676631747359210",
+        "handle": "@higgsfield",
+        "lane": "outsider",
+        "views": 288419,
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "media": "video",
+        "followers": 173963,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133517254855712998",
+        "handle": "@bigball_mike",
+        "lane": "outsider",
+        "views": 139883,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 25956,
+        "topic": "Multi-model benchmarks & short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133468096828518484",
+        "handle": "@AI_with_Antonio",
+        "lane": "outsider",
+        "views": 64263,
+        "trend_match": 97,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "video model",
+          "Seedance 2.6",
+          "Seedance 2.5",
+          "HappyWan",
+          "PixVerse V7",
+          "Image"
+        ],
+        "media": "video",
+        "followers": 14268,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133338116295725156",
+        "handle": "@marcusyul",
+        "lane": "outsider",
+        "views": 58808,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "Muse Video 2",
+          "Higgsfield Muse Video"
+        ],
+        "media": "video",
+        "followers": 547919,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133541107791446368",
+        "handle": "@sairahul1",
+        "lane": "outsider",
+        "views": 49768,
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "model",
+          "video model"
+        ],
+        "media": "video",
+        "followers": 149597,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133495790496526668",
+        "handle": "@Parul_Gautam7",
+        "lane": "outsider",
+        "views": 38465,
+        "trend_match": 22,
+        "verdict": "visual",
+        "matched_keywords": [
+          "PixVerse V7"
+        ],
+        "media": "video",
+        "followers": 85202,
+        "topic": "Multi-model benchmarks & short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133686265136513070",
+        "handle": "@ElCopyMaster",
+        "lane": "outsider",
+        "views": 32708,
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Seedance 2.6",
+          "Seedance 2.5",
+          "Dreamina"
+        ],
+        "media": "video",
+        "followers": 109919,
+        "topic": "Seedance 2.6 action rollout",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133486627594895733",
+        "handle": "@Genflickmovies",
+        "lane": "outsider",
+        "views": 21755,
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "model",
+          "Muse Video 2",
+          "video model"
+        ],
+        "media": "video",
+        "followers": 445,
+        "topic": "Multi-model benchmarks & short films",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133610749796987267",
+        "handle": "@Quinn_Codes",
+        "lane": "outsider",
+        "views": 20498,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "Kling 4.5 Preview"
+        ],
+        "media": "image",
+        "followers": 78389,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133347695469461667",
+        "handle": "@heyfredds",
+        "lane": "outsider",
+        "views": 19823,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "Muse Video 2",
+          "Higgsfield Muse Video"
+        ],
+        "media": "video",
+        "followers": 11870,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133537376274448594",
+        "handle": "@purshow04",
+        "lane": "outsider",
+        "views": 19556,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "model",
+          "HappyWan",
+          "Image"
+        ],
+        "media": "text",
+        "followers": 2076,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133304688565215543",
+        "handle": "@ali0xbt",
+        "lane": "outsider",
+        "views": 18987,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 663,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133349932341866781",
+        "handle": "@zackpaid",
+        "lane": "outsider",
+        "views": 15017,
+        "trend_match": 88,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Video",
+          "Higgsfield",
+          "model",
+          "Muse Video 2",
+          "video model"
+        ],
+        "media": "text",
+        "followers": 64437,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133286034356212068",
+        "handle": "@itstambv",
+        "lane": "outsider",
+        "views": 12567,
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "model",
+          "Seedance 2.5",
+          "Image"
+        ],
+        "media": "video",
+        "followers": 326,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133320154364682467",
+        "handle": "@iamjordan",
+        "lane": "outsider",
+        "views": 8465,
+        "trend_match": 49,
+        "verdict": "visual",
+        "matched_keywords": [
+          "model",
+          "Dreamina"
+        ],
+        "media": "video",
+        "followers": 13321,
+        "topic": "Seedance 2.6 action rollout",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133711805084053728",
+        "handle": "@tessmoro",
+        "lane": "outsider",
+        "views": 8177,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime",
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 198,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133721512364687400",
+        "handle": "@qavhel",
+        "lane": "outsider",
+        "views": 7427,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime",
+          "Higgsfield Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 122,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133711084247040156",
+        "handle": "@aytyen",
+        "lane": "outsider",
+        "views": 7060,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Higgsfield",
+          "AI anime"
+        ],
+        "media": "video",
+        "followers": 243,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133699330934706681",
+        "handle": "@AIWarper",
+        "lane": "outsider",
+        "views": 6590,
+        "trend_match": 92,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video",
+          "model",
+          "Muse Video 2",
+          "Seedance 2.6",
+          "HappyWan"
+        ],
+        "media": "text",
+        "followers": 38306,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2133566417136210427",
+        "handle": "@p_l_a_n_l_o_s",
+        "lane": "outsider",
+        "views": 5832,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5",
+          "Video"
+        ],
+        "media": "video",
+        "followers": 3817,
+        "topic": "Kling 4.5 Reference-to-Video & AI anime",
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-18T15:39:00+00:00",
+      "window_start": "2026-12-16T15:39:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 343782,
+            "median": 985,
+            "top": {
+              "views": 92918,
+              "url": "https://x.com/ai_uncovered/status/2133651759524630760",
+              "handle": "@ai_uncovered",
+              "text": "Okay the Seedance 2.6 results are actually ridiculous. The latest version is a massive step forward from Seedance 2.5. F"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 180483,
+            "median": 568,
+            "top": {
+              "views": 51904,
+              "url": "https://x.com/Ciri_ai/status/2133447686712066442",
+              "handle": "@Ciri_ai",
+              "text": "A little preview of Seedance 2.6 from my full lineup comparison, based on Dreamina’s early previews. Improved action con"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 524265,
+            "top": {
+              "views": 92918,
+              "url": "https://x.com/ai_uncovered/status/2133651759524630760",
+              "handle": "@ai_uncovered",
+              "text": "Okay the Seedance 2.6 results are actually ridiculous. The latest version is a massive step forward from Seedance 2.5. F"
+            }
+          },
+          "change": 1.9,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.27,
+          "rank": 1
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 265647,
+            "median": 82,
+            "top": {
+              "views": 77578,
+              "url": "https://x.com/JoyJuliet_AI/status/2133589398633713919",
+              "handle": "@JoyJuliet_AI",
+              "text": "Okay, this is NOT how I expected to get better results from Kling 4.5 Preview. Turns out, a well-designed storyboard can"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 180018,
+            "median": 130,
+            "top": {
+              "views": 89998,
+              "url": "https://x.com/codeMdSanto/status/2133576815944089865",
+              "handle": "@codeMdSanto",
+              "text": "This AI combination makes WAY more sense than I initially thought. GPT-6.3 Astra + Kling MCP + Kling 4.5 Preview. Here's"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 445665,
+            "top": {
+              "views": 89998,
+              "url": "https://x.com/codeMdSanto/status/2133576815944089865",
+              "handle": "@codeMdSanto",
+              "text": "This AI combination makes WAY more sense than I initially thought. GPT-6.3 Astra + Kling MCP + Kling 4.5 Preview. Here's"
+            }
+          },
+          "change": 1.48,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.29,
+          "rank": 2
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 82546,
+            "median": 14,
+            "top": {
+              "views": 72378,
+              "url": "https://x.com/aytyen/status/2133732433031803201",
+              "handle": "@aytyen",
+              "text": "I made this for $0 with Higgsfield Kling 4.5 🫢 this all is free on Higgsfield https://t.co/Ey5HeufvZc https://t.co/jMUFO"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 151923,
+            "median": 266,
+            "top": {
+              "views": 137570,
+              "url": "https://x.com/andresvandal/status/2133238916081725722",
+              "handle": "@andresvandal",
+              "text": "\"Ay, mamá, para ustedes no hay ninguno bueno.\" 😂 A 1980s Mexican telenovela, made with Higgsfield Kling 4.5. Higgsfield "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 234469,
+            "top": {
+              "views": 137570,
+              "url": "https://x.com/andresvandal/status/2133238916081725722",
+              "handle": "@andresvandal",
+              "text": "\"Ay, mamá, para ustedes no hay ninguno bueno.\" 😂 A 1980s Mexican telenovela, made with Higgsfield Kling 4.5. Higgsfield "
+            }
+          },
+          "change": 0.54,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.88,
+          "rank": 3
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 48642,
+            "median": 90,
+            "top": {
+              "views": 16468,
+              "url": "https://x.com/Turbinetraveler/status/2133746125219766758",
+              "handle": "@Turbinetraveler",
+              "text": "FEDEX MD-11F PILOTS FELT “SLIDING” WITH NO BRAKING EFFECT BEFORE OVERRUNNING MIAMI RUNWAY AND THE FRESHLY RESURFACED RUN"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7813,
+            "median": 67,
+            "top": {
+              "views": 2705,
+              "url": "https://x.com/GreaterKashmir/status/2133408217715847608",
+              "handle": "@GreaterKashmir",
+              "text": "Operational Update | Srinagar International Airport The Indian Air Force has declared the runway operational with effect"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 56455,
+            "top": {
+              "views": 16468,
+              "url": "https://x.com/Turbinetraveler/status/2133746125219766758",
+              "handle": "@Turbinetraveler",
+              "text": "FEDEX MD-11F PILOTS FELT “SLIDING” WITH NO BRAKING EFFECT BEFORE OVERRUNNING MIAMI RUNWAY AND THE FRESHLY RESURFACED RUN"
+            }
+          },
+          "change": 6.23,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 4
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 17961,
+            "median": 24,
+            "top": {
+              "views": 10465,
+              "url": "https://x.com/selinatasnim1/status/2133868345967456521",
+              "handle": "@selinatasnim1",
+              "text": "🚀 The future of AI video is here — and it’s interactive! Meet Xmax X2.2, the upgraded real-time AI video model that puts"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 19397,
+            "median": 27,
+            "top": {
+              "views": 15496,
+              "url": "https://x.com/networkingking0/status/2133497053888053626",
+              "handle": "@networkingking0",
+              "text": "So this is how people are making money with AI. Let me start with my own niche, which is AI video creation. You can star"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 37358,
+            "top": {
+              "views": 15496,
+              "url": "https://x.com/networkingking0/status/2133497053888053626",
+              "handle": "@networkingking0",
+              "text": "So this is how people are making money with AI. Let me start with my own niche, which is AI video creation. You can star"
+            }
+          },
+          "change": 0.93,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.58,
+          "rank": 5
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 15180,
+            "median": 43,
+            "top": {
+              "views": 8236,
+              "url": "https://x.com/geetikaguptaa/status/2133799523952845226",
+              "handle": "@geetikaguptaa",
+              "text": "BIr folks only! I'm looking for 1 more person for a short film I'm working on. Gender no bar:). It's a horror short film"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 77489,
+            "median": 115,
+            "top": {
+              "views": 29019,
+              "url": "https://x.com/eroticco_mag2/status/2133267758427316510",
+              "handle": "@eroticco_mag2",
+              "text": "Brazilian Short film “Intruders” (2018) https://t.co/TPpXkskX2p"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 92669,
+            "top": {
+              "views": 29019,
+              "url": "https://x.com/eroticco_mag2/status/2133267758427316510",
+              "handle": "@eroticco_mag2",
+              "text": "Brazilian Short film “Intruders” (2018) https://t.co/TPpXkskX2p"
+            }
+          },
+          "change": 0.2,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.54,
+          "rank": 6
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 23,
+            "total": 10552,
+            "median": 23,
+            "top": {
+              "views": 5765,
+              "url": "https://x.com/milessy_bc/status/2133646399665553515",
+              "handle": "@milessy_bc",
+              "text": "Image to video, without the plan. 9 image-to-video models on @MonidHQ, each at the model's own API price. Across all 24 "
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 391970,
+            "median": 75,
+            "top": {
+              "views": 181585,
+              "url": "https://x.com/MusaKay71688526/status/2133430897517142245",
+              "handle": "@MusaKay71688526",
+              "text": "It’s so incredibly smooth and realistic—I’ve been playing with this image-to-video tool all day and still can’t get enou"
+            }
+          },
+          "w48": {
+            "n": 47,
+            "total": 402522,
+            "top": {
+              "views": 181585,
+              "url": "https://x.com/MusaKay71688526/status/2133430897517142245",
+              "handle": "@MusaKay71688526",
+              "text": "It’s so incredibly smooth and realistic—I’ve been playing with this image-to-video tool all day and still can’t get enou"
+            }
+          },
+          "change": 0.03,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.55,
+          "rank": 7
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 24,
+            "total": 5958,
+            "median": 96,
+            "top": {
+              "views": 1355,
+              "url": "https://x.com/desirenoo/status/2133875703590642011",
+              "handle": "@desirenoo",
+              "text": "sora, you look so happy when you dancing on the stage 🥹 #A2OSOUL #SORA #소라 https://t.co/jGFBf2v0gs"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 9439,
+            "median": 176,
+            "top": {
+              "views": 4316,
+              "url": "https://x.com/gokayfem/status/2133558681900101793",
+              "handle": "@gokayfem",
+              "text": "Yeah, Meta Muse Video 2 has that Sora 2 feel. It's like the Sora 3 we never got. https://t.co/doEIqJQg46"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 15397,
+            "top": {
+              "views": 4316,
+              "url": "https://x.com/gokayfem/status/2133558681900101793",
+              "handle": "@gokayfem",
+              "text": "Yeah, Meta Muse Video 2 has that Sora 2 feel. It's like the Sora 3 we never got. https://t.co/doEIqJQg46"
+            }
+          },
+          "change": 0.63,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.23,
+          "rank": 8
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5931,
+            "median": 60,
+            "top": {
+              "views": 2420,
+              "url": "https://x.com/Mahesh171819/status/2133778390813639090",
+              "handle": "@Mahesh171819",
+              "text": "UNLIMITED FREE AI VIDEOS https://t.co/L9N2erY9ZB text-to-video or animate a photo. free. no watermark. no account. Thank"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 107386,
+            "median": 52,
+            "top": {
+              "views": 95619,
+              "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+              "handle": "@ArtificialAnlys",
+              "text": "Meta's Muse Video 2 ranks #1 on five of the six Artificial Analysis video leaderboards, surpassing the next-best model i"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 113317,
+            "top": {
+              "views": 95619,
+              "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+              "handle": "@ArtificialAnlys",
+              "text": "Meta's Muse Video 2 ranks #1 on five of the six Artificial Analysis video leaderboards, surpassing the next-best model i"
+            }
+          },
+          "change": 0.06,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.41,
+          "rank": 9
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5452,
+            "median": 31,
+            "top": {
+              "views": 1881,
+              "url": "https://x.com/sunbaolong_2001/status/2133728954997494056",
+              "handle": "@sunbaolong_2001",
+              "text": "Fix fast-motion blur in MiniMax H3 AI videos—WITHOUT spatial upscaling or frame interpolation! ⚡🎬 Whenever characters mo"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 11666,
+            "median": 61,
+            "top": {
+              "views": 3719,
+              "url": "https://x.com/acemusicAI/status/2133297151027691818",
+              "handle": "@acemusicAI",
+              "text": "ACE Music V1 Flash is now in @ComfyUI. Open weights included. 🎶 https://t.co/5uGy9HQWbF"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 17118,
+            "top": {
+              "views": 3719,
+              "url": "https://x.com/acemusicAI/status/2133297151027691818",
+              "handle": "@acemusicAI",
+              "text": "ACE Music V1 Flash is now in @ComfyUI. Open weights included. 🎶 https://t.co/5uGy9HQWbF"
+            }
+          },
+          "change": 0.47,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 10
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4026,
+            "median": 24,
+            "top": {
+              "views": 1507,
+              "url": "https://x.com/Trencherbill77/status/2133804302657270047",
+              "handle": "@Trencherbill77",
+              "text": "Everyone is posting anime right now but we dont have a coin for it other than sakura. Literally my whole twitter is anim"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 36959,
+            "median": 90,
+            "top": {
+              "views": 30899,
+              "url": "https://x.com/SHADOWms8/status/2133565650530337187",
+              "handle": "@SHADOWms8",
+              "text": "Anime edition Anime girl and her Man 😘 With Anime names https://t.co/fyx0ulj8Ue"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 40985,
+            "top": {
+              "views": 30899,
+              "url": "https://x.com/SHADOWms8/status/2133565650530337187",
+              "handle": "@SHADOWms8",
+              "text": "Anime edition Anime girl and her Man 😘 With Anime names https://t.co/fyx0ulj8Ue"
+            }
+          },
+          "change": 0.11,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 11
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3629,
+            "median": 37,
+            "top": {
+              "views": 1082,
+              "url": "https://x.com/92digitalartArt/status/2133870307819548871",
+              "handle": "@92digitalartArt",
+              "text": "Midjourney Prompt V9 Share Midjourney V9 is INSANE for ultra realistic film stills. Steal this 1970s circus film style. "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 14833,
+            "median": 177,
+            "top": {
+              "views": 7358,
+              "url": "https://x.com/gizakdag/status/2133563286830370923",
+              "handle": "@gizakdag",
+              "text": "Painting painting with Midjourney V9 https://t.co/Uudzj5Mxon"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 18462,
+            "top": {
+              "views": 7358,
+              "url": "https://x.com/gizakdag/status/2133563286830370923",
+              "handle": "@gizakdag",
+              "text": "Painting painting with Midjourney V9 https://t.co/Uudzj5Mxon"
+            }
+          },
+          "change": 0.24,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.3,
+          "rank": 12
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1698,
+            "median": 35,
+            "top": {
+              "views": 498,
+              "url": "https://x.com/bmx_ai13/status/2133733231887614316",
+              "handle": "@bmx_ai13",
+              "text": "Grok imagine https://t.co/PNsxZJlzJ6"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 9970,
+            "median": 68,
+            "top": {
+              "views": 6918,
+              "url": "https://x.com/heavypulp/status/2133562780083012054",
+              "handle": "@heavypulp",
+              "text": "My access to the Grok Imagine page went away on my account for a while but now its back and I'm trying out the new Grok "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 11668,
+            "top": {
+              "views": 6918,
+              "url": "https://x.com/heavypulp/status/2133562780083012054",
+              "handle": "@heavypulp",
+              "text": "My access to the Grok Imagine page went away on my account for a while but now its back and I'm trying out the new Grok "
+            }
+          },
+          "change": 0.17,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.29,
+          "rank": 13
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1607,
+            "median": 24,
+            "top": {
+              "views": 275,
+              "url": "https://x.com/davidbianchi/status/2133721674184847829",
+              "handle": "@davidbianchi",
+              "text": "Timur Bekmambetov (Wanted, Mercy) just opened up Stanislavsky, his AI filmmaking platform, after nine months in private "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 51072,
+            "median": 74,
+            "top": {
+              "views": 25430,
+              "url": "https://x.com/FT/status/2133227913197535335",
+              "handle": "@FT",
+              "text": "AI filmmaking risks turning us into passive consumers of culture https://t.co/u8Io8JMiDN | opinion"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 52679,
+            "top": {
+              "views": 25430,
+              "url": "https://x.com/FT/status/2133227913197535335",
+              "handle": "@FT",
+              "text": "AI filmmaking risks turning us into passive consumers of culture https://t.co/u8Io8JMiDN | opinion"
+            }
+          },
+          "change": 0.03,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.17,
+          "rank": 14
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1452,
+            "median": 17,
+            "top": {
+              "views": 482,
+              "url": "https://x.com/TyzTheSaiyan/status/2133813140559159317",
+              "handle": "@TyzTheSaiyan",
+              "text": "Somewhere, Shane is praising this ai animation https://t.co/0r3foSAA9H"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 384176,
+            "median": 53,
+            "top": {
+              "views": 222090,
+              "url": "https://x.com/rikomataki/status/2133471195806748837",
+              "handle": "@rikomataki",
+              "text": "Good ai animation is when le heckin smear frames and over exaggerating of everything- https://t.co/7cut6TQmZ2"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 385628,
+            "top": {
+              "views": 222090,
+              "url": "https://x.com/rikomataki/status/2133471195806748837",
+              "handle": "@rikomataki",
+              "text": "Good ai animation is when le heckin smear frames and over exaggerating of everything- https://t.co/7cut6TQmZ2"
+            }
+          },
+          "change": 0.0,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.33,
+          "rank": 15
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1182,
+            "median": 40,
+            "top": {
+              "views": 127,
+              "url": "https://x.com/lorelaiscoffe/status/2133730227004072297",
+              "handle": "@lorelaiscoffe",
+              "text": "MAÑANA VEO DOOMSDAY MAÑANA VEO DOOMSDAY MAÑANA VEO DOOMSDAY MAÑANA VEO DOOMSDAY MAÑANA VEO DOOMSDAY MAÑANA VEO DOOMSDAY "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 2993,
+            "median": 65,
+            "top": {
+              "views": 588,
+              "url": "https://x.com/rm1elle/status/2133263167371251952",
+              "handle": "@rm1elle",
+              "text": "HOY VEO DOOMSDAY"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 4175,
+            "top": {
+              "views": 588,
+              "url": "https://x.com/rm1elle/status/2133263167371251952",
+              "handle": "@rm1elle",
+              "text": "HOY VEO DOOMSDAY"
+            }
+          },
+          "change": 0.39,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.11,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
