@@ -1,0 +1,3980 @@
+{
+  "title": "X Virality Score — Daily Digest",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-24",
+  "updated": "2026-12-25T10:39:37-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": "2026-12-23",
+  "hits": [
+    {
+      "id": "2136218452490965189",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 7074,
+      "views_label": "7.1K",
+      "url": "https://x.com/ojiji2025/status/2136218452490965189",
+      "created_at": "2026-12-24T21:52:22.000Z",
+      "posted_at": "Dec 24, 4:52 PM EST",
+      "text": "Merry Christmas everyone! 🎁🎄 https://t.co/dFVcRZOS9u",
+      "original_en": "Merry Christmas everyone! 🎁🎄",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 419,
+      "reposts": 84,
+      "bookmarks": 48,
+      "replies": 36,
+      "quotes": 0,
+      "followers_count": 8838,
+      "self_quote": false,
+      "hook": "Merry Christmas everyone! 🎁🎄",
+      "highlight": false,
+      "video_tip": "Holiday greeting clips earn outsized shares when the first 2 seconds open on a bold visual reveal with warm seasonal lighting and instant sound design — keep the caption to 3-5 words so the video carries the hook.",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 12,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Christmas"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136261854011814214",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "display_name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "handle": "@Julianc_AI",
+      "views": 5713,
+      "views_label": "5.7K",
+      "url": "https://x.com/Julianc_AI/status/2136261854011814214",
+      "created_at": "2026-12-25T00:44:50.000Z",
+      "posted_at": "Dec 24, 7:44 PM EST",
+      "text": "https://t.co/pkIx3syvUB",
+      "original_en": "(video-only post, no caption text)",
+      "lang": "zxx",
+      "media": [
+        "video"
+      ],
+      "likes": 338,
+      "reposts": 29,
+      "bookmarks": 52,
+      "replies": 5,
+      "quotes": 1,
+      "followers_count": 54413,
+      "self_quote": false,
+      "hook": "(video-only post)",
+      "highlight": false,
+      "video_tip": "Captionless video-only drops work when frame 1 has immediate motion or visual contrast that stops the thumb — pair with a crisp 3-5 second visual payoff and let curiosity drive replays and comments.",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136294129378230313",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "display_name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "handle": "@Julianc_AI",
+      "views": 5671,
+      "views_label": "5.7K",
+      "url": "https://x.com/Julianc_AI/status/2136294129378230313",
+      "created_at": "2026-12-25T02:53:05.000Z",
+      "posted_at": "Dec 24, 9:53 PM EST",
+      "text": "A little dragon ball https://t.co/t5zoGy3o6V",
+      "original_en": "A little dragon ball",
+      "lang": "en",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 259,
+      "reposts": 28,
+      "bookmarks": 65,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 54413,
+      "self_quote": false,
+      "hook": "A little dragon ball",
+      "highlight": false,
+      "video_tip": "Nostalgic IP gallery drops (like Dragon Ball) convert high engagement when image #1 is the cleanest hero frame and the remaining stills escalate action or lighting contrast — ideal to animate the top frame into a 5s Seedance/Kling teaser.",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "hits_count": 3,
+  "outsiders": [
+    {
+      "id": "2136311206692757514",
+      "name": "Atul Kumar",
+      "display_name": "Atul Kumar",
+      "handle": "@atulkumarzz",
+      "views": 140747,
+      "views_label": "140.7K",
+      "url": "https://x.com/atulkumarzz/status/2136311206692757514",
+      "created_at": "2026-12-25T04:00:57.000Z",
+      "posted_at": "Dec 24, 11:00 PM EST",
+      "text": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.\n\n→ Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n→ Up to 10 free Seedance 2.0 video gens through my link, no paid membership needed.\n→ 5 extra free Seedance 2.5 gens at 720p for Dreamina members using Dreamina MCP with Codex or another AI agent.\n\nPause these animated fight scenes mid-action: Seedance 2.6 maintains sharper facial features and cleaner linework than Kling 4.5 Preview.\n\nHere's how to get started 👇\n➪ https://t.co/l6Qav5Oskp\n\n#DreaminaAI",
+      "original_en": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.\n\n→ Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n→ Up to 10 free Seedance 2.0 video gens through my link, no paid membership needed.\n→ 5 extra free Seedance 2.5 gens at 720p for Dreamina members using Dreamina MCP with Codex or another AI agent.\n\nPause these animated fight scenes mid-action: Seedance 2.6 maintains sharper facial features and cleaner linework than Kling 4.5 Preview.\n\nHere's how to get started 👇\n➪ https://t.co/l6Qav5Oskp\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 140,
+      "reposts": 48,
+      "bookmarks": 1,
+      "replies": 9,
+      "quotes": 0,
+      "followers_count": 139856,
+      "self_quote": false,
+      "hook": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.",
+      "highlight": true,
+      "board_rank": 1,
+      "draft_en": "Freeze-frame an AI action fight and the detail gap shows up immediately. In side-by-side tests, Seedance 2.6 holds crisp linework and sharper faces better than Kling 4.5 Preview, while Dreamina just rolled out 480p for Seedance 2.6 Flash at up to 58% lower per-gen cost than Higgsfield. Free accounts get 10 complimentary Seedance 2.0 video renders without paying for a plan, and Dreamina members automating shots via Dreamina MCP in Codex or another AI agent receive 5 bonus 720p Seedance 2.5 renders.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "480p",
+        "Seedance 2.6 Flash",
+        "Higgsfield",
+        "Dreamina MCP",
+        "Codex",
+        "720p"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.038,
+        "word_overlap": 0.458,
+        "max_copied_run": 5
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2135801064142385334",
+      "name": "Artificial Analysis",
+      "display_name": "Artificial Analysis",
+      "handle": "@ArtificialAnlys",
+      "views": 72648,
+      "views_label": "72.6K",
+      "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+      "created_at": "2026-12-23T18:13:49.000Z",
+      "posted_at": "Dec 23, 1:13 PM EST",
+      "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\n\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\n\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\n\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\n\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\n\nCongratulations to @Kling_ai on the release!\n\nSee below for our analysis 🧵",
+      "original_en": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\n\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\n\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\n\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\n\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\n\nCongratulations to @Kling_ai on the release!\n\nSee below for our analysis 🧵",
+      "lang": "en",
+      "media": [
+        "animated_gif"
+      ],
+      "likes": 575,
+      "reposts": 27,
+      "bookmarks": 104,
+      "replies": 51,
+      "quotes": 41,
+      "followers_count": 204806,
+      "self_quote": false,
+      "hook": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video",
+      "highlight": true,
+      "board_rank": 2,
+      "draft_en": "Kling 4.5 Preview just climbed to #1 on Artificial Analysis across T2V and I2V, pulling well clear of PixVerse V7 on image-driven shots while edging past Muse Video 2 (720p) on text prompts. At $14.76 per minute, this video model still runs less than half the $34.12 cost of Dreamina Seedance 2.5 and renders up to 45 seconds per run complete with stereo audio, SFX, music, and spoken dialogue. Access is open now for Kling AI subscribers and via third-party API providers.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "Muse Video 2",
+        "720p",
+        "video model",
+        "Seedance 2.5",
+        "API"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.051,
+        "word_overlap": 0.531,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2136246982209675325",
+      "name": "Rafa Gonzalez",
+      "display_name": "Rafa Gonzalez",
+      "handle": "@ElCopyMaster",
+      "views": 46766,
+      "views_label": "46.8K",
+      "url": "https://x.com/ElCopyMaster/status/2136246982209675325",
+      "created_at": "2026-12-24T23:45:44.000Z",
+      "posted_at": "Dec 24, 6:45 PM EST",
+      "text": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.\n\nSome useful numbers:\n• Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n• Up to 10 free Seedance 2.0 video gens via my link, no paid membership needed.\n• 5 extra free Seedance 2.5 gens at 720p for Dreamina members creating with Dreamina MCP in Codex or another AI agent.\n\nLook at the linework during the fastest exchanges: Seedance 2.6 keeps the animated characters more clearly defined than Kling 4.5 Preview in these shots.\n\nWant to create with it from Codex? 👇\n\nhttps://t.co/22yIxLFlbe\n\n#DreaminaAI",
+      "original_en": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.\n\nSome useful numbers:\n• Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n• Up to 10 free Seedance 2.0 video gens via my link, no paid membership needed.\n• 5 extra free Seedance 2.5 gens at 720p for Dreamina members creating with Dreamina MCP in Codex or another AI agent.\n\nLook at the linework during the fastest exchanges: Seedance 2.6 keeps the animated characters more clearly defined than Kling 4.5 Preview in these shots.\n\nWant to create with it from Codex? 👇\n\nhttps://t.co/22yIxLFlbe\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 235,
+      "reposts": 23,
+      "bookmarks": 87,
+      "replies": 15,
+      "quotes": 0,
+      "followers_count": 110025,
+      "self_quote": false,
+      "hook": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.",
+      "highlight": true,
+      "board_rank": 3,
+      "draft_en": "High-speed animated exchanges are where video models usually smear, yet Seedance 2.6 keeps character outlines noticeably cleaner than Kling 4.5 Preview. Now live on Dreamina alongside a fresh 480p tier on Seedance 2.6 Flash, per-gen pricing drops up to 58% below Higgsfield. Creators can claim 10 complimentary Seedance 2.0 clips with no subscription required, plus 5 bonus 720p Seedance 2.5 renders for Dreamina members calling Dreamina MCP inside Codex or another AI agent.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "480p",
+        "Seedance 2.6 Flash",
+        "Higgsfield",
+        "Dreamina MCP",
+        "Codex",
+        "720p"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.438,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2136035033710248321",
+      "name": "Ai Arainz",
+      "display_name": "Ai Arainz",
+      "handle": "@iam_mian7",
+      "views": 37717,
+      "views_label": "37.7K",
+      "url": "https://x.com/iam_mian7/status/2136035033710248321",
+      "created_at": "2026-12-24T09:43:32.000Z",
+      "posted_at": "Dec 24, 4:43 AM EST",
+      "text": "This is the kind of leaderboard result that makes you stop scrolling.\nArtificial Analysis just has Kling 4.5 Preview at #1 in BOTH Text-to-Video and Image-to-Video.\n\nText-to-Video: 1269 Elo\nImage-to-Video: 1246 Elo\nBut the number that really caught my eye? A 59 Elo-point gap between Kling and the second-place model in I2V.\nThat's a pretty wild lead on a benchmark this closely watched.\nKling 4.5 Preview is NOT playing around.",
+      "original_en": "This is the kind of leaderboard result that makes you stop scrolling.\nArtificial Analysis just has Kling 4.5 Preview at #1 in BOTH Text-to-Video and Image-to-Video.\n\nText-to-Video: 1269 Elo\nImage-to-Video: 1246 Elo\nBut the number that really caught my eye? A 59 Elo-point gap between Kling and the second-place model in I2V.\nThat's a pretty wild lead on a benchmark this closely watched.\nKling 4.5 Preview is NOT playing around.",
+      "lang": "en",
+      "media": [
+        "photo",
+        "photo"
+      ],
+      "likes": 412,
+      "reposts": 7,
+      "bookmarks": 26,
+      "replies": 63,
+      "quotes": 0,
+      "followers_count": 38229,
+      "self_quote": false,
+      "hook": "This is the kind of leaderboard result that makes you stop scrolling.",
+      "highlight": true,
+      "board_rank": 4,
+      "draft_en": "A 59 Elo-point gap in Image-to-Video is not a minor shuffle - it is a statement. Artificial Analysis now ranks Kling 4.5 Preview #1 across both benchmarks, posting 1269 Elo in Text-to-Video and 1246 Elo in Image-to-Video. For anyone tracking the top AI video model race, that kind of margin on a closely watched leaderboard is hard to ignore.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI video",
+        "model"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.018,
+        "word_overlap": 0.548,
+        "max_copied_run": 4
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2136135141387087984",
+      "name": "Higgsfield AI 🧩",
+      "display_name": "Higgsfield AI 🧩",
+      "handle": "@higgsfield_ai",
+      "views": 31688,
+      "views_label": "31.7K",
+      "url": "https://x.com/higgsfield_ai/status/2136135141387087984",
+      "created_at": "2026-12-24T16:21:19.000Z",
+      "posted_at": "Dec 24, 11:21 AM EST",
+      "text": "Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1. https://t.co/QPcDTMTvTO",
+      "original_en": "Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 246,
+      "reposts": 58,
+      "bookmarks": 61,
+      "replies": 43,
+      "quotes": 6,
+      "followers_count": 273204,
+      "self_quote": false,
+      "hook": "Higgsfield API Christmas Sale! 🎄",
+      "highlight": true,
+      "board_rank": 5,
+      "draft_en": "If you have been waiting to batch-test frontier AI video models via API, Higgsfield just launched a Christmas sale running through January 1 with up to 55% off. The breakdown: Happy Wan is 55% off, Muse Video 2.0 is 50% off, and both Seedance 2.6 and Kling 4.5 Preview are discounted 30%.",
+      "draft_keywords": [
+        "AI video",
+        "API",
+        "Higgsfield",
+        "Christmas",
+        "Seedance 2.6",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.061,
+        "word_overlap": 0.696,
+        "max_copied_run": 5
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2136174851245187079",
+      "name": "parella🪷🦋",
+      "display_name": "parella🪷🦋",
+      "handle": "@web3righteous",
+      "views": 26324,
+      "views_label": "26.3K",
+      "url": "https://x.com/web3righteous/status/2136174851245187079",
+      "created_at": "2026-12-24T18:59:07.000Z",
+      "posted_at": "Dec 24, 1:59 PM EST",
+      "text": "january 2027 learn these skills like your life depends on it.\n\n→ ai filmmaking (short dramas)\n→ facebook monetization\n→ facebook / meta ads\n→ ai video ads for businesses\n→ claude skills for autonomous video generation\n→ youtube automation\n\nthese lanes will print millionaires because ai will go crazy, and the demand for these videos by binge-watchers will be insatiable.\n\ndem nor dey tell person twice.",
+      "original_en": "january 2027 learn these skills like your life depends on it.\n\n→ ai filmmaking (short dramas)\n→ facebook monetization\n→ facebook / meta ads\n→ ai video ads for businesses\n→ claude skills for autonomous video generation\n→ youtube automation\n\nthese lanes will print millionaires because ai will go crazy, and the demand for these videos by binge-watchers will be insatiable.\n\ndem nor dey tell person twice.",
+      "lang": "en",
+      "media": [],
+      "likes": 444,
+      "reposts": 58,
+      "bookmarks": 429,
+      "replies": 54,
+      "quotes": 2,
+      "followers_count": 77423,
+      "self_quote": false,
+      "hook": "january 2027 learn these skills like your life depends on it.",
+      "highlight": true,
+      "board_rank": 6,
+      "draft_en": "Heading into January 2027, six high-leverage skills stand out as binge-watching demand keeps climbing: short-drama AI filmmaking, commercial AI video spots for brands, automated video generation built with Claude skills, faceless YouTube channels, Facebook creator payouts, and Meta paid traffic. Pairing fast production with distribution is where the real upside sits.",
+      "draft_keywords": [
+        "skills",
+        "AI filmmaking",
+        "AI video",
+        "video generation",
+        "Claude"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.297,
+        "max_copied_run": 2
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2136335764833370568",
+      "name": "huangserva",
+      "display_name": "huangserva",
+      "handle": "@servasyy_ai",
+      "views": 24663,
+      "views_label": "24.7K",
+      "url": "https://x.com/servasyy_ai/status/2136335764833370568",
+      "created_at": "2026-12-25T05:38:32.000Z",
+      "posted_at": "Dec 25, 12:38 AM EST",
+      "text": "Watch the barrier. One jumps over it, the other goes straight through it.\n\nSeedance 2.6 on the left, Kling 4.5 on the right.\n\nSeedance 2.6 is live on Dreamina, and 2.6 Flash just got a 480p option too.\n\nThree ways to try it for less:\n• Seedance 2.6 costs up to 58% less per generation on Dreamina than on Higgsfield\n• Up to 10 free Seedance 2.0 videos through my link, no paid membership needed\n• Dreamina members get 5 extra free Seedance 2.5 videos at 720p with Dreamina MCP in Codex or another AI agent\n\nHere's how to set it up ↓\nhttps://t.co/OVDia1oCOZ\n\n#DreaminaAI #DreaminaPartner",
+      "original_en": "Watch the barrier. One jumps over it, the other goes straight through it.\n\nSeedance 2.6 on the left, Kling 4.5 on the right.\n\nSeedance 2.6 is live on Dreamina, and 2.6 Flash just got a 480p option too.\n\nThree ways to try it for less:\n• Seedance 2.6 costs up to 58% less per generation on Dreamina than on Higgsfield\n• Up to 10 free Seedance 2.0 videos through my link, no paid membership needed\n• Dreamina members get 5 extra free Seedance 2.5 videos at 720p with Dreamina MCP in Codex or another AI agent\n\nHere's how to set it up ↓\nhttps://t.co/OVDia1oCOZ\n\n#DreaminaAI #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 175,
+      "reposts": 8,
+      "bookmarks": 23,
+      "replies": 17,
+      "quotes": 1,
+      "followers_count": 45888,
+      "self_quote": false,
+      "hook": "Watch the barrier. One jumps over it, the other goes straight through it.",
+      "highlight": true,
+      "board_rank": 7,
+      "draft_en": "One simple physics test separates solid motion from broken geometry: put a barrier in the frame and see which model clears it instead of clipping straight through. Side by side, Seedance 2.6 jumps cleanly while Kling 4.5 passes right through the obstacle. Seedance 2.6 is live on Dreamina with a 480p option on 2.6 Flash, costing up to 58% less per generation than Higgsfield - plus 10 free Seedance 2.0 videos and 5 extra 720p Seedance 2.5 renders via Dreamina MCP in Codex.",
+      "draft_keywords": [
+        "model",
+        "Seedance 2.6",
+        "480p option",
+        "Higgsfield",
+        "720p",
+        "Dreamina MCP",
+        "Codex"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.114,
+        "word_overlap": 0.511,
+        "max_copied_run": 6
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2136380325970559116",
+      "name": "Hanif | AI For Productivity",
+      "display_name": "Hanif | AI For Productivity",
+      "handle": "@hanifproduktif",
+      "views": 22862,
+      "views_label": "22.9K",
+      "url": "https://x.com/hanifproduktif/status/2136380325970559116",
+      "created_at": "2026-12-25T08:35:36.000Z",
+      "posted_at": "Dec 25, 3:35 AM EST",
+      "text": "I think I solved AI animation. Video ini dibikin pake image + code only (GPT-6.3 Astra). Ga pake AI video model wkwk. \n\nLumayan bisa hemat higgsfield $200/bulan ga perlu pake Kling, Seedance, Happywan etc.  https://t.co/Af00iy1XMn",
+      "original_en": "[Translated from Indonesian] I think I solved AI animation. This video was made using image + code only (GPT-6.3 Astra), with no AI video model at all haha. Saves a solid $200/month on Higgsfield without needing Kling, Seedance, Happywan, etc.",
+      "lang": "id",
+      "media": [
+        "video"
+      ],
+      "likes": 389,
+      "reposts": 21,
+      "bookmarks": 443,
+      "replies": 51,
+      "quotes": 1,
+      "followers_count": 59362,
+      "self_quote": false,
+      "hook": "[Translated from Indonesian] I think I solved AI animation. This video was made using image + code only (GPT-6.3 Astra), with no AI video mo",
+      "highlight": true,
+      "board_rank": 8,
+      "draft_en": "Here is an unexpected workflow shift for budget-minded creators: generating AI animation using only still images and code via GPT-6.3 Astra, without touching a dedicated AI video model at all. Skipping Kling, Seedance, and Happywan altogether can save around $200 a month on Higgsfield subscriptions.",
+      "draft_keywords": [
+        "workflow",
+        "AI video model",
+        "Higgsfield"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.048,
+        "word_overlap": 0.407,
+        "max_copied_run": 5
+      },
+      "top10_rank": 8
+    },
+    {
+      "id": "2136160654281330924",
+      "name": "Artificial Analysis",
+      "display_name": "Artificial Analysis",
+      "handle": "@ArtificialAnlys",
+      "views": 20293,
+      "views_label": "20.3K",
+      "url": "https://x.com/ArtificialAnlys/status/2136160654281330924",
+      "created_at": "2026-12-24T18:02:42.000Z",
+      "posted_at": "Dec 24, 1:02 PM EST",
+      "text": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+      "original_en": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+      "lang": "en",
+      "media": [
+        "animated_gif"
+      ],
+      "likes": 170,
+      "reposts": 10,
+      "bookmarks": 20,
+      "replies": 19,
+      "quotes": 21,
+      "followers_count": 204806,
+      "self_quote": false,
+      "hook": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing",
+      "highlight": true,
+      "board_rank": 9,
+      "draft_en": "ByteDance Seed's latest release, Dreamina Seedance 2.6, landed #2 on Artificial Analysis for I2V right behind Kling 4.5 Preview and claimed #3 across T2V plus Video Editing. Compared to 2.5, it jumps to 30-second video clips with native synced audio and takes up to 50 mixed reference assets across stills, footage, and sound. The catch is cost: at $37.32 per minute for generation, it runs roughly 2.5x Kling 4.5 Preview and blocks starting frames that appear to depict real people. Live now on Dreamina and the BytePlus API.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "Video Editing",
+        "video",
+        "API"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.06,
+        "word_overlap": 0.509,
+        "max_copied_run": 5
+      },
+      "top10_rank": 9
+    },
+    {
+      "id": "2135942197363253647",
+      "name": "PixelAIGC",
+      "display_name": "PixelAIGC",
+      "handle": "@PixelAigc",
+      "views": 10384,
+      "views_label": "10.4K",
+      "url": "https://x.com/PixelAigc/status/2135942197363253647",
+      "created_at": "2026-12-24T03:34:38.000Z",
+      "posted_at": "Dec 23, 10:34 PM EST",
+      "text": "太美了！！震撼！！\n宋式美学，西域风情，黄沙漫道，驼铃悠远。\n古风女子与丝路驼队交相辉映。\n2K 高清，音乐大气，本地部署 AI 生成，\nMidjourney + Minimax H3 + pi-H3 1.5完美组合。\n以宋人的淡远留白，映照西域大漠的辽阔诗意。\n\nSong Dynasty Aesthetics, Camel Bells of the Western Regions https://t.co/OPgLCPjbb2",
+      "original_en": "[Translated from Chinese] So beautiful!! Stunning!! Song Dynasty aesthetics, Western Regions atmosphere, endless yellow sands, distant camel bells. An ancient-style woman and a Silk Road camel caravan complement each other. 2K HD, epic music, locally deployed AI generation — the perfect combo of Midjourney + MiniMax H3 + pi-H3 1.5. Reflecting the vast poetry of the Western desert with Song-era minimalist negative space. Song Dynasty Aesthetics, Camel Bells of the Western Regions.",
+      "lang": "zh",
+      "media": [
+        "video"
+      ],
+      "likes": 170,
+      "reposts": 15,
+      "bookmarks": 96,
+      "replies": 11,
+      "quotes": 2,
+      "followers_count": 14560,
+      "self_quote": false,
+      "hook": "[Translated from Chinese] So beautiful!! Stunning!! Song Dynasty aesthetics, Western Regions atmosphere, endless yellow sands, distant camel",
+      "highlight": true,
+      "board_rank": 10,
+      "draft_en": "Locally deployed AI film pipelines are hitting cinema-grade atmosphere. Combining Midjourney stills with MiniMax H3 and pi-H3 1.5 delivers 2K HD Song Dynasty desert visuals - minimalist negative space, Silk Road camel caravans, and sweeping orchestral sound design running on local hardware.",
+      "draft_keywords": [
+        "AI film",
+        "MiniMax H3"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2136319017552089318",
+      "name": "Dylan Knox",
+      "display_name": "Dylan Knox",
+      "handle": "@dylannknox",
+      "views": 10102,
+      "views_label": "10.1K",
+      "url": "https://x.com/dylannknox/status/2136319017552089318",
+      "created_at": "2026-12-25T04:31:59.000Z",
+      "posted_at": "Dec 24, 11:31 PM EST",
+      "text": "A good fight scene needs to survive the pause button.\n\nAn update for AI filmmakers: Seedance 2.6 is live on Dreamina, and Seedance 2.6 Flash now supports 480p generation.\n\nThe pricing is interesting: Seedance 2.6 costs up to 58% less per gen on Dreamina than on Higgsfield.\n\nGet up to 10 free Seedance 2.0 video gens through my link (no paid membership needed). Members also receive 5 extra free Seedance 2.5 gens at 720p when using Dreamina MCP with Codex or another AI agent.\n\nThe difference is easier to spot frame by frame: character outlines in Kling 4.5 Preview look softer than those in Seedance 2.6 here.\n\nA quick walkthrough of the MCP workflow 👇\nhttps://t.co/78D3zWHyIk\n\n#DreaminaAI",
+      "original_en": "A good fight scene needs to survive the pause button.\n\nAn update for AI filmmakers: Seedance 2.6 is live on Dreamina, and Seedance 2.6 Flash now supports 480p generation.\n\nThe pricing is interesting: Seedance 2.6 costs up to 58% less per gen on Dreamina than on Higgsfield.\n\nGet up to 10 free Seedance 2.0 video gens through my link (no paid membership needed). Members also receive 5 extra free Seedance 2.5 gens at 720p when using Dreamina MCP with Codex or another AI agent.\n\nThe difference is easier to spot frame by frame: character outlines in Kling 4.5 Preview look softer than those in Seedance 2.6 here.\n\nA quick walkthrough of the MCP workflow 👇\nhttps://t.co/78D3zWHyIk\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 28,
+      "reposts": 26,
+      "bookmarks": 0,
+      "replies": 16,
+      "quotes": 0,
+      "followers_count": 175865,
+      "self_quote": false,
+      "hook": "A good fight scene needs to survive the pause button.",
+      "highlight": true,
+      "board_rank": 11
+    },
+    {
+      "id": "2136199793386938686",
+      "name": "FoldingEnd A.I.",
+      "display_name": "FoldingEnd A.I.",
+      "handle": "@EndFolding79421",
+      "views": 7360,
+      "views_label": "7.4K",
+      "url": "https://x.com/EndFolding79421/status/2136199793386938686",
+      "created_at": "2026-12-24T20:38:14.000Z",
+      "posted_at": "Dec 24, 3:38 PM EST",
+      "text": "TEACH — A MiniMax H3 Short Film\n\nThis entire short film took less than 2 hours to make. I grabbed some images I already had, used ChatGPT to create a quick story, and tossed everything into this new ComfyUI workflow.\n\nThis is by far one of the best workflows I've seen for creating complete videos. It's easy to use and quick to set up.\n\nOne thing that really impressed me is how seamlessly it connects clips within the same scene. There are several points where one generation transitions into the next, and I can't even tell where the transition happens, which is great.\n\nI did swap out the diffusion model for my favorite FeiHou Remix, but you can use whichever model you prefer.\n\nI'll continue testing this workflow to see what else it can do.\n\nWorkflow: https://t.co/myjRXkZbRp",
+      "original_en": "TEACH — A MiniMax H3 Short Film\n\nThis entire short film took less than 2 hours to make. I grabbed some images I already had, used ChatGPT to create a quick story, and tossed everything into this new ComfyUI workflow.\n\nThis is by far one of the best workflows I've seen for creating complete videos. It's easy to use and quick to set up.\n\nOne thing that really impressed me is how seamlessly it connects clips within the same scene. There are several points where one generation transitions into the next, and I can't even tell where the transition happens, which is great.\n\nI did swap out the diffusion model for my favorite FeiHou Remix, but you can use whichever model you prefer.\n\nI'll continue testing this workflow to see what else it can do.\n\nWorkflow:",
+      "lang": "en",
+      "media": [
+        "video",
+        "photo"
+      ],
+      "likes": 81,
+      "reposts": 5,
+      "bookmarks": 142,
+      "replies": 7,
+      "quotes": 0,
+      "followers_count": 1558,
+      "self_quote": false,
+      "hook": "TEACH — A MiniMax H3 Short Film",
+      "highlight": false,
+      "board_rank": 12
+    },
+    {
+      "id": "2136386239414571414",
+      "name": "Elessar",
+      "display_name": "Elessar",
+      "handle": "@elessarxi",
+      "views": 7309,
+      "views_label": "7.3K",
+      "url": "https://x.com/elessarxi/status/2136386239414571414",
+      "created_at": "2026-12-25T08:59:06.000Z",
+      "posted_at": "Dec 25, 3:59 AM EST",
+      "text": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list\n\nit's a whole f*cking anime film crew in 20 free repos...\n\none frame goes in, then the rain starts, the camera moves and the whole street gets its own sound\n\n100K+ GitHub stars for sword fights from two frames, sketches that turn into finished scenes and real videos redrawn as anime\n\nno LayerAnimate, no DiffSynth-Studio, no DepthFlow = you're still zooming into a still picture and calling it an anime scene\n\ndrop these into Claude Code first:\n\n> sketch & shots:\n\n1. ToonComposer → one colored frame plus a few sketches, it draws and colors the rest (609 ★)\nhttps://t.co/XubNuUHF56\n\n2. LayerAnimate → moves the hero and the background as separate layers, fills whole fights between two frames (199 ★)\nhttps://t.co/rYtgPw6zQC\n\n3. InfinityStar → anime clips from text or a single image (799 ★)\nhttps://t.co/ZaXCnZunaR\n\n4. LTX-2 → makes the video and the sound together in one model (10.8K ★)\nhttps://t.co/I502HwTufJ\n\n5. SkyReels-V2 → built for shots of any length, it just keeps extending the scene (7.9K ★)\nhttps://t.co/3Wze1xGHtJ\n\n> anime look:\n\n6. DiffSynth-Studio → the engine behind Diffutoon, which redraws real video as anime (13.5K ★)\nhttps://t.co/N9xZIvYchS\n\n7. AnimeGANv3 → street photos into anime backgrounds (2.1K ★)\nhttps://t.co/srRoNoEdwA\n\n8. URP Toon Lit → short, readable anime shader for Unity characters (7.9K ★)\nhttps://t.co/8HSSM2GJY8\n\n9. Unity Toon Shader → Unity's own shader for cel-shaded 3D animation (1.6K ★)\nhttps://t.co/iw41XA0m4E\n\n10. Goo Engine → a Blender version made by an animation studio for the anime look (1.5K ★)\nhttps://t.co/FIW6iUcdU2\n\n> camera & layers:\n\n11. DepthFlow → turns a flat picture into a 3D camera move (1.6K ★)\nhttps://t.co/W7hb1sI8F4\n\n12. Depth Anything V2 → tells Claude what's close and what's far in any frame (9.4K ★)\nhttps://t.co/KH5o9BJOAN\n\n13. VACE → repaint any part of a shot and keep the rest (4.1K ★)\nhttps://t.co/3dNGXAlx8O\n\n14. Anime Segmentation → cuts anime characters out of the background (873 ★)\nhttps://t.co/BDkkhe2VfB\n\n15. SAM 2 → click anything once and it tracks it through the video (20.4K ★)\nhttps://t.co/wHOtqCDNzT\n\n> smooth, sound & sharp:\n\n16. StreamDiffusion → you scribble, it paints the scene in real time (10.8K ★)\nhttps://t.co/dIaBQwMmb3\n\n17. ComfyUI Frame Interpolation → draws the in-between frames right inside ComfyUI (1.1K ★)\nhttps://t.co/TP3TduTC5q\n\n18. Practical-RIFE → doubles the frame rate so motion stops stuttering (1.1K ★)\nhttps://t.co/pY0LYM92jk\n\n19. MMAudio → watches your silent clip and makes the sound for it (2.5K ★)\nhttps://t.co/R2fpZ3dqmE\n\n20. APISR → sharpens old blurry anime up to 4x (1.2K ★)\nhttps://t.co/AwKq6DhkwI\n\ndon't install all 20, your first 3: LayerAnimate, DiffSynth-Studio, DepthFlow\n\nthe repos are free, the video models want a strong GPU, and AnimeGANv3 is non-commercial only\n\ncopy this whole post into Claude Code and it'll set up only what your scene needs\n\nthen read my full Claude Opus 5.6 setup below ↓",
+      "original_en": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list\n\nit's a whole f*cking anime film crew in 20 free repos...\n\none frame goes in, then the rain starts, the camera moves and the whole street gets its own sound\n\n100K+ GitHub stars for sword fights from two frames, sketches that turn into finished scenes and real videos redrawn as anime\n\nno LayerAnimate, no DiffSynth-Studio, no DepthFlow = you're still zooming into a still picture and calling it an anime scene\n\ndrop these into Claude Code first:\n\n> sketch & shots:\n\n1. ToonComposer → one colored frame plus a few sketches, it draws and colors the rest (609 ★)\nhttps://t.co/XubNuUHF56\n\n2. LayerAnimate → moves the hero and the background as separate layers, fills whole fights between two frames (199 ★)\nhttps://t.co/rYtgPw6zQC\n\n3. InfinityStar → anime clips from text or a single image (799 ★)\nhttps://t.co/ZaXCnZunaR\n\n4. LTX-2 → makes the video and the sound together in one model (10.8K ★)\nhttps://t.co/I502HwTufJ\n\n5. SkyReels-V2 → built for shots of any length, it just keeps extending the scene (7.9K ★)\nhttps://t.co/3Wze1xGHtJ\n\n> anime look:\n\n6. DiffSynth-Studio → the engine behind Diffutoon, which redraws real video as anime (13.5K ★)\nhttps://t.co/N9xZIvYchS\n\n7. AnimeGANv3 → street photos into anime backgrounds (2.1K ★)\nhttps://t.co/srRoNoEdwA\n\n8. URP Toon Lit → short, readable anime shader for Unity characters (7.9K ★)\nhttps://t.co/8HSSM2GJY8\n\n9. Unity Toon Shader → Unity's own shader for cel-shaded 3D animation (1.6K ★)\nhttps://t.co/iw41XA0m4E\n\n10. Goo Engine → a Blender version made by an animation studio for the anime look (1.5K ★)\nhttps://t.co/FIW6iUcdU2\n\n> camera & layers:\n\n11. DepthFlow → turns a flat picture into a 3D camera move (1.6K ★)\nhttps://t.co/W7hb1sI8F4\n\n12. Depth Anything V2 → tells Claude what's close and what's far in any frame (9.4K ★)\nhttps://t.co/KH5o9BJOAN\n\n13. VACE → repaint any part of a shot and keep the rest (4.1K ★)\nhttps://t.co/3dNGXAlx8O\n\n14. Anime Segmentation → cuts anime characters out of the background (873 ★)\nhttps://t.co/BDkkhe2VfB\n\n15. SAM 2 → click anything once and it tracks it through the video (20.4K ★)\nhttps://t.co/wHOtqCDNzT\n\n> smooth, sound & sharp:\n\n16. StreamDiffusion → you scribble, it paints the scene in real time (10.8K ★)\nhttps://t.co/dIaBQwMmb3\n\n17. ComfyUI Frame Interpolation → draws the in-between frames right inside ComfyUI (1.1K ★)\nhttps://t.co/TP3TduTC5q\n\n18. Practical-RIFE → doubles the frame rate so motion stops stuttering (1.1K ★)\nhttps://t.co/pY0LYM92jk\n\n19. MMAudio → watches your silent clip and makes the sound for it (2.5K ★)\nhttps://t.co/R2fpZ3dqmE\n\n20. APISR → sharpens old blurry anime up to 4x (1.2K ★)\nhttps://t.co/AwKq6DhkwI\n\ndon't install all 20, your first 3: LayerAnimate, DiffSynth-Studio, DepthFlow\n\nthe repos are free, the video models want a strong GPU, and AnimeGANv3 is non-commercial only\n\ncopy this whole post into Claude Code and it'll set up only what your scene needs\n\nthen read my full Claude Opus 5.6 setup below ↓",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 94,
+      "reposts": 7,
+      "bookmarks": 133,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 1279,
+      "self_quote": false,
+      "hook": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list",
+      "highlight": false,
+      "board_rank": 13
+    },
+    {
+      "id": "2136436567246065883",
+      "name": "Neeraj Walia",
+      "display_name": "Neeraj Walia",
+      "handle": "@ezSnippet",
+      "views": 5959,
+      "views_label": "6.0K",
+      "url": "https://x.com/ezSnippet/status/2136436567246065883",
+      "created_at": "2026-12-25T12:19:05.000Z",
+      "posted_at": "Dec 25, 7:19 AM EST",
+      "text": "AI video mein camera angle badalte hi hero bhi badal jaata hai? 😭\n\nMaine apni AI film ke liye ek hi ladke ki 3 photos banayi. Aur 2 mein uska sir hi nahi rakha.\n\nKyun? Meri actual character sheet, 3D draft aur saare tools neeche hain 👇 https://t.co/Sw4uZiKw3f",
+      "original_en": "[Translated from Hindi] Does your hero change the moment the camera angle changes in AI video? For my AI film, I made 3 photos of the same boy — and in 2 of them I didn't even include his head. Why? My actual character sheet, 3D draft, and all tools are below.",
+      "lang": "hi",
+      "media": [
+        "video"
+      ],
+      "likes": 82,
+      "reposts": 4,
+      "bookmarks": 121,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 108157,
+      "self_quote": false,
+      "hook": "[Translated from Hindi] Does your hero change the moment the camera angle changes in AI video? For my AI film, I made 3 photos of the same b",
+      "highlight": false,
+      "board_rank": 15
+    },
+    {
+      "id": "2136121180436242838",
+      "name": "Derek Austin",
+      "display_name": "Derek Austin",
+      "handle": "@DerekAustin33",
+      "views": 4121,
+      "views_label": "4.1K",
+      "url": "https://x.com/DerekAustin33/status/2136121180436242838",
+      "created_at": "2026-12-24T15:25:51.000Z",
+      "posted_at": "Dec 24, 10:25 AM EST",
+      "text": "Blender is just so powerful for directing. \n\nIf you are interested in Blender with AI video I would love to connect\n\nThe workflow shown below to precisely control camera movements for AI film and advertising is open in beta. Comment below and I will give you some credits to try it out!",
+      "original_en": "Blender is just so powerful for directing. \n\nIf you are interested in Blender with AI video I would love to connect\n\nThe workflow shown below to precisely control camera movements for AI film and advertising is open in beta. Comment below and I will give you some credits to try it out!",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 66,
+      "reposts": 5,
+      "bookmarks": 85,
+      "replies": 17,
+      "quotes": 0,
+      "followers_count": 176,
+      "self_quote": false,
+      "hook": "Blender is just so powerful for directing.",
+      "highlight": false,
+      "board_rank": 18
+    },
+    {
+      "id": "2136395345265336383",
+      "name": "OMIMI",
+      "display_name": "OMIMI",
+      "handle": "@Decentralpapi",
+      "views": 4071,
+      "views_label": "4.1K",
+      "url": "https://x.com/Decentralpapi/status/2136395345265336383",
+      "created_at": "2026-12-25T09:35:17.000Z",
+      "posted_at": "Dec 25, 4:35 AM EST",
+      "text": "FREE AI VIDEO GENERATION WITH SOUND???\n\nyes, nd u dont even need an account\n\nhttps://t.co/gRG4dXhXv1\n\nhere are 3 more free AI video generators worth saving:\n\nhttps://t.co/HQSM6pPfjc\n\nhttps://t.co/nCGR5DJXOR\n\nhttps://t.co/0wa7VdRq5u\n\nif ure learning AI filmmaking on a $0 budget, save this now",
+      "original_en": "FREE AI VIDEO GENERATION WITH SOUND???\n\nyes, nd u dont even need an account\n\nhttps://t.co/gRG4dXhXv1\n\nhere are 3 more free AI video generators worth saving:\n\nhttps://t.co/HQSM6pPfjc\n\nhttps://t.co/nCGR5DJXOR\n\nhttps://t.co/0wa7VdRq5u\n\nif ure learning AI filmmaking on a $0 budget, save this now",
+      "lang": "en",
+      "media": [],
+      "likes": 66,
+      "reposts": 8,
+      "bookmarks": 38,
+      "replies": 20,
+      "quotes": 0,
+      "followers_count": 10377,
+      "self_quote": false,
+      "hook": "FREE AI VIDEO GENERATION WITH SOUND???",
+      "highlight": false,
+      "board_rank": 19
+    },
+    {
+      "id": "2136142044271689751",
+      "name": "JSFILMZ",
+      "display_name": "JSFILMZ",
+      "handle": "@JSFILMZ0412",
+      "views": 3500,
+      "views_label": "3.5K",
+      "url": "https://x.com/JSFILMZ0412/status/2136142044271689751",
+      "created_at": "2026-12-24T16:48:45.000Z",
+      "posted_at": "Dec 24, 11:48 AM EST",
+      "text": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:\n\n• Seedance 2.6\n• Kling 4.5\n• Meta Muse Video 2\n• HappyWan\n\nThe most expensive one didn’t win a single test. 👀\n\nStop using one model for everything in 2027—treat them like camera lenses. \n\nFull breakdown + Higgsfield MCP workflow:",
+      "original_en": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:\n\n• Seedance 2.6\n• Kling 4.5\n• Meta Muse Video 2\n• HappyWan\n\nThe most expensive one didn’t win a single test. 👀\n\nStop using one model for everything in 2027—treat them like camera lenses. \n\nFull breakdown + Higgsfield MCP workflow:",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 31,
+      "reposts": 3,
+      "bookmarks": 20,
+      "replies": 26,
+      "quotes": 0,
+      "followers_count": 13607,
+      "self_quote": false,
+      "hook": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:",
+      "highlight": false,
+      "board_rank": 20
+    },
+    {
+      "id": "2136347962674733504",
+      "name": "Abigail",
+      "display_name": "Abigail",
+      "handle": "@beautysheep1",
+      "views": 2445,
+      "views_label": "2.4K",
+      "url": "https://x.com/beautysheep1/status/2136347962674733504",
+      "created_at": "2026-12-25T06:27:00.000Z",
+      "posted_at": "Dec 25, 1:27 AM EST",
+      "text": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯\n\nIt's not that the model is bad. My prompts were working against me:\nWith a reference image, I'd still describe the facial features and outfit in detail, so the text fought with the image and the face got swapped.\nInstead of writing \"beautiful and gentle,\" write irregular blinking, breathing that rises and falls, hair that moves a beat late.\nTo get rid of the airbrushed wax-figure look, write iPhone front camera, autofocus hunt, visible pores.\n\nPeople on GitHub have already solved all these problems. Here are 15 open-source repos to copy from 👇\n\n🎭 Preventing face swaps, removing the AI look, controlling micro-expressions\n\n1️⃣ realistic-portrait-video\nFixes face swaps, waxy skin, mechanical blinking, and breaks between shots. Leave the face to the image and let the text handle only the action. Works with Jimeng, Kling, Veo, and Runway.\nhttps://t.co/lJvRgGyggK…\n\n2️⃣ realistic-video-prompts\nBreaks down actions from a photographer's perspective by gaze, eyelids, head and neck, and fingers, with real-skin terms like micro pores and slight oiliness in the T-zone.\nhttps://t.co/nBvpfscHlX…\n\n3️⃣ awesome-seedance-2.5-prompts-skills\nIts real-person section explains thoroughly which descriptions must be deleted when locking a face to a reference image.\nhttps://t.co/NenMJvYt4W…\n\n4️⃣ seedance25-prompt-optimizer\nTurns a vague idea into visible actions + sound effects + segmented instructions automatically.\nhttps://t.co/irgUmOzYVT…\n\n5️⃣ seedance-prompting-claude-skill\nSpecifically counters Seedance's airbrushed ad-style faces and faces drifting after 10 seconds.\nhttps://t.co/NCthiGZlYE…\n\n6️⃣ facial-expression-prompting\nFocuses only on acting: micro-expressions, breathing rhythm, and body language, and can add performance to existing prompts.\nhttps://t.co/DCyFlR9Sy6…\n\n7️⃣ seedance-prompt\nSeven-part realistic prompts, with a dedicated section just for \"camera imperfections.\"\nhttps://t.co/ulAGyw6cNL\n\n📚 Prompt libraries to copy directly\n\n8️⃣ awesome-ai-video-prompts\nHas a dedicated Portrait section covering Kling, Veo, Wan, and Seedance, with a breakdown for each prompt.\nhttps://t.co/u3r5v4CIIr…\n\n9️⃣ awesome-reference-to-video-prompts\nA library of tested reference-to-video prompts that lock characters with [1] [2], keeping faces consistent across shots.\nhttps://t.co/IkCKXfSmsQ…\n\n🔟 awesome-seedance-2.5-prompts\nRealistic people, one-take neon streets, early DV texture. Grab the full long prompts as-is.\nhttps://t.co/smgDrPKX6m…\n\n1️⃣1️⃣ lanshu-awesome-ai-video-kit\nPuts the same portrait through 11 models for comparison, and includes a 5-part formula for realistic portraits.\nhttps://t.co/S7G5NdXUSf…\n\n1️⃣2️⃣ awesome-seedance\nChinese practical templates, with a complete recipe for fashion lookbook portraits + an exclusion list to avoid plastic-looking skin.\nhttps://t.co/SUpIxbs9lN\n\n📱 Vertical UGC, selfies, short dramas\n\n1️⃣3️⃣ vargHQ/skills\nA second-by-second template for a 15-second 9:16 selfie vlog, which even includes natural swallowing.\nhttps://t.co/3elfmVgMsN\n\n1️⃣4️⃣ lazyreel\nAnti-polish terms like \"iPhone quality\" and \"imperfect framing\" + syntax for locking characters across shots.\nhttps://t.co/Tu6Zhj8jNB\n\n1️⃣5️⃣ ai-shortfilm-prompts\nShot/reverse-shot templates for vertical live-action short dramas that keep tired eyes and stray hairs, without exaggerated acting.\nhttps://t.co/Q4kNjacCE1…\n\nSimply put, what makes a portrait look real isn't writing it more beautifully, but daring to write its flaws.\n\nDon't want to go through them one by one? Send this whole post to Muse, and have it install these skills and rewrite your prompts 👇",
+      "original_en": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯\n\nIt's not that the model is bad. My prompts were working against me:\nWith a reference image, I'd still describe the facial features and outfit in detail, so the text fought with the image and the face got swapped.\nInstead of writing \"beautiful and gentle,\" write irregular blinking, breathing that rises and falls, hair that moves a beat late.\nTo get rid of the airbrushed wax-figure look, write iPhone front camera, autofocus hunt, visible pores.\n\nPeople on GitHub have already solved all these problems. Here are 15 open-source repos to copy from 👇\n\n🎭 Preventing face swaps, removing the AI look, controlling micro-expressions\n\n1️⃣ realistic-portrait-video\nFixes face swaps, waxy skin, mechanical blinking, and breaks between shots. Leave the face to the image and let the text handle only the action. Works with Jimeng, Kling, Veo, and Runway.\nhttps://t.co/lJvRgGyggK…\n\n2️⃣ realistic-video-prompts\nBreaks down actions from a photographer's perspective by gaze, eyelids, head and neck, and fingers, with real-skin terms like micro pores and slight oiliness in the T-zone.\nhttps://t.co/nBvpfscHlX…\n\n3️⃣ awesome-seedance-2.5-prompts-skills\nIts real-person section explains thoroughly which descriptions must be deleted when locking a face to a reference image.\nhttps://t.co/NenMJvYt4W…\n\n4️⃣ seedance25-prompt-optimizer\nTurns a vague idea into visible actions + sound effects + segmented instructions automatically.\nhttps://t.co/irgUmOzYVT…\n\n5️⃣ seedance-prompting-claude-skill\nSpecifically counters Seedance's airbrushed ad-style faces and faces drifting after 10 seconds.\nhttps://t.co/NCthiGZlYE…\n\n6️⃣ facial-expression-prompting\nFocuses only on acting: micro-expressions, breathing rhythm, and body language, and can add performance to existing prompts.\nhttps://t.co/DCyFlR9Sy6…\n\n7️⃣ seedance-prompt\nSeven-part realistic prompts, with a dedicated section just for \"camera imperfections.\"\nhttps://t.co/ulAGyw6cNL\n\n📚 Prompt libraries to copy directly\n\n8️⃣ awesome-ai-video-prompts\nHas a dedicated Portrait section covering Kling, Veo, Wan, and Seedance, with a breakdown for each prompt.\nhttps://t.co/u3r5v4CIIr…\n\n9️⃣ awesome-reference-to-video-prompts\nA library of tested reference-to-video prompts that lock characters with [1] [2], keeping faces consistent across shots.\nhttps://t.co/IkCKXfSmsQ…\n\n🔟 awesome-seedance-2.5-prompts\nRealistic people, one-take neon streets, early DV texture. Grab the full long prompts as-is.\nhttps://t.co/smgDrPKX6m…\n\n1️⃣1️⃣ lanshu-awesome-ai-video-kit\nPuts the same portrait through 11 models for comparison, and includes a 5-part formula for realistic portraits.\nhttps://t.co/S7G5NdXUSf…\n\n1️⃣2️⃣ awesome-seedance\nChinese practical templates, with a complete recipe for fashion lookbook portraits + an exclusion list to avoid plastic-looking skin.\nhttps://t.co/SUpIxbs9lN\n\n📱 Vertical UGC, selfies, short dramas\n\n1️⃣3️⃣ vargHQ/skills\nA second-by-second template for a 15-second 9:16 selfie vlog, which even includes natural swallowing.\nhttps://t.co/3elfmVgMsN\n\n1️⃣4️⃣ lazyreel\nAnti-polish terms like \"iPhone quality\" and \"imperfect framing\" + syntax for locking characters across shots.\nhttps://t.co/Tu6Zhj8jNB\n\n1️⃣5️⃣ ai-shortfilm-prompts\nShot/reverse-shot templates for vertical live-action short dramas that keep tired eyes and stray hairs, without exaggerated acting.\nhttps://t.co/Q4kNjacCE1…\n\nSimply put, what makes a portrait look real isn't writing it more beautifully, but daring to write its flaws.\n\nDon't want to go through them one by one? Send this whole post to Muse, and have it install these skills and rewrite your prompts 👇",
+      "lang": "en",
+      "media": [],
+      "likes": 25,
+      "reposts": 1,
+      "bookmarks": 43,
+      "replies": 7,
+      "quotes": 0,
+      "followers_count": 508,
+      "self_quote": false,
+      "hook": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯",
+      "highlight": false,
+      "board_rank": 21
+    },
+    {
+      "id": "2135792007427543089",
+      "name": "byte",
+      "display_name": "byte",
+      "handle": "@byteonai",
+      "views": 2405,
+      "views_label": "2.4K",
+      "url": "https://x.com/byteonai/status/2135792007427543089",
+      "created_at": "2026-12-23T17:37:50.000Z",
+      "posted_at": "Dec 23, 12:37 PM EST",
+      "text": "NVIDIA has really taken AI video production to a whole new level this time.\n\nthey open-sourced a skill called nano-code2video that lets Claude Code and Codex create cinematic videos entirely through code.\n\nsay you want a spaceship flying toward Earth.\n\nyour coding agent handles everything:\n\n• builds the 3D scene\n• sets up materials and lighting\n• plans camera movements\n• animates the spaceship\n• renders the final video\n\nwhat I love about this is that you get the entire source code.\n\ndon't like the camera angle? change it.\nwant different lighting? edit the code.\n\nyou can even manage your entire film with Git.\n\nNVIDIA ran 23 comparison tests and reported these average reductions:\n\n• 51.4% less code\n• 68.7% fewer agent session tokens\n• 53.2% lower generation costs\n\nit supports Blender, Three.js, GLSL and C++, and works with Claude Code, Codex, Gemini and Cursor.\n\nNVIDIA also plans to open-source an entire AI filmmaking system for Christmas.\n\ndozens or even hundreds of agents working together on storyboards, modeling, lighting and rendering.\n\nimagine running your own film studio from a terminal.",
+      "original_en": "NVIDIA has really taken AI video production to a whole new level this time.\n\nthey open-sourced a skill called nano-code2video that lets Claude Code and Codex create cinematic videos entirely through code.\n\nsay you want a spaceship flying toward Earth.\n\nyour coding agent handles everything:\n\n• builds the 3D scene\n• sets up materials and lighting\n• plans camera movements\n• animates the spaceship\n• renders the final video\n\nwhat I love about this is that you get the entire source code.\n\ndon't like the camera angle? change it.\nwant different lighting? edit the code.\n\nyou can even manage your entire film with Git.\n\nNVIDIA ran 23 comparison tests and reported these average reductions:\n\n• 51.4% less code\n• 68.7% fewer agent session tokens\n• 53.2% lower generation costs\n\nit supports Blender, Three.js, GLSL and C++, and works with Claude Code, Codex, Gemini and Cursor.\n\nNVIDIA also plans to open-source an entire AI filmmaking system for Christmas.\n\ndozens or even hundreds of agents working together on storyboards, modeling, lighting and rendering.\n\nimagine running your own film studio from a terminal.",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 32,
+      "reposts": 3,
+      "bookmarks": 56,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 19056,
+      "self_quote": false,
+      "hook": "NVIDIA has really taken AI video production to a whole new level this time.",
+      "highlight": false,
+      "board_rank": 22
+    },
+    {
+      "id": "2135994892820324703",
+      "name": "Shushant Lakhyani",
+      "display_name": "Shushant Lakhyani",
+      "handle": "@shushant_l",
+      "views": 1163,
+      "views_label": "1.2K",
+      "url": "https://x.com/shushant_l/status/2135994892820324703",
+      "created_at": "2026-12-24T07:04:01.000Z",
+      "posted_at": "Dec 24, 2:04 AM EST",
+      "text": "Here are the AI tools beginners and pros pick for 10 different tasks:\n\n1. For emails, beginners use ChatGPT and pros use Claude.\n\n2. For automations, beginners use Make and pros use Zapier.\n\n3. For landing pages, beginners use Wix and pros use Manus.\n\n4. For video editing, beginners use Premiere Pro and pros use PromoCut.\n\n5. For coding, beginners use Lovable and pros use Grok Build.\n\n6. For images, beginners use Midjourney and pros use Higgsfield.\n\n7. For audio, beginners use Suno and pros use ElevenLabs.\n\n8. For AI film shots, beginners use InVideo and pros use Artlist.\n\n9. For video generation, beginners use Pika and pros use Runway.\n\n10. For research, beginners use Perplexity and pros use Gemini.",
+      "original_en": "Here are the AI tools beginners and pros pick for 10 different tasks:\n\n1. For emails, beginners use ChatGPT and pros use Claude.\n\n2. For automations, beginners use Make and pros use Zapier.\n\n3. For landing pages, beginners use Wix and pros use Manus.\n\n4. For video editing, beginners use Premiere Pro and pros use PromoCut.\n\n5. For coding, beginners use Lovable and pros use Grok Build.\n\n6. For images, beginners use Midjourney and pros use Higgsfield.\n\n7. For audio, beginners use Suno and pros use ElevenLabs.\n\n8. For AI film shots, beginners use InVideo and pros use Artlist.\n\n9. For video generation, beginners use Pika and pros use Runway.\n\n10. For research, beginners use Perplexity and pros use Gemini.",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 12,
+      "reposts": 2,
+      "bookmarks": 4,
+      "replies": 2,
+      "quotes": 1,
+      "followers_count": 64899,
+      "self_quote": false,
+      "hook": "Here are the AI tools beginners and pros pick for 10 different tasks:",
+      "highlight": false,
+      "board_rank": 23
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2136311206692757514",
+      "name": "Atul Kumar",
+      "display_name": "Atul Kumar",
+      "handle": "@atulkumarzz",
+      "views": 140747,
+      "views_label": "140.7K",
+      "url": "https://x.com/atulkumarzz/status/2136311206692757514",
+      "created_at": "2026-12-25T04:00:57.000Z",
+      "posted_at": "Dec 24, 11:00 PM EST",
+      "text": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.\n\n→ Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n→ Up to 10 free Seedance 2.0 video gens through my link, no paid membership needed.\n→ 5 extra free Seedance 2.5 gens at 720p for Dreamina members using Dreamina MCP with Codex or another AI agent.\n\nPause these animated fight scenes mid-action: Seedance 2.6 maintains sharper facial features and cleaner linework than Kling 4.5 Preview.\n\nHere's how to get started 👇\n➪ https://t.co/l6Qav5Oskp\n\n#DreaminaAI",
+      "original_en": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.\n\n→ Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n→ Up to 10 free Seedance 2.0 video gens through my link, no paid membership needed.\n→ 5 extra free Seedance 2.5 gens at 720p for Dreamina members using Dreamina MCP with Codex or another AI agent.\n\nPause these animated fight scenes mid-action: Seedance 2.6 maintains sharper facial features and cleaner linework than Kling 4.5 Preview.\n\nHere's how to get started 👇\n➪ https://t.co/l6Qav5Oskp\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 140,
+      "reposts": 48,
+      "bookmarks": 1,
+      "replies": 9,
+      "quotes": 0,
+      "followers_count": 139856,
+      "self_quote": false,
+      "hook": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too.",
+      "highlight": true,
+      "board_rank": 1,
+      "draft_en": "Freeze-frame an AI action fight and the detail gap shows up immediately. In side-by-side tests, Seedance 2.6 holds crisp linework and sharper faces better than Kling 4.5 Preview, while Dreamina just rolled out 480p for Seedance 2.6 Flash at up to 58% lower per-gen cost than Higgsfield. Free accounts get 10 complimentary Seedance 2.0 video renders without paying for a plan, and Dreamina members automating shots via Dreamina MCP in Codex or another AI agent receive 5 bonus 720p Seedance 2.5 renders.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "480p",
+        "Seedance 2.6 Flash",
+        "Higgsfield",
+        "Dreamina MCP",
+        "Codex",
+        "720p"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.038,
+        "word_overlap": 0.458,
+        "max_copied_run": 5
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2135801064142385334",
+      "name": "Artificial Analysis",
+      "display_name": "Artificial Analysis",
+      "handle": "@ArtificialAnlys",
+      "views": 72648,
+      "views_label": "72.6K",
+      "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+      "created_at": "2026-12-23T18:13:49.000Z",
+      "posted_at": "Dec 23, 1:13 PM EST",
+      "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\n\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\n\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\n\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\n\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\n\nCongratulations to @Kling_ai on the release!\n\nSee below for our analysis 🧵",
+      "original_en": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video\n\nIts lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind\n\nAt $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12\n\nIt can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo\n\nThe preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers\n\nCongratulations to @Kling_ai on the release!\n\nSee below for our analysis 🧵",
+      "lang": "en",
+      "media": [
+        "animated_gif"
+      ],
+      "likes": 575,
+      "reposts": 27,
+      "bookmarks": 104,
+      "replies": 51,
+      "quotes": 41,
+      "followers_count": 204806,
+      "self_quote": false,
+      "hook": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video",
+      "highlight": true,
+      "board_rank": 2,
+      "draft_en": "Kling 4.5 Preview just climbed to #1 on Artificial Analysis across T2V and I2V, pulling well clear of PixVerse V7 on image-driven shots while edging past Muse Video 2 (720p) on text prompts. At $14.76 per minute, this video model still runs less than half the $34.12 cost of Dreamina Seedance 2.5 and renders up to 45 seconds per run complete with stereo audio, SFX, music, and spoken dialogue. Access is open now for Kling AI subscribers and via third-party API providers.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "Muse Video 2",
+        "720p",
+        "video model",
+        "Seedance 2.5",
+        "API"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.051,
+        "word_overlap": 0.531,
+        "max_copied_run": 4
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "model",
+          "Seedance 2.5",
+          "720p",
+          "video model",
+          "API",
+          "Muse Video 2"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136246982209675325",
+      "name": "Rafa Gonzalez",
+      "display_name": "Rafa Gonzalez",
+      "handle": "@ElCopyMaster",
+      "views": 46766,
+      "views_label": "46.8K",
+      "url": "https://x.com/ElCopyMaster/status/2136246982209675325",
+      "created_at": "2026-12-24T23:45:44.000Z",
+      "posted_at": "Dec 24, 6:45 PM EST",
+      "text": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.\n\nSome useful numbers:\n• Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n• Up to 10 free Seedance 2.0 video gens via my link, no paid membership needed.\n• 5 extra free Seedance 2.5 gens at 720p for Dreamina members creating with Dreamina MCP in Codex or another AI agent.\n\nLook at the linework during the fastest exchanges: Seedance 2.6 keeps the animated characters more clearly defined than Kling 4.5 Preview in these shots.\n\nWant to create with it from Codex? 👇\n\nhttps://t.co/22yIxLFlbe\n\n#DreaminaAI",
+      "original_en": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.\n\nSome useful numbers:\n• Up to 58% less per gen for Seedance 2.6 on Dreamina vs. Higgsfield.\n• Up to 10 free Seedance 2.0 video gens via my link, no paid membership needed.\n• 5 extra free Seedance 2.5 gens at 720p for Dreamina members creating with Dreamina MCP in Codex or another AI agent.\n\nLook at the linework during the fastest exchanges: Seedance 2.6 keeps the animated characters more clearly defined than Kling 4.5 Preview in these shots.\n\nWant to create with it from Codex? 👇\n\nhttps://t.co/22yIxLFlbe\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 235,
+      "reposts": 23,
+      "bookmarks": 87,
+      "replies": 15,
+      "quotes": 0,
+      "followers_count": 110025,
+      "self_quote": false,
+      "hook": "Seedance 2.6 has debuted on Dreamina. There's also a new 480p option for Seedance 2.6 Flash.",
+      "highlight": true,
+      "board_rank": 3,
+      "draft_en": "High-speed animated exchanges are where video models usually smear, yet Seedance 2.6 keeps character outlines noticeably cleaner than Kling 4.5 Preview. Now live on Dreamina alongside a fresh 480p tier on Seedance 2.6 Flash, per-gen pricing drops up to 58% below Higgsfield. Creators can claim 10 complimentary Seedance 2.0 clips with no subscription required, plus 5 bonus 720p Seedance 2.5 renders for Dreamina members calling Dreamina MCP inside Codex or another AI agent.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "480p",
+        "Seedance 2.6 Flash",
+        "Higgsfield",
+        "Dreamina MCP",
+        "Codex",
+        "720p"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.043,
+        "word_overlap": 0.438,
+        "max_copied_run": 5
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136035033710248321",
+      "name": "Ai Arainz",
+      "display_name": "Ai Arainz",
+      "handle": "@iam_mian7",
+      "views": 37717,
+      "views_label": "37.7K",
+      "url": "https://x.com/iam_mian7/status/2136035033710248321",
+      "created_at": "2026-12-24T09:43:32.000Z",
+      "posted_at": "Dec 24, 4:43 AM EST",
+      "text": "This is the kind of leaderboard result that makes you stop scrolling.\nArtificial Analysis just has Kling 4.5 Preview at #1 in BOTH Text-to-Video and Image-to-Video.\n\nText-to-Video: 1269 Elo\nImage-to-Video: 1246 Elo\nBut the number that really caught my eye? A 59 Elo-point gap between Kling and the second-place model in I2V.\nThat's a pretty wild lead on a benchmark this closely watched.\nKling 4.5 Preview is NOT playing around.",
+      "original_en": "This is the kind of leaderboard result that makes you stop scrolling.\nArtificial Analysis just has Kling 4.5 Preview at #1 in BOTH Text-to-Video and Image-to-Video.\n\nText-to-Video: 1269 Elo\nImage-to-Video: 1246 Elo\nBut the number that really caught my eye? A 59 Elo-point gap between Kling and the second-place model in I2V.\nThat's a pretty wild lead on a benchmark this closely watched.\nKling 4.5 Preview is NOT playing around.",
+      "lang": "en",
+      "media": [
+        "photo",
+        "photo"
+      ],
+      "likes": 412,
+      "reposts": 7,
+      "bookmarks": 26,
+      "replies": 63,
+      "quotes": 0,
+      "followers_count": 38229,
+      "self_quote": false,
+      "hook": "This is the kind of leaderboard result that makes you stop scrolling.",
+      "highlight": true,
+      "board_rank": 4,
+      "draft_en": "A 59 Elo-point gap in Image-to-Video is not a minor shuffle - it is a statement. Artificial Analysis now ranks Kling 4.5 Preview #1 across both benchmarks, posting 1269 Elo in Text-to-Video and 1246 Elo in Image-to-Video. For anyone tracking the top AI video model race, that kind of margin on a closely watched leaderboard is hard to ignore.",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "AI video",
+        "model"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.018,
+        "word_overlap": 0.548,
+        "max_copied_run": 4
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "model"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136135141387087984",
+      "name": "Higgsfield AI 🧩",
+      "display_name": "Higgsfield AI 🧩",
+      "handle": "@higgsfield_ai",
+      "views": 31688,
+      "views_label": "31.7K",
+      "url": "https://x.com/higgsfield_ai/status/2136135141387087984",
+      "created_at": "2026-12-24T16:21:19.000Z",
+      "posted_at": "Dec 24, 11:21 AM EST",
+      "text": "Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1. https://t.co/QPcDTMTvTO",
+      "original_en": "Higgsfield API Christmas Sale! 🎄\n\nUp to 55% off API models, at the lowest prices on the market.\n\nHappy Wan: 55% off\nMuse Video 2.0: 50% off\nSeedance 2.6: 30% off\nKling 4.5 Preview: 30% off\n\nLive now until January 1.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 246,
+      "reposts": 58,
+      "bookmarks": 61,
+      "replies": 43,
+      "quotes": 6,
+      "followers_count": 273204,
+      "self_quote": false,
+      "hook": "Higgsfield API Christmas Sale! 🎄",
+      "highlight": true,
+      "board_rank": 5,
+      "draft_en": "If you have been waiting to batch-test frontier AI video models via API, Higgsfield just launched a Christmas sale running through January 1 with up to 55% off. The breakdown: Happy Wan is 55% off, Muse Video 2.0 is 50% off, and both Seedance 2.6 and Kling 4.5 Preview are discounted 30%.",
+      "draft_keywords": [
+        "AI video",
+        "API",
+        "Higgsfield",
+        "Christmas",
+        "Seedance 2.6",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.061,
+        "word_overlap": 0.696,
+        "max_copied_run": 5
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "model",
+          "API",
+          "Christmas",
+          "Muse Video 2"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136174851245187079",
+      "name": "parella🪷🦋",
+      "display_name": "parella🪷🦋",
+      "handle": "@web3righteous",
+      "views": 26324,
+      "views_label": "26.3K",
+      "url": "https://x.com/web3righteous/status/2136174851245187079",
+      "created_at": "2026-12-24T18:59:07.000Z",
+      "posted_at": "Dec 24, 1:59 PM EST",
+      "text": "january 2027 learn these skills like your life depends on it.\n\n→ ai filmmaking (short dramas)\n→ facebook monetization\n→ facebook / meta ads\n→ ai video ads for businesses\n→ claude skills for autonomous video generation\n→ youtube automation\n\nthese lanes will print millionaires because ai will go crazy, and the demand for these videos by binge-watchers will be insatiable.\n\ndem nor dey tell person twice.",
+      "original_en": "january 2027 learn these skills like your life depends on it.\n\n→ ai filmmaking (short dramas)\n→ facebook monetization\n→ facebook / meta ads\n→ ai video ads for businesses\n→ claude skills for autonomous video generation\n→ youtube automation\n\nthese lanes will print millionaires because ai will go crazy, and the demand for these videos by binge-watchers will be insatiable.\n\ndem nor dey tell person twice.",
+      "lang": "en",
+      "media": [],
+      "likes": 444,
+      "reposts": 58,
+      "bookmarks": 429,
+      "replies": 54,
+      "quotes": 2,
+      "followers_count": 77423,
+      "self_quote": false,
+      "hook": "january 2027 learn these skills like your life depends on it.",
+      "highlight": true,
+      "board_rank": 6,
+      "draft_en": "Heading into January 2027, six high-leverage skills stand out as binge-watching demand keeps climbing: short-drama AI filmmaking, commercial AI video spots for brands, automated video generation built with Claude skills, faceless YouTube channels, Facebook creator payouts, and Meta paid traffic. Pairing fast production with distribution is where the real upside sits.",
+      "draft_keywords": [
+        "skills",
+        "AI filmmaking",
+        "AI video",
+        "video generation",
+        "Claude"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.297,
+        "max_copied_run": 2
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video",
+          "Claude"
+        ],
+        "media": "no data",
+        "note": "media: no data",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136335764833370568",
+      "name": "huangserva",
+      "display_name": "huangserva",
+      "handle": "@servasyy_ai",
+      "views": 24663,
+      "views_label": "24.7K",
+      "url": "https://x.com/servasyy_ai/status/2136335764833370568",
+      "created_at": "2026-12-25T05:38:32.000Z",
+      "posted_at": "Dec 25, 12:38 AM EST",
+      "text": "Watch the barrier. One jumps over it, the other goes straight through it.\n\nSeedance 2.6 on the left, Kling 4.5 on the right.\n\nSeedance 2.6 is live on Dreamina, and 2.6 Flash just got a 480p option too.\n\nThree ways to try it for less:\n• Seedance 2.6 costs up to 58% less per generation on Dreamina than on Higgsfield\n• Up to 10 free Seedance 2.0 videos through my link, no paid membership needed\n• Dreamina members get 5 extra free Seedance 2.5 videos at 720p with Dreamina MCP in Codex or another AI agent\n\nHere's how to set it up ↓\nhttps://t.co/OVDia1oCOZ\n\n#DreaminaAI #DreaminaPartner",
+      "original_en": "Watch the barrier. One jumps over it, the other goes straight through it.\n\nSeedance 2.6 on the left, Kling 4.5 on the right.\n\nSeedance 2.6 is live on Dreamina, and 2.6 Flash just got a 480p option too.\n\nThree ways to try it for less:\n• Seedance 2.6 costs up to 58% less per generation on Dreamina than on Higgsfield\n• Up to 10 free Seedance 2.0 videos through my link, no paid membership needed\n• Dreamina members get 5 extra free Seedance 2.5 videos at 720p with Dreamina MCP in Codex or another AI agent\n\nHere's how to set it up ↓\nhttps://t.co/OVDia1oCOZ\n\n#DreaminaAI #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 175,
+      "reposts": 8,
+      "bookmarks": 23,
+      "replies": 17,
+      "quotes": 1,
+      "followers_count": 45888,
+      "self_quote": false,
+      "hook": "Watch the barrier. One jumps over it, the other goes straight through it.",
+      "highlight": true,
+      "board_rank": 7,
+      "draft_en": "One simple physics test separates solid motion from broken geometry: put a barrier in the frame and see which model clears it instead of clipping straight through. Side by side, Seedance 2.6 jumps cleanly while Kling 4.5 passes right through the obstacle. Seedance 2.6 is live on Dreamina with a 480p option on 2.6 Flash, costing up to 58% less per generation than Higgsfield - plus 10 free Seedance 2.0 videos and 5 extra 720p Seedance 2.5 renders via Dreamina MCP in Codex.",
+      "draft_keywords": [
+        "model",
+        "Seedance 2.6",
+        "480p option",
+        "Higgsfield",
+        "720p",
+        "Dreamina MCP",
+        "Codex"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.114,
+        "word_overlap": 0.511,
+        "max_copied_run": 6
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p",
+          "Dreamina MCP"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136380325970559116",
+      "name": "Hanif | AI For Productivity",
+      "display_name": "Hanif | AI For Productivity",
+      "handle": "@hanifproduktif",
+      "views": 22862,
+      "views_label": "22.9K",
+      "url": "https://x.com/hanifproduktif/status/2136380325970559116",
+      "created_at": "2026-12-25T08:35:36.000Z",
+      "posted_at": "Dec 25, 3:35 AM EST",
+      "text": "I think I solved AI animation. Video ini dibikin pake image + code only (GPT-6.3 Astra). Ga pake AI video model wkwk. \n\nLumayan bisa hemat higgsfield $200/bulan ga perlu pake Kling, Seedance, Happywan etc.  https://t.co/Af00iy1XMn",
+      "original_en": "[Translated from Indonesian] I think I solved AI animation. This video was made using image + code only (GPT-6.3 Astra), with no AI video model at all haha. Saves a solid $200/month on Higgsfield without needing Kling, Seedance, Happywan, etc.",
+      "lang": "id",
+      "media": [
+        "video"
+      ],
+      "likes": 389,
+      "reposts": 21,
+      "bookmarks": 443,
+      "replies": 51,
+      "quotes": 1,
+      "followers_count": 59362,
+      "self_quote": false,
+      "hook": "[Translated from Indonesian] I think I solved AI animation. This video was made using image + code only (GPT-6.3 Astra), with no AI video mo",
+      "highlight": true,
+      "board_rank": 8,
+      "draft_en": "Here is an unexpected workflow shift for budget-minded creators: generating AI animation using only still images and code via GPT-6.3 Astra, without touching a dedicated AI video model at all. Skipping Kling, Seedance, and Happywan altogether can save around $200 a month on Higgsfield subscriptions.",
+      "draft_keywords": [
+        "workflow",
+        "AI video model",
+        "Higgsfield"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.048,
+        "word_overlap": 0.407,
+        "max_copied_run": 5
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Higgsfield",
+          "AI video",
+          "model",
+          "video model"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136160654281330924",
+      "name": "Artificial Analysis",
+      "display_name": "Artificial Analysis",
+      "handle": "@ArtificialAnlys",
+      "views": 20293,
+      "views_label": "20.3K",
+      "url": "https://x.com/ArtificialAnlys/status/2136160654281330924",
+      "created_at": "2026-12-24T18:02:42.000Z",
+      "posted_at": "Dec 24, 1:02 PM EST",
+      "text": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+      "original_en": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing\n\nByteDance Seed’s latest model is a clear step up from Seedance 2.5. It can generate up to 30 seconds of video with synchronized audio, and accepts up to 50 reference files across images, video and audio.\n\nSeedance 2.6 is the most expensive model on all three leaderboards. At $37.32 per minute for Text to Video and Image to Video, it is priced at a premium to comparable models and costs about 2.5x as much as Kling 4.5 Preview.\n\nSeedance 2.6 declines starting frames and source videos that appear to show real people, so we evaluated it on a subset of our Image to Video and Video Editing prompts.\n\nSeedance 2.6 is available now on Dreamina and through the BytePlus API.\n\nCongratulations to @ByteDanceSeed_, @dreamina_ai and @BytePlusGlobal on the release!\n\nSee below for our analysis 🧵",
+      "lang": "en",
+      "media": [
+        "animated_gif"
+      ],
+      "likes": 170,
+      "reposts": 10,
+      "bookmarks": 20,
+      "replies": 19,
+      "quotes": 21,
+      "followers_count": 204806,
+      "self_quote": false,
+      "hook": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Editing",
+      "highlight": true,
+      "board_rank": 9,
+      "draft_en": "ByteDance Seed's latest release, Dreamina Seedance 2.6, landed #2 on Artificial Analysis for I2V right behind Kling 4.5 Preview and claimed #3 across T2V plus Video Editing. Compared to 2.5, it jumps to 30-second video clips with native synced audio and takes up to 50 mixed reference assets across stills, footage, and sound. The catch is cost: at $37.32 per minute for generation, it runs roughly 2.5x Kling 4.5 Preview and blocks starting frames that appear to depict real people. Live now on Dreamina and the BytePlus API.",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "Kling 4.5 Preview",
+        "Video Editing",
+        "video",
+        "API"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.06,
+        "word_overlap": 0.509,
+        "max_copied_run": 5
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 91,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "model",
+          "Seedance 2.5",
+          "API"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2135942197363253647",
+      "name": "PixelAIGC",
+      "display_name": "PixelAIGC",
+      "handle": "@PixelAigc",
+      "views": 10384,
+      "views_label": "10.4K",
+      "url": "https://x.com/PixelAigc/status/2135942197363253647",
+      "created_at": "2026-12-24T03:34:38.000Z",
+      "posted_at": "Dec 23, 10:34 PM EST",
+      "text": "太美了！！震撼！！\n宋式美学，西域风情，黄沙漫道，驼铃悠远。\n古风女子与丝路驼队交相辉映。\n2K 高清，音乐大气，本地部署 AI 生成，\nMidjourney + Minimax H3 + pi-H3 1.5完美组合。\n以宋人的淡远留白，映照西域大漠的辽阔诗意。\n\nSong Dynasty Aesthetics, Camel Bells of the Western Regions https://t.co/OPgLCPjbb2",
+      "original_en": "[Translated from Chinese] So beautiful!! Stunning!! Song Dynasty aesthetics, Western Regions atmosphere, endless yellow sands, distant camel bells. An ancient-style woman and a Silk Road camel caravan complement each other. 2K HD, epic music, locally deployed AI generation — the perfect combo of Midjourney + MiniMax H3 + pi-H3 1.5. Reflecting the vast poetry of the Western desert with Song-era minimalist negative space. Song Dynasty Aesthetics, Camel Bells of the Western Regions.",
+      "lang": "zh",
+      "media": [
+        "video"
+      ],
+      "likes": 170,
+      "reposts": 15,
+      "bookmarks": 96,
+      "replies": 11,
+      "quotes": 2,
+      "followers_count": 14560,
+      "self_quote": false,
+      "hook": "[Translated from Chinese] So beautiful!! Stunning!! Song Dynasty aesthetics, Western Regions atmosphere, endless yellow sands, distant camel",
+      "highlight": true,
+      "board_rank": 10,
+      "draft_en": "Locally deployed AI film pipelines are hitting cinema-grade atmosphere. Combining Midjourney stills with MiniMax H3 and pi-H3 1.5 delivers 2K HD Song Dynasty desert visuals - minimalist negative space, Silk Road camel caravans, and sweeping orchestral sound design running on local hardware.",
+      "draft_keywords": [
+        "AI film",
+        "MiniMax H3"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 3
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 12,
+        "verdict": "visual",
+        "matched_keywords": [
+          "MiniMax H3"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136319017552089318",
+      "name": "Dylan Knox",
+      "display_name": "Dylan Knox",
+      "handle": "@dylannknox",
+      "views": 10102,
+      "views_label": "10.1K",
+      "url": "https://x.com/dylannknox/status/2136319017552089318",
+      "created_at": "2026-12-25T04:31:59.000Z",
+      "posted_at": "Dec 24, 11:31 PM EST",
+      "text": "A good fight scene needs to survive the pause button.\n\nAn update for AI filmmakers: Seedance 2.6 is live on Dreamina, and Seedance 2.6 Flash now supports 480p generation.\n\nThe pricing is interesting: Seedance 2.6 costs up to 58% less per gen on Dreamina than on Higgsfield.\n\nGet up to 10 free Seedance 2.0 video gens through my link (no paid membership needed). Members also receive 5 extra free Seedance 2.5 gens at 720p when using Dreamina MCP with Codex or another AI agent.\n\nThe difference is easier to spot frame by frame: character outlines in Kling 4.5 Preview look softer than those in Seedance 2.6 here.\n\nA quick walkthrough of the MCP workflow 👇\nhttps://t.co/78D3zWHyIk\n\n#DreaminaAI",
+      "original_en": "A good fight scene needs to survive the pause button.\n\nAn update for AI filmmakers: Seedance 2.6 is live on Dreamina, and Seedance 2.6 Flash now supports 480p generation.\n\nThe pricing is interesting: Seedance 2.6 costs up to 58% less per gen on Dreamina than on Higgsfield.\n\nGet up to 10 free Seedance 2.0 video gens through my link (no paid membership needed). Members also receive 5 extra free Seedance 2.5 gens at 720p when using Dreamina MCP with Codex or another AI agent.\n\nThe difference is easier to spot frame by frame: character outlines in Kling 4.5 Preview look softer than those in Seedance 2.6 here.\n\nA quick walkthrough of the MCP workflow 👇\nhttps://t.co/78D3zWHyIk\n\n#DreaminaAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 28,
+      "reposts": 26,
+      "bookmarks": 0,
+      "replies": 16,
+      "quotes": 0,
+      "followers_count": 175865,
+      "self_quote": false,
+      "hook": "A good fight scene needs to survive the pause button.",
+      "highlight": true,
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136199793386938686",
+      "name": "FoldingEnd A.I.",
+      "display_name": "FoldingEnd A.I.",
+      "handle": "@EndFolding79421",
+      "views": 7360,
+      "views_label": "7.4K",
+      "url": "https://x.com/EndFolding79421/status/2136199793386938686",
+      "created_at": "2026-12-24T20:38:14.000Z",
+      "posted_at": "Dec 24, 3:38 PM EST",
+      "text": "TEACH — A MiniMax H3 Short Film\n\nThis entire short film took less than 2 hours to make. I grabbed some images I already had, used ChatGPT to create a quick story, and tossed everything into this new ComfyUI workflow.\n\nThis is by far one of the best workflows I've seen for creating complete videos. It's easy to use and quick to set up.\n\nOne thing that really impressed me is how seamlessly it connects clips within the same scene. There are several points where one generation transitions into the next, and I can't even tell where the transition happens, which is great.\n\nI did swap out the diffusion model for my favorite FeiHou Remix, but you can use whichever model you prefer.\n\nI'll continue testing this workflow to see what else it can do.\n\nWorkflow: https://t.co/myjRXkZbRp",
+      "original_en": "TEACH — A MiniMax H3 Short Film\n\nThis entire short film took less than 2 hours to make. I grabbed some images I already had, used ChatGPT to create a quick story, and tossed everything into this new ComfyUI workflow.\n\nThis is by far one of the best workflows I've seen for creating complete videos. It's easy to use and quick to set up.\n\nOne thing that really impressed me is how seamlessly it connects clips within the same scene. There are several points where one generation transitions into the next, and I can't even tell where the transition happens, which is great.\n\nI did swap out the diffusion model for my favorite FeiHou Remix, but you can use whichever model you prefer.\n\nI'll continue testing this workflow to see what else it can do.\n\nWorkflow:",
+      "lang": "en",
+      "media": [
+        "video",
+        "photo"
+      ],
+      "likes": 81,
+      "reposts": 5,
+      "bookmarks": 142,
+      "replies": 7,
+      "quotes": 0,
+      "followers_count": 1558,
+      "self_quote": false,
+      "hook": "TEACH — A MiniMax H3 Short Film",
+      "highlight": false,
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "model",
+          "workflow",
+          "MiniMax H3",
+          "ComfyUI"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136386239414571414",
+      "name": "Elessar",
+      "display_name": "Elessar",
+      "handle": "@elessarxi",
+      "views": 7309,
+      "views_label": "7.3K",
+      "url": "https://x.com/elessarxi/status/2136386239414571414",
+      "created_at": "2026-12-25T08:59:06.000Z",
+      "posted_at": "Dec 25, 3:59 AM EST",
+      "text": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list\n\nit's a whole f*cking anime film crew in 20 free repos...\n\none frame goes in, then the rain starts, the camera moves and the whole street gets its own sound\n\n100K+ GitHub stars for sword fights from two frames, sketches that turn into finished scenes and real videos redrawn as anime\n\nno LayerAnimate, no DiffSynth-Studio, no DepthFlow = you're still zooming into a still picture and calling it an anime scene\n\ndrop these into Claude Code first:\n\n> sketch & shots:\n\n1. ToonComposer → one colored frame plus a few sketches, it draws and colors the rest (609 ★)\nhttps://t.co/XubNuUHF56\n\n2. LayerAnimate → moves the hero and the background as separate layers, fills whole fights between two frames (199 ★)\nhttps://t.co/rYtgPw6zQC\n\n3. InfinityStar → anime clips from text or a single image (799 ★)\nhttps://t.co/ZaXCnZunaR\n\n4. LTX-2 → makes the video and the sound together in one model (10.8K ★)\nhttps://t.co/I502HwTufJ\n\n5. SkyReels-V2 → built for shots of any length, it just keeps extending the scene (7.9K ★)\nhttps://t.co/3Wze1xGHtJ\n\n> anime look:\n\n6. DiffSynth-Studio → the engine behind Diffutoon, which redraws real video as anime (13.5K ★)\nhttps://t.co/N9xZIvYchS\n\n7. AnimeGANv3 → street photos into anime backgrounds (2.1K ★)\nhttps://t.co/srRoNoEdwA\n\n8. URP Toon Lit → short, readable anime shader for Unity characters (7.9K ★)\nhttps://t.co/8HSSM2GJY8\n\n9. Unity Toon Shader → Unity's own shader for cel-shaded 3D animation (1.6K ★)\nhttps://t.co/iw41XA0m4E\n\n10. Goo Engine → a Blender version made by an animation studio for the anime look (1.5K ★)\nhttps://t.co/FIW6iUcdU2\n\n> camera & layers:\n\n11. DepthFlow → turns a flat picture into a 3D camera move (1.6K ★)\nhttps://t.co/W7hb1sI8F4\n\n12. Depth Anything V2 → tells Claude what's close and what's far in any frame (9.4K ★)\nhttps://t.co/KH5o9BJOAN\n\n13. VACE → repaint any part of a shot and keep the rest (4.1K ★)\nhttps://t.co/3dNGXAlx8O\n\n14. Anime Segmentation → cuts anime characters out of the background (873 ★)\nhttps://t.co/BDkkhe2VfB\n\n15. SAM 2 → click anything once and it tracks it through the video (20.4K ★)\nhttps://t.co/wHOtqCDNzT\n\n> smooth, sound & sharp:\n\n16. StreamDiffusion → you scribble, it paints the scene in real time (10.8K ★)\nhttps://t.co/dIaBQwMmb3\n\n17. ComfyUI Frame Interpolation → draws the in-between frames right inside ComfyUI (1.1K ★)\nhttps://t.co/TP3TduTC5q\n\n18. Practical-RIFE → doubles the frame rate so motion stops stuttering (1.1K ★)\nhttps://t.co/pY0LYM92jk\n\n19. MMAudio → watches your silent clip and makes the sound for it (2.5K ★)\nhttps://t.co/R2fpZ3dqmE\n\n20. APISR → sharpens old blurry anime up to 4x (1.2K ★)\nhttps://t.co/AwKq6DhkwI\n\ndon't install all 20, your first 3: LayerAnimate, DiffSynth-Studio, DepthFlow\n\nthe repos are free, the video models want a strong GPU, and AnimeGANv3 is non-commercial only\n\ncopy this whole post into Claude Code and it'll set up only what your scene needs\n\nthen read my full Claude Opus 5.6 setup below ↓",
+      "original_en": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list\n\nit's a whole f*cking anime film crew in 20 free repos...\n\none frame goes in, then the rain starts, the camera moves and the whole street gets its own sound\n\n100K+ GitHub stars for sword fights from two frames, sketches that turn into finished scenes and real videos redrawn as anime\n\nno LayerAnimate, no DiffSynth-Studio, no DepthFlow = you're still zooming into a still picture and calling it an anime scene\n\ndrop these into Claude Code first:\n\n> sketch & shots:\n\n1. ToonComposer → one colored frame plus a few sketches, it draws and colors the rest (609 ★)\nhttps://t.co/XubNuUHF56\n\n2. LayerAnimate → moves the hero and the background as separate layers, fills whole fights between two frames (199 ★)\nhttps://t.co/rYtgPw6zQC\n\n3. InfinityStar → anime clips from text or a single image (799 ★)\nhttps://t.co/ZaXCnZunaR\n\n4. LTX-2 → makes the video and the sound together in one model (10.8K ★)\nhttps://t.co/I502HwTufJ\n\n5. SkyReels-V2 → built for shots of any length, it just keeps extending the scene (7.9K ★)\nhttps://t.co/3Wze1xGHtJ\n\n> anime look:\n\n6. DiffSynth-Studio → the engine behind Diffutoon, which redraws real video as anime (13.5K ★)\nhttps://t.co/N9xZIvYchS\n\n7. AnimeGANv3 → street photos into anime backgrounds (2.1K ★)\nhttps://t.co/srRoNoEdwA\n\n8. URP Toon Lit → short, readable anime shader for Unity characters (7.9K ★)\nhttps://t.co/8HSSM2GJY8\n\n9. Unity Toon Shader → Unity's own shader for cel-shaded 3D animation (1.6K ★)\nhttps://t.co/iw41XA0m4E\n\n10. Goo Engine → a Blender version made by an animation studio for the anime look (1.5K ★)\nhttps://t.co/FIW6iUcdU2\n\n> camera & layers:\n\n11. DepthFlow → turns a flat picture into a 3D camera move (1.6K ★)\nhttps://t.co/W7hb1sI8F4\n\n12. Depth Anything V2 → tells Claude what's close and what's far in any frame (9.4K ★)\nhttps://t.co/KH5o9BJOAN\n\n13. VACE → repaint any part of a shot and keep the rest (4.1K ★)\nhttps://t.co/3dNGXAlx8O\n\n14. Anime Segmentation → cuts anime characters out of the background (873 ★)\nhttps://t.co/BDkkhe2VfB\n\n15. SAM 2 → click anything once and it tracks it through the video (20.4K ★)\nhttps://t.co/wHOtqCDNzT\n\n> smooth, sound & sharp:\n\n16. StreamDiffusion → you scribble, it paints the scene in real time (10.8K ★)\nhttps://t.co/dIaBQwMmb3\n\n17. ComfyUI Frame Interpolation → draws the in-between frames right inside ComfyUI (1.1K ★)\nhttps://t.co/TP3TduTC5q\n\n18. Practical-RIFE → doubles the frame rate so motion stops stuttering (1.1K ★)\nhttps://t.co/pY0LYM92jk\n\n19. MMAudio → watches your silent clip and makes the sound for it (2.5K ★)\nhttps://t.co/R2fpZ3dqmE\n\n20. APISR → sharpens old blurry anime up to 4x (1.2K ★)\nhttps://t.co/AwKq6DhkwI\n\ndon't install all 20, your first 3: LayerAnimate, DiffSynth-Studio, DepthFlow\n\nthe repos are free, the video models want a strong GPU, and AnimeGANv3 is non-commercial only\n\ncopy this whole post into Claude Code and it'll set up only what your scene needs\n\nthen read my full Claude Opus 5.6 setup below ↓",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 94,
+      "reposts": 7,
+      "bookmarks": 133,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 1279,
+      "self_quote": false,
+      "hook": "stop making AI anime scene slop with Claude Opus 5.6 until you feed Claude Code this list",
+      "highlight": false,
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 77,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "model",
+          "Claude",
+          "video model",
+          "ComfyUI"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136436567246065883",
+      "name": "Neeraj Walia",
+      "display_name": "Neeraj Walia",
+      "handle": "@ezSnippet",
+      "views": 5959,
+      "views_label": "6.0K",
+      "url": "https://x.com/ezSnippet/status/2136436567246065883",
+      "created_at": "2026-12-25T12:19:05.000Z",
+      "posted_at": "Dec 25, 7:19 AM EST",
+      "text": "AI video mein camera angle badalte hi hero bhi badal jaata hai? 😭\n\nMaine apni AI film ke liye ek hi ladke ki 3 photos banayi. Aur 2 mein uska sir hi nahi rakha.\n\nKyun? Meri actual character sheet, 3D draft aur saare tools neeche hain 👇 https://t.co/Sw4uZiKw3f",
+      "original_en": "[Translated from Hindi] Does your hero change the moment the camera angle changes in AI video? For my AI film, I made 3 photos of the same boy — and in 2 of them I didn't even include his head. Why? My actual character sheet, 3D draft, and all tools are below.",
+      "lang": "hi",
+      "media": [
+        "video"
+      ],
+      "likes": 82,
+      "reposts": 4,
+      "bookmarks": 121,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 108157,
+      "self_quote": false,
+      "hook": "[Translated from Hindi] Does your hero change the moment the camera angle changes in AI video? For my AI film, I made 3 photos of the same b",
+      "highlight": false,
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136121180436242838",
+      "name": "Derek Austin",
+      "display_name": "Derek Austin",
+      "handle": "@DerekAustin33",
+      "views": 4121,
+      "views_label": "4.1K",
+      "url": "https://x.com/DerekAustin33/status/2136121180436242838",
+      "created_at": "2026-12-24T15:25:51.000Z",
+      "posted_at": "Dec 24, 10:25 AM EST",
+      "text": "Blender is just so powerful for directing. \n\nIf you are interested in Blender with AI video I would love to connect\n\nThe workflow shown below to precisely control camera movements for AI film and advertising is open in beta. Comment below and I will give you some credits to try it out!",
+      "original_en": "Blender is just so powerful for directing. \n\nIf you are interested in Blender with AI video I would love to connect\n\nThe workflow shown below to precisely control camera movements for AI film and advertising is open in beta. Comment below and I will give you some credits to try it out!",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 66,
+      "reposts": 5,
+      "bookmarks": 85,
+      "replies": 17,
+      "quotes": 0,
+      "followers_count": 176,
+      "self_quote": false,
+      "hook": "Blender is just so powerful for directing.",
+      "highlight": false,
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136395345265336383",
+      "name": "OMIMI",
+      "display_name": "OMIMI",
+      "handle": "@Decentralpapi",
+      "views": 4071,
+      "views_label": "4.1K",
+      "url": "https://x.com/Decentralpapi/status/2136395345265336383",
+      "created_at": "2026-12-25T09:35:17.000Z",
+      "posted_at": "Dec 25, 4:35 AM EST",
+      "text": "FREE AI VIDEO GENERATION WITH SOUND???\n\nyes, nd u dont even need an account\n\nhttps://t.co/gRG4dXhXv1\n\nhere are 3 more free AI video generators worth saving:\n\nhttps://t.co/HQSM6pPfjc\n\nhttps://t.co/nCGR5DJXOR\n\nhttps://t.co/0wa7VdRq5u\n\nif ure learning AI filmmaking on a $0 budget, save this now",
+      "original_en": "FREE AI VIDEO GENERATION WITH SOUND???\n\nyes, nd u dont even need an account\n\nhttps://t.co/gRG4dXhXv1\n\nhere are 3 more free AI video generators worth saving:\n\nhttps://t.co/HQSM6pPfjc\n\nhttps://t.co/nCGR5DJXOR\n\nhttps://t.co/0wa7VdRq5u\n\nif ure learning AI filmmaking on a $0 budget, save this now",
+      "lang": "en",
+      "media": [],
+      "likes": 66,
+      "reposts": 8,
+      "bookmarks": 38,
+      "replies": 20,
+      "quotes": 0,
+      "followers_count": 10377,
+      "self_quote": false,
+      "hook": "FREE AI VIDEO GENERATION WITH SOUND???",
+      "highlight": false,
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "no data",
+        "note": "media: no data",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136142044271689751",
+      "name": "JSFILMZ",
+      "display_name": "JSFILMZ",
+      "handle": "@JSFILMZ0412",
+      "views": 3500,
+      "views_label": "3.5K",
+      "url": "https://x.com/JSFILMZ0412/status/2136142044271689751",
+      "created_at": "2026-12-24T16:48:45.000Z",
+      "posted_at": "Dec 24, 11:48 AM EST",
+      "text": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:\n\n• Seedance 2.6\n• Kling 4.5\n• Meta Muse Video 2\n• HappyWan\n\nThe most expensive one didn’t win a single test. 👀\n\nStop using one model for everything in 2027—treat them like camera lenses. \n\nFull breakdown + Higgsfield MCP workflow:",
+      "original_en": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:\n\n• Seedance 2.6\n• Kling 4.5\n• Meta Muse Video 2\n• HappyWan\n\nThe most expensive one didn’t win a single test. 👀\n\nStop using one model for everything in 2027—treat them like camera lenses. \n\nFull breakdown + Higgsfield MCP workflow:",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 31,
+      "reposts": 3,
+      "bookmarks": 20,
+      "replies": 26,
+      "quotes": 0,
+      "followers_count": 13607,
+      "self_quote": false,
+      "hook": "I had Claude Opus 5.6 blindly prompt & judge 4 AI video models across 6 categories:",
+      "highlight": false,
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136347962674733504",
+      "name": "Abigail",
+      "display_name": "Abigail",
+      "handle": "@beautysheep1",
+      "views": 2445,
+      "views_label": "2.4K",
+      "url": "https://x.com/beautysheep1/status/2136347962674733504",
+      "created_at": "2026-12-25T06:27:00.000Z",
+      "posted_at": "Dec 25, 1:27 AM EST",
+      "text": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯\n\nIt's not that the model is bad. My prompts were working against me:\nWith a reference image, I'd still describe the facial features and outfit in detail, so the text fought with the image and the face got swapped.\nInstead of writing \"beautiful and gentle,\" write irregular blinking, breathing that rises and falls, hair that moves a beat late.\nTo get rid of the airbrushed wax-figure look, write iPhone front camera, autofocus hunt, visible pores.\n\nPeople on GitHub have already solved all these problems. Here are 15 open-source repos to copy from 👇\n\n🎭 Preventing face swaps, removing the AI look, controlling micro-expressions\n\n1️⃣ realistic-portrait-video\nFixes face swaps, waxy skin, mechanical blinking, and breaks between shots. Leave the face to the image and let the text handle only the action. Works with Jimeng, Kling, Veo, and Runway.\nhttps://t.co/lJvRgGyggK…\n\n2️⃣ realistic-video-prompts\nBreaks down actions from a photographer's perspective by gaze, eyelids, head and neck, and fingers, with real-skin terms like micro pores and slight oiliness in the T-zone.\nhttps://t.co/nBvpfscHlX…\n\n3️⃣ awesome-seedance-2.5-prompts-skills\nIts real-person section explains thoroughly which descriptions must be deleted when locking a face to a reference image.\nhttps://t.co/NenMJvYt4W…\n\n4️⃣ seedance25-prompt-optimizer\nTurns a vague idea into visible actions + sound effects + segmented instructions automatically.\nhttps://t.co/irgUmOzYVT…\n\n5️⃣ seedance-prompting-claude-skill\nSpecifically counters Seedance's airbrushed ad-style faces and faces drifting after 10 seconds.\nhttps://t.co/NCthiGZlYE…\n\n6️⃣ facial-expression-prompting\nFocuses only on acting: micro-expressions, breathing rhythm, and body language, and can add performance to existing prompts.\nhttps://t.co/DCyFlR9Sy6…\n\n7️⃣ seedance-prompt\nSeven-part realistic prompts, with a dedicated section just for \"camera imperfections.\"\nhttps://t.co/ulAGyw6cNL\n\n📚 Prompt libraries to copy directly\n\n8️⃣ awesome-ai-video-prompts\nHas a dedicated Portrait section covering Kling, Veo, Wan, and Seedance, with a breakdown for each prompt.\nhttps://t.co/u3r5v4CIIr…\n\n9️⃣ awesome-reference-to-video-prompts\nA library of tested reference-to-video prompts that lock characters with [1] [2], keeping faces consistent across shots.\nhttps://t.co/IkCKXfSmsQ…\n\n🔟 awesome-seedance-2.5-prompts\nRealistic people, one-take neon streets, early DV texture. Grab the full long prompts as-is.\nhttps://t.co/smgDrPKX6m…\n\n1️⃣1️⃣ lanshu-awesome-ai-video-kit\nPuts the same portrait through 11 models for comparison, and includes a 5-part formula for realistic portraits.\nhttps://t.co/S7G5NdXUSf…\n\n1️⃣2️⃣ awesome-seedance\nChinese practical templates, with a complete recipe for fashion lookbook portraits + an exclusion list to avoid plastic-looking skin.\nhttps://t.co/SUpIxbs9lN\n\n📱 Vertical UGC, selfies, short dramas\n\n1️⃣3️⃣ vargHQ/skills\nA second-by-second template for a 15-second 9:16 selfie vlog, which even includes natural swallowing.\nhttps://t.co/3elfmVgMsN\n\n1️⃣4️⃣ lazyreel\nAnti-polish terms like \"iPhone quality\" and \"imperfect framing\" + syntax for locking characters across shots.\nhttps://t.co/Tu6Zhj8jNB\n\n1️⃣5️⃣ ai-shortfilm-prompts\nShot/reverse-shot templates for vertical live-action short dramas that keep tired eyes and stray hairs, without exaggerated acting.\nhttps://t.co/Q4kNjacCE1…\n\nSimply put, what makes a portrait look real isn't writing it more beautifully, but daring to write its flaws.\n\nDon't want to go through them one by one? Send this whole post to Muse, and have it install these skills and rewrite your prompts 👇",
+      "original_en": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯\n\nIt's not that the model is bad. My prompts were working against me:\nWith a reference image, I'd still describe the facial features and outfit in detail, so the text fought with the image and the face got swapped.\nInstead of writing \"beautiful and gentle,\" write irregular blinking, breathing that rises and falls, hair that moves a beat late.\nTo get rid of the airbrushed wax-figure look, write iPhone front camera, autofocus hunt, visible pores.\n\nPeople on GitHub have already solved all these problems. Here are 15 open-source repos to copy from 👇\n\n🎭 Preventing face swaps, removing the AI look, controlling micro-expressions\n\n1️⃣ realistic-portrait-video\nFixes face swaps, waxy skin, mechanical blinking, and breaks between shots. Leave the face to the image and let the text handle only the action. Works with Jimeng, Kling, Veo, and Runway.\nhttps://t.co/lJvRgGyggK…\n\n2️⃣ realistic-video-prompts\nBreaks down actions from a photographer's perspective by gaze, eyelids, head and neck, and fingers, with real-skin terms like micro pores and slight oiliness in the T-zone.\nhttps://t.co/nBvpfscHlX…\n\n3️⃣ awesome-seedance-2.5-prompts-skills\nIts real-person section explains thoroughly which descriptions must be deleted when locking a face to a reference image.\nhttps://t.co/NenMJvYt4W…\n\n4️⃣ seedance25-prompt-optimizer\nTurns a vague idea into visible actions + sound effects + segmented instructions automatically.\nhttps://t.co/irgUmOzYVT…\n\n5️⃣ seedance-prompting-claude-skill\nSpecifically counters Seedance's airbrushed ad-style faces and faces drifting after 10 seconds.\nhttps://t.co/NCthiGZlYE…\n\n6️⃣ facial-expression-prompting\nFocuses only on acting: micro-expressions, breathing rhythm, and body language, and can add performance to existing prompts.\nhttps://t.co/DCyFlR9Sy6…\n\n7️⃣ seedance-prompt\nSeven-part realistic prompts, with a dedicated section just for \"camera imperfections.\"\nhttps://t.co/ulAGyw6cNL\n\n📚 Prompt libraries to copy directly\n\n8️⃣ awesome-ai-video-prompts\nHas a dedicated Portrait section covering Kling, Veo, Wan, and Seedance, with a breakdown for each prompt.\nhttps://t.co/u3r5v4CIIr…\n\n9️⃣ awesome-reference-to-video-prompts\nA library of tested reference-to-video prompts that lock characters with [1] [2], keeping faces consistent across shots.\nhttps://t.co/IkCKXfSmsQ…\n\n🔟 awesome-seedance-2.5-prompts\nRealistic people, one-take neon streets, early DV texture. Grab the full long prompts as-is.\nhttps://t.co/smgDrPKX6m…\n\n1️⃣1️⃣ lanshu-awesome-ai-video-kit\nPuts the same portrait through 11 models for comparison, and includes a 5-part formula for realistic portraits.\nhttps://t.co/S7G5NdXUSf…\n\n1️⃣2️⃣ awesome-seedance\nChinese practical templates, with a complete recipe for fashion lookbook portraits + an exclusion list to avoid plastic-looking skin.\nhttps://t.co/SUpIxbs9lN\n\n📱 Vertical UGC, selfies, short dramas\n\n1️⃣3️⃣ vargHQ/skills\nA second-by-second template for a 15-second 9:16 selfie vlog, which even includes natural swallowing.\nhttps://t.co/3elfmVgMsN\n\n1️⃣4️⃣ lazyreel\nAnti-polish terms like \"iPhone quality\" and \"imperfect framing\" + syntax for locking characters across shots.\nhttps://t.co/Tu6Zhj8jNB\n\n1️⃣5️⃣ ai-shortfilm-prompts\nShot/reverse-shot templates for vertical live-action short dramas that keep tired eyes and stray hairs, without exaggerated acting.\nhttps://t.co/Q4kNjacCE1…\n\nSimply put, what makes a portrait look real isn't writing it more beautifully, but daring to write its flaws.\n\nDon't want to go through them one by one? Send this whole post to Muse, and have it install these skills and rewrite your prompts 👇",
+      "lang": "en",
+      "media": [],
+      "likes": 25,
+      "reposts": 1,
+      "bookmarks": 43,
+      "replies": 7,
+      "quotes": 0,
+      "followers_count": 508,
+      "self_quote": false,
+      "hook": "Whoa, I finally figured out why my Muse portrait videos look fake at a glance 🤯",
+      "highlight": false,
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "no data",
+        "note": "media: no data",
+        "topic": null
+      }
+    },
+    {
+      "id": "2135792007427543089",
+      "name": "byte",
+      "display_name": "byte",
+      "handle": "@byteonai",
+      "views": 2405,
+      "views_label": "2.4K",
+      "url": "https://x.com/byteonai/status/2135792007427543089",
+      "created_at": "2026-12-23T17:37:50.000Z",
+      "posted_at": "Dec 23, 12:37 PM EST",
+      "text": "NVIDIA has really taken AI video production to a whole new level this time.\n\nthey open-sourced a skill called nano-code2video that lets Claude Code and Codex create cinematic videos entirely through code.\n\nsay you want a spaceship flying toward Earth.\n\nyour coding agent handles everything:\n\n• builds the 3D scene\n• sets up materials and lighting\n• plans camera movements\n• animates the spaceship\n• renders the final video\n\nwhat I love about this is that you get the entire source code.\n\ndon't like the camera angle? change it.\nwant different lighting? edit the code.\n\nyou can even manage your entire film with Git.\n\nNVIDIA ran 23 comparison tests and reported these average reductions:\n\n• 51.4% less code\n• 68.7% fewer agent session tokens\n• 53.2% lower generation costs\n\nit supports Blender, Three.js, GLSL and C++, and works with Claude Code, Codex, Gemini and Cursor.\n\nNVIDIA also plans to open-source an entire AI filmmaking system for Christmas.\n\ndozens or even hundreds of agents working together on storyboards, modeling, lighting and rendering.\n\nimagine running your own film studio from a terminal.",
+      "original_en": "NVIDIA has really taken AI video production to a whole new level this time.\n\nthey open-sourced a skill called nano-code2video that lets Claude Code and Codex create cinematic videos entirely through code.\n\nsay you want a spaceship flying toward Earth.\n\nyour coding agent handles everything:\n\n• builds the 3D scene\n• sets up materials and lighting\n• plans camera movements\n• animates the spaceship\n• renders the final video\n\nwhat I love about this is that you get the entire source code.\n\ndon't like the camera angle? change it.\nwant different lighting? edit the code.\n\nyou can even manage your entire film with Git.\n\nNVIDIA ran 23 comparison tests and reported these average reductions:\n\n• 51.4% less code\n• 68.7% fewer agent session tokens\n• 53.2% lower generation costs\n\nit supports Blender, Three.js, GLSL and C++, and works with Claude Code, Codex, Gemini and Cursor.\n\nNVIDIA also plans to open-source an entire AI filmmaking system for Christmas.\n\ndozens or even hundreds of agents working together on storyboards, modeling, lighting and rendering.\n\nimagine running your own film studio from a terminal.",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 32,
+      "reposts": 3,
+      "bookmarks": 56,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 19056,
+      "self_quote": false,
+      "hook": "NVIDIA has really taken AI video production to a whole new level this time.",
+      "highlight": false,
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2135994892820324703",
+      "name": "Shushant Lakhyani",
+      "display_name": "Shushant Lakhyani",
+      "handle": "@shushant_l",
+      "views": 1163,
+      "views_label": "1.2K",
+      "url": "https://x.com/shushant_l/status/2135994892820324703",
+      "created_at": "2026-12-24T07:04:01.000Z",
+      "posted_at": "Dec 24, 2:04 AM EST",
+      "text": "Here are the AI tools beginners and pros pick for 10 different tasks:\n\n1. For emails, beginners use ChatGPT and pros use Claude.\n\n2. For automations, beginners use Make and pros use Zapier.\n\n3. For landing pages, beginners use Wix and pros use Manus.\n\n4. For video editing, beginners use Premiere Pro and pros use PromoCut.\n\n5. For coding, beginners use Lovable and pros use Grok Build.\n\n6. For images, beginners use Midjourney and pros use Higgsfield.\n\n7. For audio, beginners use Suno and pros use ElevenLabs.\n\n8. For AI film shots, beginners use InVideo and pros use Artlist.\n\n9. For video generation, beginners use Pika and pros use Runway.\n\n10. For research, beginners use Perplexity and pros use Gemini.",
+      "original_en": "Here are the AI tools beginners and pros pick for 10 different tasks:\n\n1. For emails, beginners use ChatGPT and pros use Claude.\n\n2. For automations, beginners use Make and pros use Zapier.\n\n3. For landing pages, beginners use Wix and pros use Manus.\n\n4. For video editing, beginners use Premiere Pro and pros use PromoCut.\n\n5. For coding, beginners use Lovable and pros use Grok Build.\n\n6. For images, beginners use Midjourney and pros use Higgsfield.\n\n7. For audio, beginners use Suno and pros use ElevenLabs.\n\n8. For AI film shots, beginners use InVideo and pros use Artlist.\n\n9. For video generation, beginners use Pika and pros use Runway.\n\n10. For research, beginners use Perplexity and pros use Gemini.",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 12,
+      "reposts": 2,
+      "bookmarks": 4,
+      "replies": 2,
+      "quotes": 1,
+      "followers_count": 64899,
+      "self_quote": false,
+      "hook": "Here are the AI tools beginners and pros pick for 10 different tasks:",
+      "highlight": false,
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h",
+  "virals_narrative": "Four major themes drove AI video and creative-tool X over the last 48 hours: (1) The Kling 4.5 Preview vs. Dreamina Seedance 2.6 benchmark and pricing showdown dominated reach — Artificial Analysis crowned Kling 4.5 Preview #1 in both Text-to-Video and Image-to-Video (72.6K; reaction at 37.7K) while Seedance 2.6 debuted at #2 in Image-to-Video (20.3K), triggering side-by-side physics and pause-frame fight-scene comparisons (@servasyy_ai 24.7K, @dylannknox 10.1K) and aggressive Dreamina vs. Higgsfield pricing pushes (up to 58% lower per gen on Dreamina, 140.7K / 46.8K; countered by Higgsfield's 55%-off API Christmas Sale at 31.7K); (2) Code-driven and agentic filmmaking workflows surged in bookmarks — from GPT-6.3 Astra image+code animation skipping video models altogether (@hanifproduktif, 22.9K) and NVIDIA's open-source nano-code2video skill for Claude Code and Codex (@byteonai, 2.4K) to Claude Opus 5.6 anime repo packs (@elessarxi, 7.3K) and blind multi-model judging (@JSFILMZ0412, 3.5K); (3) Practical craft and character-consistency breakdowns continued to convert filmmakers — including MiniMax H3 local/ComfyUI short films (@PixelAigc 10.4K, @EndFolding79421 7.4K), character-sheet angle tricks (@ezSnippet, 6.0K), Blender camera-control betas (@DerekAustin33, 4.1K), and Muse portrait prompting fixes (@beautysheep1, 2.4K); and (4) On a quiet Christmas Eve watchlist day, visual-first holiday and nostalgic IP drops (@ojiji2025 7.1K, @Julianc_AI 5.7K x2) plus Bogdan's own Warhammer 40K Tyranid video (@SMKP_Films 6.3K) outperformed text-heavy posts.",
+  "narrative_synthesis": "Four major themes drove AI video and creative-tool X over the last 48 hours: (1) The Kling 4.5 Preview vs. Dreamina Seedance 2.6 benchmark and pricing showdown dominated reach — Artificial Analysis crowned Kling 4.5 Preview #1 in both Text-to-Video and Image-to-Video (72.6K; reaction at 37.7K) while Seedance 2.6 debuted at #2 in Image-to-Video (20.3K), triggering side-by-side physics and pause-frame fight-scene comparisons (@servasyy_ai 24.7K, @dylannknox 10.1K) and aggressive Dreamina vs. Higgsfield pricing pushes (up to 58% lower per gen on Dreamina, 140.7K / 46.8K; countered by Higgsfield's 55%-off API Christmas Sale at 31.7K); (2) Code-driven and agentic filmmaking workflows surged in bookmarks — from GPT-6.3 Astra image+code animation skipping video models altogether (@hanifproduktif, 22.9K) and NVIDIA's open-source nano-code2video skill for Claude Code and Codex (@byteonai, 2.4K) to Claude Opus 5.6 anime repo packs (@elessarxi, 7.3K) and blind multi-model judging (@JSFILMZ0412, 3.5K); (3) Practical craft and character-consistency breakdowns continued to convert filmmakers — including MiniMax H3 local/ComfyUI short films (@PixelAigc 10.4K, @EndFolding79421 7.4K), character-sheet angle tricks (@ezSnippet, 6.0K), Blender camera-control betas (@DerekAustin33, 4.1K), and Muse portrait prompting fixes (@beautysheep1, 2.4K); and (4) On a quiet Christmas Eve watchlist day, visual-first holiday and nostalgic IP drops (@ojiji2025 7.1K, @Julianc_AI 5.7K x2) plus Bogdan's own Warhammer 40K Tyranid video (@SMKP_Films 6.3K) outperformed text-heavy posts.",
+  "patterns": [
+    {
+      "name": "Kling 4.5 Preview vs. Seedance 2.6 benchmarks & pause-frame tests",
+      "count": 7,
+      "examples": [
+        "@atulkumarzz (140.7K)",
+        "@ArtificialAnlys (72.6K)",
+        "@ElCopyMaster (46.8K)",
+        "@iam_mian7 (37.7K)",
+        "@servasyy_ai (24.7K)",
+        "@dylannknox (10.1K)"
+      ],
+      "takeaway": "Head-to-head physics checks ('watch the barrier', 'survive the pause button') and concrete Elo/pricing gaps drive the highest views and shares in AI video right now."
+    },
+    {
+      "name": "Pricing wars & $0/open-source studio alternatives",
+      "count": 4,
+      "examples": [
+        "@higgsfield_ai (31.7K)",
+        "@hanifproduktif (22.9K)",
+        "@Decentralpapi (4.1K)",
+        "@byteonai (2.4K)"
+      ],
+      "takeaway": "Creators respond strongly to transparent cost savings — whether 55% off API sales, free sound-enabled video tools, or code-based workflows that cut $200/mo subscriptions."
+    },
+    {
+      "name": "Agentic & code-assisted filmmaking pipelines (Claude Code / Codex / ComfyUI)",
+      "count": 4,
+      "examples": [
+        "@EndFolding79421 (7.4K)",
+        "@elessarxi (7.3K)",
+        "@JSFILMZ0412 (3.5K)",
+        "@byteonai (2.4K)"
+      ],
+      "takeaway": "Positioning AI models as a multi-tool film crew or camera-lens kit orchestrated by coding agents or ComfyUI earns high save rates from serious filmmakers."
+    },
+    {
+      "name": "Visual-first IP, holiday, and character-consistency craft drops",
+      "count": 5,
+      "examples": [
+        "@PixelAigc (10.4K)",
+        "@ojiji2025 (7.1K)",
+        "@SMKP_Films (6.3K)",
+        "@ezSnippet (6.0K)",
+        "@Julianc_AI (5.7K)"
+      ],
+      "takeaway": "On lighter holiday feeds, crisp 1-line or captionless genre/IP showcases (Warhammer 40K, Dragon Ball, Song Dynasty) and character-consistency tips cut straight through."
+    }
+  ],
+  "no_hits": [
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 4,
+      "best_views": 4232,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2135992048390136231",
+      "note": "4 original posts, best 4,232 views"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 6,
+      "best_views": 2686,
+      "best_url": "https://x.com/LudovicCreator/status/2136258125334245419",
+      "note": "6 original posts, best 2,686 views"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 1,
+      "best_views": 770,
+      "best_url": "https://x.com/MarkLalonde68/status/2136273632829886918",
+      "note": "1 original post, best 770 views"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 2,
+      "best_views": 616,
+      "best_url": "https://x.com/billywoodward/status/2136111229387321508",
+      "note": "2 original posts, best 616 views"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 3,
+      "best_views": 507,
+      "best_url": "https://x.com/pixelbouncer/status/2136175109547176061",
+      "note": "3 original posts, best 507 views"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/Gossip_Goblin",
+      "note": "0 original posts on 2026-12-24"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/andresvandal",
+      "note": "0 original posts on 2026-12-24"
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "posts": 4,
+      "hits": 1,
+      "best_views": 7074,
+      "total_views": 15272,
+      "best_url": "https://x.com/ojiji2025/status/2136218452490965189",
+      "status": "hit"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "posts": 6,
+      "hits": 2,
+      "best_views": 5713,
+      "total_views": 19194,
+      "best_url": "https://x.com/Julianc_AI/status/2136261854011814214",
+      "status": "hit"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 4,
+      "hits": 0,
+      "best_views": 4232,
+      "total_views": 7362,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2135992048390136231",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 6,
+      "hits": 0,
+      "best_views": 2686,
+      "total_views": 10442,
+      "best_url": "https://x.com/LudovicCreator/status/2136258125334245419",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 1,
+      "hits": 0,
+      "best_views": 770,
+      "total_views": 770,
+      "best_url": "https://x.com/MarkLalonde68/status/2136273632829886918",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 2,
+      "hits": 0,
+      "best_views": 616,
+      "total_views": 1121,
+      "best_url": "https://x.com/billywoodward/status/2136111229387321508",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 3,
+      "hits": 0,
+      "best_views": 507,
+      "total_views": 1040,
+      "best_url": "https://x.com/pixelbouncer/status/2136175109547176061",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/Gossip_Goblin",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/andresvandal",
+      "status": "no_hit"
+    }
+  ],
+  "you_rank": {
+    "best_views": 6303,
+    "total_views": 9057,
+    "best_url": "https://x.com/SMKP_Films/status/2136090118645584256",
+    "posts": 6,
+    "vs_5k": "done",
+    "vs_10k": "below",
+    "rank_among_watchlist": 2,
+    "total_accounts": 10
+  },
+  "leaderboards": {
+    "as_of": "2026-12-24",
+    "tracking_start": "2026-10-25",
+    "days_included": [
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "month_days_included": [
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 18–Dec 24",
+      "range": [
+        "2026-12-18",
+        "2026-12-24"
+      ],
+      "entries": [
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 14,
+          "days": 7,
+          "views": 188866,
+          "best": 47737,
+          "best_url": "https://x.com/ojiji2025/status/2134990592082141354"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 3,
+          "days": 3,
+          "views": 172352,
+          "best": 82889,
+          "best_url": "https://x.com/andresvandal/status/2135560695974379666"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 14,
+          "days": 6,
+          "views": 133760,
+          "best": 42398,
+          "best_url": "https://x.com/Julianc_AI/status/2135031345160351919"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 3,
+          "days": 3,
+          "views": 61937,
+          "best": 43121,
+          "best_url": "https://x.com/Gossip_Goblin/status/2135042961159135374"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 1,
+          "days": 1,
+          "views": 17602,
+          "best": 17602,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2135786002447016073"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 1,
+          "days": 1,
+          "views": 5400,
+          "best": 5400,
+          "best_url": "https://x.com/SMKP_Films/status/2135082500154396702"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 1",
+      "range": [
+        "2026-12-01",
+        "2026-12-24"
+      ],
+      "entries": [
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 38,
+          "days": 19,
+          "views": 1430405,
+          "best": 165878,
+          "best_url": "https://x.com/Gossip_Goblin/status/2127803936078024793"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 17,
+          "days": 9,
+          "views": 1232928,
+          "best": 637334,
+          "best_url": "https://x.com/andresvandal/status/2130907593342116027"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 23,
+          "days": 16,
+          "views": 438757,
+          "best": 126761,
+          "best_url": "https://x.com/ojiji2025/status/2133183252202467613"
+        },
+        {
+          "handle": "@MarkLalonde68",
+          "name": "Mark Lalonde (Digital Ascension Pictures)",
+          "hits": 1,
+          "days": 1,
+          "views": 213270,
+          "best": 213270,
+          "best_url": "https://x.com/MarkLalonde68/status/2130666185762963617"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 15,
+          "days": 7,
+          "views": 139264,
+          "best": 42398,
+          "best_url": "https://x.com/Julianc_AI/status/2135031345160351919"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 4,
+          "days": 4,
+          "views": 129931,
+          "best": 106547,
+          "best_url": "https://x.com/LudovicCreator/status/2129910682590052511"
+        },
+        {
+          "handle": "@ChrisGwinnLA",
+          "name": "Christopher Gwinn | Grindhouse Glitch",
+          "hits": 6,
+          "days": 5,
+          "views": 80482,
+          "best": 17642,
+          "best_url": "https://x.com/ChrisGwinnLA/status/2131443253388185873"
+        },
+        {
+          "handle": "@billywoodward",
+          "name": "Billy Woodward",
+          "hits": 1,
+          "days": 1,
+          "views": 16959,
+          "best": 16959,
+          "best_url": "https://x.com/billywoodward/status/2128491394771923402"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 1,
+          "days": 1,
+          "views": 5400,
+          "best": 5400,
+          "best_url": "https://x.com/SMKP_Films/status/2135082500154396702"
+        }
+      ]
+    }
+  },
+  "trend_input_only_posts": [],
+  "trend_input_only": [],
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2136311206692757514",
+      "handle": "@atulkumarzz",
+      "views": 140747,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2135801064142385334",
+      "handle": "@ArtificialAnlys",
+      "views": 72648,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2136246982209675325",
+      "handle": "@ElCopyMaster",
+      "views": 46766,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2136035033710248321",
+      "handle": "@iam_mian7",
+      "views": 37717,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2136135141387087984",
+      "handle": "@higgsfield_ai",
+      "views": 31688,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2136174851245187079",
+      "handle": "@web3righteous",
+      "views": 26324,
+      "lane": "outsider"
+    },
+    {
+      "rank": 7,
+      "id": "2136335764833370568",
+      "handle": "@servasyy_ai",
+      "views": 24663,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2136380325970559116",
+      "handle": "@hanifproduktif",
+      "views": 22862,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2136160654281330924",
+      "handle": "@ArtificialAnlys",
+      "views": 20293,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2135942197363253647",
+      "handle": "@PixelAigc",
+      "views": 10384,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-24",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "video",
+        "rank": 1,
+        "score": 624.4,
+        "posts": 18,
+        "authors": 17
+      },
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 2,
+        "score": 229.3,
+        "posts": 7,
+        "authors": 6
+      },
+      {
+        "keyword": "Seedance 2.6",
+        "rank": 3,
+        "score": 200.2,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "Higgsfield",
+        "rank": 4,
+        "score": 188.8,
+        "posts": 8,
+        "authors": 8
+      },
+      {
+        "keyword": "AI video",
+        "rank": 5,
+        "score": 174.9,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "model",
+        "rank": 6,
+        "score": 167.1,
+        "posts": 9,
+        "authors": 8
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 7,
+        "score": 106.8,
+        "posts": 6,
+        "authors": 5
+      },
+      {
+        "keyword": "Codex",
+        "rank": 8,
+        "score": 84.2,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "Seedance 2.0 video",
+        "rank": 9,
+        "score": 74.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "extra free Seedance",
+        "rank": 10,
+        "score": 74.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "another AI agent",
+        "rank": 11,
+        "score": 74.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "720p",
+        "rank": 12,
+        "score": 69.2,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "Dreamina MCP",
+        "rank": 13,
+        "score": 60.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Seedance 2.6 Flash",
+        "rank": 14,
+        "score": 47.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "2.0 video gens",
+        "rank": 15,
+        "score": 47.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.5 gens",
+        "rank": 16,
+        "score": 47.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "480p",
+        "rank": 17,
+        "score": 46.7,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Claude",
+        "rank": 18,
+        "score": 46.2,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "video model",
+        "rank": 19,
+        "score": 44.3,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "workflow",
+        "rank": 20,
+        "score": 40.1,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "Dreamina members",
+        "rank": 21,
+        "score": 39.3,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "AI filmmaking",
+        "rank": 22,
+        "score": 31.5,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "API",
+        "rank": 23,
+        "score": 30.0,
+        "posts": 3,
+        "authors": 2
+      },
+      {
+        "keyword": "AI film",
+        "rank": 24,
+        "score": 28.9,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "membership needed 5",
+        "rank": 25,
+        "score": 26.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "needed 5 extra",
+        "rank": 26,
+        "score": 26.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Christmas",
+        "rank": 27,
+        "score": 24.9,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "video generation",
+        "rank": 28,
+        "score": 24.5,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Blender",
+        "rank": 29,
+        "score": 23.1,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Muse Video 2",
+        "rank": 30,
+        "score": 22.7,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Seedance 2.6 costs",
+        "rank": 31,
+        "score": 22.7,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video model",
+        "rank": 32,
+        "score": 21.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Claude Code",
+        "rank": 33,
+        "score": 20.7,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Claude Opus 5.6",
+        "rank": 34,
+        "score": 20.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "480p option",
+        "rank": 35,
+        "score": 19.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "skills",
+        "rank": 36,
+        "score": 19.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "MiniMax H3",
+        "rank": 37,
+        "score": 17.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "ComfyUI",
+        "rank": 38,
+        "score": 17.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "MCP workflow",
+        "rank": 39,
+        "score": 16.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Video Editing",
+        "rank": 40,
+        "score": 16.2,
+        "posts": 2,
+        "authors": 2
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-24",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-25T10:39:15-05:00",
+      "label24": "24.12 10:39 - 25.12 10:39 UTC",
+      "label48": "23.12 10:39 - 25.12 10:39 UTC"
+    },
+    "corpus": {
+      "posts": 17,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 3,
+        "outsider": 14,
+        "24h": 0,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 9/10 (90%) matched trends · trend 9, visual 1",
+      "headline": "13 of 23 board hits (57%) matched 24-48 h trends. Median views: trend 24.7K vs non-trend 4.1K (mean 35.0K vs 4.7K). Watchlist: 0/3 on trend. 16 hits with video, median 10.2K vs 4.0K without.",
+      "takeaway": "Two currents are driving AI video X today: the Kling 4.5 Preview vs Seedance 2.6 benchmark and pricing war (6 of the TOP-10 posts, Seedance at 562.8K views), and a 3.34x surge in code-assisted AI animation workflows as creators look to slash $200/mo subscriptions.",
+      "stats": {
+        "all": {
+          "n": 23,
+          "trend_n": 13,
+          "trend_pct": 57,
+          "avg_trend": 34957,
+          "avg_other": 4655,
+          "median_trend": 24663,
+          "median_other": 4096,
+          "verdicts": {
+            "trend": 13,
+            "visual": 8,
+            "author/audience": 0,
+            "coincidence/other": 2
+          }
+        },
+        "watchlist": {
+          "n": 3,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 6153,
+          "median_trend": null,
+          "median_other": 5713,
+          "verdicts": {
+            "trend": 0,
+            "visual": 3,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 13,
+          "trend_pct": 65,
+          "avg_trend": 34957,
+          "avg_other": 4013,
+          "median_trend": 24663,
+          "median_other": 3500,
+          "verdicts": {
+            "trend": 13,
+            "visual": 5,
+            "author/audience": 0,
+            "coincidence/other": 2
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 9,
+          "trend_pct": 90,
+          "avg_trend": 47079,
+          "avg_other": 10384,
+          "median_trend": 31688,
+          "median_other": 10384,
+          "verdicts": {
+            "trend": 9,
+            "visual": 1,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 16,
+          "median_video": 10243,
+          "other_n": 4,
+          "median_other": 4038
+        }
+      }
+    },
+    "topics": [],
+    "ideas": [
+      {
+        "title": "Pause-frame physics stress test: Seedance 2.6 vs Kling 4.5 Preview on Warhammer 40K action",
+        "topic": "Seedance",
+        "keywords": [
+          "Seedance",
+          "Seedance 2.6",
+          "Kling 4.5 Preview",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Split-screen 8s Warhammer 40K White Scars motorcycle jump over rubble: Seedance 2.6 on the left, Kling 4.5 Preview on the right, with a 1-second freeze-frame zoom on the hardest contact beat.",
+        "angle": "Borrow @servasyy_ai's 24.7K barrier-clipping test and @dylannknox's pause-button framing on Bogdan's proven 6.3K Warhammer 40K niche.",
+        "hook_en": "Watch the wheel clearance at 0:03. One AI video model clears the rubble and the other clips straight through it - Seedance 2.6 vs Kling 4.5 Preview on the exact same Warhammer 40K prompt.",
+        "why": "Seedance leads the 24h X keyword table at 562.8K views, and Kling 4.5 Preview vs Seedance 2.6 comparisons occupy 6 of today's TOP-10 posts.",
+        "x_keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "45-second single-pass Kling 4.5 Preview ($14.76/min) vs 30-second Seedance 2.6 ($37.32/min): real director math",
+        "topic": "Seedance",
+        "keywords": [
+          "Seedance",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "AI video"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Clean 12s visual breakdown pairing a single-pass sci-fi dialogue clip with a crisp on-screen cost and Elo scorecard from Artificial Analysis.",
+        "angle": "Synthesize both Artificial Analysis benchmark posts (72.6K + 20.3K) into a working producer's guide on when to pay 2.5x more for Seedance 2.6 vs Kling 4.5 Preview.",
+        "hook_en": "Kling 4.5 Preview is #1 on Artificial Analysis at $14.76/min while Seedance 2.6 is #2 in I2V at $37.32/min. Here is when each AI video model actually earns its keep on a real shoot.",
+        "why": "Combines the two biggest benchmark threads of the last 48h (92.9K combined views) with transparent per-minute pricing that filmmakers save.",
+        "x_keywords": [
+          "Seedance",
+          "AI video"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Image + code animation vs dedicated AI video models: testing a $0-model sci-fi title sequence",
+        "topic": "AI animation",
+        "keywords": [
+          "AI animation",
+          "AI video",
+          "workflow",
+          "Claude Code"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "10s side-by-side clip: left shows a Midjourney still animated purely with code/Three.js or agentic scripting, right shows a standard image-to-video render, with cost-per-shot overlay.",
+        "angle": "Tap the 3.34x surge in AI animation (121.2K views in 24h) using a Claude Code workflow for AI video creators.",
+        "hook_en": "You do not always need a $37/min AI video model to animate a still frame. Here is an AI animation workflow built with image plus Claude Code next to a standard image to video pass.",
+        "why": "AI animation is the #1 momentum riser in today's X keyword table (up 3.34x to 121.2K views) and code-only animation just hit 22.9K views.",
+        "x_keywords": [
+          "AI animation",
+          "AI video"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "2-hour short film sprint: Midjourney stills + ComfyUI / MiniMax H3 + Suno fast action score",
+        "topic": "AI animation",
+        "keywords": [
+          "AI animation",
+          "short film",
+          "ComfyUI",
+          "Midjourney"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "20s mini-trailer of a Warhammer 40K or 1970s sci-fi scene scored with Suno, followed by a 3-second timeline overlay showing exact build time per stage.",
+        "angle": "Pair Bogdan's Suno + Midjourney workflow with the 2-hour ComfyUI short film and AI animation format (@EndFolding79421 7.4K, @PixelAigc 10.4K).",
+        "hook_en": "How far can a solo director push a 2-hour short film sprint? Midjourney stills, a local ComfyUI AI animation pass, and a custom Suno action score - full timeline breakdown.",
+        "why": "Time-boxed short-film proofs ('made in under 2 hours') and local hybrid stacks drove high engagement across both English and Chinese AI film feeds.",
+        "x_keywords": [
+          "AI animation",
+          "short film",
+          "ComfyUI",
+          "Midjourney"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Why your Muse Video 2 portrait shots look synthetic - and the 1-line prompt fix",
+        "topic": "short film",
+        "keywords": [
+          "short film",
+          "Muse Video 2",
+          "image to video",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Two back-to-back 5s Short film 53 dialogue close-ups from the same character reference: clip 1 over-describes face and wardrobe (uncanny drift), clip 2 lets the reference image carry identity while the prompt directs only micro-acting.",
+        "angle": "Directly adapts @beautysheep1's Muse Video 2 image to video insight to Bogdan's short film AI filmmaking strength in naturalistic dramatic dialogue.",
+        "hook_en": "If your Muse Video 2 image to video close-ups look slightly fake in an AI filmmaking short film, stop re-describing the actor's face and outfit in text. Let the reference frame hold identity and direct only the acting beat.",
+        "why": "Short film (#3 at 71.1K) and image to video (#5 at 23.4K) remain top-5 X keywords, and practical craft fixes earn the highest filmmaker bookmark rates.",
+        "x_keywords": [
+          "short film",
+          "image to video",
+          "AI filmmaking"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Character consistency across 3 camera angles: the model-sheet trick for AI short films",
+        "topic": "short film",
+        "keywords": [
+          "short film",
+          "AI filmmaking",
+          "AI video",
+          "workflow"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "visual": "4-slide breakdown: Slide 1 = Bogdan's photorealistic character turnaround sheet; Slides 2-4 = matching wide, over-the-shoulder, and tight close-up frames from the same sci-fi skit.",
+        "angle": "Turn Bogdan's character turnaround workflow into a bookmarkable AI filmmaking and AI video tutorial for short film creators.",
+        "hook_en": "Does your lead actor morph into a stranger the moment the camera cuts? Here is the 3-angle character sheet workflow I use in AI filmmaking to keep AI video short film faces locked across every cut.",
+        "why": "Character-consistency posts consistently outperform general demos on bookmarks, and short film sits #3 in today's X keyword table (71.1K).",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking",
+          "AI video"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Kling 4.5 Preview vs Seedance 2.6: the real breakdown behind Artificial Analysis's new #1 and #2",
+        "thesis": "Benchmarks crown Kling 4.5 Preview #1 at $14.76/min, while Seedance 2.6 commands $37.32/min and wins pause-frame physics tests - working directors should treat them like specialized lenses, not all-in-one replacements.",
+        "outline": [
+          "Elo scores and pricing math: 1269 T2V / 1246 I2V ($14.76/min) vs Seedance 2.6 ($37.32/min, 50 reference files)",
+          "Physics and linework under the pause button: where Seedance 2.6 beats Kling 4.5 Preview",
+          "Platform pricing wars: Dreamina 480p Flash and MCP credits vs Higgsfield's 30%-55% API sale",
+          "Shot-by-shot decision matrix for sci-fi, dialogue, and action shorts"
+        ],
+        "keywords": [
+          "Seedance",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "AI video",
+          "Higgsfield"
+        ],
+        "visual": "Cover: side-by-side Elo + cost-per-minute chart; inline: 4-shot comparison grid.",
+        "why": "Accounts for 7 of today's TOP-10 board posts and the #1 X keyword (Seedance, 562.8K views).",
+        "x_keywords": [
+          "Seedance",
+          "AI video",
+          "Higgsfield"
+        ]
+      },
+      {
+        "title": "Code-driven AI animation is surging: when to skip video models and direct from a terminal",
+        "thesis": "Between NVIDIA's open-source nano-code2video skill, Claude Code anime repo packs, and GPT-6.3 Astra image+code animation, programmatic directing is cutting monthly video-model bills while giving filmmakers Git-level camera control.",
+        "outline": [
+          "Why AI animation jumped 3.34x in 24h X search volume",
+          "What NVIDIA's nano-code2video (Blender, Three.js, GLSL) actually automates",
+          "Where image + code replaces $200/month subscriptions vs where generative video models still win",
+          "Starter workflow for combining Midjourney concept frames with code-directed camera moves"
+        ],
+        "keywords": [
+          "AI animation",
+          "Claude Code",
+          "Blender",
+          "AI video",
+          "workflow"
+        ],
+        "visual": "Cover: terminal-to-cinema pipeline diagram; inline: cost comparison table.",
+        "why": "Captures today's #1 rising X keyword (AI animation, up 3.34x) and three viral outsider posts (@hanifproduktif 22.9K, @elessarxi 7.3K, @byteonai 2.4K).",
+        "x_keywords": [
+          "AI animation",
+          "AI video"
+        ]
+      },
+      {
+        "title": "The solo director's continuity playbook: character sheets, Blender blocking, and reference-first prompting",
+        "thesis": "Viewers forgive stylized visuals, never broken continuity - locking character sheets, blocking camera moves in Blender, and stopping text prompts from fighting reference images solves 90% of AI short-film drift.",
+        "outline": [
+          "Building multi-angle character turnaround sheets that survive hard cuts",
+          "Reference-first prompting in Muse Video 2: directing acting without overwriting identity",
+          "Using Blender camera blocking to eliminate floaty AI motion",
+          "Packing a 2-hour short film sprint with local MiniMax H3 / ComfyUI + Suno audio"
+        ],
+        "keywords": [
+          "short film",
+          "AI filmmaking",
+          "Muse Video 2",
+          "Blender",
+          "ComfyUI"
+        ],
+        "visual": "Cover: 3-angle character sheet + camera blocking diagram.",
+        "why": "Directly serves Bogdan's dramatic dialogue and short-film positioning while synthesizing today's highest-craft outsider threads.",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking",
+          "ComfyUI"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2136218452490965189",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 7074,
+        "trend_match": 12,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Christmas"
+        ],
+        "media": "video",
+        "followers": 8838,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136261854011814214",
+        "handle": "@Julianc_AI",
+        "lane": "watchlist",
+        "views": 5713,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video"
+        ],
+        "media": "video",
+        "followers": 54413,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136294129378230313",
+        "handle": "@Julianc_AI",
+        "lane": "watchlist",
+        "views": 5671,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 54413,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136311206692757514",
+        "handle": "@atulkumarzz",
+        "lane": "outsider",
+        "views": 140747,
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "followers": 139856,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2135801064142385334",
+        "handle": "@ArtificialAnlys",
+        "lane": "outsider",
+        "views": 72648,
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "model",
+          "Seedance 2.5",
+          "720p",
+          "video model",
+          "API",
+          "Muse Video 2"
+        ],
+        "media": "video",
+        "followers": 204806,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136246982209675325",
+        "handle": "@ElCopyMaster",
+        "lane": "outsider",
+        "views": 46766,
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "followers": 110025,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136035033710248321",
+        "handle": "@iam_mian7",
+        "lane": "outsider",
+        "views": 37717,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "model"
+        ],
+        "media": "image",
+        "followers": 38229,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136135141387087984",
+        "handle": "@higgsfield_ai",
+        "lane": "outsider",
+        "views": 31688,
+        "trend_match": 93,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "model",
+          "API",
+          "Christmas",
+          "Muse Video 2"
+        ],
+        "media": "video",
+        "followers": 273204,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136174851245187079",
+        "handle": "@web3righteous",
+        "lane": "outsider",
+        "views": 26324,
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video",
+          "Claude"
+        ],
+        "media": "no data",
+        "followers": 77423,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: no data"
+      },
+      {
+        "id": "2136335764833370568",
+        "handle": "@servasyy_ai",
+        "lane": "outsider",
+        "views": 24663,
+        "trend_match": 99,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p",
+          "Dreamina MCP"
+        ],
+        "media": "video",
+        "followers": 45888,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136380325970559116",
+        "handle": "@hanifproduktif",
+        "lane": "outsider",
+        "views": 22862,
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Higgsfield",
+          "AI video",
+          "model",
+          "video model"
+        ],
+        "media": "video",
+        "followers": 59362,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136160654281330924",
+        "handle": "@ArtificialAnlys",
+        "lane": "outsider",
+        "views": 20293,
+        "trend_match": 91,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "model",
+          "Seedance 2.5",
+          "API"
+        ],
+        "media": "video",
+        "followers": 204806,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2135942197363253647",
+        "handle": "@PixelAigc",
+        "lane": "outsider",
+        "views": 10384,
+        "trend_match": 12,
+        "verdict": "visual",
+        "matched_keywords": [
+          "MiniMax H3"
+        ],
+        "media": "video",
+        "followers": 14560,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136319017552089318",
+        "handle": "@dylannknox",
+        "lane": "outsider",
+        "views": 10102,
+        "trend_match": 100,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "Higgsfield",
+          "Seedance 2.5",
+          "Codex",
+          "Seedance 2.0 video",
+          "extra free Seedance",
+          "another AI agent",
+          "720p"
+        ],
+        "media": "video",
+        "followers": 175865,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136199793386938686",
+        "handle": "@EndFolding79421",
+        "lane": "outsider",
+        "views": 7360,
+        "trend_match": 74,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "model",
+          "workflow",
+          "MiniMax H3",
+          "ComfyUI"
+        ],
+        "media": "video",
+        "followers": 1558,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136386239414571414",
+        "handle": "@elessarxi",
+        "lane": "outsider",
+        "views": 7309,
+        "trend_match": 77,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "model",
+          "Claude",
+          "video model",
+          "ComfyUI"
+        ],
+        "media": "video",
+        "followers": 1279,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136436567246065883",
+        "handle": "@ezSnippet",
+        "lane": "outsider",
+        "views": 5959,
+        "trend_match": 58,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "AI video"
+        ],
+        "media": "video",
+        "followers": 108157,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136121180436242838",
+        "handle": "@DerekAustin33",
+        "lane": "outsider",
+        "views": 4121,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 176,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136395345265336383",
+        "handle": "@Decentralpapi",
+        "lane": "outsider",
+        "views": 4071,
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "no data",
+        "followers": 10377,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: no data"
+      },
+      {
+        "id": "2136142044271689751",
+        "handle": "@JSFILMZ0412",
+        "lane": "outsider",
+        "views": 3500,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 13607,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136347962674733504",
+        "handle": "@beautysheep1",
+        "lane": "outsider",
+        "views": 2445,
+        "trend_match": 0,
+        "verdict": "coincidence/other",
+        "matched_keywords": [],
+        "media": "no data",
+        "followers": 508,
+        "topic": null,
+        "self_quote": false,
+        "note": "media: no data"
+      },
+      {
+        "id": "2135792007427543089",
+        "handle": "@byteonai",
+        "lane": "outsider",
+        "views": 2405,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 19056,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2135994892820324703",
+        "handle": "@shushant_l",
+        "lane": "outsider",
+        "views": 1163,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 64899,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-25T15:35:00+00:00",
+      "window_start": "2026-12-23T15:35:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 562835,
+            "median": 14246,
+            "top": {
+              "views": 140760,
+              "url": "https://x.com/atulkumarzz/status/2136311206692757514",
+              "handle": "@atulkumarzz",
+              "text": "Seedance 2.6 is live on Dreamina at its lowest price yet. Seedance 2.6 Flash in 480p is now available too. → Up to 58% l"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 1302073,
+            "median": 38,
+            "top": {
+              "views": 841644,
+              "url": "https://x.com/capcutapp/status/2135765405486694628",
+              "handle": "@capcutapp",
+              "text": "Take control of the camera with Seedance 2.6. Create your own continuous tracking shot in CapCut Video Studio. Up to 46%"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 1864908,
+            "top": {
+              "views": 841644,
+              "url": "https://x.com/capcutapp/status/2135765405486694628",
+              "handle": "@capcutapp",
+              "text": "Take control of the camera with Seedance 2.6. Create your own continuous tracking shot in CapCut Video Studio. Up to 46%"
+            }
+          },
+          "change": 0.43,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.25,
+          "rank": 1
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 121221,
+            "median": 30,
+            "top": {
+              "views": 87943,
+              "url": "https://x.com/QingBZ/status/2136305068509196560",
+              "handle": "@QingBZ",
+              "text": "Rin Itoshi | Blue Lock Chapter 275 AI animation by yukuframe https://t.co/wJMUh6qkN8"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 36253,
+            "median": 84,
+            "top": {
+              "views": 23320,
+              "url": "https://x.com/CoachdeeNG/status/2135877639193636966",
+              "handle": "@CoachdeeNG",
+              "text": "Ai Animation is cooked https://t.co/6VPdlh9aPn"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 157474,
+            "top": {
+              "views": 87943,
+              "url": "https://x.com/QingBZ/status/2136305068509196560",
+              "handle": "@QingBZ",
+              "text": "Rin Itoshi | Blue Lock Chapter 275 AI animation by yukuframe https://t.co/wJMUh6qkN8"
+            }
+          },
+          "change": 3.34,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.73,
+          "rank": 2
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 71064,
+            "median": 91,
+            "top": {
+              "views": 59953,
+              "url": "https://x.com/AIwithSynthia/status/2136387075981349131",
+              "handle": "@AIwithSynthia",
+              "text": "Dad's own princess ♥️ Emotional short film made using Runway MCP Short film made on @runwayml #MadeWithRunway An emotion"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 4828566,
+            "median": 70,
+            "top": {
+              "views": 4814356,
+              "url": "https://x.com/alibaba_cloud/status/2135993983692124280",
+              "handle": "@alibaba_cloud",
+              "text": "Going back to the house you grew up in is one thing. Going back with someone you used to know by heart is another. Watch"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 4899630,
+            "top": {
+              "views": 4814356,
+              "url": "https://x.com/alibaba_cloud/status/2135993983692124280",
+              "handle": "@alibaba_cloud",
+              "text": "Going back to the house you grew up in is one thing. Going back with someone you used to know by heart is another. Watch"
+            }
+          },
+          "change": 0.01,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.84,
+          "rank": 3
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 38131,
+            "median": 65,
+            "top": {
+              "views": 9311,
+              "url": "https://x.com/savixbt/status/2136326071402238329",
+              "handle": "@savixbt",
+              "text": "FREE AI VIDEO TOOLS all ai video tools in one place for free https://t.co/UHsG8wmXv6 save it up, don't ever pay for AI"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 50361,
+            "median": 35,
+            "top": {
+              "views": 17622,
+              "url": "https://x.com/ShiroWeb3x/status/2135948695216771349",
+              "handle": "@ShiroWeb3x",
+              "text": "FREE AI VIDEO GENERATORS☠️ Every tool on one page https://t.co/u6xrzv0Sec Never pay for AI video again Save it rn @Shevi"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 88492,
+            "top": {
+              "views": 17622,
+              "url": "https://x.com/ShiroWeb3x/status/2135948695216771349",
+              "handle": "@ShiroWeb3x",
+              "text": "FREE AI VIDEO GENERATORS☠️ Every tool on one page https://t.co/u6xrzv0Sec Never pay for AI video again Save it rn @Shevi"
+            }
+          },
+          "change": 0.76,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.24,
+          "rank": 4
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 23397,
+            "median": 17,
+            "top": {
+              "views": 20314,
+              "url": "https://x.com/ArtificialAnlys/status/2136160654281330924",
+              "handle": "@ArtificialAnlys",
+              "text": "Dreamina Seedance 2.6 debuts at #2 in Image to Video behind Kling 4.5 Preview, and #3 in both Text to Video and Video Ed"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 135974,
+            "median": 25,
+            "top": {
+              "views": 72660,
+              "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+              "handle": "@ArtificialAnlys",
+              "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is cleares"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 159371,
+            "top": {
+              "views": 72660,
+              "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+              "handle": "@ArtificialAnlys",
+              "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is cleares"
+            }
+          },
+          "change": 0.17,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.87,
+          "rank": 5
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 16802,
+            "median": 411,
+            "top": {
+              "views": 2821,
+              "url": "https://x.com/twinfoolz/status/2136147521206657399",
+              "handle": "@twinfoolz",
+              "text": "Santa is coming to town! Never forget- Sora is canonically on the naughty list #cosplay #sora #kingdomhearts #christmas "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15446,
+            "median": 269,
+            "top": {
+              "views": 1793,
+              "url": "https://x.com/RealHypnoClub/status/2135785002440753234",
+              "handle": "@RealHypnoClub",
+              "text": "A SORA 2 CLASSIC! \"Hypno Therapist\" NOTES: The eyeroll is nice. (This video was made by a past Sora user.) #hypno #hypno"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 32248,
+            "top": {
+              "views": 2821,
+              "url": "https://x.com/twinfoolz/status/2136147521206657399",
+              "handle": "@twinfoolz",
+              "text": "Santa is coming to town! Never forget- Sora is canonically on the naughty list #cosplay #sora #kingdomhearts #christmas "
+            }
+          },
+          "change": 1.09,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.17,
+          "rank": 6
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 15264,
+            "median": 39,
+            "top": {
+              "views": 9406,
+              "url": "https://x.com/higgsfield_ai/status/2136478641848463818",
+              "handle": "@higgsfield_ai",
+              "text": "We built a playable skateboarding game with Claude Opus 5.6 and Higgsfield MCP. Claude handled the game logic, movement "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 365142,
+            "median": 20,
+            "top": {
+              "views": 301754,
+              "url": "https://x.com/axultan/status/2135849233202991598",
+              "handle": "@axultan",
+              "text": "what interests me most about Claude Opus 5.6 is its ability to manage an entire production cycle with minimal human inte"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 380406,
+            "top": {
+              "views": 301754,
+              "url": "https://x.com/axultan/status/2135849233202991598",
+              "handle": "@axultan",
+              "text": "what interests me most about Claude Opus 5.6 is its ability to manage an entire production cycle with minimal human inte"
+            }
+          },
+          "change": 0.04,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.62,
+          "rank": 7
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 11235,
+            "median": 64,
+            "top": {
+              "views": 3538,
+              "url": "https://x.com/dannyofcrypto/status/2136172041426591864",
+              "handle": "@dannyofcrypto",
+              "text": "if you’re just starting AI Filmmaking, i support trying out free tools in your workflow but you see your LLM, make sure "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 33870,
+            "median": 37,
+            "top": {
+              "views": 19262,
+              "url": "https://x.com/Andrea4f5j/status/2135841354026786929",
+              "handle": "@Andrea4f5j",
+              "text": "Hi I’m 30 new to @X Looking to connect with people in AI, filmmaking and storytelling"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 45105,
+            "top": {
+              "views": 19262,
+              "url": "https://x.com/Andrea4f5j/status/2135841354026786929",
+              "handle": "@Andrea4f5j",
+              "text": "Hi I’m 30 new to @X Looking to connect with people in AI, filmmaking and storytelling"
+            }
+          },
+          "change": 0.33,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 8
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 11164,
+            "median": 10,
+            "top": {
+              "views": 8949,
+              "url": "https://x.com/surajit_ghosh2/status/2136283192495948054",
+              "handle": "@surajit_ghosh2",
+              "text": "Watch this United Airlines 757-200 power through a wet runway departure from Runway 15R at Bush Airport, as the engines "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 282751,
+            "median": 55,
+            "top": {
+              "views": 229869,
+              "url": "https://x.com/peekay65/status/2135777430820249993",
+              "handle": "@peekay65",
+              "text": "This is what happens when a fashion show turns into a tropical runway spectacle Forget ordinary fashion presentations wi"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 293915,
+            "top": {
+              "views": 229869,
+              "url": "https://x.com/peekay65/status/2135777430820249993",
+              "handle": "@peekay65",
+              "text": "This is what happens when a fashion show turns into a tropical runway spectacle Forget ordinary fashion presentations wi"
+            }
+          },
+          "change": 0.04,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.8,
+          "rank": 9
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 7413,
+            "median": 24,
+            "top": {
+              "views": 5836,
+              "url": "https://x.com/0x_fokki/status/2136412455727186033",
+              "handle": "@0x_fokki",
+              "text": "FREE AI VIDEO MODELS https://t.co/hyhMRvqceM seedance, kling, veo + 9 more. check if you qualify before paying for ai ag"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 4173,
+            "median": 21,
+            "top": {
+              "views": 1151,
+              "url": "https://x.com/BackupBrainy/status/2136068157198696554",
+              "handle": "@BackupBrainy",
+              "text": "Looks like they made this movie with Google veo free credits https://t.co/chDaJyOJCH"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 11586,
+            "top": {
+              "views": 5836,
+              "url": "https://x.com/0x_fokki/status/2136412455727186033",
+              "handle": "@0x_fokki",
+              "text": "FREE AI VIDEO MODELS https://t.co/hyhMRvqceM seedance, kling, veo + 9 more. check if you qualify before paying for ai ag"
+            }
+          },
+          "change": 1.78,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.79,
+          "rank": 10
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6997,
+            "median": 177,
+            "top": {
+              "views": 1738,
+              "url": "https://x.com/s1utowner/status/2136373380962029895",
+              "handle": "@s1utowner",
+              "text": "Generated with @grok imagine https://t.co/GXYDYgbj8w"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 32147,
+            "median": 41,
+            "top": {
+              "views": 29903,
+              "url": "https://x.com/astropol0/status/2136101082690683375",
+              "handle": "@astropol0",
+              "text": "What the hell happened to Grok Imagine? Grok Imagine has been literally dead silent for 4+ months… Image 2.0 was the las"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 39144,
+            "top": {
+              "views": 29903,
+              "url": "https://x.com/astropol0/status/2136101082690683375",
+              "handle": "@astropol0",
+              "text": "What the hell happened to Grok Imagine? Grok Imagine has been literally dead silent for 4+ months… Image 2.0 was the las"
+            }
+          },
+          "change": 0.22,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.25,
+          "rank": 11
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6585,
+            "median": 40,
+            "top": {
+              "views": 4664,
+              "url": "https://x.com/belgianredacted/status/2136302571606208542",
+              "handle": "@belgianredacted",
+              "text": "Duet dancing tests on HappyWAN and kling 4.5. Kling really is much more dynamic. Enjoy #malfoid and dancing girl. Two bl"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 52569,
+            "median": 58,
+            "top": {
+              "views": 37717,
+              "url": "https://x.com/iam_mian7/status/2136035033710248321",
+              "handle": "@iam_mian7",
+              "text": "This is the kind of leaderboard result that makes you stop scrolling. Artificial Analysis just has Kling 4.5 Preview at "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 59154,
+            "top": {
+              "views": 37717,
+              "url": "https://x.com/iam_mian7/status/2136035033710248321",
+              "handle": "@iam_mian7",
+              "text": "This is the kind of leaderboard result that makes you stop scrolling. Artificial Analysis just has Kling 4.5 Preview at "
+            }
+          },
+          "change": 0.13,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.71,
+          "rank": 12
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 5239,
+            "median": 28,
+            "top": {
+              "views": 2655,
+              "url": "https://x.com/ai_artworkgen/status/2136143529411780966",
+              "handle": "@ai_artworkgen",
+              "text": "Midjourney v9 + Muse Video 2 = INSANE!!!! Look at how the model preserves the vibe created in Midjourney, and even the a"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 6569,
+            "median": 37,
+            "top": {
+              "views": 2517,
+              "url": "https://x.com/ibexdream/status/2136053439008227535",
+              "handle": "@ibexdream",
+              "text": "Free Midjourney Mix for Animation 🎨 You'll want this mix for your animations, it creates a hand-drawn, crayon-sketched c"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 11808,
+            "top": {
+              "views": 2655,
+              "url": "https://x.com/ai_artworkgen/status/2136143529411780966",
+              "handle": "@ai_artworkgen",
+              "text": "Midjourney v9 + Muse Video 2 = INSANE!!!! Look at how the model preserves the vibe created in Midjourney, and even the a"
+            }
+          },
+          "change": 0.8,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.51,
+          "rank": 13
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3683,
+            "median": 85,
+            "top": {
+              "views": 482,
+              "url": "https://x.com/0xSoulAI/status/2136205282166346230",
+              "handle": "@0xSoulAI",
+              "text": "🌐 ACE-Music V1 Flash / ACE-Step 1.5 (ACE Music): 🟢 After a few days in ComfyUI, likes that ACE Music V1 Flash writes a s"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 13055,
+            "median": 13,
+            "top": {
+              "views": 6948,
+              "url": "https://x.com/ou_zhen599/status/2136113087753412797",
+              "handle": "@ou_zhen599",
+              "text": "Made with Krea 2 +MiniMax-H3 ComfyUI 🏷️[Unwrap One] 📷All right! Merry Christmas!... Full prompt in the reply. #MiniMaxH3"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 16738,
+            "top": {
+              "views": 6948,
+              "url": "https://x.com/ou_zhen599/status/2136113087753412797",
+              "handle": "@ou_zhen599",
+              "text": "Made with Krea 2 +MiniMax-H3 ComfyUI 🏷️[Unwrap One] 📷All right! Merry Christmas!... Full prompt in the reply. #MiniMaxH3"
+            }
+          },
+          "change": 0.28,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.13,
+          "rank": 14
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1100,
+            "median": 14,
+            "top": {
+              "views": 338,
+              "url": "https://x.com/NexoraGTX/status/2136281277829673047",
+              "handle": "@NexoraGTX",
+              "text": "TURN YOUR IDEAS INTO CINEMATIC AI VIDEOS 🤯 Seedance AI - Text to video - Image to video - Cinematic scenes - AI-generate"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 151858,
+            "median": 39,
+            "top": {
+              "views": 72660,
+              "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+              "handle": "@ArtificialAnlys",
+              "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is cleares"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 152958,
+            "top": {
+              "views": 72660,
+              "url": "https://x.com/ArtificialAnlys/status/2135801064142385334",
+              "handle": "@ArtificialAnlys",
+              "text": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is cleares"
+            }
+          },
+          "change": 0.01,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 15
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 880,
+            "median": 32,
+            "top": {
+              "views": 189,
+              "url": "https://x.com/Dontfeedthecrz/status/2136427912840528043",
+              "handle": "@Dontfeedthecrz",
+              "text": "Sure bro, keep playing pretend, you people just make yourselves seem like morons calling it gooner anime cuz it’s got fa"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 11778,
+            "median": 56,
+            "top": {
+              "views": 4252,
+              "url": "https://x.com/Vijayalaxm14027/status/2136054549844771043",
+              "handle": "@Vijayalaxm14027",
+              "text": "STUDIO PIREIOT PLEASE PROVIDE ADDITIONAL ANIME ORIGINAL SCENE FOR ASTA FINAL DEVIL UNION ANIME FORM LIKE ICHIGO IN ANIME"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 12658,
+            "top": {
+              "views": 4252,
+              "url": "https://x.com/Vijayalaxm14027/status/2136054549844771043",
+              "handle": "@Vijayalaxm14027",
+              "text": "STUDIO PIREIOT PLEASE PROVIDE ADDITIONAL ANIME ORIGINAL SCENE FOR ASTA FINAL DEVIL UNION ANIME FORM LIKE ICHIGO IN ANIME"
+            }
+          },
+          "change": 0.07,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.21,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
