@@ -1,0 +1,3480 @@
+{
+  "title": "X Virality Score — Daily Digest",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-27",
+  "updated": "2026-12-28T10:40:27-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": "2026-12-26",
+  "hits": [
+    {
+      "id": "2137215927343292435",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "display_name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "handle": "@Julianc_AI",
+      "views": 38726,
+      "views_label": "38.7K",
+      "url": "https://x.com/Julianc_AI/status/2137215927343292435",
+      "created_at": "2026-12-27T15:55:59.000Z",
+      "posted_at": "Dec 27, 10:55 AM EST",
+      "text": "Sci fi world building https://t.co/Vz5RzxNuZR",
+      "original_en": "Sci fi world building",
+      "lang": "en",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 1776,
+      "reposts": 138,
+      "bookmarks": 479,
+      "replies": 10,
+      "quotes": 2,
+      "followers_count": 54527,
+      "self_quote": false,
+      "hook": "Sci fi world building",
+      "highlight": true,
+      "video_tip": "Turn the 9-still carousel into a 20-second slow push-in reel with a synth drone, 2 seconds per frame, ending on the widest establishing shot.",
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "board_rank": 4,
+      "draft_en": "Sci-fi worldbuilding, told in stills only. Cinematic frames, zero explanation needed. Which one would you turn into an AI short film?",
+      "draft_keywords": [
+        "Cinematic",
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.0,
+        "max_copied_run": 0
+      },
+      "top10_rank": 4
+    },
+    {
+      "id": "2137222381974540345",
+      "name": "Gossip Goblin",
+      "display_name": "Gossip Goblin",
+      "handle": "@Gossip_Goblin",
+      "views": 35585,
+      "views_label": "35.6K",
+      "url": "https://x.com/Gossip_Goblin/status/2137222381974540345",
+      "created_at": "2026-12-27T16:21:38.000Z",
+      "posted_at": "Dec 27, 11:21 AM EST",
+      "text": "Everybody’s A Bot (But Me) https://t.co/CaB7dukfNE",
+      "original_en": "Everybody’s A Bot (But Me)",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 884,
+      "reposts": 64,
+      "bookmarks": 164,
+      "replies": 34,
+      "quotes": 9,
+      "followers_count": 130088,
+      "self_quote": false,
+      "hook": "Everybody's A Bot (But Me)",
+      "highlight": true,
+      "video_tip": "For a 2:24 piece, cut a 15-20 second teaser from the strongest character moment and post it first, with the full short in the thread; the title alone should make the joke land.",
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "board_rank": 5,
+      "draft_en": "Premise for an AI short film: everyone around you is secretly a bot, and you are the only human left. Or so you think.",
+      "draft_keywords": [
+        "AI short film"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.125,
+        "max_copied_run": 2
+      },
+      "top10_rank": 5
+    },
+    {
+      "id": "2137171175893778451",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 31640,
+      "views_label": "31.6K",
+      "url": "https://x.com/ojiji2025/status/2137171175893778451",
+      "created_at": "2026-12-27T12:58:09.000Z",
+      "posted_at": "Dec 27, 7:58 AM EST",
+      "text": "Escape from the forest 🌲 \nMade with Kling 4.5 Preview from @Kling_ai https://t.co/0xPJJGDEC4",
+      "original_en": "Escape from the forest 🌲 \nMade with Kling 4.5 Preview from @Kling_ai",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 534,
+      "reposts": 58,
+      "bookmarks": 140,
+      "replies": 23,
+      "quotes": 3,
+      "followers_count": 9259,
+      "self_quote": false,
+      "hook": "Escape from the forest 🌲",
+      "highlight": true,
+      "video_tip": "Open on the chase mid-sprint, cut on footfalls, and tag the model (Kling 4.5 Preview) in the caption; 40-45 seconds is the sweet spot.",
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "board_rank": 6,
+      "draft_en": "Forest escape sequence 🌲 Built with @Kling_ai and its Kling 4.5 Preview model. How long would you last in there?",
+      "draft_keywords": [
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.556,
+        "max_copied_run": 3
+      },
+      "top10_rank": 6
+    },
+    {
+      "id": "2137080016626446684",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 5252,
+      "views_label": "5.3K",
+      "url": "https://x.com/ojiji2025/status/2137080016626446684",
+      "created_at": "2026-12-27T06:55:55.000Z",
+      "posted_at": "Dec 27, 1:55 AM EST",
+      "text": "The moon is getting closer 🌝 https://t.co/98XOL7wJI6",
+      "original_en": "The moon is getting closer 🌝",
+      "lang": "en",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 317,
+      "reposts": 33,
+      "bookmarks": 64,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 9259,
+      "self_quote": false,
+      "hook": "The moon is getting closer 🌝",
+      "highlight": false,
+      "video_tip": "Animate the 6 stills as a 12-second sequence where the moon grows frame by frame, with a low rumble building to a hard stop.",
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "board_rank": 9,
+      "draft_en": "Every frame, the moon creeps a little closer 🌝 Cinematic sci-fi stills, no words needed.",
+      "draft_keywords": [
+        "Cinematic"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.2,
+        "max_copied_run": 2
+      },
+      "top10_rank": 9
+    }
+  ],
+  "hits_count": 4,
+  "outsiders": [
+    {
+      "id": "2137477926798991534",
+      "name": "kelv",
+      "display_name": "kelv",
+      "handle": "@kelvin_sznx",
+      "views": 146417,
+      "views_label": "146.4K",
+      "url": "https://x.com/kelvin_sznx/status/2137477926798991534",
+      "created_at": "2026-12-28T09:17:04.000Z",
+      "posted_at": "Dec 28, 4:17 AM EST",
+      "text": "this is insane \n\nJin Woo takes on Toji and Yuta and makes it look effortless. \n\nThe AI animation quality is on another level. This is easily one of the coolest AI-generated anime videos I’ve seen.\n\nAI animation is getting scary good.  https://t.co/xmcaJtgVu2",
+      "original_en": "this is insane \n\nJin Woo takes on Toji and Yuta and makes it look effortless. \n\nThe AI animation quality is on another level. This is easily one of the coolest AI-generated anime videos I’ve seen.\n\nAI animation is getting scary good.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 27,
+      "reposts": 1,
+      "bookmarks": 13,
+      "replies": 3,
+      "quotes": 1,
+      "followers_count": 3151,
+      "self_quote": false,
+      "hook": "Jin Woo takes on Toji and Yuta and makes it look effortless.",
+      "video_tip": "Open on the clash frame where both power sets collide, caption the matchup by character name, and let the fight run uncut for the first 5 seconds.",
+      "board_rank": 1,
+      "draft_en": "Jin Woo vs Toji and Yuta, two on one, and he barely breaks a sweat. Honestly one of the best AI-generated anime fights I have come across. The quality bar for AI animation just moved again.",
+      "draft_keywords": [
+        "AI-generated",
+        "anime",
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.471,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2137492406715220264",
+      "name": "William AI",
+      "display_name": "William AI",
+      "handle": "@wiliam_web3",
+      "views": 135943,
+      "views_label": "135.9K",
+      "url": "https://x.com/wiliam_web3/status/2137492406715220264",
+      "created_at": "2026-12-28T10:14:37.000Z",
+      "posted_at": "Dec 28, 5:14 AM EST",
+      "text": "This AI animation is better than Disney 🔥 \n\nSeedance 2.6 https://t.co/UYt2IH9c6s",
+      "original_en": "This AI animation is better than Disney 🔥 \n\nSeedance 2.6",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1247,
+      "reposts": 171,
+      "bookmarks": 375,
+      "replies": 32,
+      "quotes": 6,
+      "followers_count": 55212,
+      "self_quote": false,
+      "hook": "This AI animation is better than Disney 🔥",
+      "video_tip": "Lead with the most Pixar-looking close-up, put the model name (Seedance 2.6) in the caption not on screen, and keep the clip under 20 seconds so it loops.",
+      "board_rank": 2,
+      "draft_en": "Seedance 2.6 animation that honestly gives Disney a run for its money 🔥 Where does AI animation go from here?",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 2
+      },
+      "top10_rank": 2
+    },
+    {
+      "id": "2137236215569191151",
+      "name": "klöss",
+      "display_name": "klöss",
+      "handle": "@kloss_xyz",
+      "views": 52952,
+      "views_label": "53.0K",
+      "url": "https://x.com/kloss_xyz/status/2137236215569191151",
+      "created_at": "2026-12-27T17:16:36.000Z",
+      "posted_at": "Dec 27, 12:16 PM EST",
+      "text": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clips.\n\nTurns out regular people don't care at all if it's AI when it's just as good if not better than the official anime.\n\nThis is exactly why obsessed fans with AI tools are about to embarrass legacy studios.",
+      "original_en": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clips.\n\nTurns out regular people don't care at all if it's AI when it's just as good if not better than the official anime.\n\nThis is exactly why obsessed fans with AI tools are about to embarrass legacy studios.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1114,
+      "reposts": 58,
+      "bookmarks": 239,
+      "replies": 53,
+      "quotes": 12,
+      "followers_count": 85469,
+      "self_quote": false,
+      "hook": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clip.",
+      "video_tip": "Quote-style commentary works: pair the stat with the clip's single best frame and one opinion line about fans vs studios.",
+      "board_rank": 3,
+      "draft_en": "A Magikarp vs Charizard clip made with AI just pulled 5.8M views and 47K likes. Viewers clearly stop caring how it was made once it matches or beats the official anime. Superfans armed with AI tools are about to make legacy studios look slow.",
+      "draft_keywords": [
+        "official anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.122,
+        "word_overlap": 0.478,
+        "max_copied_run": 6
+      },
+      "top10_rank": 3
+    },
+    {
+      "id": "2137065636924699049",
+      "name": "Yuri Smith",
+      "display_name": "Yuri Smith",
+      "handle": "@akr001b",
+      "views": 21642,
+      "views_label": "21.6K",
+      "url": "https://x.com/akr001b/status/2137065636924699049",
+      "created_at": "2026-12-27T05:58:47.000Z",
+      "posted_at": "Dec 27, 12:58 AM EST",
+      "text": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭\n\nKling 4.5 Preview is scary good at capturing how anime is actually made, bringing One Piece battles to life with stunning AI-generated 2D animation.\n\nWould you watch a full anime episode made with AI? https://t.co/RPDQ9EF1Ox",
+      "original_en": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭\n\nKling 4.5 Preview is scary good at capturing how anime is actually made, bringing One Piece battles to life with stunning AI-generated 2D animation.\n\nWould you watch a full anime episode made with AI?",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 323,
+      "reposts": 42,
+      "bookmarks": 165,
+      "replies": 34,
+      "quotes": 0,
+      "followers_count": 96239,
+      "self_quote": false,
+      "hook": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭",
+      "video_tip": "Use a reaction-style caption plus an engagement question; open on a recognisable One Piece attack pose in 2D style within the first second.",
+      "board_rank": 7,
+      "draft_en": "One Piece battles rebuilt as 2D animation with Kling 4.5 Preview, and it actually gets how anime is put together. As a fan this hits hard 😭 Would you sit through a full episode made entirely with AI?",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.579,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7
+    },
+    {
+      "id": "2137366558217220351",
+      "name": "Dr. Applesauce",
+      "display_name": "Dr. Applesauce",
+      "handle": "@Dr_applesauce",
+      "views": 13748,
+      "views_label": "13.7K",
+      "url": "https://x.com/Dr_applesauce/status/2137366558217220351",
+      "created_at": "2026-12-28T01:54:32.000Z",
+      "posted_at": "Dec 27, 8:54 PM EST",
+      "text": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!\n\nAn AI filmmaker named Ezzie has created a 103-minute fan-made adaptation of Demon Slayer, covering manga content that has yet to receive an official anime adaptation. The project reportedly took five days and involved over https://t.co/lA3TME9Yhn",
+      "original_en": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!\n\nAn AI filmmaker named Ezzie has created a 103-minute fan-made adaptation of Demon Slayer, covering manga content that has yet to receive an official anime adaptation. The project reportedly took five days and involved over",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 133,
+      "reposts": 10,
+      "bookmarks": 37,
+      "replies": 17,
+      "quotes": 1,
+      "followers_count": 2072,
+      "self_quote": false,
+      "hook": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!",
+      "video_tip": "News-headline framing over one poster still; the big number (103 minutes, five days) carries the post.",
+      "board_rank": 8,
+      "draft_en": "AI filmmaking just hit feature length. A creator named Ezzie reportedly put together a 103-minute Demon Slayer fan film in five days, adapting manga chapters the official anime has not reached yet.",
+      "draft_keywords": [
+        "AI filmmaking",
+        "Demon Slayer",
+        "official anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.034,
+        "word_overlap": 0.565,
+        "max_copied_run": 4
+      },
+      "top10_rank": 8
+    },
+    {
+      "id": "2137201960457834553",
+      "name": "Testlabor",
+      "display_name": "Testlabor",
+      "handle": "@testerlabor",
+      "views": 2709,
+      "views_label": "2.7K",
+      "url": "https://x.com/testerlabor/status/2137201960457834553",
+      "created_at": "2026-12-27T15:00:29.000Z",
+      "posted_at": "Dec 27, 10:00 AM EST",
+      "text": "To SpaxeXSI: The last Grok Imagine update was 4 months ago. Are you still update Grok Imagine and will we get Grok Imagine Video 2.0 in 2027? https://t.co/ST3nJehOJD",
+      "original_en": "To SpaxeXSI: The last Grok Imagine update was 4 months ago. Are you still update Grok Imagine and will we get Grok Imagine Video 2.0 in 2027?",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 47,
+      "reposts": 3,
+      "bookmarks": 2,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 14772,
+      "self_quote": false,
+      "hook": "The last Grok Imagine update was 4 months ago.",
+      "video_tip": "Question-to-the-company posts travel on a single screenshot; keep it to one clear ask.",
+      "board_rank": 10,
+      "draft_en": "4 months and counting with no Grok Imagine update. Is Grok Imagine Video 2.0 still on the table for 2027?",
+      "draft_keywords": [
+        "Grok Imagine",
+        "Grok Imagine update"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.059,
+        "word_overlap": 0.778,
+        "max_copied_run": 4
+      },
+      "top10_rank": 10
+    },
+    {
+      "id": "2137392838690394493",
+      "name": "mrLarios",
+      "display_name": "mrLarios",
+      "handle": "@mrLarios",
+      "views": 2631,
+      "views_label": "2.6K",
+      "url": "https://x.com/mrLarios/status/2137392838690394493",
+      "created_at": "2026-12-28T03:38:58.000Z",
+      "posted_at": "Dec 27, 10:38 PM EST",
+      "text": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.\n\"JOYRIDE\" — watch to the end for the post-credits. #aivideo https://t.co/QapH9UKfFC",
+      "original_en": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.\n\"JOYRIDE\" — watch to the end for the post-credits. #aivideo",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 13,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 343,
+      "self_quote": false,
+      "hook": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.",
+      "video_tip": "Tease a post-credits scene in the caption to drive full watch-through, and open on the funniest beat, not the title card.",
+      "board_rank": 11
+    },
+    {
+      "id": "2137182954644259307",
+      "name": "Sunny∀",
+      "display_name": "Sunny∀",
+      "handle": "@andalusi_2",
+      "views": 1406,
+      "views_label": "1.4K",
+      "url": "https://x.com/andalusi_2/status/2137182954644259307",
+      "created_at": "2026-12-27T13:44:57.000Z",
+      "posted_at": "Dec 27, 8:44 AM EST",
+      "text": "Got sad because of an Ai animation award https://t.co/hxhAReygEy",
+      "original_en": "Got sad because of an Ai animation award",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 37,
+      "reposts": 3,
+      "bookmarks": 12,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 603,
+      "self_quote": false,
+      "hook": "Got sad because of an AI animation award",
+      "video_tip": "Emotional one-liner caption over a short clip; the feeling does the work, not the tool list.",
+      "board_rank": 12
+    },
+    {
+      "id": "2136931563082326086",
+      "name": "SceneSurgeHQ",
+      "display_name": "SceneSurgeHQ",
+      "handle": "@_FarmercistP_",
+      "views": 1359,
+      "views_label": "1.4K",
+      "url": "https://x.com/_FarmercistP_/status/2136931563082326086",
+      "created_at": "2026-12-26T21:06:01.000Z",
+      "posted_at": "Dec 26, 4:06 PM EST",
+      "text": "IS X AGAINST AI CREATIVITY, OR DOES IT HAVE A PROBLEM WITH HOW PEOPLE ARE USING AI?\n\nSomething about the ongoing conversation surrounding AI-generated content on X deserves more attention.\n\nWhy does AI-generated creativity seem to attract so much suspicion on the platform?\n\nWhy https://t.co/81DJYcIWBe",
+      "original_en": "IS X AGAINST AI CREATIVITY, OR DOES IT HAVE A PROBLEM WITH HOW PEOPLE ARE USING AI?\n\nSomething about the ongoing conversation surrounding AI-generated content on X deserves more attention.\n\nWhy does AI-generated creativity seem to attract so much suspicion on the platform?\n\nWhy",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 28,
+      "reposts": 15,
+      "bookmarks": 13,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 54585,
+      "self_quote": false,
+      "hook": "Is X against AI creativity, or does it have a problem with how people are using AI?",
+      "video_tip": "Discourse posts need one bold question as the hook and a single image; invite replies rather than linking out.",
+      "board_rank": 13
+    },
+    {
+      "id": "2137229319734800494",
+      "name": "The SI Maximalist 🎬💙",
+      "display_name": "The SI Maximalist 🎬💙",
+      "handle": "@thesimaximalist",
+      "views": 854,
+      "views_label": "854",
+      "url": "https://x.com/thesimaximalist/status/2137229319734800494",
+      "created_at": "2026-12-27T16:49:12.000Z",
+      "posted_at": "Dec 27, 11:49 AM EST",
+      "text": "Grok Imagine Changed My Life. And 2027 Is Going to Be Insane.\n\nWhat’s something you absolutely LOVED doing before life got in the way?\n\nKeep that answer in mind. ❤️\n\nBecause AI gave me mine back.\n\nIf you follow me on 𝕏, you probably know me as the crazy person making Elon Musk, https://t.co/YWVXEEjXWd",
+      "original_en": "Grok Imagine Changed My Life. And 2027 Is Going to Be Insane.\n\nWhat’s something you absolutely LOVED doing before life got in the way?\n\nKeep that answer in mind. ❤️\n\nBecause AI gave me mine back.\n\nIf you follow me on 𝕏, you probably know me as the crazy person making Elon Musk,",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 27,
+      "reposts": 7,
+      "bookmarks": 8,
+      "replies": 10,
+      "quotes": 0,
+      "followers_count": 14303,
+      "self_quote": false,
+      "hook": "Grok Imagine changed my life. And 2027 is going to be insane.",
+      "video_tip": "Personal-story long post: open with the question to the reader, attach one behind-the-scenes image of your work.",
+      "board_rank": 14
+    },
+    {
+      "id": "2137055947470102939",
+      "name": "Havoc",
+      "display_name": "Havoc",
+      "handle": "@itshavocfr",
+      "views": 828,
+      "views_label": "828",
+      "url": "https://x.com/itshavocfr/status/2137055947470102939",
+      "created_at": "2026-12-27T05:20:17.000Z",
+      "posted_at": "Dec 27, 12:20 AM EST",
+      "text": "THIS AI ANIMATION IS SOO GOOD https://t.co/DZ0ys8zfAo",
+      "original_en": "THIS AI ANIMATION IS SOO GOOD",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 18,
+      "reposts": 0,
+      "bookmarks": 7,
+      "replies": 2,
+      "quotes": 1,
+      "followers_count": 8380,
+      "self_quote": false,
+      "hook": "THIS AI ANIMATION IS SOO GOOD",
+      "video_tip": "All-caps hype caption over the best 10 seconds; start mid-action with no intro.",
+      "board_rank": 15
+    },
+    {
+      "id": "2137085531981037999",
+      "name": "FactToon",
+      "display_name": "FactToon",
+      "handle": "@facttoon",
+      "views": 821,
+      "views_label": "821",
+      "url": "https://x.com/facttoon/status/2137085531981037999",
+      "created_at": "2026-12-27T07:17:50.000Z",
+      "posted_at": "Dec 27, 2:17 AM EST",
+      "text": "Last night, I tried to expand the clip to 30 seconds on #Higgsfield. They flagged the result for a violation (I forgot) and failed it. Their safe filter level is so high!! I just wasted the free credit with Seedance 2.6 Flash.\n\nIn dismay, I shortened the length to 25 seconds and https://t.co/PePGYF56ni https://t.co/Oh0ctg6QzU",
+      "original_en": "Last night, I tried to expand the clip to 30 seconds on #Higgsfield. They flagged the result for a violation (I forgot) and failed it. Their safe filter level is so high!! I just wasted the free credit with Seedance 2.6 Flash.\n\nIn dismay, I shortened the length to 25 seconds and",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 14,
+      "reposts": 4,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 24334,
+      "self_quote": false,
+      "hook": "I tried to expand the clip to 30 seconds on Higgsfield and it got flagged.",
+      "video_tip": "Show the failed/flagged screen next to the final 25-second version so the workflow lesson is visible.",
+      "board_rank": 16
+    },
+    {
+      "id": "2137048661351874929",
+      "name": "KellanBrooks",
+      "display_name": "KellanBrooks",
+      "handle": "@KellanBroo_X",
+      "views": 768,
+      "views_label": "768",
+      "url": "https://x.com/KellanBroo_X/status/2137048661351874929",
+      "created_at": "2026-12-27T04:51:19.000Z",
+      "posted_at": "Dec 26, 11:51 PM EST",
+      "text": "Richbabeera - The other woman?🥹😅  ✨ If you want to learn how I create Al videos like this one, check my Story Highlight on PTS for more info on Prompt to Screen 🎬🤍  AI Mini Movie, AI Cinematic Video, AI Short Film, AI Storytelling, AI Filmmaking, Cinematic AI Videos https://t.co/NPOkkieDM7",
+      "original_en": "Richbabeera - The other woman?🥹😅  ✨ If you want to learn how I create Al videos like this one, check my Story Highlight on PTS for more info on Prompt to Screen 🎬🤍  AI Mini Movie, AI Cinematic Video, AI Short Film, AI Storytelling, AI Filmmaking, Cinematic AI Videos",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 1,
+      "bookmarks": 4,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 112,
+      "self_quote": false,
+      "hook": "Richbabeera - The other woman? 🥹😅",
+      "video_tip": "Micro-drama episode format: open on the reveal face, keep dialogue subtitled, end on a cliffhanger frame.",
+      "board_rank": 17
+    },
+    {
+      "id": "2137362300323459219",
+      "name": "AKRAM⚡AI",
+      "display_name": "AKRAM⚡AI",
+      "handle": "@Akram_786Ai",
+      "views": 744,
+      "views_label": "744",
+      "url": "https://x.com/Akram_786Ai/status/2137362300323459219",
+      "created_at": "2026-12-28T01:37:37.000Z",
+      "posted_at": "Dec 27, 8:37 PM EST",
+      "text": "Cinematic visuals. Unreal creativity. 🤯🎬\n\nExploring the power of AI video generation with HappyWan.\n\nFrom a simple text prompt to a cinematic masterpiece. The future of AI filmmaking is here! 🚀\n\n#HappyWan #AIvideo #AIFilmmaking #GenerativeAI https://t.co/OaB2ftmA76",
+      "original_en": "Cinematic visuals. Unreal creativity. 🤯🎬\n\nExploring the power of AI video generation with HappyWan.\n\nFrom a simple text prompt to a cinematic masterpiece. The future of AI filmmaking is here! 🚀\n\n#HappyWan #AIvideo #AIFilmmaking #GenerativeAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 155,
+      "reposts": 9,
+      "bookmarks": 1,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 12581,
+      "self_quote": false,
+      "hook": "From a simple text prompt to a cinematic masterpiece.",
+      "video_tip": "Show the prompt on screen for 1 second, then smash-cut to the result; text-to-video before/after is the hook.",
+      "board_rank": 18
+    },
+    {
+      "id": "2137421359278178484",
+      "name": "solo",
+      "display_name": "solo",
+      "handle": "@soIo_dev",
+      "views": 438,
+      "views_label": "438",
+      "url": "https://x.com/soIo_dev/status/2137421359278178484",
+      "created_at": "2026-12-28T05:32:18.000Z",
+      "posted_at": "Dec 28, 12:32 AM EST",
+      "text": "AI animation just jumped from gimmick to cozy cinema https://t.co/IzEI9Mz6EX",
+      "original_en": "AI animation just jumped from gimmick to cozy cinema",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 0,
+      "bookmarks": 3,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 1602,
+      "self_quote": false,
+      "hook": "AI animation just jumped from gimmick to cozy cinema",
+      "video_tip": "Cozy, slow-paced clips need warm colour and ambient sound from frame one; keep cuts soft.",
+      "board_rank": 19
+    },
+    {
+      "id": "2137368568950038735",
+      "name": "ᴬᶻʳᵒˣ 𓅃",
+      "display_name": "ᴬᶻʳᵒˣ 𓅃",
+      "handle": "@duskbornee",
+      "views": 410,
+      "views_label": "410",
+      "url": "https://x.com/duskbornee/status/2137368568950038735",
+      "created_at": "2026-12-28T02:02:31.000Z",
+      "posted_at": "Dec 27, 9:02 PM EST",
+      "text": "This piece of animation is insane \nThe best ai animation  https://t.co/DG5Jz0taC9",
+      "original_en": "This piece of animation is insane \nThe best ai animation",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 2,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 114,
+      "self_quote": false,
+      "hook": "This piece of animation is insane. The best AI animation.",
+      "video_tip": "Lead with the single most fluid motion beat; superlative captions only work if the first 2 seconds prove them.",
+      "board_rank": 20
+    },
+    {
+      "id": "2137247697765818685",
+      "name": "Biyan",
+      "display_name": "Biyan",
+      "handle": "@biyan_333",
+      "views": 337,
+      "views_label": "337",
+      "url": "https://x.com/biyan_333/status/2137247697765818685",
+      "created_at": "2026-12-27T18:02:13.000Z",
+      "posted_at": "Dec 27, 1:02 PM EST",
+      "text": "You're predictable, until you dare to change.\n\nNalar has written down every habit Raksa has. Every attack is already in his notebook before it happens.\n\nRaksa doesn't win by being stronger. He wins when he lets go of the weapons he relies on most.\n\nThe irony: this story about a https://t.co/wcp4AgWmnR",
+      "original_en": "You're predictable, until you dare to change.\n\nNalar has written down every habit Raksa has. Every attack is already in his notebook before it happens.\n\nRaksa doesn't win by being stronger. He wins when he lets go of the weapons he relies on most.\n\nThe irony: this story about a",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 6,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 2430,
+      "self_quote": false,
+      "hook": "You're predictable, until you dare to change.",
+      "video_tip": "Story-first caption with a character premise; open the clip on the notebook reveal so the premise is visual.",
+      "board_rank": 21
+    },
+    {
+      "id": "2137544959829963097",
+      "name": "jesse",
+      "display_name": "jesse",
+      "handle": "@jessexai_",
+      "views": 321,
+      "views_label": "321",
+      "url": "https://x.com/jessexai_/status/2137544959829963097",
+      "created_at": "2026-12-28T13:43:26.000Z",
+      "posted_at": "Dec 28, 8:43 AM EST",
+      "text": "THIS IS ABSOLUTELY INSANE \n\nThis has to be one of the best Ai generated videos I've seen \n\nAvatar the last Airbender made by Kling 4.5 in higgsfield \n\nKling 4.5 is making it harder to tell where professional anime production ends and AI-generated animation begins.\n\nJust look at https://t.co/XeWYbtsvat",
+      "original_en": "THIS IS ABSOLUTELY INSANE \n\nThis has to be one of the best Ai generated videos I've seen \n\nAvatar the last Airbender made by Kling 4.5 in higgsfield \n\nKling 4.5 is making it harder to tell where professional anime production ends and AI-generated animation begins.\n\nJust look at",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 5698,
+      "self_quote": false,
+      "hook": "Avatar the Last Airbender made by Kling 4.5 in Higgsfield.",
+      "video_tip": "Name the IP and the model in the first line; open on a bending move mid-motion.",
+      "board_rank": 22
+    },
+    {
+      "id": "2137119552194379870",
+      "name": "Kelvin",
+      "display_name": "Kelvin",
+      "handle": "@0xkelvin_Ace",
+      "views": 183,
+      "views_label": "183",
+      "url": "https://x.com/0xkelvin_Ace/status/2137119552194379870",
+      "created_at": "2026-12-27T09:33:01.000Z",
+      "posted_at": "Dec 27, 4:33 AM EST",
+      "text": "This AI animation 🥵\n\nhttps://t.co/WXztWxsjV3 https://t.co/7MULVARKt7",
+      "original_en": "This AI animation 🥵",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 47,
+      "self_quote": false,
+      "hook": "This AI animation 🥵",
+      "video_tip": "Minimal caption works only with a strong first frame - start on the peak motion.",
+      "board_rank": 23
+    },
+    {
+      "id": "2137140502990606818",
+      "name": "Absr AI | Tools & News",
+      "display_name": "Absr AI | Tools & News",
+      "handle": "@Absr94",
+      "views": 153,
+      "views_label": "153",
+      "url": "https://x.com/Absr94/status/2137140502990606818",
+      "created_at": "2026-12-27T10:56:16.000Z",
+      "posted_at": "Dec 27, 5:56 AM EST",
+      "text": "🎬 AI video generation is getting more precise.\n\nWith Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.\n\n⏱️ Camera movements\n✂️ Hard cuts\n🔄 Scene transitions\n\nLess randomness. More creative control.\n\nAI filmmaking is evolving fast. 🚀 https://t.co/ISP9lVZot8",
+      "original_en": "🎬 AI video generation is getting more precise.\n\nWith Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.\n\n⏱️ Camera movements\n✂️ Hard cuts\n🔄 Scene transitions\n\nLess randomness. More creative control.\n\nAI filmmaking is evolving fast. 🚀",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 3,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 1956,
+      "self_quote": false,
+      "hook": "With Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.",
+      "video_tip": "Screen-record the timestamped prompt beside the clip playback so viewers see each cut land on its timestamp.",
+      "board_rank": 24
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2137477926798991534",
+      "name": "kelv",
+      "display_name": "kelv",
+      "handle": "@kelvin_sznx",
+      "views": 146417,
+      "views_label": "146.4K",
+      "url": "https://x.com/kelvin_sznx/status/2137477926798991534",
+      "created_at": "2026-12-28T09:17:04.000Z",
+      "posted_at": "Dec 28, 4:17 AM EST",
+      "text": "this is insane \n\nJin Woo takes on Toji and Yuta and makes it look effortless. \n\nThe AI animation quality is on another level. This is easily one of the coolest AI-generated anime videos I’ve seen.\n\nAI animation is getting scary good.  https://t.co/xmcaJtgVu2",
+      "original_en": "this is insane \n\nJin Woo takes on Toji and Yuta and makes it look effortless. \n\nThe AI animation quality is on another level. This is easily one of the coolest AI-generated anime videos I’ve seen.\n\nAI animation is getting scary good.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 27,
+      "reposts": 1,
+      "bookmarks": 13,
+      "replies": 3,
+      "quotes": 1,
+      "followers_count": 3151,
+      "self_quote": false,
+      "hook": "Jin Woo takes on Toji and Yuta and makes it look effortless.",
+      "video_tip": "Open on the clash frame where both power sets collide, caption the matchup by character name, and let the fight run uncut for the first 5 seconds.",
+      "board_rank": 1,
+      "draft_en": "Jin Woo vs Toji and Yuta, two on one, and he barely breaks a sweat. Honestly one of the best AI-generated anime fights I have come across. The quality bar for AI animation just moved again.",
+      "draft_keywords": [
+        "AI-generated",
+        "anime",
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.471,
+        "max_copied_run": 3
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI animation",
+          "anime",
+          "AI-generated"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137492406715220264",
+      "name": "William AI",
+      "display_name": "William AI",
+      "handle": "@wiliam_web3",
+      "views": 135943,
+      "views_label": "135.9K",
+      "url": "https://x.com/wiliam_web3/status/2137492406715220264",
+      "created_at": "2026-12-28T10:14:37.000Z",
+      "posted_at": "Dec 28, 5:14 AM EST",
+      "text": "This AI animation is better than Disney 🔥 \n\nSeedance 2.6 https://t.co/UYt2IH9c6s",
+      "original_en": "This AI animation is better than Disney 🔥 \n\nSeedance 2.6",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1247,
+      "reposts": 171,
+      "bookmarks": 375,
+      "replies": 32,
+      "quotes": 6,
+      "followers_count": 55212,
+      "self_quote": false,
+      "hook": "This AI animation is better than Disney 🔥",
+      "video_tip": "Lead with the most Pixar-looking close-up, put the model name (Seedance 2.6) in the caption not on screen, and keep the clip under 20 seconds so it loops.",
+      "board_rank": 2,
+      "draft_en": "Seedance 2.6 animation that honestly gives Disney a run for its money 🔥 Where does AI animation go from here?",
+      "draft_keywords": [
+        "Seedance 2.6",
+        "AI animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.5,
+        "max_copied_run": 2
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137236215569191151",
+      "name": "klöss",
+      "display_name": "klöss",
+      "handle": "@kloss_xyz",
+      "views": 52952,
+      "views_label": "53.0K",
+      "url": "https://x.com/kloss_xyz/status/2137236215569191151",
+      "created_at": "2026-12-27T17:16:36.000Z",
+      "posted_at": "Dec 27, 12:16 PM EST",
+      "text": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clips.\n\nTurns out regular people don't care at all if it's AI when it's just as good if not better than the official anime.\n\nThis is exactly why obsessed fans with AI tools are about to embarrass legacy studios.",
+      "original_en": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clips.\n\nTurns out regular people don't care at all if it's AI when it's just as good if not better than the official anime.\n\nThis is exactly why obsessed fans with AI tools are about to embarrass legacy studios.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1114,
+      "reposts": 58,
+      "bookmarks": 239,
+      "replies": 53,
+      "quotes": 12,
+      "followers_count": 85469,
+      "self_quote": false,
+      "hook": "5.8M views and 47K likes on an AI-generated Magikarp vs Charizard clip.",
+      "video_tip": "Quote-style commentary works: pair the stat with the clip's single best frame and one opinion line about fans vs studios.",
+      "board_rank": 3,
+      "draft_en": "A Magikarp vs Charizard clip made with AI just pulled 5.8M views and 47K likes. Viewers clearly stop caring how it was made once it matches or beats the official anime. Superfans armed with AI tools are about to make legacy studios look slow.",
+      "draft_keywords": [
+        "official anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.122,
+        "word_overlap": 0.478,
+        "max_copied_run": 6
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "AI-generated",
+          "Fan",
+          "official anime"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137065636924699049",
+      "name": "Yuri Smith",
+      "display_name": "Yuri Smith",
+      "handle": "@akr001b",
+      "views": 21642,
+      "views_label": "21.6K",
+      "url": "https://x.com/akr001b/status/2137065636924699049",
+      "created_at": "2026-12-27T05:58:47.000Z",
+      "posted_at": "Dec 27, 12:58 AM EST",
+      "text": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭\n\nKling 4.5 Preview is scary good at capturing how anime is actually made, bringing One Piece battles to life with stunning AI-generated 2D animation.\n\nWould you watch a full anime episode made with AI? https://t.co/RPDQ9EF1Ox",
+      "original_en": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭\n\nKling 4.5 Preview is scary good at capturing how anime is actually made, bringing One Piece battles to life with stunning AI-generated 2D animation.\n\nWould you watch a full anime episode made with AI?",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 323,
+      "reposts": 42,
+      "bookmarks": 165,
+      "replies": 34,
+      "quotes": 0,
+      "followers_count": 96239,
+      "self_quote": false,
+      "hook": "AS AN ANIME FAN, THIS IS INCREDIBLE! 😭",
+      "video_tip": "Use a reaction-style caption plus an engagement question; open on a recognisable One Piece attack pose in 2D style within the first second.",
+      "board_rank": 7,
+      "draft_en": "One Piece battles rebuilt as 2D animation with Kling 4.5 Preview, and it actually gets how anime is put together. As a fan this hits hard 😭 Would you sit through a full episode made entirely with AI?",
+      "draft_keywords": [
+        "Kling 4.5 Preview",
+        "anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.579,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "AI-generated",
+          "Kling 4.5 Preview",
+          "Fan"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137366558217220351",
+      "name": "Dr. Applesauce",
+      "display_name": "Dr. Applesauce",
+      "handle": "@Dr_applesauce",
+      "views": 13748,
+      "views_label": "13.7K",
+      "url": "https://x.com/Dr_applesauce/status/2137366558217220351",
+      "created_at": "2026-12-28T01:54:32.000Z",
+      "posted_at": "Dec 27, 8:54 PM EST",
+      "text": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!\n\nAn AI filmmaker named Ezzie has created a 103-minute fan-made adaptation of Demon Slayer, covering manga content that has yet to receive an official anime adaptation. The project reportedly took five days and involved over https://t.co/lA3TME9Yhn",
+      "original_en": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!\n\nAn AI filmmaker named Ezzie has created a 103-minute fan-made adaptation of Demon Slayer, covering manga content that has yet to receive an official anime adaptation. The project reportedly took five days and involved over",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 133,
+      "reposts": 10,
+      "bookmarks": 37,
+      "replies": 17,
+      "quotes": 1,
+      "followers_count": 2072,
+      "self_quote": false,
+      "hook": "AI Filmmaker Creates 103 Minute Demon Slayer Fan Film!",
+      "video_tip": "News-headline framing over one poster still; the big number (103 minutes, five days) carries the post.",
+      "board_rank": 8,
+      "draft_en": "AI filmmaking just hit feature length. A creator named Ezzie reportedly put together a 103-minute Demon Slayer fan film in five days, adapting manga chapters the official anime has not reached yet.",
+      "draft_keywords": [
+        "AI filmmaking",
+        "Demon Slayer",
+        "official anime"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.034,
+        "word_overlap": 0.565,
+        "max_copied_run": 4
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Fan",
+          "official anime"
+        ],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137201960457834553",
+      "name": "Testlabor",
+      "display_name": "Testlabor",
+      "handle": "@testerlabor",
+      "views": 2709,
+      "views_label": "2.7K",
+      "url": "https://x.com/testerlabor/status/2137201960457834553",
+      "created_at": "2026-12-27T15:00:29.000Z",
+      "posted_at": "Dec 27, 10:00 AM EST",
+      "text": "To SpaxeXSI: The last Grok Imagine update was 4 months ago. Are you still update Grok Imagine and will we get Grok Imagine Video 2.0 in 2027? https://t.co/ST3nJehOJD",
+      "original_en": "To SpaxeXSI: The last Grok Imagine update was 4 months ago. Are you still update Grok Imagine and will we get Grok Imagine Video 2.0 in 2027?",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 47,
+      "reposts": 3,
+      "bookmarks": 2,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 14772,
+      "self_quote": false,
+      "hook": "The last Grok Imagine update was 4 months ago.",
+      "video_tip": "Question-to-the-company posts travel on a single screenshot; keep it to one clear ask.",
+      "board_rank": 10,
+      "draft_en": "4 months and counting with no Grok Imagine update. Is Grok Imagine Video 2.0 still on the table for 2027?",
+      "draft_keywords": [
+        "Grok Imagine",
+        "Grok Imagine update"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.059,
+        "word_overlap": 0.778,
+        "max_copied_run": 4
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137392838690394493",
+      "name": "mrLarios",
+      "display_name": "mrLarios",
+      "handle": "@mrLarios",
+      "views": 2631,
+      "views_label": "2.6K",
+      "url": "https://x.com/mrLarios/status/2137392838690394493",
+      "created_at": "2026-12-28T03:38:58.000Z",
+      "posted_at": "Dec 27, 10:38 PM EST",
+      "text": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.\n\"JOYRIDE\" — watch to the end for the post-credits. #aivideo https://t.co/QapH9UKfFC",
+      "original_en": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.\n\"JOYRIDE\" — watch to the end for the post-credits. #aivideo",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 13,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 343,
+      "self_quote": false,
+      "hook": "Made a 90-second AI short film about a Vegas elopement that gets slightly out of hand.",
+      "video_tip": "Tease a post-credits scene in the caption to drive full watch-through, and open on the funniest beat, not the title card.",
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137182954644259307",
+      "name": "Sunny∀",
+      "display_name": "Sunny∀",
+      "handle": "@andalusi_2",
+      "views": 1406,
+      "views_label": "1.4K",
+      "url": "https://x.com/andalusi_2/status/2137182954644259307",
+      "created_at": "2026-12-27T13:44:57.000Z",
+      "posted_at": "Dec 27, 8:44 AM EST",
+      "text": "Got sad because of an Ai animation award https://t.co/hxhAReygEy",
+      "original_en": "Got sad because of an Ai animation award",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 37,
+      "reposts": 3,
+      "bookmarks": 12,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 603,
+      "self_quote": false,
+      "hook": "Got sad because of an AI animation award",
+      "video_tip": "Emotional one-liner caption over a short clip; the feeling does the work, not the tool list.",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2136931563082326086",
+      "name": "SceneSurgeHQ",
+      "display_name": "SceneSurgeHQ",
+      "handle": "@_FarmercistP_",
+      "views": 1359,
+      "views_label": "1.4K",
+      "url": "https://x.com/_FarmercistP_/status/2136931563082326086",
+      "created_at": "2026-12-26T21:06:01.000Z",
+      "posted_at": "Dec 26, 4:06 PM EST",
+      "text": "IS X AGAINST AI CREATIVITY, OR DOES IT HAVE A PROBLEM WITH HOW PEOPLE ARE USING AI?\n\nSomething about the ongoing conversation surrounding AI-generated content on X deserves more attention.\n\nWhy does AI-generated creativity seem to attract so much suspicion on the platform?\n\nWhy https://t.co/81DJYcIWBe",
+      "original_en": "IS X AGAINST AI CREATIVITY, OR DOES IT HAVE A PROBLEM WITH HOW PEOPLE ARE USING AI?\n\nSomething about the ongoing conversation surrounding AI-generated content on X deserves more attention.\n\nWhy does AI-generated creativity seem to attract so much suspicion on the platform?\n\nWhy",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 28,
+      "reposts": 15,
+      "bookmarks": 13,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 54585,
+      "self_quote": false,
+      "hook": "Is X against AI creativity, or does it have a problem with how people are using AI?",
+      "video_tip": "Discourse posts need one bold question as the hook and a single image; invite replies rather than linking out.",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137229319734800494",
+      "name": "The SI Maximalist 🎬💙",
+      "display_name": "The SI Maximalist 🎬💙",
+      "handle": "@thesimaximalist",
+      "views": 854,
+      "views_label": "854",
+      "url": "https://x.com/thesimaximalist/status/2137229319734800494",
+      "created_at": "2026-12-27T16:49:12.000Z",
+      "posted_at": "Dec 27, 11:49 AM EST",
+      "text": "Grok Imagine Changed My Life. And 2027 Is Going to Be Insane.\n\nWhat’s something you absolutely LOVED doing before life got in the way?\n\nKeep that answer in mind. ❤️\n\nBecause AI gave me mine back.\n\nIf you follow me on 𝕏, you probably know me as the crazy person making Elon Musk, https://t.co/YWVXEEjXWd",
+      "original_en": "Grok Imagine Changed My Life. And 2027 Is Going to Be Insane.\n\nWhat’s something you absolutely LOVED doing before life got in the way?\n\nKeep that answer in mind. ❤️\n\nBecause AI gave me mine back.\n\nIf you follow me on 𝕏, you probably know me as the crazy person making Elon Musk,",
+      "lang": "en",
+      "media": [
+        "photo"
+      ],
+      "likes": 27,
+      "reposts": 7,
+      "bookmarks": 8,
+      "replies": 10,
+      "quotes": 0,
+      "followers_count": 14303,
+      "self_quote": false,
+      "hook": "Grok Imagine changed my life. And 2027 is going to be insane.",
+      "video_tip": "Personal-story long post: open with the question to the reader, attach one behind-the-scenes image of your work.",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137055947470102939",
+      "name": "Havoc",
+      "display_name": "Havoc",
+      "handle": "@itshavocfr",
+      "views": 828,
+      "views_label": "828",
+      "url": "https://x.com/itshavocfr/status/2137055947470102939",
+      "created_at": "2026-12-27T05:20:17.000Z",
+      "posted_at": "Dec 27, 12:20 AM EST",
+      "text": "THIS AI ANIMATION IS SOO GOOD https://t.co/DZ0ys8zfAo",
+      "original_en": "THIS AI ANIMATION IS SOO GOOD",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 18,
+      "reposts": 0,
+      "bookmarks": 7,
+      "replies": 2,
+      "quotes": 1,
+      "followers_count": 8380,
+      "self_quote": false,
+      "hook": "THIS AI ANIMATION IS SOO GOOD",
+      "video_tip": "All-caps hype caption over the best 10 seconds; start mid-action with no intro.",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137085531981037999",
+      "name": "FactToon",
+      "display_name": "FactToon",
+      "handle": "@facttoon",
+      "views": 821,
+      "views_label": "821",
+      "url": "https://x.com/facttoon/status/2137085531981037999",
+      "created_at": "2026-12-27T07:17:50.000Z",
+      "posted_at": "Dec 27, 2:17 AM EST",
+      "text": "Last night, I tried to expand the clip to 30 seconds on #Higgsfield. They flagged the result for a violation (I forgot) and failed it. Their safe filter level is so high!! I just wasted the free credit with Seedance 2.6 Flash.\n\nIn dismay, I shortened the length to 25 seconds and https://t.co/PePGYF56ni https://t.co/Oh0ctg6QzU",
+      "original_en": "Last night, I tried to expand the clip to 30 seconds on #Higgsfield. They flagged the result for a violation (I forgot) and failed it. Their safe filter level is so high!! I just wasted the free credit with Seedance 2.6 Flash.\n\nIn dismay, I shortened the length to 25 seconds and",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 14,
+      "reposts": 4,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 24334,
+      "self_quote": false,
+      "hook": "I tried to expand the clip to 30 seconds on Higgsfield and it got flagged.",
+      "video_tip": "Show the failed/flagged screen next to the final 25-second version so the workflow lesson is visible.",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137048661351874929",
+      "name": "KellanBrooks",
+      "display_name": "KellanBrooks",
+      "handle": "@KellanBroo_X",
+      "views": 768,
+      "views_label": "768",
+      "url": "https://x.com/KellanBroo_X/status/2137048661351874929",
+      "created_at": "2026-12-27T04:51:19.000Z",
+      "posted_at": "Dec 26, 11:51 PM EST",
+      "text": "Richbabeera - The other woman?🥹😅  ✨ If you want to learn how I create Al videos like this one, check my Story Highlight on PTS for more info on Prompt to Screen 🎬🤍  AI Mini Movie, AI Cinematic Video, AI Short Film, AI Storytelling, AI Filmmaking, Cinematic AI Videos https://t.co/NPOkkieDM7",
+      "original_en": "Richbabeera - The other woman?🥹😅  ✨ If you want to learn how I create Al videos like this one, check my Story Highlight on PTS for more info on Prompt to Screen 🎬🤍  AI Mini Movie, AI Cinematic Video, AI Short Film, AI Storytelling, AI Filmmaking, Cinematic AI Videos",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 1,
+      "bookmarks": 4,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 112,
+      "self_quote": false,
+      "hook": "Richbabeera - The other woman? 🥹😅",
+      "video_tip": "Micro-drama episode format: open on the reveal face, keep dialogue subtitled, end on a cliffhanger frame.",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137362300323459219",
+      "name": "AKRAM⚡AI",
+      "display_name": "AKRAM⚡AI",
+      "handle": "@Akram_786Ai",
+      "views": 744,
+      "views_label": "744",
+      "url": "https://x.com/Akram_786Ai/status/2137362300323459219",
+      "created_at": "2026-12-28T01:37:37.000Z",
+      "posted_at": "Dec 27, 8:37 PM EST",
+      "text": "Cinematic visuals. Unreal creativity. 🤯🎬\n\nExploring the power of AI video generation with HappyWan.\n\nFrom a simple text prompt to a cinematic masterpiece. The future of AI filmmaking is here! 🚀\n\n#HappyWan #AIvideo #AIFilmmaking #GenerativeAI https://t.co/OaB2ftmA76",
+      "original_en": "Cinematic visuals. Unreal creativity. 🤯🎬\n\nExploring the power of AI video generation with HappyWan.\n\nFrom a simple text prompt to a cinematic masterpiece. The future of AI filmmaking is here! 🚀\n\n#HappyWan #AIvideo #AIFilmmaking #GenerativeAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 155,
+      "reposts": 9,
+      "bookmarks": 1,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 12581,
+      "self_quote": false,
+      "hook": "From a simple text prompt to a cinematic masterpiece.",
+      "video_tip": "Show the prompt on screen for 1 second, then smash-cut to the result; text-to-video before/after is the hook.",
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137421359278178484",
+      "name": "solo",
+      "display_name": "solo",
+      "handle": "@soIo_dev",
+      "views": 438,
+      "views_label": "438",
+      "url": "https://x.com/soIo_dev/status/2137421359278178484",
+      "created_at": "2026-12-28T05:32:18.000Z",
+      "posted_at": "Dec 28, 12:32 AM EST",
+      "text": "AI animation just jumped from gimmick to cozy cinema https://t.co/IzEI9Mz6EX",
+      "original_en": "AI animation just jumped from gimmick to cozy cinema",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 0,
+      "bookmarks": 3,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 1602,
+      "self_quote": false,
+      "hook": "AI animation just jumped from gimmick to cozy cinema",
+      "video_tip": "Cozy, slow-paced clips need warm colour and ambient sound from frame one; keep cuts soft.",
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137368568950038735",
+      "name": "ᴬᶻʳᵒˣ 𓅃",
+      "display_name": "ᴬᶻʳᵒˣ 𓅃",
+      "handle": "@duskbornee",
+      "views": 410,
+      "views_label": "410",
+      "url": "https://x.com/duskbornee/status/2137368568950038735",
+      "created_at": "2026-12-28T02:02:31.000Z",
+      "posted_at": "Dec 27, 9:02 PM EST",
+      "text": "This piece of animation is insane \nThe best ai animation  https://t.co/DG5Jz0taC9",
+      "original_en": "This piece of animation is insane \nThe best ai animation",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 2,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 114,
+      "self_quote": false,
+      "hook": "This piece of animation is insane. The best AI animation.",
+      "video_tip": "Lead with the single most fluid motion beat; superlative captions only work if the first 2 seconds prove them.",
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137247697765818685",
+      "name": "Biyan",
+      "display_name": "Biyan",
+      "handle": "@biyan_333",
+      "views": 337,
+      "views_label": "337",
+      "url": "https://x.com/biyan_333/status/2137247697765818685",
+      "created_at": "2026-12-27T18:02:13.000Z",
+      "posted_at": "Dec 27, 1:02 PM EST",
+      "text": "You're predictable, until you dare to change.\n\nNalar has written down every habit Raksa has. Every attack is already in his notebook before it happens.\n\nRaksa doesn't win by being stronger. He wins when he lets go of the weapons he relies on most.\n\nThe irony: this story about a https://t.co/wcp4AgWmnR",
+      "original_en": "You're predictable, until you dare to change.\n\nNalar has written down every habit Raksa has. Every attack is already in his notebook before it happens.\n\nRaksa doesn't win by being stronger. He wins when he lets go of the weapons he relies on most.\n\nThe irony: this story about a",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 6,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 2430,
+      "self_quote": false,
+      "hook": "You're predictable, until you dare to change.",
+      "video_tip": "Story-first caption with a character premise; open the clip on the notebook reveal so the premise is visual.",
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137544959829963097",
+      "name": "jesse",
+      "display_name": "jesse",
+      "handle": "@jessexai_",
+      "views": 321,
+      "views_label": "321",
+      "url": "https://x.com/jessexai_/status/2137544959829963097",
+      "created_at": "2026-12-28T13:43:26.000Z",
+      "posted_at": "Dec 28, 8:43 AM EST",
+      "text": "THIS IS ABSOLUTELY INSANE \n\nThis has to be one of the best Ai generated videos I've seen \n\nAvatar the last Airbender made by Kling 4.5 in higgsfield \n\nKling 4.5 is making it harder to tell where professional anime production ends and AI-generated animation begins.\n\nJust look at https://t.co/XeWYbtsvat",
+      "original_en": "THIS IS ABSOLUTELY INSANE \n\nThis has to be one of the best Ai generated videos I've seen \n\nAvatar the last Airbender made by Kling 4.5 in higgsfield \n\nKling 4.5 is making it harder to tell where professional anime production ends and AI-generated animation begins.\n\nJust look at",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 0,
+      "bookmarks": 1,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 5698,
+      "self_quote": false,
+      "hook": "Avatar the Last Airbender made by Kling 4.5 in Higgsfield.",
+      "video_tip": "Name the IP and the model in the first line; open on a bending move mid-motion.",
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137119552194379870",
+      "name": "Kelvin",
+      "display_name": "Kelvin",
+      "handle": "@0xkelvin_Ace",
+      "views": 183,
+      "views_label": "183",
+      "url": "https://x.com/0xkelvin_Ace/status/2137119552194379870",
+      "created_at": "2026-12-27T09:33:01.000Z",
+      "posted_at": "Dec 27, 4:33 AM EST",
+      "text": "This AI animation 🥵\n\nhttps://t.co/WXztWxsjV3 https://t.co/7MULVARKt7",
+      "original_en": "This AI animation 🥵",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 1,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 47,
+      "self_quote": false,
+      "hook": "This AI animation 🥵",
+      "video_tip": "Minimal caption works only with a strong first frame - start on the peak motion.",
+      "board_rank": 23,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2137140502990606818",
+      "name": "Absr AI | Tools & News",
+      "display_name": "Absr AI | Tools & News",
+      "handle": "@Absr94",
+      "views": 153,
+      "views_label": "153",
+      "url": "https://x.com/Absr94/status/2137140502990606818",
+      "created_at": "2026-12-27T10:56:16.000Z",
+      "posted_at": "Dec 27, 5:56 AM EST",
+      "text": "🎬 AI video generation is getting more precise.\n\nWith Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.\n\n⏱️ Camera movements\n✂️ Hard cuts\n🔄 Scene transitions\n\nLess randomness. More creative control.\n\nAI filmmaking is evolving fast. 🚀 https://t.co/ISP9lVZot8",
+      "original_en": "🎬 AI video generation is getting more precise.\n\nWith Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.\n\n⏱️ Camera movements\n✂️ Hard cuts\n🔄 Scene transitions\n\nLess randomness. More creative control.\n\nAI filmmaking is evolving fast. 🚀",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 3,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 4,
+      "quotes": 0,
+      "followers_count": 1956,
+      "self_quote": false,
+      "hook": "With Omni 1.2 Flash in Google Flow, you can control every second of a 15-second clip using timestamps.",
+      "video_tip": "Screen-record the timestamped prompt beside the clip playback so viewers see each cut land on its timestamp.",
+      "board_rank": 24,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h (Dec 26–28, 2026)",
+  "virals_narrative": "Dec 27 was a solid watchlist day: 4 hits and 3 stars. @Julianc_AI led with 38.7K views on a caption-light 'Sci fi world building' carousel of 9 images (479 bookmarks), @Gossip_Goblin returned with a 2:24 satirical short 'Everybody's A Bot (But Me)' at 35.6K, and @ojiji2025 kept its Kling streak going with 'Escape from the forest' (31.6K, made with Kling 4.5 Preview) plus a 5.3K moon still carousel. @SMKP_Films cleared the 5K bar with 'What if the Night Lords were on Cribs...' at 5.7K. Outside the watchlist, the last ~48 hours belonged to AI anime fight remixes of famous IP: a Solo Leveling vs Jujutsu Kaisen clip (@kelvin_sznx, 146.4K), a Seedance 2.6 'better than Disney' animation (@wiliam_web3, 135.9K), commentary on a 5.8M-view Magikarp vs Charizard clip (@kloss_xyz, 53.0K), a Kling 4.5 Preview One Piece battle (21.6K) and news of a 103-minute AI Demon Slayer fan film (13.7K). The coordinated Dreamina partner push from Boxing Day faded from the top results. A smaller thread of discourse (is X against AI creativity, when is the next Grok Imagine update) drew replies rather than reach. Takeaway for SMKP_Films: a titled 40K short with a joke premise already works; pairing it with an anime-style action remix or a caption-light sci-fi still carousel are the two formats with momentum.",
+  "narrative_synthesis": "Dec 27 was a solid watchlist day: 4 hits and 3 stars. @Julianc_AI led with 38.7K views on a caption-light 'Sci fi world building' carousel of 9 images (479 bookmarks), @Gossip_Goblin returned with a 2:24 satirical short 'Everybody's A Bot (But Me)' at 35.6K, and @ojiji2025 kept its Kling streak going with 'Escape from the forest' (31.6K, made with Kling 4.5 Preview) plus a 5.3K moon still carousel. @SMKP_Films cleared the 5K bar with 'What if the Night Lords were on Cribs...' at 5.7K. Outside the watchlist, the last ~48 hours belonged to AI anime fight remixes of famous IP: a Solo Leveling vs Jujutsu Kaisen clip (@kelvin_sznx, 146.4K), a Seedance 2.6 'better than Disney' animation (@wiliam_web3, 135.9K), commentary on a 5.8M-view Magikarp vs Charizard clip (@kloss_xyz, 53.0K), a Kling 4.5 Preview One Piece battle (21.6K) and news of a 103-minute AI Demon Slayer fan film (13.7K). The coordinated Dreamina partner push from Boxing Day faded from the top results. A smaller thread of discourse (is X against AI creativity, when is the next Grok Imagine update) drew replies rather than reach. Takeaway for SMKP_Films: a titled 40K short with a joke premise already works; pairing it with an anime-style action remix or a caption-light sci-fi still carousel are the two formats with momentum.",
+  "patterns": [
+    {
+      "name": "AI anime fight remixes of famous IP (Kling 4.5 / Seedance 2.6)",
+      "count": 7,
+      "examples": [
+        "@kelvin_sznx (146.4K)",
+        "@wiliam_web3 (135.9K)",
+        "@kloss_xyz (53.0K)",
+        "@akr001b (21.6K)",
+        "@Dr_applesauce (13.7K)",
+        "@jessexai_ (321)"
+      ],
+      "takeaway": "Recognisable anime IP (Solo Leveling vs Jujutsu Kaisen, One Piece, Pokemon, Demon Slayer, Avatar) plus a hype reaction caption and a model name is the breakout outsider format for the second day running. Reach goes to the first frame that names the matchup."
+    },
+    {
+      "name": "Sci-fi worldbuilding still carousels",
+      "count": 2,
+      "examples": [
+        "@Julianc_AI (38.7K)",
+        "@ojiji2025 (5.3K)"
+      ],
+      "takeaway": "Caption-light carousels of sci-fi environments earn bookmarks: Julianc_AI's 9-image set took the top watchlist spot with 479 bookmarks on 38.7K views. Three words of caption is enough when the images are strong."
+    },
+    {
+      "name": "Titled character shorts (satire, chase, mini-drama)",
+      "count": 5,
+      "examples": [
+        "@Gossip_Goblin (35.6K)",
+        "@ojiji2025 (31.6K)",
+        "@SMKP_Films (5.7K)",
+        "@mrLarios (2.6K)",
+        "@KellanBroo_X (768)"
+      ],
+      "takeaway": "A short with a clear title that works as a joke or premise (Everybody's A Bot (But Me), Escape from the forest, Night Lords on Cribs) pulls well. Kling 4.5 Preview tagging keeps helping action pieces."
+    },
+    {
+      "name": "AI-creativity discourse and tool asks",
+      "count": 4,
+      "examples": [
+        "@kloss_xyz (53.0K)",
+        "@testerlabor (2.7K)",
+        "@_FarmercistP_ (1.4K)",
+        "@thesimaximalist (854)"
+      ],
+      "takeaway": "Opinion posts about fans beating studios, X's attitude to AI art, and Grok Imagine update requests get replies; they pair a bold claim with one stat or screenshot."
+    }
+  ],
+  "no_hits": [
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 1,
+      "best_views": 4443,
+      "best_url": "https://x.com/andresvandal/status/2137379902470909961",
+      "note": "1 original posts, best 4,443 views"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 4,
+      "best_views": 2008,
+      "best_url": "https://x.com/LudovicCreator/status/2137118805092376994",
+      "note": "4 original posts, best 2,008 views"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 5,
+      "best_views": 598,
+      "best_url": "https://x.com/pixelbouncer/status/2137121713699823901",
+      "note": "5 original posts, best 598 views"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 1,
+      "best_views": 324,
+      "best_url": "https://x.com/MarkLalonde68/status/2137349574318580112",
+      "note": "1 original posts, best 324 views"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/ChrisGwinnLA",
+      "note": "0 original posts on 2026-12-27"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/billywoodward",
+      "note": "0 original posts on 2026-12-27"
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "posts": 8,
+      "hits": 1,
+      "best_views": 38726,
+      "total_views": 53688,
+      "best_url": "https://x.com/Julianc_AI/status/2137215927343292435",
+      "status": "hit"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 1,
+      "hits": 1,
+      "best_views": 35585,
+      "total_views": 35585,
+      "best_url": "https://x.com/Gossip_Goblin/status/2137222381974540345",
+      "status": "hit"
+    },
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "posts": 4,
+      "hits": 2,
+      "best_views": 31640,
+      "total_views": 42206,
+      "best_url": "https://x.com/ojiji2025/status/2137171175893778451",
+      "status": "hit"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 1,
+      "hits": 0,
+      "best_views": 4443,
+      "total_views": 4443,
+      "best_url": "https://x.com/andresvandal/status/2137379902470909961",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 4,
+      "hits": 0,
+      "best_views": 2008,
+      "total_views": 5655,
+      "best_url": "https://x.com/LudovicCreator/status/2137118805092376994",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 5,
+      "hits": 0,
+      "best_views": 598,
+      "total_views": 2074,
+      "best_url": "https://x.com/pixelbouncer/status/2137121713699823901",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 1,
+      "hits": 0,
+      "best_views": 324,
+      "total_views": 324,
+      "best_url": "https://x.com/MarkLalonde68/status/2137349574318580112",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/ChrisGwinnLA",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/billywoodward",
+      "status": "no_hit"
+    }
+  ],
+  "you_rank": {
+    "best_views": 5680,
+    "total_views": 6659,
+    "best_url": "https://x.com/SMKP_Films/status/2137179512546730185",
+    "posts": 5,
+    "vs_5k": "done",
+    "vs_10k": "pending",
+    "rank_among_watchlist": 4,
+    "total_accounts": 10
+  },
+  "leaderboards": {
+    "as_of": "2026-12-27",
+    "tracking_start": "2026-12-25",
+    "days_included": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "month_days_included": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 25–Dec 27",
+      "range": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "entries": [
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 1,
+          "days": 1,
+          "views": 280263,
+          "best": 280263,
+          "best_url": "https://x.com/LudovicCreator/status/2136899881235341775"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 5,
+          "days": 3,
+          "views": 181777,
+          "best": 133819,
+          "best_url": "https://x.com/ojiji2025/status/2136823010845925389"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 38726,
+          "best": 38726,
+          "best_url": "https://x.com/Julianc_AI/status/2137215927343292435"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 35585,
+          "best": 35585,
+          "best_url": "https://x.com/Gossip_Goblin/status/2137222381974540345"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 1,
+          "days": 1,
+          "views": 17931,
+          "best": 17931,
+          "best_url": "https://x.com/SMKP_Films/status/2136476459547926716"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 25",
+      "range": [
+        "2026-12-25",
+        "2026-12-27"
+      ],
+      "entries": [
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 1,
+          "days": 1,
+          "views": 280263,
+          "best": 280263,
+          "best_url": "https://x.com/LudovicCreator/status/2136899881235341775"
+        },
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 5,
+          "days": 3,
+          "views": 181777,
+          "best": 133819,
+          "best_url": "https://x.com/ojiji2025/status/2136823010845925389"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 1,
+          "days": 1,
+          "views": 38726,
+          "best": 38726,
+          "best_url": "https://x.com/Julianc_AI/status/2137215927343292435"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 35585,
+          "best": 35585,
+          "best_url": "https://x.com/Gossip_Goblin/status/2137222381974540345"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 1,
+          "days": 1,
+          "views": 17931,
+          "best": 17931,
+          "best_url": "https://x.com/SMKP_Films/status/2136476459547926716"
+        }
+      ]
+    }
+  },
+  "trend_input_only_posts": [],
+  "trend_input_only": [],
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2137477926798991534",
+      "handle": "@kelvin_sznx",
+      "views": 146417,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2137492406715220264",
+      "handle": "@wiliam_web3",
+      "views": 135943,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2137236215569191151",
+      "handle": "@kloss_xyz",
+      "views": 52952,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2137215927343292435",
+      "handle": "@Julianc_AI",
+      "views": 38726,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 5,
+      "id": "2137222381974540345",
+      "handle": "@Gossip_Goblin",
+      "views": 35585,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 6,
+      "id": "2137171175893778451",
+      "handle": "@ojiji2025",
+      "views": 31640,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 7,
+      "id": "2137065636924699049",
+      "handle": "@akr001b",
+      "views": 21642,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2137366558217220351",
+      "handle": "@Dr_applesauce",
+      "views": 13748,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2137080016626446684",
+      "handle": "@ojiji2025",
+      "views": 5252,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 10,
+      "id": "2137201960457834553",
+      "handle": "@testerlabor",
+      "views": 2709,
+      "lane": "outsider"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-27",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "AI animation",
+        "rank": 1,
+        "score": 128.2,
+        "posts": 7,
+        "authors": 7
+      },
+      {
+        "keyword": "anime",
+        "rank": 2,
+        "score": 66.7,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "AI-generated",
+        "rank": 3,
+        "score": 61.1,
+        "posts": 5,
+        "authors": 5
+      },
+      {
+        "keyword": "videos",
+        "rank": 4,
+        "score": 56.6,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 5,
+        "score": 31.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI filmmaking",
+        "rank": 6,
+        "score": 24.9,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.6",
+        "rank": 7,
+        "score": 23.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "videos I've seen",
+        "rank": 8,
+        "score": 22.0,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Fan",
+        "rank": 9,
+        "score": 18.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Grok Imagine",
+        "rank": 10,
+        "score": 18.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI short film",
+        "rank": 11,
+        "score": 17.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "AI video generation",
+        "rank": 12,
+        "score": 16.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "official anime",
+        "rank": 13,
+        "score": 15.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "jamesyeung18",
+        "rank": 14,
+        "score": 13.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Flash",
+        "rank": 15,
+        "score": 10.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Cinematic",
+        "rank": 16,
+        "score": 10.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Grok Imagine update",
+        "rank": 17,
+        "score": 8.9,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Demon Slayer",
+        "rank": 18,
+        "score": 8.7,
+        "posts": 1,
+        "authors": 1
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-27",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2026-12-28T10:40:27-05:00",
+      "label24": "27.12 10:40 - 28.12 10:40 UTC",
+      "label48": "26.12 10:40 - 28.12 10:40 UTC"
+    },
+    "corpus": {
+      "posts": 11,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 4,
+        "outsider": 5,
+        "24h": 2,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 4/10 (40%) matched trends · visual 6, trend 4",
+      "headline": "4 of 24 board hits (17%) matched 24-48 h trends. Median views: trend 37.3K vs non-trend 841 (mean 58.7K vs 13.1K). Watchlist: 0/4 on trend. 18 hits with video, median 824 vs 4.0K without.",
+      "takeaway": "Neither trend nor video decided it alone: keep the top radar topic, bet on a strong hook and usefulness (-).",
+      "stats": {
+        "all": {
+          "n": 24,
+          "trend_n": 4,
+          "trend_pct": 17,
+          "avg_trend": 58690,
+          "avg_other": 13055,
+          "median_trend": 37297,
+          "median_other": 841,
+          "verdicts": {
+            "trend": 4,
+            "visual": 20,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "watchlist": {
+          "n": 4,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 27801,
+          "median_trend": null,
+          "median_other": 33612,
+          "verdicts": {
+            "trend": 0,
+            "visual": 4,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 4,
+          "trend_pct": 20,
+          "avg_trend": 58690,
+          "avg_other": 9369,
+          "median_trend": 37297,
+          "median_other": 794,
+          "verdicts": {
+            "trend": 4,
+            "visual": 16,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 4,
+          "trend_pct": 40,
+          "avg_trend": 58690,
+          "avg_other": 41642,
+          "median_trend": 37297,
+          "median_other": 33612,
+          "verdicts": {
+            "trend": 4,
+            "visual": 6,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "media": {
+          "video_n": 18,
+          "median_video": 824,
+          "other_n": 6,
+          "median_other": 3980
+        }
+      }
+    },
+    "topics": [],
+    "ideas": [
+      {
+        "title": "40K fight as a 90s anime",
+        "topic": "AI animation",
+        "keywords": [
+          "AI animation",
+          "anime"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "20-second Night Lords vs White Scars clash restyled as hand-drawn 90s anime, opening on the impact frame with character names on screen.",
+        "angle": "Ride the IP-remix wave with Bogdan's own 40K world instead of borrowed anime IP.",
+        "hook_en": "Night Lords vs White Scars, but make it AI animation in a 90s anime style. One fight, 20 seconds.",
+        "why": "@kelvin_sznx's AI anime fight hit 146.4K and @wiliam_web3's Seedance 2.6 animation hit 135.9K; AI animation was up x35.2 in the X keyword sample.",
+        "x_keywords": [
+          "AI animation",
+          "anime"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Lightsaber duel in Higgsfield",
+        "topic": "Higgsfield",
+        "keywords": [
+          "Higgsfield",
+          "AI animation"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "15-second 2D-style lightsaber duel, opening mid-swing, model and tool named in caption only.",
+        "angle": "Star Wars fan piece in the anime-remix format, built in Higgsfield.",
+        "hook_en": "A hand-drawn style lightsaber duel, made in Higgsfield. Is AI animation ready for Star Wars?",
+        "why": "@jessexai_ posted an Avatar remix made with Kling 4.5 in Higgsfield; Higgsfield was the #2 keyword by volume in the X sample at 106.2K.",
+        "x_keywords": [
+          "Higgsfield",
+          "AI animation"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Seedance vs Kling on one Star Wars beat",
+        "topic": "Seedance",
+        "keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "Split-screen of the same lightsaber duel prompt in Seedance and Kling, model labels top-left, freeze on the blade contact frame.",
+        "angle": "Honest side-by-side on Bogdan's new Star Wars fan content.",
+        "hook_en": "Same lightsaber duel, two models: Seedance vs Kling. Which one keeps the blade clean?",
+        "why": "@ojiji2025's Kling 4.5 Preview chase hit 31.6K; @wiliam_web3's Seedance 2.6 clip hit 135.9K.",
+        "x_keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "x_rank": 3,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Hive world still carousel",
+        "topic": "Midjourney",
+        "keywords": [
+          "Midjourney"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "visual": "6-9 Midjourney stills of one 40K hive world, wide to close, no text on images.",
+        "angle": "Caption-light worldbuilding carousel, the format that topped the watchlist.",
+        "hook_en": "One hive world, nine Midjourney frames. No lore dump, just the place.",
+        "why": "@Julianc_AI's 'Sci fi world building' carousel led the watchlist at 38.7K with 479 bookmarks; Midjourney up x9.05 in the X keyword sample.",
+        "x_keywords": [
+          "Midjourney"
+        ],
+        "x_rank": 4,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Cribs follow-up",
+        "topic": "short film",
+        "keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "visual": "30-second mock reality-show tour of a different 40K faction's quarters, same Cribs framing and title card.",
+        "angle": "Turn the 5.7K Night Lords on Cribs into a recurring short film series, AI filmmaking with a joke premise.",
+        "hook_en": "Night Lords on Cribs was episode one. Which 40K faction gets the next house tour?",
+        "why": "@SMKP_Films' 'What if the Night Lords were on Cribs...' reached 5.7K; @Gossip_Goblin's titled satire short reached 35.6K.",
+        "x_keywords": [
+          "short film",
+          "AI filmmaking"
+        ],
+        "x_rank": 5,
+        "source": "x-keywords"
+      },
+      {
+        "title": "ComfyUI consistency pass",
+        "topic": "ComfyUI",
+        "keywords": [
+          "ComfyUI"
+        ],
+        "format": "screencast",
+        "visual_type": "screencast",
+        "visual": "60-second screen recording of a ComfyUI graph keeping one helmet design consistent across 4 shots, before/after.",
+        "angle": "Practical workflow post for creators fighting character drift.",
+        "hook_en": "How I keep one helmet identical across four shots in ComfyUI. 60 seconds, full graph on screen.",
+        "why": "ComfyUI was up x3.52 in the X keyword sample (24h vs previous 24h).",
+        "x_keywords": [
+          "ComfyUI"
+        ],
+        "x_rank": 8,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "Why anime fight remixes own AI video reach right now",
+        "thesis": "Recognisable IP plus a clean first frame beats tool talk; the reach goes to the matchup, not the model.",
+        "outline": [
+          "The numbers from the last 48 hours",
+          "What the top clips share in the first second",
+          "Where the model name actually belongs",
+          "How to do it with your own IP instead of borrowed IP"
+        ],
+        "keywords": [
+          "AI animation",
+          "anime"
+        ],
+        "why": "Six of the top outsider posts were anime fight remixes, led by 146.4K and 135.9K.",
+        "visual": "Header image: grid of 4 first frames from the top anime remix clips, with view counts overlaid.",
+        "visual_type": "image",
+        "x_keywords": [
+          "AI animation",
+          "anime"
+        ]
+      },
+      {
+        "title": "A 103-minute AI fan film: what feature-length AI filmmaking means for small studios",
+        "thesis": "Feature-length fan work is a proof of throughput, not of storytelling; small studios should sell the second.",
+        "outline": [
+          "What was reported about the Demon Slayer fan film",
+          "Throughput vs story",
+          "Where a studio like BigBot fits",
+          "A realistic first long-form project"
+        ],
+        "keywords": [
+          "AI filmmaking",
+          "Demon Slayer"
+        ],
+        "why": "@Dr_applesauce's post on the 103-minute fan film reached 13.7K.",
+        "visual": "Header image: a timeline graphic showing 103 minutes vs five days of production.",
+        "visual_type": "image",
+        "x_keywords": [
+          "AI filmmaking"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2137215927343292435",
+        "handle": "@Julianc_AI",
+        "lane": "watchlist",
+        "views": 38726,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 54527,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137222381974540345",
+        "handle": "@Gossip_Goblin",
+        "lane": "watchlist",
+        "views": 35585,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 130088,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137171175893778451",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 31640,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "Kling 4.5 Preview"
+        ],
+        "media": "video",
+        "followers": 9259,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137080016626446684",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 5252,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 9259,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137477926798991534",
+        "handle": "@kelvin_sznx",
+        "lane": "outsider",
+        "views": 146417,
+        "trend_match": 73,
+        "verdict": "trend",
+        "matched_keywords": [
+          "AI animation",
+          "anime",
+          "AI-generated"
+        ],
+        "media": "video",
+        "followers": 3151,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137492406715220264",
+        "handle": "@wiliam_web3",
+        "lane": "outsider",
+        "views": 135943,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "AI animation"
+        ],
+        "media": "video",
+        "followers": 55212,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137236215569191151",
+        "handle": "@kloss_xyz",
+        "lane": "outsider",
+        "views": 52952,
+        "trend_match": 79,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "AI-generated",
+          "Fan",
+          "official anime"
+        ],
+        "media": "video",
+        "followers": 85469,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137065636924699049",
+        "handle": "@akr001b",
+        "lane": "outsider",
+        "views": 21642,
+        "trend_match": 82,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "AI-generated",
+          "Kling 4.5 Preview",
+          "Fan"
+        ],
+        "media": "video",
+        "followers": 96239,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137366558217220351",
+        "handle": "@Dr_applesauce",
+        "lane": "outsider",
+        "views": 13748,
+        "trend_match": 67,
+        "verdict": "trend",
+        "matched_keywords": [
+          "anime",
+          "Fan",
+          "official anime"
+        ],
+        "media": "image",
+        "followers": 2072,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137201960457834553",
+        "handle": "@testerlabor",
+        "lane": "outsider",
+        "views": 2709,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 14772,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137392838690394493",
+        "handle": "@mrLarios",
+        "lane": "outsider",
+        "views": 2631,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 343,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137182954644259307",
+        "handle": "@andalusi_2",
+        "lane": "outsider",
+        "views": 1406,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 603,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2136931563082326086",
+        "handle": "@_FarmercistP_",
+        "lane": "outsider",
+        "views": 1359,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 54585,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137229319734800494",
+        "handle": "@thesimaximalist",
+        "lane": "outsider",
+        "views": 854,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 14303,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137055947470102939",
+        "handle": "@itshavocfr",
+        "lane": "outsider",
+        "views": 828,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 8380,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137085531981037999",
+        "handle": "@facttoon",
+        "lane": "outsider",
+        "views": 821,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 24334,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137048661351874929",
+        "handle": "@KellanBroo_X",
+        "lane": "outsider",
+        "views": 768,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 112,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137362300323459219",
+        "handle": "@Akram_786Ai",
+        "lane": "outsider",
+        "views": 744,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 12581,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137421359278178484",
+        "handle": "@soIo_dev",
+        "lane": "outsider",
+        "views": 438,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 1602,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137368568950038735",
+        "handle": "@duskbornee",
+        "lane": "outsider",
+        "views": 410,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 114,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137247697765818685",
+        "handle": "@biyan_333",
+        "lane": "outsider",
+        "views": 337,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 2430,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137544959829963097",
+        "handle": "@jessexai_",
+        "lane": "outsider",
+        "views": 321,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 5698,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137119552194379870",
+        "handle": "@0xkelvin_Ace",
+        "lane": "outsider",
+        "views": 183,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 47,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2137140502990606818",
+        "handle": "@Absr94",
+        "lane": "outsider",
+        "views": 153,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 1956,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2026-12-28T15:40:00+00:00",
+      "window_start": "2026-12-26T15:40:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 286384,
+            "median": 22,
+            "top": {
+              "views": 146470,
+              "url": "https://x.com/kelvin_sznx/status/2137477926798991534",
+              "handle": "@kelvin_sznx",
+              "text": "this is insane Jin Woo takes on Toji and Yuta and makes it look effortless. The AI animation quality is on another level"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 8135,
+            "median": 100,
+            "top": {
+              "views": 1406,
+              "url": "https://x.com/andalusi_2/status/2137182954644259307",
+              "handle": "@andalusi_2",
+              "text": "Got sad because of an Ai animation award https://t.co/hxhAReygEy"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 294519,
+            "top": {
+              "views": 146470,
+              "url": "https://x.com/kelvin_sznx/status/2137477926798991534",
+              "handle": "@kelvin_sznx",
+              "text": "this is insane Jin Woo takes on Toji and Yuta and makes it look effortless. The AI animation quality is on another level"
+            }
+          },
+          "change": 35.2,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.51,
+          "rank": 1
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 106157,
+            "median": 12,
+            "top": {
+              "views": 70889,
+              "url": "https://x.com/higgsfield/status/2137297035049189542",
+              "handle": "@higgsfield",
+              "text": "Introducing Higgsfield Genkai. Turn any video into anime. &gt; Dozens of anime styles &gt; Your own characters and locat"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 1475104,
+            "median": 71,
+            "top": {
+              "views": 1308671,
+              "url": "https://x.com/emberclips_ai/status/2136980189309485546",
+              "handle": "@emberclips_ai",
+              "text": "I just turned Homer’s 2800-year-old Iliad into a 1.5 hour anime using Higgsfield I fed Claude Opus 5.6 all 24 books in t"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 1581261,
+            "top": {
+              "views": 1308671,
+              "url": "https://x.com/emberclips_ai/status/2136980189309485546",
+              "handle": "@emberclips_ai",
+              "text": "I just turned Homer’s 2800-year-old Iliad into a 1.5 hour anime using Higgsfield I fed Claude Opus 5.6 all 24 books in t"
+            }
+          },
+          "change": 0.07,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.67,
+          "rank": 2
+        },
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 71809,
+            "median": 245,
+            "top": {
+              "views": 32370,
+              "url": "https://x.com/Grace_AI_/status/2137462767674372245",
+              "handle": "@Grace_AI_",
+              "text": "Your next AI video could cost up to 58% less 👀 Seedance 2.6 on Dreamina Canvas. Get up to 10 free Seedance 2.0 runs via "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 701660,
+            "median": 19556,
+            "top": {
+              "views": 133117,
+              "url": "https://x.com/ech0_speaks/status/2136900665360478212",
+              "handle": "@ech0_speaks",
+              "text": "A train, a desert, and something with way too many legs. I planned the reveal in Dreamina Canvas, starting right down by"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 773469,
+            "top": {
+              "views": 133117,
+              "url": "https://x.com/ech0_speaks/status/2136900665360478212",
+              "handle": "@ech0_speaks",
+              "text": "A train, a desert, and something with way too many legs. I planned the reveal in Dreamina Canvas, starting right down by"
+            }
+          },
+          "change": 0.1,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.45,
+          "rank": 3
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 69453,
+            "median": 34,
+            "top": {
+              "views": 35606,
+              "url": "https://x.com/basedlayer/status/2137387438918246865",
+              "handle": "@basedlayer",
+              "text": "Founder of Midjourney btw https://t.co/Zgb7nbqq9q"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7672,
+            "median": 56,
+            "top": {
+              "views": 1841,
+              "url": "https://x.com/TimeTravelWalls/status/2136881601627738599",
+              "handle": "@TimeTravelWalls",
+              "text": "Grok Bots created a Wallpaper factory on steroids...Here's how the sausage gets made around here. https://t.co/C3FptpUOn"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 77125,
+            "top": {
+              "views": 35606,
+              "url": "https://x.com/basedlayer/status/2137387438918246865",
+              "handle": "@basedlayer",
+              "text": "Founder of Midjourney btw https://t.co/Zgb7nbqq9q"
+            }
+          },
+          "change": 9.05,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.51,
+          "rank": 4
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 35788,
+            "median": 17,
+            "top": {
+              "views": 27853,
+              "url": "https://x.com/unicodef1wn/status/2137461978096685555",
+              "handle": "@unicodef1wn",
+              "text": "how life feels after learning AI filmmaking for free instead of paying $1500 for a course https://t.co/3MwYSyMHcc https:"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 29099,
+            "median": 97,
+            "top": {
+              "views": 12175,
+              "url": "https://x.com/IamVeeraa_/status/2137135446471979161",
+              "handle": "@IamVeeraa_",
+              "text": "ROOM 404 – The Door That Wasn’t There decided to try my hands at AI filmmaking and this is what I came up with 😂😭 made w"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 64887,
+            "top": {
+              "views": 27853,
+              "url": "https://x.com/unicodef1wn/status/2137461978096685555",
+              "handle": "@unicodef1wn",
+              "text": "how life feels after learning AI filmmaking for free instead of paying $1500 for a course https://t.co/3MwYSyMHcc https:"
+            }
+          },
+          "change": 1.23,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.78,
+          "rank": 5
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 33690,
+            "median": 125,
+            "top": {
+              "views": 12200,
+              "url": "https://x.com/zYnm7yNKQJGNEkT/status/2137441011806941257",
+              "handle": "@zYnm7yNKQJGNEkT",
+              "text": "🧡Japanese anime Love🧡 ❤️Japanese manga Love❤️ 💛anime Cosplay Love💛 #anime https://t.co/7hD58eWAEe"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 94277,
+            "median": 2098,
+            "top": {
+              "views": 19569,
+              "url": "https://x.com/zYnm7yNKQJGNEkT/status/2137207411618492640",
+              "handle": "@zYnm7yNKQJGNEkT",
+              "text": "🩷Japanese anime Love🩷 💜Japanese manga Love💜 ❤️anime Cosplay Love❤️ #anime https://t.co/u7o2hUV2Oh"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 127967,
+            "top": {
+              "views": 19569,
+              "url": "https://x.com/zYnm7yNKQJGNEkT/status/2137207411618492640",
+              "handle": "@zYnm7yNKQJGNEkT",
+              "text": "🩷Japanese anime Love🩷 💜Japanese manga Love💜 ❤️anime Cosplay Love❤️ #anime https://t.co/u7o2hUV2Oh"
+            }
+          },
+          "change": 0.36,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.36,
+          "rank": 6
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 22464,
+            "median": 64,
+            "top": {
+              "views": 7885,
+              "url": "https://x.com/EZheng66099/status/2137373689695838542",
+              "handle": "@EZheng66099",
+              "text": "I heard the Kling team and Alibaba's Wan team both spent Chinese New Year 2026 in the office, because of Seedance 2.0. b"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 189115,
+            "median": 44,
+            "top": {
+              "views": 114576,
+              "url": "https://x.com/KayR_KayR/status/2137107823855296671",
+              "handle": "@KayR_KayR",
+              "text": "4 Hashiras vs. Muzan [20-minute Infinity Castle arc adapted from the manga in the original anime style] (More parts in t"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 211579,
+            "top": {
+              "views": 114576,
+              "url": "https://x.com/KayR_KayR/status/2137107823855296671",
+              "handle": "@KayR_KayR",
+              "text": "4 Hashiras vs. Muzan [20-minute Infinity Castle arc adapted from the manga in the original anime style] (More parts in t"
+            }
+          },
+          "change": 0.12,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.35,
+          "rank": 7
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 21124,
+            "median": 77,
+            "top": {
+              "views": 9089,
+              "url": "https://x.com/jtydhr88/status/2137382374027534798",
+              "handle": "@jtydhr88",
+              "text": "Open-sourcing ComfyUI-Code2Video, and why it matters Introducing ComfyUI-Code2Video: a way to make video with code insid"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5994,
+            "median": 58,
+            "top": {
+              "views": 2961,
+              "url": "https://x.com/dextune/status/2136869658745573777",
+              "handle": "@dextune",
+              "text": "PixelArtGenerator ComfyUI pixel art pipeline for Aseprite PixelArtGenerator takes a prompt or YAML manifest, generates a"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 27118,
+            "top": {
+              "views": 9089,
+              "url": "https://x.com/jtydhr88/status/2137382374027534798",
+              "handle": "@jtydhr88",
+              "text": "Open-sourcing ComfyUI-Code2Video, and why it matters Introducing ComfyUI-Code2Video: a way to make video with code insid"
+            }
+          },
+          "change": 3.52,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.43,
+          "rank": 8
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 9390,
+            "median": 77,
+            "top": {
+              "views": 3546,
+              "url": "https://x.com/desirenoo/status/2137498411238830504",
+              "handle": "@desirenoo",
+              "text": "there's so much to talk from this clip, but I will never stop talking about sora leaning against seoha, seoha hugging so"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 17873,
+            "median": 209,
+            "top": {
+              "views": 4551,
+              "url": "https://x.com/sOul_sora/status/2136954403018199419",
+              "handle": "@sOul_sora",
+              "text": "Shared Fun Facts: #SORA &amp; #TEO 🎂✨ • Birthday Twins: Both born on July 30 &amp; Leos (Sora '07, Teo '09) • Main Dance"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 27263,
+            "top": {
+              "views": 4551,
+              "url": "https://x.com/sOul_sora/status/2136954403018199419",
+              "handle": "@sOul_sora",
+              "text": "Shared Fun Facts: #SORA &amp; #TEO 🎂✨ • Birthday Twins: Both born on July 30 &amp; Leos (Sora '07, Teo '09) • Main Dance"
+            }
+          },
+          "change": 0.53,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.38,
+          "rank": 9
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 7915,
+            "median": 51,
+            "top": {
+              "views": 5514,
+              "url": "https://x.com/LukeBarnett/status/2137342066439147840",
+              "handle": "@LukeBarnett",
+              "text": "I think a lot of filmmakers could benefit from studying the difference between a short film and a sketch. For me, it’s l"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7391,
+            "median": 61,
+            "top": {
+              "views": 4445,
+              "url": "https://x.com/righteousdlx/status/2136903530170499564",
+              "handle": "@righteousdlx",
+              "text": "Rihanna for Dior: Secret Garden IV short film, 2015 https://t.co/O1nI1j7q2r"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 15306,
+            "top": {
+              "views": 5514,
+              "url": "https://x.com/LukeBarnett/status/2137342066439147840",
+              "handle": "@LukeBarnett",
+              "text": "I think a lot of filmmakers could benefit from studying the difference between a short film and a sketch. For me, it’s l"
+            }
+          },
+          "change": 1.07,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.7,
+          "rank": 10
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6762,
+            "median": 12,
+            "top": {
+              "views": 2073,
+              "url": "https://x.com/DullahTheking2/status/2137473634012926327",
+              "handle": "@DullahTheking2",
+              "text": "Penny Lane bringing confidence, beauty, and undeniable runway energy to the 2025 Sports Illustrated Swimsuit Runway Show"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 2161,
+            "median": 5,
+            "top": {
+              "views": 1005,
+              "url": "https://x.com/atgate00/status/2137016957019009393",
+              "handle": "@atgate00",
+              "text": "RUNWAY SPOTLIGHT: YEAR-END BREAK // GATE 00 ✈ Passengers, runway bookings are closed for 28 Dec 2026 – 3 Jan 2027 for ou"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 8923,
+            "top": {
+              "views": 2073,
+              "url": "https://x.com/DullahTheking2/status/2137473634012926327",
+              "handle": "@DullahTheking2",
+              "text": "Penny Lane bringing confidence, beauty, and undeniable runway energy to the 2025 Sports Illustrated Swimsuit Runway Show"
+            }
+          },
+          "change": 3.13,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 11
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4302,
+            "median": 13,
+            "top": {
+              "views": 2269,
+              "url": "https://x.com/parves075/status/2137392009145184700",
+              "handle": "@parves075",
+              "text": "Unlimited VEO 3.1 AI Video Generator is here! 🔥 Create stunning AI videos in minutes. → Text to Video → Image to Video →"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7687,
+            "median": 24,
+            "top": {
+              "views": 5187,
+              "url": "https://x.com/HuggingModels/status/2136946410872558051",
+              "handle": "@HuggingModels",
+              "text": "Meet SANA-Video 2B 720p: a text-to-video model that runs locally with Triton acceleration. It turns your prompts into 72"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 11989,
+            "top": {
+              "views": 5187,
+              "url": "https://x.com/HuggingModels/status/2136946410872558051",
+              "handle": "@HuggingModels",
+              "text": "Meet SANA-Video 2B 720p: a text-to-video model that runs locally with Triton acceleration. It turns your prompts into 72"
+            }
+          },
+          "change": 0.56,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.53,
+          "rank": 12
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 23,
+            "total": 4264,
+            "median": 24,
+            "top": {
+              "views": 2276,
+              "url": "https://x.com/parves075/status/2137392009145184700",
+              "handle": "@parves075",
+              "text": "Unlimited VEO 3.1 AI Video Generator is here! 🔥 Create stunning AI videos in minutes. → Text to Video → Image to Video →"
+            }
+          },
+          "prev24": {
+            "n": 24,
+            "total": 24659,
+            "median": 68,
+            "top": {
+              "views": 19550,
+              "url": "https://x.com/NUSAIFA100k/status/2137001498399916198",
+              "handle": "@NUSAIFA100k",
+              "text": "5 FREE uncensored AI tools to try 💀 • https://t.co/wlPywHzV3i • https://t.co/AuvPIAl8a2 • https://t.co/tfT2F7vVY7 • http"
+            }
+          },
+          "w48": {
+            "n": 47,
+            "total": 28923,
+            "top": {
+              "views": 19550,
+              "url": "https://x.com/NUSAIFA100k/status/2137001498399916198",
+              "handle": "@NUSAIFA100k",
+              "text": "5 FREE uncensored AI tools to try 💀 • https://t.co/wlPywHzV3i • https://t.co/AuvPIAl8a2 • https://t.co/tfT2F7vVY7 • http"
+            }
+          },
+          "change": 0.17,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.53,
+          "rank": 13
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4070,
+            "median": 46,
+            "top": {
+              "views": 1252,
+              "url": "https://x.com/Dragonx1970/status/2137365472513540148",
+              "handle": "@Dragonx1970",
+              "text": "Grok Imagine prompt: https://t.co/3Z0yrTfAnO"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 13474,
+            "median": 97,
+            "top": {
+              "views": 7283,
+              "url": "https://x.com/Prashant_1722/status/2136958819595079955",
+              "handle": "@Prashant_1722",
+              "text": "Models I'm looking forward to soon: Grok 4.8 Grok Imagine Image 3 Grok Imagine Video 2 SpaceXSI team must be cooking up "
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 17544,
+            "top": {
+              "views": 7283,
+              "url": "https://x.com/Prashant_1722/status/2136958819595079955",
+              "handle": "@Prashant_1722",
+              "text": "Models I'm looking forward to soon: Grok 4.8 Grok Imagine Image 3 Grok Imagine Video 2 SpaceXSI team must be cooking up "
+            }
+          },
+          "change": 0.3,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 14
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1962,
+            "median": 22,
+            "top": {
+              "views": 609,
+              "url": "https://x.com/CortexDream/status/2137321252121448762",
+              "handle": "@CortexDream",
+              "text": "Saw the Claude Code Opus 5.6 2027 simulation video making the rounds, so I had Gemini build a response from scratch. 1,0"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 5155,
+            "median": 99,
+            "top": {
+              "views": 2106,
+              "url": "https://x.com/StaveleyMWFC/status/2136897905823019293",
+              "handle": "@StaveleyMWFC",
+              "text": "As always @motohopper 👏👏👏 Reflects the VEO stats and the game overall. Onwards 👍👍 https://t.co/GdrvzvOlTy"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 7117,
+            "top": {
+              "views": 2106,
+              "url": "https://x.com/StaveleyMWFC/status/2136897905823019293",
+              "handle": "@StaveleyMWFC",
+              "text": "As always @motohopper 👏👏👏 Reflects the VEO stats and the game overall. Onwards 👍👍 https://t.co/GdrvzvOlTy"
+            }
+          },
+          "change": 0.38,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.31,
+          "rank": 15
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 24,
+            "total": 1009,
+            "median": 13,
+            "top": {
+              "views": 231,
+              "url": "https://x.com/AI_Animator_CCN/status/2137487221456339088",
+              "handle": "@AI_Animator_CCN",
+              "text": "What’s the biggest lesson you have learnt as an AI video creator that you want beginners in AI video creation to learn? "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 45939,
+            "median": 158,
+            "top": {
+              "views": 15408,
+              "url": "https://x.com/PostHuman_Swarm/status/2136862854955590139",
+              "handle": "@PostHuman_Swarm",
+              "text": "AI FILM/VIDEO MAKERS, pls i have a question for you! ☢️ what AI video generation tools are you currently using, and whic"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 46948,
+            "top": {
+              "views": 15408,
+              "url": "https://x.com/PostHuman_Swarm/status/2136862854955590139",
+              "handle": "@PostHuman_Swarm",
+              "text": "AI FILM/VIDEO MAKERS, pls i have a question for you! ☢️ what AI video generation tools are you currently using, and whic"
+            }
+          },
+          "change": 0.02,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.23,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
