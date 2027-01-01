@@ -1,0 +1,4042 @@
+{
+  "title": "Daily X narrative digest — 2026-12-31",
+  "brand_title": "Grok Bot X Virality Score",
+  "brand_handle": "@SMKP_Films",
+  "operator": {
+    "handle": "SMKP_Films",
+    "name": "Bogdan Orlic",
+    "profile_url": "https://x.com/SMKP_Films"
+  },
+  "timezone": "America/Toronto",
+  "date": "2026-12-31",
+  "updated": "2027-01-01T11:01:10-05:00",
+  "ui": {
+    "default_theme": "night"
+  },
+  "board_features": {
+    "count_up": true,
+    "live_pulse": true,
+    "theme_toggle": true,
+    "themes": [
+      "night",
+      "day"
+    ],
+    "grok_ambient": true,
+    "week_month_boards": true,
+    "day_roster_best_total": true,
+    "day_compare_chart": true,
+    "week_strip": true,
+    "no_hits_reasons": true,
+    "marker_class": "xvs-dash-2026",
+    "top10_drafts_v4": true,
+    "trend_keywords": true,
+    "trend_radar": true,
+    "x_keyword_table": true,
+    "experiment": true,
+    "self_quote_badge": true
+  },
+  "previous_day": {
+    "date": "2026-12-30",
+    "hits_count": 10,
+    "total_views": 257901,
+    "x_score": 93
+  },
+  "hits": [
+    {
+      "id": "2138655620802773288",
+      "name": "ojiji",
+      "display_name": "ojiji",
+      "handle": "@ojiji2025",
+      "views": 19778,
+      "views_label": "19.8K",
+      "url": "https://x.com/ojiji2025/status/2138655620802773288",
+      "created_at": "2026-12-31T15:16:48.000Z",
+      "posted_at": "2026-12-31T15:16:48.000Z",
+      "text": "Happy New Year everyone! 🍾 🎆 https://t.co/HmpLqLFK2B",
+      "original_en": "Happy New Year everyone! 🍾 🎆",
+      "media": [
+        "video"
+      ],
+      "likes": 847,
+      "reposts": 171,
+      "bookmarks": 177,
+      "replies": 59,
+      "quotes": 10,
+      "followers_count": 9750,
+      "self_quote": false,
+      "hook": "Happy New Year everyone! 🍾 🎆",
+      "highlight": true,
+      "original_lang": "English",
+      "video_tip": "Open on a wide shot of fireworks over a gothic hive city, then tilt down to your character raising a toast. Keep it to 8-10 seconds with a short, shareable New Year caption; an Astra Militarum celebration is the 40K version.",
+      "board_rank": 6,
+      "draft_en": "Raise a glass, everyone! Wishing you all a wonderful start to the New Year. 🍾 🎆",
+      "draft_keywords": [
+        "New Year"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.167,
+        "max_copied_run": 2
+      },
+      "top10_rank": 6,
+      "why_hit": {
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "New Year"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 10:16 AM EST"
+    },
+    {
+      "id": "2138657727652000246",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "display_name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "handle": "@Julianc_AI",
+      "views": 7362,
+      "views_label": "7.4K",
+      "url": "https://x.com/Julianc_AI/status/2138657727652000246",
+      "created_at": "2026-12-31T15:25:11.000Z",
+      "posted_at": "2026-12-31T15:25:11.000Z",
+      "text": "The Vibes Continue https://t.co/MHtViar8bq https://t.co/fei6DiNWnr",
+      "original_en": "The Vibes Continue",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 289,
+      "reposts": 18,
+      "bookmarks": 103,
+      "replies": 22,
+      "quotes": 1,
+      "followers_count": 54777,
+      "self_quote": true,
+      "self_quote_label": "self-quote",
+      "hook": "The Vibes Continue",
+      "highlight": false,
+      "original_lang": "English",
+      "video_tip": "Make a 12-image follow-up carousel that continues a fantasy world viewers already liked. Use the same color palette and lighting throughout, lead with the strongest frame, and keep the caption under five words; animate the lead frame for a short sequel.",
+      "board_rank": 10,
+      "draft_en": "Back in this fantasy world, where the same mood carries on.",
+      "draft_keywords": [
+        "fantasy world"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.0,
+        "max_copied_run": 1
+      },
+      "top10_rank": 10,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 10:25 AM EST"
+    }
+  ],
+  "hits_count": 2,
+  "excluded_hits": [],
+  "outsiders": [
+    {
+      "id": "2138572821089452054",
+      "name": "Veee",
+      "display_name": "Veee",
+      "handle": "@vikktorrrre",
+      "views": 770847,
+      "views_label": "770.8K",
+      "url": "https://x.com/vikktorrrre/status/2138572821089452054",
+      "created_at": "2026-12-31T09:47:47.000Z",
+      "posted_at": "2026-12-31T09:47:47.000Z",
+      "text": "AI Animation vs Human Animation\n\nWhich one is better? https://t.co/4iDX585VWm",
+      "original_en": "AI Animation vs Human Animation\n\nWhich one is better?",
+      "media": [
+        "video"
+      ],
+      "likes": 5752,
+      "reposts": 424,
+      "bookmarks": 1239,
+      "replies": 556,
+      "quotes": 145,
+      "followers_count": 15860,
+      "self_quote": false,
+      "hook": "AI Animation vs Human Animation",
+      "posted_at_local": "Dec 31, 4:47 AM EST",
+      "original_lang": "English",
+      "video_tip": "Place two versions of the same action side by side, label how each was made, and ask one clear question to invite comparisons.",
+      "board_rank": 1,
+      "draft_en": "Two approaches to animation, one question for viewers: would you choose the version made with AI, or the one animated by a human?",
+      "draft_keywords": [
+        "animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.25,
+        "max_copied_run": 1
+      },
+      "top10_rank": 1
+    },
+    {
+      "id": "2138688064373268517",
+      "name": "Lydia Monroe",
+      "display_name": "Lydia Monroe",
+      "handle": "@LydiaMonroeAI",
+      "views": 109946,
+      "views_label": "109.9K",
+      "url": "https://x.com/LydiaMonroeAI/status/2138688064373268517",
+      "created_at": "2026-12-31T17:25:44.000Z",
+      "posted_at": "2026-12-31T17:25:44.000Z",
+      "text": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.\n\nSeedance 2.6 Flash on Dreamina now supports 480p, with pricing starting at just  $0.0073 per second.\n\nHere's what you get:\n\n→ Improved results over Seedance 2.5\n\n→ Lower costs than Seedance 2.0 Mini\n\nSeedance 2.6 also remains at the same price as Seedance 2.5.\n\nMore creative flexibility, lower production costs, and more room to experiment with different ideas.\n\nExplore Seedance on Dreamina: \nhttps://t.co/LLFrsG3QTl\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "original_en": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.\n\nSeedance 2.6 Flash on Dreamina now supports 480p, with pricing starting at just  $0.0073 per second.\n\nHere's what you get:\n\n→ Improved results over Seedance 2.5\n\n→ Lower costs than Seedance 2.0 Mini\n\nSeedance 2.6 also remains at the same price as Seedance 2.5.\n\nMore creative flexibility, lower production costs, and more room to experiment with different ideas.\n\nExplore Seedance on Dreamina: \n\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 188,
+      "reposts": 93,
+      "bookmarks": 5,
+      "replies": 18,
+      "quotes": 0,
+      "followers_count": 63331,
+      "self_quote": false,
+      "hook": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.",
+      "video_tip": "Show three visual directions for the same scene side by side, using low-resolution AI video previews before choosing a final look.",
+      "original_lang": "English",
+      "board_rank": 2,
+      "draft_en": "Trying several looks for one scene costs less with the 480p option now available for Seedance 2.6 Flash on Dreamina. It starts at $0.0073 per second.\n\nThe AI video model reportedly improves on Seedance 2.5 and costs less than running Seedance 2.0 Mini. Standard Seedance 2.6 hasn't changed in price from Seedance 2.5. That leaves more budget for testing different creative directions.",
+      "draft_keywords": [
+        "480p",
+        "Seedance 2.6 Flash",
+        "Dreamina",
+        "AI video",
+        "Seedance 2.5",
+        "Seedance 2.0 Mini",
+        "Seedance 2.6"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.034,
+        "word_overlap": 0.471,
+        "max_copied_run": 5
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 12:25 PM EST"
+    },
+    {
+      "id": "2138683695104237893",
+      "name": "Ryan Carter",
+      "display_name": "Ryan Carter",
+      "handle": "@Grow_withAI",
+      "views": 106005,
+      "views_label": "106.0K",
+      "url": "https://x.com/Grow_withAI/status/2138683695104237893",
+      "created_at": "2026-12-31T17:08:22.000Z",
+      "posted_at": "2026-12-31T17:08:22.000Z",
+      "text": "A small change that can make experimenting with AI video a lot easier.\n\nSeedance 2.6 Flash 480p is now available on Dreamina Canvas, starting at $0.0073/sec. That's less than Seedance 2.0 Mini.\n\nYou can use it to explore different shots first, then move your selected takes to HD and finish the edit on the same Canvas timeline.\n\nOne more pricing detail: standard Seedance 2.6 is priced the same as Seedance 2.5.\n\nThere's also up to 10 free Seedance 2.0 gens through my link, with no paid plan needed. Dreamina members can get up to 30 days of unlimited Seedance 2.6 gens.\n\nStart creating: https://t.co/ezLrIhbZgh\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "original_en": "A small change that can make experimenting with AI video a lot easier.\n\nSeedance 2.6 Flash 480p is now available on Dreamina Canvas, starting at $0.0073/sec. That's less than Seedance 2.0 Mini.\n\nYou can use it to explore different shots first, then move your selected takes to HD and finish the edit on the same Canvas timeline.\n\nOne more pricing detail: standard Seedance 2.6 is priced the same as Seedance 2.5.\n\nThere's also up to 10 free Seedance 2.0 gens through my link, with no paid plan needed. Dreamina members can get up to 30 days of unlimited Seedance 2.6 gens.\n\nStart creating: \n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 66,
+      "reposts": 49,
+      "bookmarks": 9,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 102500,
+      "self_quote": false,
+      "hook": "A small change that can make experimenting with AI video a lot easier.",
+      "video_tip": "Record a screen walkthrough from storyboard to 480p test shots to the final edit, with the settings visible.",
+      "original_lang": "English",
+      "board_rank": 3,
+      "draft_en": "Test your shots cheaply before committing to the final render. On Dreamina Canvas, Seedance 2.6 Flash now offers 480p from $0.0073/sec, below the cost of Seedance 2.0 Mini.\n\nAI video workflow: preview different options, upgrade the takes you choose to HD, and finish editing on that same timeline. The regular Seedance 2.6 costs as much as Seedance 2.5.\n\nDreamina members also get unlimited generation with Seedance 2.6 for a period of up to 30 days. Separately, the referral offer gives as many as 10 free Seedance 2.0 generations and doesn't require a paid plan.\n\nStart creating.",
+      "draft_keywords": [
+        "Seedance 2.6 Flash",
+        "480p",
+        "Seedance 2.0 Mini",
+        "AI video",
+        "workflow",
+        "Seedance 2.6",
+        "Seedance 2.5",
+        "Dreamina"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.032,
+        "word_overlap": 0.489,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 12:08 PM EST"
+    },
+    {
+      "id": "2138599237017546799",
+      "name": "Justin Brave💡",
+      "display_name": "Justin Brave💡",
+      "handle": "@justinbrave21",
+      "views": 52299,
+      "views_label": "52.3K",
+      "url": "https://x.com/justinbrave21/status/2138599237017546799",
+      "created_at": "2026-12-31T11:32:46.000Z",
+      "posted_at": "2026-12-31T11:32:46.000Z",
+      "text": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.\nCapCut Web brings together Kling, Seedance 2.6, Nano Banana 3 and more leading models.\nKling starts at $0.054/s with the first-month Ultra offer.\nPrefer prompting? Use GPT-6.3 Astra with the CapCut plugin https://t.co/M3Cb3OsBwI",
+      "original_en": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.\nCapCut Web brings together Kling, Seedance 2.6, Nano Banana 3 and more leading models.\nKling starts at $0.054/s with the first-month Ultra offer.\nPrefer prompting? Use GPT-6.3 Astra with the CapCut plugin",
+      "media": [
+        "video"
+      ],
+      "likes": 78,
+      "reposts": 35,
+      "bookmarks": 42,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 12546,
+      "self_quote": false,
+      "hook": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.",
+      "video_tip": "Create a hand-drawn 2D animation of a White Scars charge and name the model used in the first caption line.",
+      "original_lang": "English",
+      "board_rank": 4,
+      "draft_en": "For 2D animation, Kling 4.5 Preview is doing impressive work. CapCut Web offers it alongside Seedance 2.6, Nano Banana 3 and other leading models.\n\nThe first-month Ultra offer puts Kling pricing at $0.054/s and up. Another workflow option is GPT-6.3 Astra through the CapCut plugin.",
+      "draft_keywords": [
+        "2D animation",
+        "Kling 4.5 Preview",
+        "CapCut",
+        "Seedance 2.6",
+        "models",
+        "GPT-6.3 Astra"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.095,
+        "word_overlap": 0.679,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "GPT-6.3 Astra",
+          "animation",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 6:32 AM EST"
+    },
+    {
+      "id": "2138648530533200195",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 26509,
+      "views_label": "26.5K",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2138648530533200195",
+      "created_at": "2026-12-31T14:48:38.000Z",
+      "posted_at": "2026-12-31T14:48:38.000Z",
+      "text": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.\n\nHere's the workflow I used to make this Ulquiorra Tercera Etapa full fight.\n\n&gt; Pinterest for key animation pose references\n&gt; GPT-6.3 Astra for choreography + shot composition\n&gt; Diko Kling 4.5 Skill for prompting\n\nPrompts https://t.co/ariHN0wjGc",
+      "original_en": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.\n\nHere's the workflow I used to make this Ulquiorra Tercera Etapa full fight.\n\n> Pinterest for key animation pose references\n> GPT-6.3 Astra for choreography + shot composition\n> Diko Kling 4.5 Skill for prompting\n\nPrompts",
+      "media": [
+        "video"
+      ],
+      "likes": 876,
+      "reposts": 80,
+      "bookmarks": 530,
+      "replies": 18,
+      "quotes": 0,
+      "followers_count": 31915,
+      "self_quote": false,
+      "hook": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.",
+      "video_tip": "Show pose references followed by the finished anime fight, then list the workflow steps under the video.",
+      "original_lang": "English",
+      "board_rank": 5,
+      "draft_en": "Ulquiorra's Tercera Etapa gets a full-length fight, built with GPT-6.3 Astra and Kling 4.5.\n\nThe anime workflow breaks down into three parts. Start by collecting key pose references on Pinterest. Use GPT-6.3 Astra to plan both the choreography and each shot's composition. Then create the prompts with the Diko Kling 4.5 Skill.",
+      "draft_keywords": [
+        "GPT-6.3 Astra",
+        "Kling 4.5",
+        "anime",
+        "workflow"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.02,
+        "word_overlap": 0.6,
+        "max_copied_run": 4
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "GPT-6.3 Astra",
+          "animation",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 9:48 AM EST"
+    },
+    {
+      "id": "2138571316118851632",
+      "name": "Nelly Ai tech",
+      "display_name": "Nelly Ai tech",
+      "handle": "@Nellyinfotech",
+      "views": 18543,
+      "views_label": "18.5K",
+      "url": "https://x.com/Nellyinfotech/status/2138571316118851632",
+      "created_at": "2026-12-31T09:41:49.000Z",
+      "posted_at": "2026-12-31T09:41:49.000Z",
+      "text": "This is a huge step forward for AI filmmaking!\nTurning a simple story idea into a complete cinematic short film, from script and shot planning to sound design, all inside ChatGPT.\nExcited to see what creators can build with @PixVerse https://t.co/Ch6WpItguJ",
+      "original_en": "This is a huge step forward for AI filmmaking!\nTurning a simple story idea into a complete cinematic short film, from script and shot planning to sound design, all inside ChatGPT.\nExcited to see what creators can build with @PixVerse",
+      "lang": "en",
+      "media": [],
+      "likes": 58,
+      "reposts": 36,
+      "bookmarks": 1,
+      "replies": 21,
+      "quotes": 0,
+      "followers_count": 86918,
+      "self_quote": false,
+      "hook": "This is a huge step forward for AI filmmaking!",
+      "video_tip": "Show one logline followed by the script, shot plan, and finished short film in a single montage.",
+      "original_lang": "English",
+      "board_rank": 7,
+      "draft_en": "ChatGPT can now take a basic story idea all the way to a cinematic short film. That covers writing the script, planning the shots and designing the sound, marking a significant advance for AI filmmaking. Looking forward to the films creators will produce using @PixVerse.",
+      "draft_keywords": [
+        "AI filmmaking"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.52,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "AI filmmaking"
+        ],
+        "media": "no data",
+        "note": "media: no data",
+        "topic": "AI filmmaking workflows"
+      },
+      "posted_at_local": "Dec 31, 4:41 AM EST"
+    },
+    {
+      "id": "2138648881705717988",
+      "name": "Zar⭕on",
+      "display_name": "Zar⭕on",
+      "handle": "@Xaroon_x",
+      "views": 11430,
+      "views_label": "11.4K",
+      "url": "https://x.com/Xaroon_x/status/2138648881705717988",
+      "created_at": "2026-12-31T14:50:02.000Z",
+      "posted_at": "2026-12-31T14:50:02.000Z",
+      "text": "A full cinematic showdown 🔥⚡\n\nExplosive action, intense fight choreography and stunning realism!\n\nCreated with Kling 4.5 Preview on @wavespeedai AI filmmaking is reaching a whole new level. \n\n#WaveSpeedAI https://t.co/44nJdf7Ovn",
+      "original_en": "A full cinematic showdown 🔥⚡\n\nExplosive action, intense fight choreography and stunning realism!\n\nCreated with Kling 4.5 Preview on @wavespeedai AI filmmaking is reaching a whole new level. \n\n#WaveSpeedAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 254,
+      "reposts": 37,
+      "bookmarks": 12,
+      "replies": 31,
+      "quotes": 0,
+      "followers_count": 10526,
+      "self_quote": false,
+      "hook": "A full cinematic showdown 🔥⚡",
+      "video_tip": "Build a 15-second duel with a clear wind-up, one large impact, and a final wide shot; name the model in the caption.",
+      "original_lang": "English",
+      "board_rank": 8,
+      "draft_en": "Fight choreography this intense, with realistic explosions and a whole cinematic battle, shows how far AI filmmaking has progressed. 🔥⚡ This one was created on @wavespeedai using Kling 4.5 Preview.",
+      "draft_keywords": [
+        "AI filmmaking",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.647,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "AI filmmaking",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 9:50 AM EST"
+    },
+    {
+      "id": "2138711829673037942",
+      "name": "The SI Maximalist 🎬💙",
+      "display_name": "The SI Maximalist 🎬💙",
+      "handle": "@thesimaximalist",
+      "views": 8626,
+      "views_label": "8.6K",
+      "url": "https://x.com/thesimaximalist/status/2138711829673037942",
+      "created_at": "2026-12-31T19:00:10.000Z",
+      "posted_at": "2026-12-31T19:00:10.000Z",
+      "text": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️ https://t.co/TOGsM4dkdH",
+      "original_en": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️",
+      "media": [
+        "video"
+      ],
+      "likes": 470,
+      "reposts": 113,
+      "bookmarks": 62,
+      "replies": 61,
+      "quotes": 8,
+      "followers_count": 21414,
+      "self_quote": false,
+      "hook": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️",
+      "video_tip": "Cut a short year-in-review montage and end on a forward-looking scene for the new year.",
+      "original_lang": "English",
+      "board_rank": 9,
+      "draft_en": "Sometimes a tool gives you your enthusiasm back. Grok Imagine did that for one creator's video work in 2026, a year after Claude Code changed their life in 2025. They thanked @elonmusk, the @X team, @grok and @imagine while looking ahead to 2027. Here's to a joyful New Year for everyone! 🕺🚀❤️",
+      "draft_keywords": [
+        "New Year",
+        "Grok Imagine"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.522,
+        "max_copied_run": 3
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 59,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Grok Imagine",
+          "New Year"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 2:00 PM EST"
+    },
+    {
+      "id": "2138607853636137258",
+      "name": "Moss🐸ちびアニメ｜pocket anime",
+      "display_name": "Moss🐸ちびアニメ｜pocket anime",
+      "handle": "@dorisbuilds",
+      "views": 4169,
+      "views_label": "4.2K",
+      "url": "https://x.com/dorisbuilds/status/2138607853636137258",
+      "created_at": "2026-12-31T12:07:00.000Z",
+      "posted_at": "2026-12-31T12:07:00.000Z",
+      "text": "crystal petals catch the light as the champions take the runway 💎\n\nleague of legends runway edition (ai art) 🐸\n#LeagueOfLegends #リーグオブレジェンド https://t.co/j9nu80eLjl",
+      "original_en": "crystal petals catch the light as the champions take the runway 💎\n\nleague of legends runway edition (ai art) 🐸\n#LeagueOfLegends #リーグオブレジェンド",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 95,
+      "reposts": 8,
+      "bookmarks": 28,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 3083,
+      "self_quote": false,
+      "hook": "crystal petals catch the light as the champions take the runway 💎",
+      "video_tip": "Create a cohesive image carousel with a recurring material motif, such as crystal reflections across armored characters.",
+      "original_lang": "English",
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 7:07 AM EST"
+    },
+    {
+      "id": "2138584824445329591",
+      "name": "AI Prompt Library - PROMPTSREF",
+      "display_name": "AI Prompt Library - PROMPTSREF",
+      "handle": "@promptsref",
+      "views": 3846,
+      "views_label": "3.8K",
+      "url": "https://x.com/promptsref/status/2138584824445329591",
+      "created_at": "2026-12-31T10:35:29.000Z",
+      "posted_at": "2026-12-31T10:35:29.000Z",
+      "text": "Midjourney Style Guide, Vol. 2\n\n01 Crimson Cobalt\n02 Lilac Daydream\n03 Blueprint Doodle\n04 Velocity Blur\n\nView and copy the SREF codes and prompts below 👇\n#midjourney #sref https://t.co/Lp9grVlZBo",
+      "original_en": "Midjourney Style Guide, Vol. 2\n\n01 Crimson Cobalt\n02 Lilac Daydream\n03 Blueprint Doodle\n04 Velocity Blur\n\nView and copy the SREF codes and prompts below 👇\n#midjourney #sref",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 131,
+      "reposts": 13,
+      "bookmarks": 119,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 5226,
+      "self_quote": false,
+      "hook": "Midjourney Style Guide, Vol. 2",
+      "video_tip": "Make a four-panel style carousel with one consistent character and put the reusable style codes on each panel.",
+      "original_lang": "English",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 5:35 AM EST"
+    },
+    {
+      "id": "2138307394019217513",
+      "name": "Nova Crypto",
+      "display_name": "Nova Crypto",
+      "handle": "@Nova_Crypto7",
+      "views": 2208,
+      "views_label": "2.2K",
+      "url": "https://x.com/Nova_Crypto7/status/2138307394019217513",
+      "created_at": "2026-12-30T16:13:05.000Z",
+      "posted_at": "2026-12-30T16:13:05.000Z",
+      "text": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level. https://t.co/sczJnaKOMX",
+      "original_en": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 5,
+      "reposts": 1,
+      "bookmarks": 3,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 17103,
+      "self_quote": false,
+      "hook": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level.",
+      "video_tip": "Put two unexpected worlds together in one recognizable opening shot, such as a Titan entering an endless empty corridor.",
+      "original_lang": "English",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "AI filmmaking workflows"
+      },
+      "posted_at_local": "Dec 30, 11:13 AM EST"
+    },
+    {
+      "id": "2138444013753536782",
+      "name": "KruelVerse",
+      "display_name": "KruelVerse",
+      "handle": "@theSosiKevin",
+      "views": 1816,
+      "views_label": "1.8K",
+      "url": "https://x.com/theSosiKevin/status/2138444013753536782",
+      "created_at": "2026-12-31T01:15:57.000Z",
+      "posted_at": "2026-12-31T01:15:57.000Z",
+      "text": "Still waiting for season 2? Go make it. 🎬\n\nWith Higgsfield MAGI-2 Anime, anime can now be generated on open models for almost free, right inside Claude through Higgsfield MCP.\n\nOptimized to run locally on NVIDIA RTX GPUs (weights coming soon).\nHiggsfield GPUs: 50% OFF https://t.co/SVMRUbHsS7 https://t.co/swPphlVdeO",
+      "original_en": "Still waiting for season 2? Go make it. 🎬\n\nWith Higgsfield MAGI-2 Anime, anime can now be generated on open models for almost free, right inside Claude through Higgsfield MCP.\n\nOptimized to run locally on NVIDIA RTX GPUs (weights coming soon).\nHiggsfield GPUs: 50% OFF",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 1,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 83565,
+      "self_quote": false,
+      "hook": "Still waiting for season 2? Go make it. 🎬",
+      "video_tip": "Open on an anime title-card moment and continue a fan scene, then show the tools used.",
+      "original_lang": "English",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 30, 8:15 PM EST"
+    },
+    {
+      "id": "2138933490968072426",
+      "name": "𝚃𝚒𝚝𝚊𝚗",
+      "display_name": "𝚃𝚒𝚝𝚊𝚗",
+      "handle": "@0xtytn",
+      "views": 1502,
+      "views_label": "1.5K",
+      "url": "https://x.com/0xtytn/status/2138933490968072426",
+      "created_at": "2027-01-01T09:40:58.000Z",
+      "posted_at": "2027-01-01T09:40:58.000Z",
+      "text": "The difference between seedance 2.5 and kling 4.5 preview is insane\n\nSeedance - first slide\nKling 4.5 preview - second slide\n\nWhich one did it best?\n\nMade on @beancatai https://t.co/XL1IsgxPTU",
+      "original_en": "The difference between seedance 2.5 and kling 4.5 preview is insane\n\nSeedance - first slide\nKling 4.5 preview - second slide\n\nWhich one did it best?\n\nMade on @beancatai",
+      "lang": "en",
+      "media": [
+        "video",
+        "video"
+      ],
+      "likes": 45,
+      "reposts": 10,
+      "bookmarks": 1,
+      "replies": 17,
+      "quotes": 0,
+      "followers_count": 3496,
+      "self_quote": false,
+      "hook": "The difference between seedance 2.5 and kling 4.5 preview is insane",
+      "video_tip": "Render the same first frame in two video models, label each clip clearly, and ask which version works better.",
+      "original_lang": "English",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Jan 1, 4:40 AM EST"
+    },
+    {
+      "id": "2138470549026373660",
+      "name": "Curious 1",
+      "display_name": "Curious 1",
+      "handle": "@CuriousOne_01",
+      "views": 1176,
+      "views_label": "1.2K",
+      "url": "https://x.com/CuriousOne_01/status/2138470549026373660",
+      "created_at": "2026-12-31T03:01:24.000Z",
+      "posted_at": "2026-12-31T03:01:24.000Z",
+      "text": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.\n\nHiggsfield MAGI-2 Pro is built on Higgsfield MAGI-2, which is open source.\nHiggsfield GPUs are 50% OFF, and MAGI-2.5 is available exclusively on Higgsfield. https://t.co/NRnwGRlXq1 https://t.co/XusZQO33nC",
+      "original_en": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.\n\nHiggsfield MAGI-2 Pro is built on Higgsfield MAGI-2, which is open source.\nHiggsfield GPUs are 50% OFF, and MAGI-2.5 is available exclusively on Higgsfield.",
+      "media": [
+        "video"
+      ],
+      "likes": 19,
+      "reposts": 2,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 3393,
+      "self_quote": false,
+      "hook": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.",
+      "video_tip": "Establish a huge army and a small defending group in one wide shot, then make a single visual line or object decide the battle.",
+      "original_lang": "English",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 30, 10:01 PM EST"
+    },
+    {
+      "id": "2138691938811351440",
+      "name": "Alpha Mom",
+      "display_name": "Alpha Mom",
+      "handle": "@YourAlphaMom",
+      "views": 1036,
+      "views_label": "1.0K",
+      "url": "https://x.com/YourAlphaMom/status/2138691938811351440",
+      "created_at": "2026-12-31T17:41:07.000Z",
+      "posted_at": "2026-12-31T17:41:07.000Z",
+      "text": "This AI video turned out epic AF\n\nSamson’s story, reimagined (sound on) \n\nMade with Kling 4.5 Preview on @makeugc, inspired by a video from @vikthors_ \n\nFULL WORKFLOW ⬇️\n\n1. I fed the original video to GPT-6.3 Astra and had it analyze all 1,000+ frames. Together we wrote a detailed 24,000-character prompt for Kling to recreate the video the way I envisioned it\n\n2. I generated the entire 45-second clip with Kling 4.5 Preview\n\n3. I converted it to 60 fps using the upscaler on MakeUGC\n\n4. I added comic-style captions and effects using a mix of manual editing in CapCut and AI editing with GPT-6.3 Astra\n\nFULL PROMPT in the replies (yes, all 24,000 characters)\n\n#AIVideo",
+      "original_en": "This AI video turned out epic AF\n\nSamson’s story, reimagined (sound on) \n\nMade with Kling 4.5 Preview on @makeugc, inspired by a video from @vikthors_ \n\nFULL WORKFLOW ⬇️\n\n1. I fed the original video to GPT-6.3 Astra and had it analyze all 1,000+ frames. Together we wrote a detailed 24,000-character prompt for Kling to recreate the video the way I envisioned it\n\n2. I generated the entire 45-second clip with Kling 4.5 Preview\n\n3. I converted it to 60 fps using the upscaler on MakeUGC\n\n4. I added comic-style captions and effects using a mix of manual editing in CapCut and AI editing with GPT-6.3 Astra\n\nFULL PROMPT in the replies (yes, all 24,000 characters)\n\n#AIVideo",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 23,
+      "reposts": 7,
+      "bookmarks": 12,
+      "replies": 20,
+      "quotes": 0,
+      "followers_count": 9309,
+      "self_quote": false,
+      "hook": "This AI video turned out epic AF",
+      "video_tip": "Retell one recognizable myth or lore moment as a short scene built around sound design, and credit any inspiration.",
+      "original_lang": "English",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 12:41 PM EST"
+    },
+    {
+      "id": "2138894870983163937",
+      "name": "Karya Bang Jumawa",
+      "display_name": "Karya Bang Jumawa",
+      "handle": "@karyabangjumawa",
+      "views": 956,
+      "views_label": "956",
+      "url": "https://x.com/karyabangjumawa/status/2138894870983163937",
+      "created_at": "2027-01-01T07:07:30.000Z",
+      "posted_at": "2027-01-01T07:07:30.000Z",
+      "text": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.\n\nKling just got it. I gave it one grid board with all five assets, and it jumped off that board straight into the film. The camera, the speed, the weight behind every hit. This is the kind of animation I've been chasing.\n\nSeedance stays so true to its first frame that it didn't want to let go of the board. So I switched to Omni Reference and fed it the assets one by one. What I really like is how consistent it keeps the art style. But in the animation itself, something is missing. I can't quite describe what it is. It moves, I just don't feel it the way I do with Kling.\n\nAnd I know how good Seedance is. First frame is top notch, realism even more so. Even back on 2.5, the animation I got out of it was already that fluid. I've used 2.6 a few times too, but most of my time has gone into learning Kling 4.5. A lot of how I prompt 2.6 still comes from 2.5, the official docs, and the community. So whatever is missing here could easily be my directing or my prompting, not the engine.\n\nIf you know how to push Seedance 2.6 for 2D action, teach me. I want to see it.\n\n(Kling: two takes cut together, 1080p, extra sound design. Seedance: one take, 720p. Matching grade and score.)",
+      "original_en": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.\n\nKling just got it. I gave it one grid board with all five assets, and it jumped off that board straight into the film. The camera, the speed, the weight behind every hit. This is the kind of animation I've been chasing.\n\nSeedance stays so true to its first frame that it didn't want to let go of the board. So I switched to Omni Reference and fed it the assets one by one. What I really like is how consistent it keeps the art style. But in the animation itself, something is missing. I can't quite describe what it is. It moves, I just don't feel it the way I do with Kling.\n\nAnd I know how good Seedance is. First frame is top notch, realism even more so. Even back on 2.5, the animation I got out of it was already that fluid. I've used 2.6 a few times too, but most of my time has gone into learning Kling 4.5. A lot of how I prompt 2.6 still comes from 2.5, the official docs, and the community. So whatever is missing here could easily be my directing or my prompting, not the engine.\n\nIf you know how to push Seedance 2.6 for 2D action, teach me. I want to see it.\n\n(Kling: two takes cut together, 1080p, extra sound design. Seedance: one take, 720p. Matching grade and score.)",
+      "lang": "en",
+      "media": [
+        "video",
+        "video"
+      ],
+      "likes": 26,
+      "reposts": 6,
+      "bookmarks": 6,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 1187,
+      "self_quote": false,
+      "hook": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.",
+      "video_tip": "Show the reference grid first, followed by two model outputs, and let the viewer compare consistency between them.",
+      "original_lang": "English",
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Jan 1, 2:07 AM EST"
+    },
+    {
+      "id": "2138487057194287151",
+      "name": "TopviewAI",
+      "display_name": "TopviewAI",
+      "handle": "@TopviewAIhq",
+      "views": 708,
+      "views_label": "708",
+      "url": "https://x.com/TopviewAIhq/status/2138487057194287151",
+      "created_at": "2026-12-31T04:07:00.000Z",
+      "posted_at": "2026-12-31T04:07:00.000Z",
+      "text": "AI anime isn’t supposed to feel this unsettling. 👀\nMade with Topview Anime Studio.\n#topviewai #anime  #horror #AIFilmmaking https://t.co/7CDlq0fqhx",
+      "original_en": "AI anime isn’t supposed to feel this unsettling. 👀\nMade with Topview Anime Studio.\n#topviewai #anime  #horror #AIFilmmaking",
+      "media": [
+        "video"
+      ],
+      "likes": 11,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 15068,
+      "self_quote": false,
+      "hook": "AI anime isn’t supposed to feel this unsettling. 👀",
+      "posted_at_local": "Dec 30, 11:07 PM EST",
+      "original_lang": "English",
+      "video_tip": "Build an unsettling anime scene with slow movement, an off-center framing and a quiet sound bed, then name the animation tool.",
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    },
+    {
+      "id": "2138491267759956245",
+      "name": "WuxIA Rocks",
+      "display_name": "WuxIA Rocks",
+      "handle": "@WuxiaRocks",
+      "views": 579,
+      "views_label": "579",
+      "url": "https://x.com/WuxiaRocks/status/2138491267759956245",
+      "created_at": "2026-12-31T04:23:44.000Z",
+      "posted_at": "2026-12-31T04:23:44.000Z",
+      "text": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.\n\nMade in Kling AI @Kling_ai https://t.co/jOlh2t68tB",
+      "original_en": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.\n\nMade in Kling AI @Kling_ai",
+      "media": [
+        "video"
+      ],
+      "likes": 17,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 7746,
+      "self_quote": false,
+      "hook": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.",
+      "posted_at_local": "Dec 30, 11:23 PM EST",
+      "original_lang": "English",
+      "video_tip": "Make a short experimental scene in which a 40K character speaks in a less commonly generated language, and show how well the dialogue follows the prompt.",
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    },
+    {
+      "id": "2139018860343054818",
+      "name": "AI Tools Digest",
+      "display_name": "AI Tools Digest",
+      "handle": "@BrandingBP",
+      "views": 527,
+      "views_label": "527",
+      "url": "https://x.com/BrandingBP/status/2139018860343054818",
+      "created_at": "2027-01-01T15:20:12.000Z",
+      "posted_at": "2027-01-01T15:20:12.000Z",
+      "text": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.\n\nClaude wrote the physics and the trick system. Higgsfield made the skater and the San Francisco streets. The run starts on Lombard Street.\n\nVideo: Higgsfield https://t.co/y60keBnOCv",
+      "original_en": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.\n\nClaude wrote the physics and the trick system. Higgsfield made the skater and the San Francisco streets. The run starts on Lombard Street.\n\nVideo: Higgsfield",
+      "media": [
+        "video"
+      ],
+      "likes": 0,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 126384,
+      "self_quote": false,
+      "hook": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.",
+      "posted_at_local": "Jan 1, 10:20 AM EST",
+      "original_lang": "English",
+      "video_tip": "Combine a screen capture of an interactive scene with its generated artwork, separating what code and visual tools each contributed.",
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2138585353095397378",
+      "name": "Maciej Dobrodziej",
+      "display_name": "Maciej Dobrodziej",
+      "handle": "@M_Dobrodziej",
+      "views": 473,
+      "views_label": "473",
+      "url": "https://x.com/M_Dobrodziej/status/2138585353095397378",
+      "created_at": "2026-12-31T10:37:35.000Z",
+      "posted_at": "2026-12-31T10:37:35.000Z",
+      "text": "The Monkey King challenged the God of the Sea. 🌊\nWho wins?\n\nAI filmmaking experiment • Kling 4.5\n\n#Wukong #Poseidon #Mythology #KlingAI #AIFilm https://t.co/pLDLbnxDhn",
+      "original_en": "The Monkey King challenged the God of the Sea. 🌊\nWho wins?\n\nAI filmmaking experiment • Kling 4.5\n\n#Wukong #Poseidon #Mythology #KlingAI #AIFilm",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 0,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 1024,
+      "self_quote": false,
+      "hook": "The Monkey King challenged the God of the Sea. 🌊",
+      "posted_at_local": "Dec 31, 5:37 AM EST",
+      "original_lang": "English",
+      "video_tip": "Open with two mythic or 40K opponents facing each other, show a short exchange, and ask viewers who would win.",
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    }
+  ],
+  "outsiders_count": 20,
+  "virals": [
+    {
+      "id": "2138572821089452054",
+      "name": "Veee",
+      "display_name": "Veee",
+      "handle": "@vikktorrrre",
+      "views": 770847,
+      "views_label": "770.8K",
+      "url": "https://x.com/vikktorrrre/status/2138572821089452054",
+      "created_at": "2026-12-31T09:47:47.000Z",
+      "posted_at": "2026-12-31T09:47:47.000Z",
+      "text": "AI Animation vs Human Animation\n\nWhich one is better? https://t.co/4iDX585VWm",
+      "original_en": "AI Animation vs Human Animation\n\nWhich one is better?",
+      "media": [
+        "video"
+      ],
+      "likes": 5752,
+      "reposts": 424,
+      "bookmarks": 1239,
+      "replies": 556,
+      "quotes": 145,
+      "followers_count": 15860,
+      "self_quote": false,
+      "hook": "AI Animation vs Human Animation",
+      "posted_at_local": "Dec 31, 4:47 AM EST",
+      "original_lang": "English",
+      "video_tip": "Place two versions of the same action side by side, label how each was made, and ask one clear question to invite comparisons.",
+      "board_rank": 1,
+      "draft_en": "Two approaches to animation, one question for viewers: would you choose the version made with AI, or the one animated by a human?",
+      "draft_keywords": [
+        "animation"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.25,
+        "max_copied_run": 1
+      },
+      "top10_rank": 1,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2138688064373268517",
+      "name": "Lydia Monroe",
+      "display_name": "Lydia Monroe",
+      "handle": "@LydiaMonroeAI",
+      "views": 109946,
+      "views_label": "109.9K",
+      "url": "https://x.com/LydiaMonroeAI/status/2138688064373268517",
+      "created_at": "2026-12-31T17:25:44.000Z",
+      "posted_at": "2026-12-31T17:25:44.000Z",
+      "text": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.\n\nSeedance 2.6 Flash on Dreamina now supports 480p, with pricing starting at just  $0.0073 per second.\n\nHere's what you get:\n\n→ Improved results over Seedance 2.5\n\n→ Lower costs than Seedance 2.0 Mini\n\nSeedance 2.6 also remains at the same price as Seedance 2.5.\n\nMore creative flexibility, lower production costs, and more room to experiment with different ideas.\n\nExplore Seedance on Dreamina: \nhttps://t.co/LLFrsG3QTl\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "original_en": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.\n\nSeedance 2.6 Flash on Dreamina now supports 480p, with pricing starting at just  $0.0073 per second.\n\nHere's what you get:\n\n→ Improved results over Seedance 2.5\n\n→ Lower costs than Seedance 2.0 Mini\n\nSeedance 2.6 also remains at the same price as Seedance 2.5.\n\nMore creative flexibility, lower production costs, and more room to experiment with different ideas.\n\nExplore Seedance on Dreamina: \n\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 188,
+      "reposts": 93,
+      "bookmarks": 5,
+      "replies": 18,
+      "quotes": 0,
+      "followers_count": 63331,
+      "self_quote": false,
+      "hook": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.",
+      "video_tip": "Show three visual directions for the same scene side by side, using low-resolution AI video previews before choosing a final look.",
+      "original_lang": "English",
+      "board_rank": 2,
+      "draft_en": "Trying several looks for one scene costs less with the 480p option now available for Seedance 2.6 Flash on Dreamina. It starts at $0.0073 per second.\n\nThe AI video model reportedly improves on Seedance 2.5 and costs less than running Seedance 2.0 Mini. Standard Seedance 2.6 hasn't changed in price from Seedance 2.5. That leaves more budget for testing different creative directions.",
+      "draft_keywords": [
+        "480p",
+        "Seedance 2.6 Flash",
+        "Dreamina",
+        "AI video",
+        "Seedance 2.5",
+        "Seedance 2.0 Mini",
+        "Seedance 2.6"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.034,
+        "word_overlap": 0.471,
+        "max_copied_run": 5
+      },
+      "top10_rank": 2,
+      "why_hit": {
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 12:25 PM EST"
+    },
+    {
+      "id": "2138683695104237893",
+      "name": "Ryan Carter",
+      "display_name": "Ryan Carter",
+      "handle": "@Grow_withAI",
+      "views": 106005,
+      "views_label": "106.0K",
+      "url": "https://x.com/Grow_withAI/status/2138683695104237893",
+      "created_at": "2026-12-31T17:08:22.000Z",
+      "posted_at": "2026-12-31T17:08:22.000Z",
+      "text": "A small change that can make experimenting with AI video a lot easier.\n\nSeedance 2.6 Flash 480p is now available on Dreamina Canvas, starting at $0.0073/sec. That's less than Seedance 2.0 Mini.\n\nYou can use it to explore different shots first, then move your selected takes to HD and finish the edit on the same Canvas timeline.\n\nOne more pricing detail: standard Seedance 2.6 is priced the same as Seedance 2.5.\n\nThere's also up to 10 free Seedance 2.0 gens through my link, with no paid plan needed. Dreamina members can get up to 30 days of unlimited Seedance 2.6 gens.\n\nStart creating: https://t.co/ezLrIhbZgh\n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "original_en": "A small change that can make experimenting with AI video a lot easier.\n\nSeedance 2.6 Flash 480p is now available on Dreamina Canvas, starting at $0.0073/sec. That's less than Seedance 2.0 Mini.\n\nYou can use it to explore different shots first, then move your selected takes to HD and finish the edit on the same Canvas timeline.\n\nOne more pricing detail: standard Seedance 2.6 is priced the same as Seedance 2.5.\n\nThere's also up to 10 free Seedance 2.0 gens through my link, with no paid plan needed. Dreamina members can get up to 30 days of unlimited Seedance 2.6 gens.\n\nStart creating: \n\n#DreaminaAI #Seedance #DreaminaPartner",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 66,
+      "reposts": 49,
+      "bookmarks": 9,
+      "replies": 12,
+      "quotes": 0,
+      "followers_count": 102500,
+      "self_quote": false,
+      "hook": "A small change that can make experimenting with AI video a lot easier.",
+      "video_tip": "Record a screen walkthrough from storyboard to 480p test shots to the final edit, with the settings visible.",
+      "original_lang": "English",
+      "board_rank": 3,
+      "draft_en": "Test your shots cheaply before committing to the final render. On Dreamina Canvas, Seedance 2.6 Flash now offers 480p from $0.0073/sec, below the cost of Seedance 2.0 Mini.\n\nAI video workflow: preview different options, upgrade the takes you choose to HD, and finish editing on that same timeline. The regular Seedance 2.6 costs as much as Seedance 2.5.\n\nDreamina members also get unlimited generation with Seedance 2.6 for a period of up to 30 days. Separately, the referral offer gives as many as 10 free Seedance 2.0 generations and doesn't require a paid plan.\n\nStart creating.",
+      "draft_keywords": [
+        "Seedance 2.6 Flash",
+        "480p",
+        "Seedance 2.0 Mini",
+        "AI video",
+        "workflow",
+        "Seedance 2.6",
+        "Seedance 2.5",
+        "Dreamina"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.032,
+        "word_overlap": 0.489,
+        "max_copied_run": 4
+      },
+      "top10_rank": 3,
+      "why_hit": {
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 12:08 PM EST"
+    },
+    {
+      "id": "2138599237017546799",
+      "name": "Justin Brave💡",
+      "display_name": "Justin Brave💡",
+      "handle": "@justinbrave21",
+      "views": 52299,
+      "views_label": "52.3K",
+      "url": "https://x.com/justinbrave21/status/2138599237017546799",
+      "created_at": "2026-12-31T11:32:46.000Z",
+      "posted_at": "2026-12-31T11:32:46.000Z",
+      "text": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.\nCapCut Web brings together Kling, Seedance 2.6, Nano Banana 3 and more leading models.\nKling starts at $0.054/s with the first-month Ultra offer.\nPrefer prompting? Use GPT-6.3 Astra with the CapCut plugin https://t.co/M3Cb3OsBwI",
+      "original_en": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.\nCapCut Web brings together Kling, Seedance 2.6, Nano Banana 3 and more leading models.\nKling starts at $0.054/s with the first-month Ultra offer.\nPrefer prompting? Use GPT-6.3 Astra with the CapCut plugin",
+      "media": [
+        "video"
+      ],
+      "likes": 78,
+      "reposts": 35,
+      "bookmarks": 42,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 12546,
+      "self_quote": false,
+      "hook": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.",
+      "video_tip": "Create a hand-drawn 2D animation of a White Scars charge and name the model used in the first caption line.",
+      "original_lang": "English",
+      "board_rank": 4,
+      "draft_en": "For 2D animation, Kling 4.5 Preview is doing impressive work. CapCut Web offers it alongside Seedance 2.6, Nano Banana 3 and other leading models.\n\nThe first-month Ultra offer puts Kling pricing at $0.054/s and up. Another workflow option is GPT-6.3 Astra through the CapCut plugin.",
+      "draft_keywords": [
+        "2D animation",
+        "Kling 4.5 Preview",
+        "CapCut",
+        "Seedance 2.6",
+        "models",
+        "GPT-6.3 Astra"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.095,
+        "word_overlap": 0.679,
+        "max_copied_run": 6
+      },
+      "top10_rank": 4,
+      "why_hit": {
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "animation",
+          "GPT-6.3 Astra",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Dec 31, 6:32 AM EST"
+    },
+    {
+      "id": "2138648530533200195",
+      "name": "NΞXUS",
+      "display_name": "NΞXUS",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 26509,
+      "views_label": "26.5K",
+      "url": "https://x.com/NEXUS_TO_NOVA/status/2138648530533200195",
+      "created_at": "2026-12-31T14:48:38.000Z",
+      "posted_at": "2026-12-31T14:48:38.000Z",
+      "text": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.\n\nHere's the workflow I used to make this Ulquiorra Tercera Etapa full fight.\n\n&gt; Pinterest for key animation pose references\n&gt; GPT-6.3 Astra for choreography + shot composition\n&gt; Diko Kling 4.5 Skill for prompting\n\nPrompts https://t.co/ariHN0wjGc",
+      "original_en": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.\n\nHere's the workflow I used to make this Ulquiorra Tercera Etapa full fight.\n\n> Pinterest for key animation pose references\n> GPT-6.3 Astra for choreography + shot composition\n> Diko Kling 4.5 Skill for prompting\n\nPrompts",
+      "media": [
+        "video"
+      ],
+      "likes": 876,
+      "reposts": 80,
+      "bookmarks": 530,
+      "replies": 18,
+      "quotes": 0,
+      "followers_count": 31915,
+      "self_quote": false,
+      "hook": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.",
+      "video_tip": "Show pose references followed by the finished anime fight, then list the workflow steps under the video.",
+      "original_lang": "English",
+      "board_rank": 5,
+      "draft_en": "Ulquiorra's Tercera Etapa gets a full-length fight, built with GPT-6.3 Astra and Kling 4.5.\n\nThe anime workflow breaks down into three parts. Start by collecting key pose references on Pinterest. Use GPT-6.3 Astra to plan both the choreography and each shot's composition. Then create the prompts with the Diko Kling 4.5 Skill.",
+      "draft_keywords": [
+        "GPT-6.3 Astra",
+        "Kling 4.5",
+        "anime",
+        "workflow"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.02,
+        "word_overlap": 0.6,
+        "max_copied_run": 4
+      },
+      "top10_rank": 5,
+      "why_hit": {
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "animation",
+          "GPT-6.3 Astra",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 9:48 AM EST"
+    },
+    {
+      "id": "2138571316118851632",
+      "name": "Nelly Ai tech",
+      "display_name": "Nelly Ai tech",
+      "handle": "@Nellyinfotech",
+      "views": 18543,
+      "views_label": "18.5K",
+      "url": "https://x.com/Nellyinfotech/status/2138571316118851632",
+      "created_at": "2026-12-31T09:41:49.000Z",
+      "posted_at": "2026-12-31T09:41:49.000Z",
+      "text": "This is a huge step forward for AI filmmaking!\nTurning a simple story idea into a complete cinematic short film, from script and shot planning to sound design, all inside ChatGPT.\nExcited to see what creators can build with @PixVerse https://t.co/Ch6WpItguJ",
+      "original_en": "This is a huge step forward for AI filmmaking!\nTurning a simple story idea into a complete cinematic short film, from script and shot planning to sound design, all inside ChatGPT.\nExcited to see what creators can build with @PixVerse",
+      "lang": "en",
+      "media": [],
+      "likes": 58,
+      "reposts": 36,
+      "bookmarks": 1,
+      "replies": 21,
+      "quotes": 0,
+      "followers_count": 86918,
+      "self_quote": false,
+      "hook": "This is a huge step forward for AI filmmaking!",
+      "video_tip": "Show one logline followed by the script, shot plan, and finished short film in a single montage.",
+      "original_lang": "English",
+      "board_rank": 7,
+      "draft_en": "ChatGPT can now take a basic story idea all the way to a cinematic short film. That covers writing the script, planning the shots and designing the sound, marking a significant advance for AI filmmaking. Looking forward to the films creators will produce using @PixVerse.",
+      "draft_keywords": [
+        "AI filmmaking"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.52,
+        "max_copied_run": 3
+      },
+      "top10_rank": 7,
+      "why_hit": {
+        "trend_match": 35,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "AI filmmaking"
+        ],
+        "media": "no data",
+        "note": "media: no data",
+        "topic": "AI filmmaking workflows"
+      },
+      "posted_at_local": "Dec 31, 4:41 AM EST"
+    },
+    {
+      "id": "2138648881705717988",
+      "name": "Zar⭕on",
+      "display_name": "Zar⭕on",
+      "handle": "@Xaroon_x",
+      "views": 11430,
+      "views_label": "11.4K",
+      "url": "https://x.com/Xaroon_x/status/2138648881705717988",
+      "created_at": "2026-12-31T14:50:02.000Z",
+      "posted_at": "2026-12-31T14:50:02.000Z",
+      "text": "A full cinematic showdown 🔥⚡\n\nExplosive action, intense fight choreography and stunning realism!\n\nCreated with Kling 4.5 Preview on @wavespeedai AI filmmaking is reaching a whole new level. \n\n#WaveSpeedAI https://t.co/44nJdf7Ovn",
+      "original_en": "A full cinematic showdown 🔥⚡\n\nExplosive action, intense fight choreography and stunning realism!\n\nCreated with Kling 4.5 Preview on @wavespeedai AI filmmaking is reaching a whole new level. \n\n#WaveSpeedAI",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 254,
+      "reposts": 37,
+      "bookmarks": 12,
+      "replies": 31,
+      "quotes": 0,
+      "followers_count": 10526,
+      "self_quote": false,
+      "hook": "A full cinematic showdown 🔥⚡",
+      "video_tip": "Build a 15-second duel with a clear wind-up, one large impact, and a final wide shot; name the model in the caption.",
+      "original_lang": "English",
+      "board_rank": 8,
+      "draft_en": "Fight choreography this intense, with realistic explosions and a whole cinematic battle, shows how far AI filmmaking has progressed. 🔥⚡ This one was created on @wavespeedai using Kling 4.5 Preview.",
+      "draft_keywords": [
+        "AI filmmaking",
+        "Kling 4.5 Preview"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.647,
+        "max_copied_run": 3
+      },
+      "top10_rank": 8,
+      "why_hit": {
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "AI filmmaking",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 9:50 AM EST"
+    },
+    {
+      "id": "2138711829673037942",
+      "name": "The SI Maximalist 🎬💙",
+      "display_name": "The SI Maximalist 🎬💙",
+      "handle": "@thesimaximalist",
+      "views": 8626,
+      "views_label": "8.6K",
+      "url": "https://x.com/thesimaximalist/status/2138711829673037942",
+      "created_at": "2026-12-31T19:00:10.000Z",
+      "posted_at": "2026-12-31T19:00:10.000Z",
+      "text": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️ https://t.co/TOGsM4dkdH",
+      "original_en": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️",
+      "media": [
+        "video"
+      ],
+      "likes": 470,
+      "reposts": 113,
+      "bookmarks": 62,
+      "replies": 61,
+      "quotes": 8,
+      "followers_count": 21414,
+      "self_quote": false,
+      "hook": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk and the @X team  for Grok and @grok @imagine. Moonwalking into 2027, happy new year everyone!🕺🚀❤️",
+      "video_tip": "Cut a short year-in-review montage and end on a forward-looking scene for the new year.",
+      "original_lang": "English",
+      "board_rank": 9,
+      "draft_en": "Sometimes a tool gives you your enthusiasm back. Grok Imagine did that for one creator's video work in 2026, a year after Claude Code changed their life in 2025. They thanked @elonmusk, the @X team, @grok and @imagine while looking ahead to 2027. Here's to a joyful New Year for everyone! 🕺🚀❤️",
+      "draft_keywords": [
+        "New Year",
+        "Grok Imagine"
+      ],
+      "draft_check": {
+        "rules": "v4",
+        "g4_overlap": 0.0,
+        "word_overlap": 0.522,
+        "max_copied_run": 3
+      },
+      "top10_rank": 9,
+      "why_hit": {
+        "trend_match": 48,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video",
+          "New Year"
+        ],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 2:00 PM EST"
+    },
+    {
+      "id": "2138607853636137258",
+      "name": "Moss🐸ちびアニメ｜pocket anime",
+      "display_name": "Moss🐸ちびアニメ｜pocket anime",
+      "handle": "@dorisbuilds",
+      "views": 4169,
+      "views_label": "4.2K",
+      "url": "https://x.com/dorisbuilds/status/2138607853636137258",
+      "created_at": "2026-12-31T12:07:00.000Z",
+      "posted_at": "2026-12-31T12:07:00.000Z",
+      "text": "crystal petals catch the light as the champions take the runway 💎\n\nleague of legends runway edition (ai art) 🐸\n#LeagueOfLegends #リーグオブレジェンド https://t.co/j9nu80eLjl",
+      "original_en": "crystal petals catch the light as the champions take the runway 💎\n\nleague of legends runway edition (ai art) 🐸\n#LeagueOfLegends #リーグオブレジェンド",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 95,
+      "reposts": 8,
+      "bookmarks": 28,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 3083,
+      "self_quote": false,
+      "hook": "crystal petals catch the light as the champions take the runway 💎",
+      "video_tip": "Create a cohesive image carousel with a recurring material motif, such as crystal reflections across armored characters.",
+      "original_lang": "English",
+      "board_rank": 11,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 7:07 AM EST"
+    },
+    {
+      "id": "2138584824445329591",
+      "name": "AI Prompt Library - PROMPTSREF",
+      "display_name": "AI Prompt Library - PROMPTSREF",
+      "handle": "@promptsref",
+      "views": 3846,
+      "views_label": "3.8K",
+      "url": "https://x.com/promptsref/status/2138584824445329591",
+      "created_at": "2026-12-31T10:35:29.000Z",
+      "posted_at": "2026-12-31T10:35:29.000Z",
+      "text": "Midjourney Style Guide, Vol. 2\n\n01 Crimson Cobalt\n02 Lilac Daydream\n03 Blueprint Doodle\n04 Velocity Blur\n\nView and copy the SREF codes and prompts below 👇\n#midjourney #sref https://t.co/Lp9grVlZBo",
+      "original_en": "Midjourney Style Guide, Vol. 2\n\n01 Crimson Cobalt\n02 Lilac Daydream\n03 Blueprint Doodle\n04 Velocity Blur\n\nView and copy the SREF codes and prompts below 👇\n#midjourney #sref",
+      "media": [
+        "photo",
+        "photo",
+        "photo",
+        "photo"
+      ],
+      "likes": 131,
+      "reposts": 13,
+      "bookmarks": 119,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 5226,
+      "self_quote": false,
+      "hook": "Midjourney Style Guide, Vol. 2",
+      "video_tip": "Make a four-panel style carousel with one consistent character and put the reusable style codes on each panel.",
+      "original_lang": "English",
+      "board_rank": 12,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 31, 5:35 AM EST"
+    },
+    {
+      "id": "2138307394019217513",
+      "name": "Nova Crypto",
+      "display_name": "Nova Crypto",
+      "handle": "@Nova_Crypto7",
+      "views": 2208,
+      "views_label": "2.2K",
+      "url": "https://x.com/Nova_Crypto7/status/2138307394019217513",
+      "created_at": "2026-12-30T16:13:05.000Z",
+      "posted_at": "2026-12-30T16:13:05.000Z",
+      "text": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level. https://t.co/sczJnaKOMX",
+      "original_en": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level.",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 5,
+      "reposts": 1,
+      "bookmarks": 3,
+      "replies": 1,
+      "quotes": 0,
+      "followers_count": 17103,
+      "self_quote": false,
+      "hook": "Shin Ultraman vs. the Backrooms is actually peak cinema. AI filmmaking just hit another level.",
+      "video_tip": "Put two unexpected worlds together in one recognizable opening shot, such as a Titan entering an endless empty corridor.",
+      "original_lang": "English",
+      "board_rank": 13,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "AI filmmaking workflows"
+      },
+      "posted_at_local": "Dec 30, 11:13 AM EST"
+    },
+    {
+      "id": "2138444013753536782",
+      "name": "KruelVerse",
+      "display_name": "KruelVerse",
+      "handle": "@theSosiKevin",
+      "views": 1816,
+      "views_label": "1.8K",
+      "url": "https://x.com/theSosiKevin/status/2138444013753536782",
+      "created_at": "2026-12-31T01:15:57.000Z",
+      "posted_at": "2026-12-31T01:15:57.000Z",
+      "text": "Still waiting for season 2? Go make it. 🎬\n\nWith Higgsfield MAGI-2 Anime, anime can now be generated on open models for almost free, right inside Claude through Higgsfield MCP.\n\nOptimized to run locally on NVIDIA RTX GPUs (weights coming soon).\nHiggsfield GPUs: 50% OFF https://t.co/SVMRUbHsS7 https://t.co/swPphlVdeO",
+      "original_en": "Still waiting for season 2? Go make it. 🎬\n\nWith Higgsfield MAGI-2 Anime, anime can now be generated on open models for almost free, right inside Claude through Higgsfield MCP.\n\nOptimized to run locally on NVIDIA RTX GPUs (weights coming soon).\nHiggsfield GPUs: 50% OFF",
+      "media": [
+        "video"
+      ],
+      "likes": 4,
+      "reposts": 1,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 83565,
+      "self_quote": false,
+      "hook": "Still waiting for season 2? Go make it. 🎬",
+      "video_tip": "Open on an anime title-card moment and continue a fan scene, then show the tools used.",
+      "original_lang": "English",
+      "board_rank": 14,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 30, 8:15 PM EST"
+    },
+    {
+      "id": "2138933490968072426",
+      "name": "𝚃𝚒𝚝𝚊𝚗",
+      "display_name": "𝚃𝚒𝚝𝚊𝚗",
+      "handle": "@0xtytn",
+      "views": 1502,
+      "views_label": "1.5K",
+      "url": "https://x.com/0xtytn/status/2138933490968072426",
+      "created_at": "2027-01-01T09:40:58.000Z",
+      "posted_at": "2027-01-01T09:40:58.000Z",
+      "text": "The difference between seedance 2.5 and kling 4.5 preview is insane\n\nSeedance - first slide\nKling 4.5 preview - second slide\n\nWhich one did it best?\n\nMade on @beancatai https://t.co/XL1IsgxPTU",
+      "original_en": "The difference between seedance 2.5 and kling 4.5 preview is insane\n\nSeedance - first slide\nKling 4.5 preview - second slide\n\nWhich one did it best?\n\nMade on @beancatai",
+      "lang": "en",
+      "media": [
+        "video",
+        "video"
+      ],
+      "likes": 45,
+      "reposts": 10,
+      "bookmarks": 1,
+      "replies": 17,
+      "quotes": 0,
+      "followers_count": 3496,
+      "self_quote": false,
+      "hook": "The difference between seedance 2.5 and kling 4.5 preview is insane",
+      "video_tip": "Render the same first frame in two video models, label each clip clearly, and ask which version works better.",
+      "original_lang": "English",
+      "board_rank": 15,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Jan 1, 4:40 AM EST"
+    },
+    {
+      "id": "2138470549026373660",
+      "name": "Curious 1",
+      "display_name": "Curious 1",
+      "handle": "@CuriousOne_01",
+      "views": 1176,
+      "views_label": "1.2K",
+      "url": "https://x.com/CuriousOne_01/status/2138470549026373660",
+      "created_at": "2026-12-31T03:01:24.000Z",
+      "posted_at": "2026-12-31T03:01:24.000Z",
+      "text": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.\n\nHiggsfield MAGI-2 Pro is built on Higgsfield MAGI-2, which is open source.\nHiggsfield GPUs are 50% OFF, and MAGI-2.5 is available exclusively on Higgsfield. https://t.co/NRnwGRlXq1 https://t.co/XusZQO33nC",
+      "original_en": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.\n\nHiggsfield MAGI-2 Pro is built on Higgsfield MAGI-2, which is open source.\nHiggsfield GPUs are 50% OFF, and MAGI-2.5 is available exclusively on Higgsfield.",
+      "media": [
+        "video"
+      ],
+      "likes": 19,
+      "reposts": 2,
+      "bookmarks": 2,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 3393,
+      "self_quote": false,
+      "hook": "An entire orc army vs. four dwarves and a line on the ground. The line is the key to turning the tide of battle.",
+      "video_tip": "Establish a huge army and a small defending group in one wide shot, then make a single visual line or object decide the battle.",
+      "original_lang": "English",
+      "board_rank": 16,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      },
+      "posted_at_local": "Dec 30, 10:01 PM EST"
+    },
+    {
+      "id": "2138691938811351440",
+      "name": "Alpha Mom",
+      "display_name": "Alpha Mom",
+      "handle": "@YourAlphaMom",
+      "views": 1036,
+      "views_label": "1.0K",
+      "url": "https://x.com/YourAlphaMom/status/2138691938811351440",
+      "created_at": "2026-12-31T17:41:07.000Z",
+      "posted_at": "2026-12-31T17:41:07.000Z",
+      "text": "This AI video turned out epic AF\n\nSamson’s story, reimagined (sound on) \n\nMade with Kling 4.5 Preview on @makeugc, inspired by a video from @vikthors_ \n\nFULL WORKFLOW ⬇️\n\n1. I fed the original video to GPT-6.3 Astra and had it analyze all 1,000+ frames. Together we wrote a detailed 24,000-character prompt for Kling to recreate the video the way I envisioned it\n\n2. I generated the entire 45-second clip with Kling 4.5 Preview\n\n3. I converted it to 60 fps using the upscaler on MakeUGC\n\n4. I added comic-style captions and effects using a mix of manual editing in CapCut and AI editing with GPT-6.3 Astra\n\nFULL PROMPT in the replies (yes, all 24,000 characters)\n\n#AIVideo",
+      "original_en": "This AI video turned out epic AF\n\nSamson’s story, reimagined (sound on) \n\nMade with Kling 4.5 Preview on @makeugc, inspired by a video from @vikthors_ \n\nFULL WORKFLOW ⬇️\n\n1. I fed the original video to GPT-6.3 Astra and had it analyze all 1,000+ frames. Together we wrote a detailed 24,000-character prompt for Kling to recreate the video the way I envisioned it\n\n2. I generated the entire 45-second clip with Kling 4.5 Preview\n\n3. I converted it to 60 fps using the upscaler on MakeUGC\n\n4. I added comic-style captions and effects using a mix of manual editing in CapCut and AI editing with GPT-6.3 Astra\n\nFULL PROMPT in the replies (yes, all 24,000 characters)\n\n#AIVideo",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 23,
+      "reposts": 7,
+      "bookmarks": 12,
+      "replies": 20,
+      "quotes": 0,
+      "followers_count": 9309,
+      "self_quote": false,
+      "hook": "This AI video turned out epic AF",
+      "video_tip": "Retell one recognizable myth or lore moment as a short scene built around sound design, and credit any inspiration.",
+      "original_lang": "English",
+      "board_rank": 17,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      },
+      "posted_at_local": "Dec 31, 12:41 PM EST"
+    },
+    {
+      "id": "2138894870983163937",
+      "name": "Karya Bang Jumawa",
+      "display_name": "Karya Bang Jumawa",
+      "handle": "@karyabangjumawa",
+      "views": 956,
+      "views_label": "956",
+      "url": "https://x.com/karyabangjumawa/status/2138894870983163937",
+      "created_at": "2027-01-01T07:07:30.000Z",
+      "posted_at": "2027-01-01T07:07:30.000Z",
+      "text": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.\n\nKling just got it. I gave it one grid board with all five assets, and it jumped off that board straight into the film. The camera, the speed, the weight behind every hit. This is the kind of animation I've been chasing.\n\nSeedance stays so true to its first frame that it didn't want to let go of the board. So I switched to Omni Reference and fed it the assets one by one. What I really like is how consistent it keeps the art style. But in the animation itself, something is missing. I can't quite describe what it is. It moves, I just don't feel it the way I do with Kling.\n\nAnd I know how good Seedance is. First frame is top notch, realism even more so. Even back on 2.5, the animation I got out of it was already that fluid. I've used 2.6 a few times too, but most of my time has gone into learning Kling 4.5. A lot of how I prompt 2.6 still comes from 2.5, the official docs, and the community. So whatever is missing here could easily be my directing or my prompting, not the engine.\n\nIf you know how to push Seedance 2.6 for 2D action, teach me. I want to see it.\n\n(Kling: two takes cut together, 1080p, extra sound design. Seedance: one take, 720p. Matching grade and score.)",
+      "original_en": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.\n\nKling just got it. I gave it one grid board with all five assets, and it jumped off that board straight into the film. The camera, the speed, the weight behind every hit. This is the kind of animation I've been chasing.\n\nSeedance stays so true to its first frame that it didn't want to let go of the board. So I switched to Omni Reference and fed it the assets one by one. What I really like is how consistent it keeps the art style. But in the animation itself, something is missing. I can't quite describe what it is. It moves, I just don't feel it the way I do with Kling.\n\nAnd I know how good Seedance is. First frame is top notch, realism even more so. Even back on 2.5, the animation I got out of it was already that fluid. I've used 2.6 a few times too, but most of my time has gone into learning Kling 4.5. A lot of how I prompt 2.6 still comes from 2.5, the official docs, and the community. So whatever is missing here could easily be my directing or my prompting, not the engine.\n\nIf you know how to push Seedance 2.6 for 2D action, teach me. I want to see it.\n\n(Kling: two takes cut together, 1080p, extra sound design. Seedance: one take, 720p. Matching grade and score.)",
+      "lang": "en",
+      "media": [
+        "video",
+        "video"
+      ],
+      "likes": 26,
+      "reposts": 6,
+      "bookmarks": 6,
+      "replies": 8,
+      "quotes": 0,
+      "followers_count": 1187,
+      "self_quote": false,
+      "hook": "I took my current project through both Kling 4.5 and Seedance 2.6 in PixVerse Canvas @PixVerse , and it feels like two different directors reading the same script.",
+      "video_tip": "Show the reference grid first, followed by two model outputs, and let the viewer compare consistency between them.",
+      "original_lang": "English",
+      "board_rank": 18,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Seedance promotions"
+      },
+      "posted_at_local": "Jan 1, 2:07 AM EST"
+    },
+    {
+      "id": "2138487057194287151",
+      "name": "TopviewAI",
+      "display_name": "TopviewAI",
+      "handle": "@TopviewAIhq",
+      "views": 708,
+      "views_label": "708",
+      "url": "https://x.com/TopviewAIhq/status/2138487057194287151",
+      "created_at": "2026-12-31T04:07:00.000Z",
+      "posted_at": "2026-12-31T04:07:00.000Z",
+      "text": "AI anime isn’t supposed to feel this unsettling. 👀\nMade with Topview Anime Studio.\n#topviewai #anime  #horror #AIFilmmaking https://t.co/7CDlq0fqhx",
+      "original_en": "AI anime isn’t supposed to feel this unsettling. 👀\nMade with Topview Anime Studio.\n#topviewai #anime  #horror #AIFilmmaking",
+      "media": [
+        "video"
+      ],
+      "likes": 11,
+      "reposts": 1,
+      "bookmarks": 0,
+      "replies": 2,
+      "quotes": 0,
+      "followers_count": 15068,
+      "self_quote": false,
+      "hook": "AI anime isn’t supposed to feel this unsettling. 👀",
+      "posted_at_local": "Dec 30, 11:07 PM EST",
+      "original_lang": "English",
+      "video_tip": "Build an unsettling anime scene with slow movement, an off-center framing and a quiet sound bed, then name the animation tool.",
+      "board_rank": 19,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    },
+    {
+      "id": "2138491267759956245",
+      "name": "WuxIA Rocks",
+      "display_name": "WuxIA Rocks",
+      "handle": "@WuxiaRocks",
+      "views": 579,
+      "views_label": "579",
+      "url": "https://x.com/WuxiaRocks/status/2138491267759956245",
+      "created_at": "2026-12-31T04:23:44.000Z",
+      "posted_at": "2026-12-31T04:23:44.000Z",
+      "text": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.\n\nMade in Kling AI @Kling_ai https://t.co/jOlh2t68tB",
+      "original_en": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.\n\nMade in Kling AI @Kling_ai",
+      "media": [
+        "video"
+      ],
+      "likes": 17,
+      "reposts": 1,
+      "bookmarks": 1,
+      "replies": 5,
+      "quotes": 0,
+      "followers_count": 7746,
+      "self_quote": false,
+      "hook": "I made an experimental short film in Khmer (a language no other video model can do) with Kling 4.5 Preview. This is simply the most versatile and dynamic model right now. It follows prompts very well.",
+      "posted_at_local": "Dec 30, 11:23 PM EST",
+      "original_lang": "English",
+      "video_tip": "Make a short experimental scene in which a 40K character speaks in a less commonly generated language, and show how well the dialogue follows the prompt.",
+      "board_rank": 20,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    },
+    {
+      "id": "2139018860343054818",
+      "name": "AI Tools Digest",
+      "display_name": "AI Tools Digest",
+      "handle": "@BrandingBP",
+      "views": 527,
+      "views_label": "527",
+      "url": "https://x.com/BrandingBP/status/2139018860343054818",
+      "created_at": "2027-01-01T15:20:12.000Z",
+      "posted_at": "2027-01-01T15:20:12.000Z",
+      "text": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.\n\nClaude wrote the physics and the trick system. Higgsfield made the skater and the San Francisco streets. The run starts on Lombard Street.\n\nVideo: Higgsfield https://t.co/y60keBnOCv",
+      "original_en": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.\n\nClaude wrote the physics and the trick system. Higgsfield made the skater and the San Francisco streets. The run starts on Lombard Street.\n\nVideo: Higgsfield",
+      "media": [
+        "video"
+      ],
+      "likes": 0,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 126384,
+      "self_quote": false,
+      "hook": "This skateboarding game was built with Claude Opus 5.6 and Higgsfield, and it runs in a browser.",
+      "posted_at_local": "Jan 1, 10:20 AM EST",
+      "original_lang": "English",
+      "video_tip": "Combine a screen capture of an interactive scene with its generated artwork, separating what code and visual tools each contributed.",
+      "board_rank": 21,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": null
+      }
+    },
+    {
+      "id": "2138585353095397378",
+      "name": "Maciej Dobrodziej",
+      "display_name": "Maciej Dobrodziej",
+      "handle": "@M_Dobrodziej",
+      "views": 473,
+      "views_label": "473",
+      "url": "https://x.com/M_Dobrodziej/status/2138585353095397378",
+      "created_at": "2026-12-31T10:37:35.000Z",
+      "posted_at": "2026-12-31T10:37:35.000Z",
+      "text": "The Monkey King challenged the God of the Sea. 🌊\nWho wins?\n\nAI filmmaking experiment • Kling 4.5\n\n#Wukong #Poseidon #Mythology #KlingAI #AIFilm https://t.co/pLDLbnxDhn",
+      "original_en": "The Monkey King challenged the God of the Sea. 🌊\nWho wins?\n\nAI filmmaking experiment • Kling 4.5\n\n#Wukong #Poseidon #Mythology #KlingAI #AIFilm",
+      "lang": "en",
+      "media": [
+        "video"
+      ],
+      "likes": 0,
+      "reposts": 0,
+      "bookmarks": 0,
+      "replies": 0,
+      "quotes": 0,
+      "followers_count": 1024,
+      "self_quote": false,
+      "hook": "The Monkey King challenged the God of the Sea. 🌊",
+      "posted_at_local": "Dec 31, 5:37 AM EST",
+      "original_lang": "English",
+      "video_tip": "Open with two mythic or 40K opponents facing each other, show a short exchange, and ask viewers who would win.",
+      "board_rank": 22,
+      "why_hit": {
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "note": "",
+        "topic": "Kling anime and action"
+      }
+    }
+  ],
+  "virals_target": 20,
+  "virals_window": "last ~48h (Dec 30, 2026–Jan 1, 2027)",
+  "virals_narrative": "Dreamina's partner campaign continued to account for many of the highest-viewed outsider search results, with repeated Seedance 2.6 Flash 480p promotions topping 100K views; @LydiaMonroeAI's post reached 109.9K. Only two of those promotional posts are included here to leave room for other signals. The largest selected outsider post was @vikktorrrre's AI Animation vs Human Animation comparison, with 770.8K views. Kling 4.5 was prominent in 2D animation and anime fight workflows, including @NEXUS_TO_NOVA's Ulquiorra fight at 26.5K. Other creators also shared multi-tool filmmaking workflows, compared Kling with Seedance, and discussed how Higgsfield MAGI-2 could be used for anime.",
+  "narrative_synthesis": "Dreamina's partner campaign continued to account for many of the highest-viewed outsider search results, with repeated Seedance 2.6 Flash 480p promotions topping 100K views; @LydiaMonroeAI's post reached 109.9K. Only two of those promotional posts are included here to leave room for other signals. The largest selected outsider post was @vikktorrrre's AI Animation vs Human Animation comparison, with 770.8K views. Kling 4.5 was prominent in 2D animation and anime fight workflows, including @NEXUS_TO_NOVA's Ulquiorra fight at 26.5K. Other creators also shared multi-tool filmmaking workflows, compared Kling with Seedance, and discussed how Higgsfield MAGI-2 could be used for anime.",
+  "patterns": [
+    {
+      "name": "Kling 4.5 action and anime",
+      "count": 8,
+      "examples": [
+        "@NEXUS_TO_NOVA (26.5K)",
+        "@justinbrave21 (52.3K)",
+        "@Xaroon_x (11.4K)"
+      ],
+      "takeaway": "Outsiders named Kling 4.5 in captions for anime fights, 2D animation and comparisons with Seedance."
+    },
+    {
+      "name": "Dreamina and Seedance 2.6 partner promotion",
+      "count": 2,
+      "examples": [
+        "@LydiaMonroeAI (109.9K)",
+        "@Grow_withAI (106.0K)"
+      ],
+      "takeaway": "Repeated #DreaminaPartner posts promoted Seedance 2.6 Flash at 480p. Their view counts reflect promotional reach."
+    },
+    {
+      "name": "Shared AI filmmaking workflows",
+      "count": 3,
+      "examples": [
+        "@NEXUS_TO_NOVA (26.5K)",
+        "@Nellyinfotech (18.5K)",
+        "@YourAlphaMom (1.0K)"
+      ],
+      "takeaway": "Creators listed the steps from reference images or story ideas to a finished animation or film, often combining several tools."
+    },
+    {
+      "name": "Higgsfield MAGI-2 anime and fantasy scenes",
+      "count": 3,
+      "examples": [
+        "@theSosiKevin (1.8K)",
+        "@CuriousOne_01 (1.2K)"
+      ],
+      "takeaway": "Higgsfield MAGI-2 posts paired anime or fantasy action with product details and discounts."
+    },
+    {
+      "name": "Minimal captions on watchlist videos and carousels",
+      "count": 2,
+      "examples": [
+        "@ojiji2025 (19.8K ★)",
+        "@Julianc_AI (7.4K)"
+      ],
+      "takeaway": "Both watchlist hits used very short captions: a New Year greeting on a video, and a three-word caption on a 12-image self-quote carousel continuing an earlier fantasy world."
+    },
+    {
+      "name": "Side-by-side model comparisons",
+      "count": 2,
+      "examples": [
+        "@0xtytn (1.5K)",
+        "@karyabangjumawa (956)"
+      ],
+      "takeaway": "Comparison posts showed the same project in Kling and Seedance and invited viewers to judge the difference."
+    }
+  ],
+  "keyword_brief": {
+    "phrases": [
+      "Kling 4.5 Preview",
+      "Seedance 2.6",
+      "AI video",
+      "AI filmmaking",
+      "anime",
+      "New Year",
+      "fantasy world"
+    ],
+    "recurring_names": [
+      "Kling 4.5",
+      "Kling 4.5 Preview",
+      "Higgsfield MAGI-2",
+      "Dreamina",
+      "Grok Imagine",
+      "Midjourney",
+      "Seedance 2.6"
+    ]
+  },
+  "no_hits": [
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 4,
+      "best_views": 2264,
+      "best_url": "https://x.com/LudovicCreator/status/2138741998102237360",
+      "note": "4 original posts, best 2,264 views"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 3,
+      "best_views": 653,
+      "best_url": "https://x.com/MarkLalonde68/status/2138784675103461637",
+      "note": "3 original posts, best 653 views"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 1,
+      "best_views": 569,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2138783595338793084",
+      "note": "1 original post, best 569 views"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 6,
+      "best_views": 313,
+      "best_url": "https://x.com/pixelbouncer/status/2138735047859675383",
+      "note": "6 original posts, best 313 views"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/Gossip_Goblin",
+      "note": "0 original posts on 2026-12-31"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/andresvandal",
+      "note": "0 original posts on 2026-12-31"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 0,
+      "best_views": 0,
+      "best_url": "https://x.com/billywoodward",
+      "note": "0 original posts on 2026-12-31"
+    }
+  ],
+  "day_roster": [
+    {
+      "handle": "@ojiji2025",
+      "name": "ojiji",
+      "posts": 4,
+      "hits": 1,
+      "best_views": 19778,
+      "total_views": 24201,
+      "best_url": "https://x.com/ojiji2025/status/2138655620802773288",
+      "status": "hit"
+    },
+    {
+      "handle": "@Julianc_AI",
+      "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+      "posts": 8,
+      "hits": 1,
+      "best_views": 7362,
+      "total_views": 18500,
+      "best_url": "https://x.com/Julianc_AI/status/2138657727652000246",
+      "status": "hit"
+    },
+    {
+      "handle": "@LudovicCreator",
+      "name": "LudovicCreator",
+      "posts": 4,
+      "hits": 0,
+      "best_views": 2264,
+      "total_views": 7105,
+      "best_url": "https://x.com/LudovicCreator/status/2138741998102237360",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@MarkLalonde68",
+      "name": "Mark Lalonde (Digital Ascension Pictures)",
+      "posts": 3,
+      "hits": 0,
+      "best_views": 653,
+      "total_views": 1068,
+      "best_url": "https://x.com/MarkLalonde68/status/2138784675103461637",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@ChrisGwinnLA",
+      "name": "Christopher Gwinn | Grindhouse Glitch",
+      "posts": 1,
+      "hits": 0,
+      "best_views": 569,
+      "total_views": 569,
+      "best_url": "https://x.com/ChrisGwinnLA/status/2138783595338793084",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@pixelbouncer",
+      "name": "Ƥ!ЖΣLƁΘUNCΣR",
+      "posts": 6,
+      "hits": 0,
+      "best_views": 313,
+      "total_views": 1290,
+      "best_url": "https://x.com/pixelbouncer/status/2138735047859675383",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@Gossip_Goblin",
+      "name": "Gossip Goblin",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/Gossip_Goblin",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@andresvandal",
+      "name": "Andres Vandal",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/andresvandal",
+      "status": "no_hit"
+    },
+    {
+      "handle": "@billywoodward",
+      "name": "Billy Woodward",
+      "posts": 0,
+      "hits": 0,
+      "best_views": 0,
+      "total_views": 0,
+      "best_url": "https://x.com/billywoodward",
+      "status": "no_hit"
+    }
+  ],
+  "you_rank": {
+    "best_views": 48226,
+    "total_views": 58847,
+    "best_url": "https://x.com/SMKP_Films/status/2138705873358962720",
+    "posts": 11,
+    "vs_5k": "done",
+    "vs_10k": "done",
+    "rank_among_watchlist": 1,
+    "total_accounts": 10
+  },
+  "leaderboards": {
+    "as_of": "2026-12-31",
+    "tracking_start": "2026-12-25",
+    "days_included": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "month_days_included": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "week": {
+      "label": "Rolling week · Dec 25–Dec 31",
+      "range": [
+        "2026-12-25",
+        "2026-12-31"
+      ],
+      "entries": [
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 12,
+          "days": 7,
+          "views": 347075,
+          "best": 133819,
+          "best_url": "https://x.com/ojiji2025/status/2136823010845925389"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 2,
+          "days": 2,
+          "views": 285285,
+          "best": 280263,
+          "best_url": "https://x.com/LudovicCreator/status/2136899881235341775"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 7,
+          "days": 4,
+          "views": 138555,
+          "best": 38726,
+          "best_url": "https://x.com/Julianc_AI/status/2137215927343292435"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 4,
+          "days": 1,
+          "views": 78651,
+          "best": 55720,
+          "best_url": "https://x.com/andresvandal/status/2138319354152280173"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 3,
+          "days": 2,
+          "views": 71637,
+          "best": 48226,
+          "best_url": "https://x.com/SMKP_Films/status/2138705873358962720"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 35585,
+          "best": 35585,
+          "best_url": "https://x.com/Gossip_Goblin/status/2137222381974540345"
+        }
+      ]
+    },
+    "month": {
+      "label": "December 2026 · from Dec 25",
+      "range": [
+        "2026-12-25",
+        "2026-12-31"
+      ],
+      "entries": [
+        {
+          "handle": "@ojiji2025",
+          "name": "ojiji",
+          "hits": 12,
+          "days": 7,
+          "views": 347075,
+          "best": 133819,
+          "best_url": "https://x.com/ojiji2025/status/2136823010845925389"
+        },
+        {
+          "handle": "@LudovicCreator",
+          "name": "LudovicCreator",
+          "hits": 2,
+          "days": 2,
+          "views": 285285,
+          "best": 280263,
+          "best_url": "https://x.com/LudovicCreator/status/2136899881235341775"
+        },
+        {
+          "handle": "@Julianc_AI",
+          "name": "𝕁𝕦𝕝𝕚𝕒𝕟 ℂ",
+          "hits": 7,
+          "days": 4,
+          "views": 138555,
+          "best": 38726,
+          "best_url": "https://x.com/Julianc_AI/status/2137215927343292435"
+        },
+        {
+          "handle": "@andresvandal",
+          "name": "Andres Vandal",
+          "hits": 4,
+          "days": 1,
+          "views": 78651,
+          "best": 55720,
+          "best_url": "https://x.com/andresvandal/status/2138319354152280173"
+        },
+        {
+          "handle": "@SMKP_Films",
+          "name": "Bogdan Orlic",
+          "hits": 3,
+          "days": 2,
+          "views": 71637,
+          "best": 48226,
+          "best_url": "https://x.com/SMKP_Films/status/2138705873358962720"
+        },
+        {
+          "handle": "@Gossip_Goblin",
+          "name": "Gossip Goblin",
+          "hits": 1,
+          "days": 1,
+          "views": 35585,
+          "best": 35585,
+          "best_url": "https://x.com/Gossip_Goblin/status/2137222381974540345"
+        }
+      ]
+    }
+  },
+  "trend_input_only_posts": [],
+  "trend_input_only": [],
+  "drafts_top10": [
+    {
+      "rank": 1,
+      "id": "2138572821089452054",
+      "handle": "@vikktorrrre",
+      "views": 770847,
+      "lane": "outsider"
+    },
+    {
+      "rank": 2,
+      "id": "2138688064373268517",
+      "handle": "@LydiaMonroeAI",
+      "views": 109946,
+      "lane": "outsider"
+    },
+    {
+      "rank": 3,
+      "id": "2138683695104237893",
+      "handle": "@Grow_withAI",
+      "views": 106005,
+      "lane": "outsider"
+    },
+    {
+      "rank": 4,
+      "id": "2138599237017546799",
+      "handle": "@justinbrave21",
+      "views": 52299,
+      "lane": "outsider"
+    },
+    {
+      "rank": 5,
+      "id": "2138648530533200195",
+      "handle": "@NEXUS_TO_NOVA",
+      "views": 26509,
+      "lane": "outsider"
+    },
+    {
+      "rank": 6,
+      "id": "2138655620802773288",
+      "handle": "@ojiji2025",
+      "views": 19778,
+      "lane": "watchlist"
+    },
+    {
+      "rank": 7,
+      "id": "2138571316118851632",
+      "handle": "@Nellyinfotech",
+      "views": 18543,
+      "lane": "outsider"
+    },
+    {
+      "rank": 8,
+      "id": "2138648881705717988",
+      "handle": "@Xaroon_x",
+      "views": 11430,
+      "lane": "outsider"
+    },
+    {
+      "rank": 9,
+      "id": "2138711829673037942",
+      "handle": "@thesimaximalist",
+      "views": 8626,
+      "lane": "outsider"
+    },
+    {
+      "rank": 10,
+      "id": "2138657727652000246",
+      "handle": "@Julianc_AI",
+      "views": 7362,
+      "lane": "watchlist"
+    }
+  ],
+  "trend_keywords": {
+    "date": "2026-12-31",
+    "window": "day D board posts + last-24h posts >= min_views + outsiders + trend-input accounts + pattern brief",
+    "method": "sum(log10 views) over distinct posts x author spread x phrase length x entity/brief bonus; >=2 authors",
+    "keywords": [
+      {
+        "keyword": "Kling 4.5 Preview",
+        "rank": 1,
+        "score": 162.2,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "video",
+        "rank": 2,
+        "score": 82.3,
+        "posts": 6,
+        "authors": 6
+      },
+      {
+        "keyword": "Seedance 2.6",
+        "rank": 3,
+        "score": 77.0,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "AI filmmaking",
+        "rank": 4,
+        "score": 63.5,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "animation",
+        "rank": 5,
+        "score": 48.0,
+        "posts": 4,
+        "authors": 4
+      },
+      {
+        "keyword": "AI video",
+        "rank": 6,
+        "score": 47.0,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.5",
+        "rank": 7,
+        "score": 36.6,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.6 Flash",
+        "rank": 8,
+        "score": 35.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "GPT-6.3 Astra",
+        "rank": 9,
+        "score": 33.6,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Seedance 2.0 Mini",
+        "rank": 10,
+        "score": 27.2,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "models",
+        "rank": 11,
+        "score": 24.3,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "anime",
+        "rank": 12,
+        "score": 23.6,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Dreamina",
+        "rank": 13,
+        "score": 22.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "480p",
+        "rank": 14,
+        "score": 22.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "DreaminaAI Seedance",
+        "rank": 15,
+        "score": 22.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Seedance DreaminaPartner",
+        "rank": 16,
+        "score": 22.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Claude",
+        "rank": 17,
+        "score": 21.7,
+        "posts": 3,
+        "authors": 3
+      },
+      {
+        "keyword": "Higgsfield MAGI-2",
+        "rank": 18,
+        "score": 18.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Kling AI",
+        "rank": 19,
+        "score": 16.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Higgsfield GPUs",
+        "rank": 20,
+        "score": 13.9,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "pricing",
+        "rank": 21,
+        "score": 13.6,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "Canvas",
+        "rank": 22,
+        "score": 13.5,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "CapCut",
+        "rank": 23,
+        "score": 13.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "workflow",
+        "rank": 24,
+        "score": 13.1,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "PixVerse",
+        "rank": 25,
+        "score": 12.3,
+        "posts": 2,
+        "authors": 2
+      },
+      {
+        "keyword": "warhammer40k",
+        "rank": 26,
+        "score": 10.5,
+        "posts": 2,
+        "authors": 1
+      },
+      {
+        "keyword": "2D animation",
+        "rank": 27,
+        "score": 10.0,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Higgsfield MAGI-2 Anime",
+        "rank": 28,
+        "score": 8.5,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "Grok Imagine",
+        "rank": 29,
+        "score": 8.3,
+        "posts": 1,
+        "authors": 1
+      },
+      {
+        "keyword": "New Year",
+        "rank": 30,
+        "curated": true
+      },
+      {
+        "keyword": "fantasy world",
+        "rank": 31,
+        "curated": true
+      },
+      {
+        "keyword": "Kling 4.5",
+        "rank": 32,
+        "curated": true
+      }
+    ]
+  },
+  "trend_radar": {
+    "date": "2026-12-31",
+    "title": "Trends and post ideas",
+    "window": {
+      "end": "2027-01-01T11:01:10-05:00",
+      "label24": "31.12 11:01 - 01.01 11:01 UTC",
+      "label48": "30.12 11:01 - 01.01 11:01 UTC"
+    },
+    "corpus": {
+      "posts": 13,
+      "min_views": 5000,
+      "lanes": {
+        "watchlist": 2,
+        "outsider": 8,
+        "24h": 3,
+        "trend_input": 0
+      }
+    },
+    "summary": {
+      "top10_line": "TOP-10: 5/10 (50%) matched trends · trend 5, visual 4, coincidence/other 1",
+      "headline": "5 of 22 board hits (23%) matched 24-48 h trends. Median views: trend 52.3K vs non-trend 1.8K (mean 61.2K vs 49.7K). Watchlist: 0/2 on trend. 18 hits with video, median 2.0K vs 4.2K without.",
+      "takeaway": "Dreamina promotions drove much of the sampled Seedance reach, while Kling anime, shared workflows and short-caption visuals supplied other ideas for creators.",
+      "stats": {
+        "all": {
+          "n": 22,
+          "trend_n": 5,
+          "trend_pct": 23,
+          "avg_trend": 61238,
+          "avg_other": 49656,
+          "median_trend": 52299,
+          "median_other": 1816,
+          "verdicts": {
+            "trend": 5,
+            "visual": 16,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "watchlist": {
+          "n": 2,
+          "trend_n": 0,
+          "trend_pct": 0,
+          "avg_trend": null,
+          "avg_other": 13570,
+          "median_trend": null,
+          "median_other": 13570,
+          "verdicts": {
+            "trend": 0,
+            "visual": 2,
+            "author/audience": 0,
+            "coincidence/other": 0
+          }
+        },
+        "outsiders": {
+          "n": 20,
+          "trend_n": 5,
+          "trend_pct": 25,
+          "avg_trend": 61238,
+          "avg_other": 54467,
+          "median_trend": 52299,
+          "median_other": 1502,
+          "verdicts": {
+            "trend": 5,
+            "visual": 14,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "top10": {
+          "n": 10,
+          "trend_n": 5,
+          "trend_pct": 50,
+          "avg_trend": 61238,
+          "avg_other": 165031,
+          "median_trend": 52299,
+          "median_other": 18543,
+          "verdicts": {
+            "trend": 5,
+            "visual": 4,
+            "author/audience": 0,
+            "coincidence/other": 1
+          }
+        },
+        "media": {
+          "video_n": 18,
+          "median_video": 2012,
+          "other_n": 3,
+          "median_other": 4169
+        }
+      }
+    },
+    "topics": [
+      {
+        "name": "Seedance promotions",
+        "keywords": [
+          "Seedance 2.6",
+          "Dreamina",
+          "Seedance 2.6 Flash",
+          "480p"
+        ],
+        "posts_24h": 2,
+        "posts_48h": 3,
+        "views_24h": 215951,
+        "views_prev24h": 52299,
+        "views_48h": 268250,
+        "momentum": "up x2.13",
+        "heat_raw": 12.43,
+        "evidence": [
+          {
+            "handle": "@LydiaMonroeAI",
+            "views": 109946,
+            "url": "https://x.com/LydiaMonroeAI/status/2138688064373268517",
+            "hook": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Grow_withAI",
+            "views": 106005,
+            "url": "https://x.com/Grow_withAI/status/2138683695104237893",
+            "hook": "A small change that can make experimenting with AI video a lot easier.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@justinbrave21",
+            "views": 52299,
+            "url": "https://x.com/justinbrave21/status/2138599237017546799",
+            "hook": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 100
+      },
+      {
+        "name": "Kling anime and action",
+        "keywords": [
+          "Kling 4.5",
+          "Kling 4.5 Preview",
+          "anime",
+          "2D animation"
+        ],
+        "posts_24h": 1,
+        "posts_48h": 4,
+        "views_24h": 51539,
+        "views_prev24h": 90238,
+        "views_48h": 141777,
+        "momentum": "cooling x0.36",
+        "heat_raw": 11.31,
+        "evidence": [
+          {
+            "handle": "@justinbrave21",
+            "views": 52299,
+            "url": "https://x.com/justinbrave21/status/2138599237017546799",
+            "hook": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@ojiji2025",
+            "views": 51539,
+            "url": null,
+            "hook": "Every fortress needs a laser cannon 💥 ",
+            "lane": "24h"
+          },
+          {
+            "handle": "@NEXUS_TO_NOVA",
+            "views": 26509,
+            "url": "https://x.com/NEXUS_TO_NOVA/status/2138648530533200195",
+            "hook": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 91
+      },
+      {
+        "name": "AI filmmaking workflows",
+        "keywords": [
+          "GPT-6.3 Astra",
+          "AI filmmaking",
+          "workflow"
+        ],
+        "posts_24h": 0,
+        "posts_48h": 4,
+        "views_24h": 0,
+        "views_prev24h": 108781,
+        "views_48h": 108781,
+        "momentum": "down · previous 24 h only",
+        "heat_raw": 8.73,
+        "evidence": [
+          {
+            "handle": "@justinbrave21",
+            "views": 52299,
+            "url": "https://x.com/justinbrave21/status/2138599237017546799",
+            "hook": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@NEXUS_TO_NOVA",
+            "views": 26509,
+            "url": "https://x.com/NEXUS_TO_NOVA/status/2138648530533200195",
+            "hook": "GPT-6.3 Astra + Kling 4.5 is an insane combo for anime.",
+            "lane": "outsider"
+          },
+          {
+            "handle": "@Nellyinfotech",
+            "views": 18543,
+            "url": "https://x.com/Nellyinfotech/status/2138571316118851632",
+            "hook": "This is a huge step forward for AI filmmaking!",
+            "lane": "outsider"
+          }
+        ],
+        "heat": 70
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Same Titan shot in Seedance and Kling",
+        "topic": "Seedance",
+        "keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "hook_en": "One Titan, one starting image. Seedance on the left, Kling on the right - which shot feels heavier?",
+        "angle": "A side-by-side comparison for fans of large-scale 40K action.",
+        "visual": "Split-screen video: the same Warhound Titan frame animated in both models, with model labels.",
+        "why": "Seedance led the sampled X keyword table, and outsiders posted comparisons between Seedance and Kling.",
+        "x_keywords": [
+          "Seedance",
+          "Kling"
+        ],
+        "x_rank": 1,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Anime duel from pose references",
+        "topic": "anime",
+        "keywords": [
+          "anime",
+          "Kling 4.5 Preview",
+          "workflow"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "hook_en": "From three pose references to a full anime duel. My Kling 4.5 Preview workflow:",
+        "angle": "Show the production process behind a 40K fight, not just the finished clip.",
+        "visual": "Video opening on a contact sheet of Custodian and Chaos warrior poses, followed by the finished anime fight.",
+        "why": "@NEXUS_TO_NOVA's anime fight workflow reached 26.5K views.",
+        "x_keywords": [
+          "anime"
+        ],
+        "x_rank": 2,
+        "source": "x-keywords"
+      },
+      {
+        "title": "New Year toast on Tatooine",
+        "topic": "Grok Imagine",
+        "keywords": [
+          "Grok Imagine",
+          "New Year"
+        ],
+        "format": "video",
+        "visual_type": "video",
+        "hook_en": "A New Year toast under the twin suns. Testing a short celebration scene in Grok Imagine.",
+        "angle": "Use a simple shared greeting and let the visual carry the post.",
+        "visual": "Short video: a cantina crowd on Tatooine raises its glasses as fireworks burst over the desert.",
+        "why": "@ojiji2025's short New Year greeting was the top watchlist hit at 19.8K views.",
+        "x_keywords": [
+          "Grok Imagine"
+        ],
+        "x_rank": 7,
+        "source": "x-keywords"
+      },
+      {
+        "title": "One scene, four styles",
+        "topic": "Midjourney",
+        "keywords": [
+          "Midjourney",
+          "AI filmmaking"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "hook_en": "Four Midjourney looks for the same opening shot. Which one would you turn into a film? AI filmmaking starts with that choice.",
+        "angle": "Show how a style choice changes the same story before animating it.",
+        "visual": "Four-panel carousel showing one Gothic horror scene in four visual styles, with style settings listed.",
+        "why": "@promptsref's Midjourney style guide reached 3.8K views.",
+        "x_keywords": [
+          "Midjourney",
+          "AI filmmaking"
+        ],
+        "x_rank": 9,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Preview the scene before the final render",
+        "topic": "Seedance",
+        "keywords": [
+          "Seedance 2.6 Flash",
+          "480p",
+          "AI video"
+        ],
+        "format": "screencast",
+        "visual_type": "screencast",
+        "hook_en": "Try the camera move first. Here's how to test an AI video with Seedance 2.6 Flash at 480p.",
+        "angle": "A practical test of low-resolution previews, separate from promotional claims.",
+        "visual": "Screencast moving from a Star Wars storyboard to several 480p previews and one selected final render.",
+        "why": "The two highest-viewed selected outsider posts, both Dreamina partner promotions, described 480p previews with Seedance 2.6 Flash.",
+        "x_keywords": [
+          "AI video"
+        ],
+        "x_rank": 10,
+        "source": "x-keywords"
+      },
+      {
+        "title": "Return to a rarely seen Star Wars world",
+        "topic": "Midjourney",
+        "keywords": [
+          "Midjourney",
+          "fantasy world"
+        ],
+        "format": "carousel",
+        "visual_type": "carousel",
+        "hook_en": "More Midjourney frames from Christophsis: a fantasy world built out of crystal.",
+        "angle": "Build a sequel carousel for an earlier world-building post.",
+        "visual": "Carousel of eight to twelve cohesive crystal-city images with a consistent palette.",
+        "why": "@Julianc_AI's self-quote carousel continuing an earlier fantasy world reached 7.4K views.",
+        "x_keywords": [
+          "Midjourney"
+        ],
+        "x_rank": 13,
+        "source": "x-keywords"
+      }
+    ],
+    "articles": [
+      {
+        "title": "How to separate launch campaigns from creative signals",
+        "thesis": "Repeated promotional posts can dominate view counts, while smaller workflow posts can still suggest useful formats.",
+        "outline": [
+          "The Seedance and Dreamina promotion wave",
+          "Recurring signs of coordinated promotion",
+          "What Kling anime and workflow posts showed",
+          "How to choose a format for the next post"
+        ],
+        "keywords": [
+          "Seedance",
+          "Kling",
+          "AI video"
+        ],
+        "visual": "Cover: a grid of promotional post screenshots beside several independent workflow screenshots.",
+        "why": "Many of the highest-viewed Seedance results in the search sample were Dreamina partner promotions.",
+        "x_keywords": [
+          "Seedance",
+          "Kling",
+          "AI video"
+        ]
+      },
+      {
+        "title": "From reference images to an anime fight",
+        "thesis": "A documented sequence of references, shot planning and model prompts makes an AI animation post useful beyond the clip itself.",
+        "outline": [
+          "Collecting pose references",
+          "Planning choreography and composition",
+          "Choosing animation models",
+          "A proposed 40K example"
+        ],
+        "keywords": [
+          "Kling",
+          "anime",
+          "AI filmmaking"
+        ],
+        "visual": "Cover: three pose-reference panels connected to frames from a finished fight.",
+        "why": "@NEXUS_TO_NOVA shared a reference-to-fight anime workflow that reached 26.5K views.",
+        "x_keywords": [
+          "Kling",
+          "anime",
+          "AI filmmaking"
+        ]
+      }
+    ],
+    "why_hit": [
+      {
+        "id": "2138655620802773288",
+        "handle": "@ojiji2025",
+        "lane": "watchlist",
+        "views": 19778,
+        "trend_match": 20,
+        "verdict": "visual",
+        "matched_keywords": [
+          "New Year"
+        ],
+        "media": "video",
+        "followers": 9750,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138657727652000246",
+        "handle": "@Julianc_AI",
+        "lane": "watchlist",
+        "views": 7362,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 54777,
+        "topic": null,
+        "self_quote": true,
+        "note": ""
+      },
+      {
+        "id": "2138572821089452054",
+        "handle": "@vikktorrrre",
+        "lane": "outsider",
+        "views": 770847,
+        "trend_match": 35,
+        "verdict": "visual",
+        "matched_keywords": [
+          "animation"
+        ],
+        "media": "video",
+        "followers": 15860,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138688064373268517",
+        "handle": "@LydiaMonroeAI",
+        "lane": "outsider",
+        "views": 109946,
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "followers": 63331,
+        "topic": "Seedance promotions",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138683695104237893",
+        "handle": "@Grow_withAI",
+        "lane": "outsider",
+        "views": 106005,
+        "trend_match": 96,
+        "verdict": "trend",
+        "matched_keywords": [
+          "video",
+          "Seedance 2.6",
+          "AI video",
+          "Seedance 2.5",
+          "Seedance 2.6 Flash",
+          "Seedance 2.0 Mini",
+          "Dreamina",
+          "480p",
+          "pricing"
+        ],
+        "media": "video",
+        "followers": 102500,
+        "topic": "Seedance promotions",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138599237017546799",
+        "handle": "@justinbrave21",
+        "lane": "outsider",
+        "views": 52299,
+        "trend_match": 86,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "Seedance 2.6",
+          "animation",
+          "GPT-6.3 Astra",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 12546,
+        "topic": "Seedance promotions",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138648530533200195",
+        "handle": "@NEXUS_TO_NOVA",
+        "lane": "outsider",
+        "views": 26509,
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "animation",
+          "GPT-6.3 Astra",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 31915,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138571316118851632",
+        "handle": "@Nellyinfotech",
+        "lane": "outsider",
+        "views": 18543,
+        "trend_match": 35,
+        "verdict": "coincidence/other",
+        "matched_keywords": [
+          "AI filmmaking"
+        ],
+        "media": "no data",
+        "followers": 86918,
+        "topic": "AI filmmaking workflows",
+        "self_quote": false,
+        "note": "media: no data"
+      },
+      {
+        "id": "2138648881705717988",
+        "handle": "@Xaroon_x",
+        "lane": "outsider",
+        "views": 11430,
+        "trend_match": 66,
+        "verdict": "trend",
+        "matched_keywords": [
+          "Kling 4.5 Preview",
+          "AI filmmaking",
+          "Kling 4.5"
+        ],
+        "media": "video",
+        "followers": 10526,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138711829673037942",
+        "handle": "@thesimaximalist",
+        "lane": "outsider",
+        "views": 8626,
+        "trend_match": 48,
+        "verdict": "visual",
+        "matched_keywords": [
+          "video",
+          "New Year"
+        ],
+        "media": "video",
+        "followers": 21414,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138607853636137258",
+        "handle": "@dorisbuilds",
+        "lane": "outsider",
+        "views": 4169,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 3083,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138584824445329591",
+        "handle": "@promptsref",
+        "lane": "outsider",
+        "views": 3846,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "image",
+        "followers": 5226,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138307394019217513",
+        "handle": "@Nova_Crypto7",
+        "lane": "outsider",
+        "views": 2208,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 17103,
+        "topic": "AI filmmaking workflows",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138444013753536782",
+        "handle": "@theSosiKevin",
+        "lane": "outsider",
+        "views": 1816,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 83565,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138933490968072426",
+        "handle": "@0xtytn",
+        "lane": "outsider",
+        "views": 1502,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 3496,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138470549026373660",
+        "handle": "@CuriousOne_01",
+        "lane": "outsider",
+        "views": 1176,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 3393,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138691938811351440",
+        "handle": "@YourAlphaMom",
+        "lane": "outsider",
+        "views": 1036,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 9309,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138894870983163937",
+        "handle": "@karyabangjumawa",
+        "lane": "outsider",
+        "views": 956,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 1187,
+        "topic": "Seedance promotions",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138487057194287151",
+        "handle": "@TopviewAIhq",
+        "lane": "outsider",
+        "views": 708,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 15068,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138491267759956245",
+        "handle": "@WuxiaRocks",
+        "lane": "outsider",
+        "views": 579,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 7746,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2139018860343054818",
+        "handle": "@BrandingBP",
+        "lane": "outsider",
+        "views": 527,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 126384,
+        "topic": null,
+        "self_quote": false,
+        "note": ""
+      },
+      {
+        "id": "2138585353095397378",
+        "handle": "@M_Dobrodziej",
+        "lane": "outsider",
+        "views": 473,
+        "trend_match": 0,
+        "verdict": "visual",
+        "matched_keywords": [],
+        "media": "video",
+        "followers": 1024,
+        "topic": "Kling anime and action",
+        "self_quote": false,
+        "note": ""
+      }
+    ],
+    "labels": {
+      "trend": "trend",
+      "visual": "visual",
+      "author": "author/audience",
+      "other": "coincidence/other",
+      "nontrend": "non-trend",
+      "self_quote": "self-quote",
+      "no_data": "no data"
+    },
+    "x_keywords": {
+      "fetched_at": "2027-01-01T15:41:00+00:00",
+      "window_start": "2026-12-30T15:41:00Z",
+      "calls": 32,
+      "method": "Read-only x MCP search_posts_all, 2 calls per keyword: last 24 h and previous 24 h (24-48 h ago); lang:en, no retweets/replies, sort=relevancy, up to 25 posts per window. This is a SAMPLE of top-relevance posts, not every post on X. Views = impression_count at fetch time. Rank = sum of sampled 24 h views; 48 h = both windows; trend = 24 h sum / previous 24 h sum (up >=1.3, down <=0.7). Fresh posts are still gaining views, so 'up' is understated. Top-post share > 70% means one viral post carries the keyword.",
+      "missing": [],
+      "sample": true,
+      "sample_size_per_call": 25,
+      "keywords": [
+        {
+          "keyword": "Seedance",
+          "query": "\"Seedance\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 1063518,
+            "median": 45519,
+            "top": {
+              "views": 109946,
+              "url": "https://x.com/LydiaMonroeAI/status/2138688064373268517",
+              "handle": "@LydiaMonroeAI",
+              "text": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable. "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 534199,
+            "median": 14947,
+            "top": {
+              "views": 92012,
+              "url": "https://x.com/koloveski/status/2138505814927172011",
+              "handle": "@koloveski",
+              "text": "A quick Seedance update for AI video creators: Dreamina now has Seedance 2.6, with Flash 480p also available. A few numb"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 1597717,
+            "top": {
+              "views": 109946,
+              "url": "https://x.com/LydiaMonroeAI/status/2138688064373268517",
+              "handle": "@LydiaMonroeAI",
+              "text": "One idea can take multiple visual directions. Now, exploring those possibilities with AI video is even more affordable. "
+            }
+          },
+          "change": 1.99,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.1,
+          "rank": 1
+        },
+        {
+          "keyword": "anime",
+          "query": "\"anime\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 167591,
+            "median": 1201,
+            "top": {
+              "views": 57670,
+              "url": "https://x.com/zYnm7yNKQJGNEkT/status/2138813204193304768",
+              "handle": "@zYnm7yNKQJGNEkT",
+              "text": "🩷Japanese anime Love🩷 💜Japanese manga Love💜 ❤️anime Cosplay Love❤️ #anime https://t.co/t4scnmI2AC"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 70875,
+            "median": 98,
+            "top": {
+              "views": 45255,
+              "url": "https://x.com/B_Rabbit843/status/2138637753969459238",
+              "handle": "@B_Rabbit843",
+              "text": "There are anime fans who make fanservice their whole personality and think that it's more important than anything else i"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 238466,
+            "top": {
+              "views": 57670,
+              "url": "https://x.com/zYnm7yNKQJGNEkT/status/2138813204193304768",
+              "handle": "@zYnm7yNKQJGNEkT",
+              "text": "🩷Japanese anime Love🩷 💜Japanese manga Love💜 ❤️anime Cosplay Love❤️ #anime https://t.co/t4scnmI2AC"
+            }
+          },
+          "change": 2.36,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.34,
+          "rank": 2
+        },
+        {
+          "keyword": "short film",
+          "query": "\"short film\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 92547,
+            "median": 58,
+            "top": {
+              "views": 83217,
+              "url": "https://x.com/arandomguyposts/status/2138897075672891748",
+              "handle": "@arandomguyposts",
+              "text": "So the story goes that this movie director made a short film a long time ago about a girl becoming an astronaut &amp; wa"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 9643,
+            "median": 62,
+            "top": {
+              "views": 3469,
+              "url": "https://x.com/flowerdrums/status/2138466323365581170",
+              "handle": "@flowerdrums",
+              "text": "Short film. No sex. Sad. https://t.co/OOjKOghUCc"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 102190,
+            "top": {
+              "views": 83217,
+              "url": "https://x.com/arandomguyposts/status/2138897075672891748",
+              "handle": "@arandomguyposts",
+              "text": "So the story goes that this movie director made a short film a long time ago about a girl becoming an astronaut &amp; wa"
+            }
+          },
+          "change": 9.6,
+          "trend": "up",
+          "partial": false,
+          "top_share": 0.9,
+          "rank": 3
+        },
+        {
+          "keyword": "Runway",
+          "query": "\"Runway\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 29183,
+            "median": 95,
+            "top": {
+              "views": 11109,
+              "url": "https://x.com/TheLibraryRu/status/2138829831101911481",
+              "handle": "@TheLibraryRu",
+              "text": "⭐🎤CATEGORY IS: ULTIMATE POPSTAR FANTASY 🎤 ⭐ CDR Episode 7 Runway #CanadasDragRace #dragrace #dragqueen #rpdr #rupaul #pa"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 54564,
+            "median": 99,
+            "top": {
+              "views": 34360,
+              "url": "https://x.com/thenewarea51/status/2138425921501626444",
+              "handle": "@thenewarea51",
+              "text": "This is interesting, remember the FedEx MD-11F that went off the runway last month in Miami? A United Airlines 737-900 r"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 83747,
+            "top": {
+              "views": 34360,
+              "url": "https://x.com/thenewarea51/status/2138425921501626444",
+              "handle": "@thenewarea51",
+              "text": "This is interesting, remember the FedEx MD-11F that went off the runway last month in Miami? A United Airlines 737-900 r"
+            }
+          },
+          "change": 0.53,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.38,
+          "rank": 4
+        },
+        {
+          "keyword": "ComfyUI",
+          "query": "\"ComfyUI\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 15465,
+            "median": 146,
+            "top": {
+              "views": 6032,
+              "url": "https://x.com/dextune/status/2138787539087421747",
+              "handle": "@dextune",
+              "text": "ComfyUI-GNM Facial motion capture and retargeting nodes ComfyUI-GNM extracts 729 facial landmarks, 383 expression dimens"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 16364,
+            "median": 179,
+            "top": {
+              "views": 10099,
+              "url": "https://x.com/fanju_ai/status/2138641386362867972",
+              "handle": "@fanju_ai",
+              "text": "Full character swap + removing bangs into an updo while keeping the original outfit 100% intact — 16.5s single take, zer"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 31829,
+            "top": {
+              "views": 10099,
+              "url": "https://x.com/fanju_ai/status/2138641386362867972",
+              "handle": "@fanju_ai",
+              "text": "Full character swap + removing bangs into an updo while keeping the original outfit 100% intact — 16.5s single take, zer"
+            }
+          },
+          "change": 0.95,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.39,
+          "rank": 5
+        },
+        {
+          "keyword": "Kling",
+          "query": "\"Kling\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 11023,
+            "median": 210,
+            "top": {
+              "views": 2203,
+              "url": "https://x.com/Kling_ai/status/2139013781112193156",
+              "handle": "@Kling_ai",
+              "text": "Enjoy our limited-time New Year offer on Kling 4.5 Preview 1080p, available across Kling AI web and app! New users can g"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 83419,
+            "median": 70,
+            "top": {
+              "views": 52299,
+              "url": "https://x.com/justinbrave21/status/2138599237017546799",
+              "handle": "@justinbrave21",
+              "text": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it. CapCut Web brings together Kling, Seedance 2."
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 94442,
+            "top": {
+              "views": 52299,
+              "url": "https://x.com/justinbrave21/status/2138599237017546799",
+              "handle": "@justinbrave21",
+              "text": "I have a soft spot for 2D animation and Kling 4.5 Preview really nails it. CapCut Web brings together Kling, Seedance 2."
+            }
+          },
+          "change": 0.13,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.2,
+          "rank": 6
+        },
+        {
+          "keyword": "Grok Imagine",
+          "query": "\"Grok Imagine\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 10879,
+            "median": 39,
+            "top": {
+              "views": 8626,
+              "url": "https://x.com/thesimaximalist/status/2138711829673037942",
+              "handle": "@thesimaximalist",
+              "text": "Claude Code changed my life in 2025. Grok Imagine brought back my passion for making videos in 2026. Thank you @elonmusk"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 15580,
+            "median": 29,
+            "top": {
+              "views": 10293,
+              "url": "https://x.com/fungifungi13/status/2138464211319898156",
+              "handle": "@fungifungi13",
+              "text": "Grok Imagine prompt: https://t.co/KsvPaetSa0"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 26459,
+            "top": {
+              "views": 10293,
+              "url": "https://x.com/fungifungi13/status/2138464211319898156",
+              "handle": "@fungifungi13",
+              "text": "Grok Imagine prompt: https://t.co/KsvPaetSa0"
+            }
+          },
+          "change": 0.7,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.79,
+          "rank": 7
+        },
+        {
+          "keyword": "Sora",
+          "query": "\"Sora\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 10504,
+            "median": 104,
+            "top": {
+              "views": 4636,
+              "url": "https://x.com/dxvanteog/status/2138896659321127394",
+              "handle": "@dxvanteog",
+              "text": "It’s gonna take me a bit to understand Sora, Ventus, and Roxas connection bruh When Ventus was split, his damaged heart "
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 11938,
+            "median": 142,
+            "top": {
+              "views": 4003,
+              "url": "https://x.com/daylightjade26/status/2138427602755072318",
+              "handle": "@daylightjade26",
+              "text": "SORA in \"Diagonal\" by Yuta Sakano at MBS DANCE GRANDE 2019-10-20 -an annual grp dance showcase in Osaka choreographed by"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 22442,
+            "top": {
+              "views": 4636,
+              "url": "https://x.com/dxvanteog/status/2138896659321127394",
+              "handle": "@dxvanteog",
+              "text": "It’s gonna take me a bit to understand Sora, Ventus, and Roxas connection bruh When Ventus was split, his damaged heart "
+            }
+          },
+          "change": 0.88,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.44,
+          "rank": 8
+        },
+        {
+          "keyword": "AI filmmaking",
+          "query": "\"AI filmmaking\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 6899,
+            "median": 28,
+            "top": {
+              "views": 5171,
+              "url": "https://x.com/gratwickfilms/status/2138802657943052342",
+              "handle": "@gratwickfilms",
+              "text": "Just had a non-doomer thought about the decline of Hollywood and the rise of AI Filmmaking. What if AI Filmmaking allows"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 43937,
+            "median": 35,
+            "top": {
+              "views": 18543,
+              "url": "https://x.com/Nellyinfotech/status/2138571316118851632",
+              "handle": "@Nellyinfotech",
+              "text": "This is a huge step forward for AI filmmaking! Turning a simple story idea into a complete cinematic short film, from sc"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 50836,
+            "top": {
+              "views": 18543,
+              "url": "https://x.com/Nellyinfotech/status/2138571316118851632",
+              "handle": "@Nellyinfotech",
+              "text": "This is a huge step forward for AI filmmaking! Turning a simple story idea into a complete cinematic short film, from sc"
+            }
+          },
+          "change": 0.16,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.75,
+          "rank": 9
+        },
+        {
+          "keyword": "AI video",
+          "query": "\"AI video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4802,
+            "median": 13,
+            "top": {
+              "views": 3624,
+              "url": "https://x.com/AnneS4Justice/status/2138666657052508555",
+              "handle": "@AnneS4Justice",
+              "text": "Thank goodness people like Brad Doggett are pushing back on the AI video of Kamala Harris! I’ve seen MAGA and leftists a"
+            }
+          },
+          "prev24": {
+            "n": 23,
+            "total": 4474,
+            "median": 18,
+            "top": {
+              "views": 1360,
+              "url": "https://x.com/NewsTrackIND/status/2138650478191739373",
+              "handle": "@NewsTrackIND",
+              "text": "🚨 PAKISTANI JOURNALIST ACCUSED OF SHARING FAKE AI VIDEO OF INDIA'S FOREIGN MINISTER! The journalist has over 7 lakh foll"
+            }
+          },
+          "w48": {
+            "n": 48,
+            "total": 9276,
+            "top": {
+              "views": 3624,
+              "url": "https://x.com/AnneS4Justice/status/2138666657052508555",
+              "handle": "@AnneS4Justice",
+              "text": "Thank goodness people like Brad Doggett are pushing back on the AI video of Kamala Harris! I’ve seen MAGA and leftists a"
+            }
+          },
+          "change": 1.07,
+          "trend": "flat",
+          "partial": false,
+          "top_share": 0.75,
+          "rank": 10
+        },
+        {
+          "keyword": "text to video",
+          "query": "\"text to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4650,
+            "median": 43,
+            "top": {
+              "views": 1776,
+              "url": "https://x.com/Layton_Gott/status/2138839421470290010",
+              "handle": "@Layton_Gott",
+              "text": "Unsloth just open sourced an entire AI creative studio that runs on your computer... - image generation - image editing "
+            }
+          },
+          "prev24": {
+            "n": 22,
+            "total": 24424,
+            "median": 98,
+            "top": {
+              "views": 11506,
+              "url": "https://x.com/Alibaba_Wan/status/2138635083166982495",
+              "handle": "@Alibaba_Wan",
+              "text": "Wan is an open-source video generation project developed by Alibaba, bringing cinematic video creation to everyone throu"
+            }
+          },
+          "w48": {
+            "n": 47,
+            "total": 29074,
+            "top": {
+              "views": 11506,
+              "url": "https://x.com/Alibaba_Wan/status/2138635083166982495",
+              "handle": "@Alibaba_Wan",
+              "text": "Wan is an open-source video generation project developed by Alibaba, bringing cinematic video creation to everyone throu"
+            }
+          },
+          "change": 0.19,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.38,
+          "rank": 11
+        },
+        {
+          "keyword": "AI animation",
+          "query": "\"AI animation\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 4263,
+            "median": 17,
+            "top": {
+              "views": 2045,
+              "url": "https://x.com/Gyxgyx5/status/2138909964219359618",
+              "handle": "@Gyxgyx5",
+              "text": "AI animation, and a long one too 🔥🤖 Credit: @ramzss001399 👉 @Gyxgyx5 https://t.co/ZNzC7wOqtz"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 774685,
+            "median": 18,
+            "top": {
+              "views": 770847,
+              "url": "https://x.com/vikktorrrre/status/2138572821089452054",
+              "handle": "@vikktorrrre",
+              "text": "AI Animation vs Human Animation Which one is better? https://t.co/4iDX585VWm"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 778948,
+            "top": {
+              "views": 770847,
+              "url": "https://x.com/vikktorrrre/status/2138572821089452054",
+              "handle": "@vikktorrrre",
+              "text": "AI Animation vs Human Animation Which one is better? https://t.co/4iDX585VWm"
+            }
+          },
+          "change": 0.01,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.48,
+          "rank": 12
+        },
+        {
+          "keyword": "Midjourney",
+          "query": "\"Midjourney\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3896,
+            "median": 18,
+            "top": {
+              "views": 2408,
+              "url": "https://x.com/promptsref/status/2138876094271094840",
+              "handle": "@promptsref",
+              "text": "Midjourney Style Guide, Vol. 3 01 Folk Beasts 02 Prism Editorial 03 Deco After Dark 04 Overlap Watercolor 🎉 Limited offe"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 7116,
+            "median": 33,
+            "top": {
+              "views": 3846,
+              "url": "https://x.com/promptsref/status/2138584824445329591",
+              "handle": "@promptsref",
+              "text": "Midjourney Style Guide, Vol. 2 01 Crimson Cobalt 02 Lilac Daydream 03 Blueprint Doodle 04 Velocity Blur View and copy th"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 11012,
+            "top": {
+              "views": 3846,
+              "url": "https://x.com/promptsref/status/2138584824445329591",
+              "handle": "@promptsref",
+              "text": "Midjourney Style Guide, Vol. 2 01 Crimson Cobalt 02 Lilac Daydream 03 Blueprint Doodle 04 Velocity Blur View and copy th"
+            }
+          },
+          "change": 0.55,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.62,
+          "rank": 13
+        },
+        {
+          "keyword": "Higgsfield",
+          "query": "\"Higgsfield\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 24,
+            "total": 3569,
+            "median": 35,
+            "top": {
+              "views": 1332,
+              "url": "https://x.com/Johnnycagepablo/status/2138728657807872365",
+              "handle": "@Johnnycagepablo",
+              "text": "higgsfield might make you a video. then you upload it to ads manager, watch the results and decide what's next, all your"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 14196,
+            "median": 321,
+            "top": {
+              "views": 1816,
+              "url": "https://x.com/theSosiKevin/status/2138444013753536782",
+              "handle": "@theSosiKevin",
+              "text": "Still waiting for season 2? Go make it. 🎬 With Higgsfield MAGI-2 Anime, anime can now be generated on open models for al"
+            }
+          },
+          "w48": {
+            "n": 49,
+            "total": 17765,
+            "top": {
+              "views": 1816,
+              "url": "https://x.com/theSosiKevin/status/2138444013753536782",
+              "handle": "@theSosiKevin",
+              "text": "Still waiting for season 2? Go make it. 🎬 With Higgsfield MAGI-2 Anime, anime can now be generated on open models for al"
+            }
+          },
+          "change": 0.25,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.37,
+          "rank": 14
+        },
+        {
+          "keyword": "Veo",
+          "query": "\"Veo\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 25,
+            "total": 3543,
+            "median": 3,
+            "top": {
+              "views": 1821,
+              "url": "https://x.com/cupofmariel/status/2138705017448054943",
+              "handle": "@cupofmariel",
+              "text": "No veo should’ve said no feat Jonas brothers 👀👀 https://t.co/W15bkiNCZq"
+            }
+          },
+          "prev24": {
+            "n": 25,
+            "total": 9182,
+            "median": 27,
+            "top": {
+              "views": 7542,
+              "url": "https://x.com/tiramintsyu/status/2138522262580105520",
+              "handle": "@tiramintsyu",
+              "text": "them in the earlier chapters was so funny veo https://t.co/JXTvSQORzS"
+            }
+          },
+          "w48": {
+            "n": 50,
+            "total": 12725,
+            "top": {
+              "views": 7542,
+              "url": "https://x.com/tiramintsyu/status/2138522262580105520",
+              "handle": "@tiramintsyu",
+              "text": "them in the earlier chapters was so funny veo https://t.co/JXTvSQORzS"
+            }
+          },
+          "change": 0.39,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.51,
+          "rank": 15
+        },
+        {
+          "keyword": "image to video",
+          "query": "\"image to video\" lang:en -is:retweet -is:reply",
+          "w24": {
+            "n": 19,
+            "total": 477,
+            "median": 13,
+            "top": {
+              "views": 144,
+              "url": "https://x.com/gxy158io/status/2138891300028232154",
+              "handle": "@gxy158io",
+              "text": "https://t.co/8cR9EHYwnC https://t.co/EzFnr1r8pB Why settle for the first version of your idea? Keep experimenting with i"
+            }
+          },
+          "prev24": {
+            "n": 22,
+            "total": 18699,
+            "median": 79,
+            "top": {
+              "views": 11611,
+              "url": "https://x.com/Alibaba_Wan/status/2138635083166982495",
+              "handle": "@Alibaba_Wan",
+              "text": "Wan is an open-source video generation project developed by Alibaba, bringing cinematic video creation to everyone throu"
+            }
+          },
+          "w48": {
+            "n": 41,
+            "total": 19176,
+            "top": {
+              "views": 11611,
+              "url": "https://x.com/Alibaba_Wan/status/2138635083166982495",
+              "handle": "@Alibaba_Wan",
+              "text": "Wan is an open-source video generation project developed by Alibaba, bringing cinematic video creation to everyone throu"
+            }
+          },
+          "change": 0.03,
+          "trend": "down",
+          "partial": false,
+          "top_share": 0.3,
+          "rank": 16
+        }
+      ]
+    },
+    "legend": "Trend match 0-100% = 1 - prod(1 - w) over matched 24 h keywords that another author also used in the 48 h window (w: rank 1-10 0.35, 11-25 0.22, 26-40 0.12, curated 0.20). Verdict: >= 50% -> trend; else video/image in the post data -> visual; else >= 100K followers (outsiders without follower data: >= 500K views, estimate) -> author/audience; else coincidence/other. Missing data shows as 'no data'. Heat = sum log10(views) of topic posts (24 h x1, 24-48 h x0.5), scaled to 100. Momentum = log-views last 24 h / previous 24 h. Trend-input-only accounts feed the corpus but are never shown as hits."
+  }
+}
